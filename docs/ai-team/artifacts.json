@@ -7,7 +7,8 @@
     "second-job-talents-acceptance-1",
     "game-loading-acceptance-1",
     "mail-admin-design-1",
-    "mail-admin-acceptance-1"
+    "mail-admin-acceptance-1",
+    "performance-review-1"
   ],
   "artifacts": [
     {
@@ -559,6 +560,20 @@
         "mail-admin-design-1"
       ],
       "protected_reason": "MAIL01/R32 source, browser/DB verification, review fixes and native deployment; no formal player test mail"
+    },
+    {
+      "id": "performance-review-1",
+      "category": "output",
+      "purpose": "project-performance-review",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/performance-optimization-backlog.md",
+          "sha256": "bf4eb22a85f6d18954785986ad7e805892a2db52259daf6209ed98060ea733ef"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "Current optimization candidates and scan evidence; all OPT items pending implementation"
     }
   ]
 }
