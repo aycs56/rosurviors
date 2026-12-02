@@ -1,0 +1,15 @@
+{
+  "origin": "https://rosurviors.desktoppetstudio.com",
+  "checks": {
+    "anonymous_lobbies_denied": true,
+    "https_entrance_login": true,
+    "lobbies_without_game_header": true,
+    "wss_presence": true,
+    "party_invite_accept": true,
+    "shared_run_relay": true,
+    "host_handoff": true,
+    "presets_save_read_clear_isolation": true,
+    "owned_fixtures_removed": true
+  },
+  "note": "Host HTTPS/WSS through existing Caddy; not a second physical mobile network test."
+}

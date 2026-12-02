@@ -1,0 +1,72 @@
+{
+  "scope": "isolated QA only",
+  "database": "coffee_access_qa",
+  "observations": [
+    {
+      "case": "promotion_without_receipt_control",
+      "http_status": 400,
+      "expected_status": 400
+    },
+    {
+      "case": "promotion_with_other_character_unfinished_castle",
+      "http_status": 200,
+      "expected_status": 400,
+      "proof_character": "audit-mage-a",
+      "changed_character": "audit-mage-b",
+      "combat_performed": false,
+      "persisted": {
+        "id": "audit-mage-b",
+        "job": "wizard",
+        "jobLevel": 1,
+        "jobExp": 0
+      }
+    },
+    {
+      "case": "promotion_with_own_unfinished_castle",
+      "http_status": 200,
+      "expected_status": 400,
+      "combat_performed": false,
+      "persisted": {
+        "id": "audit-mage-b",
+        "job": "wizard",
+        "jobLevel": 1,
+        "jobExp": 0
+      }
+    },
+    {
+      "case": "job_level_1_to_50_with_other_character_unfinished_run",
+      "http_status": 200,
+      "expected_status": 400,
+      "combat_performed": false,
+      "from_job_level": 1,
+      "to_job_level": 50,
+      "persisted": {
+        "id": "audit-mage-b",
+        "job": "wizard",
+        "jobLevel": 50,
+        "jobExp": 0
+      }
+    },
+    {
+      "case": "castle_run_created_at_job_level_1",
+      "http_status": 200,
+      "expected_status": 400
+    }
+  ],
+  "audit_completed": true,
+  "existing_contracts": {
+    "run": 6,
+    "failures": 0,
+    "errors": 0
+  },
+  "qa_accounts_restored": true,
+  "readiness": "blocked",
+  "source_sha256": {
+    "standalone.py": "d5f0c99f970f64de424096d75e53432450dffc5388d32c40e7a7bf26ee7d4e34",
+    "scripts/native-api.js": "fbea2f95a52d450ba0e475c603446adc8255387aa7c4dfd043c8abb766b191db",
+    "scripts/second-jobs.js": "618649038806d713364be4970ceaec64927b849a6f325ccf78b0cdd88f7c72bd",
+    "scripts/prepare-client.py": "7e0f2bfede178a399e9af6ab26e7db555611eb1f8ba65006a7393a122a6d4f73",
+    "native-engine.mjs": "2e6efdd077e6ee52432d7ae4ddfff4b19f6601b2b6bfdeed62094a488c0453d7",
+    "client/build/soul_linker-B1Cg7XXW.js": "83087b4ecd2c472c9e02047932cc336ea26aea770d78f9e86ef6396091a561ee"
+  }
+}

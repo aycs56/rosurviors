@@ -1,0 +1,26 @@
+{
+  "python": {
+    "version": "3.13.17",
+    "url": "https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.zip",
+    "sha256": "b26ca4b4ee51e157836049934d2b8eabd55939be296f3130254251b6df96ec2f",
+    "source": "https://www.python.org/ftp/python/3.13.17/windows-3.13.17.json"
+  },
+  "postgres": {
+    "version": "18.7-2",
+    "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-2-windows-x64-binaries.zip",
+    "sha256": "74f3740a2e7844118857f297c2067d226f8f2b0652de96022ce54bb27cd60a79",
+    "source": "https://get.enterprisedb.com/postgresql/postgresql-18.7-2-windows-x64-binaries.zip.sha256"
+  },
+  "node": {
+    "version": "24.19.0",
+    "url": "https://nodejs.org/dist/v24.19.0/node-v24.19.0-win-x64.zip",
+    "sha256": "57f71ab3652e797d84acddc79c81cc9ff1c6ddb2a1974cdb83f00fee9bff4c73",
+    "source": "https://nodejs.org/dist/v24.19.0/SHASUMS256.txt"
+  },
+  "winsw": {
+    "version": "2.14.2",
+    "url": "https://github.com/winsw/winsw/releases/download/v2.14.2/WinSW-x64.exe",
+    "sha256": "77bc980a0ad882ada588d7682ad4281fcdf4a540e6dd599e35d3a28d1f622448",
+    "source": "https://github.com/winsw/winsw/releases/tag/v2.14.2"
+  }
+}

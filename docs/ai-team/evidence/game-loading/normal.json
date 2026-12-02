@@ -1,0 +1,12 @@
+{
+  "button": "開始遊戲！",
+  "httpErrors": [],
+  "pageErrors": [],
+  "accountLoginPreserved": true,
+  "shared": {
+    "status": 200,
+    "cache": "no-store",
+    "exactMatch": true,
+    "sha256": "8c729f11b86d5b9b673d71c36729b2376fb881459376a10f5cf964ce89c43047"
+  }
+}

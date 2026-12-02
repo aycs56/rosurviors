@@ -1,0 +1,564 @@
+{
+  "schema_version": 1,
+  "master": "專案功能主檔.md",
+  "master_dependencies": [
+    "social-acceptance-1",
+    "chest-assets-acceptance-1",
+    "second-job-talents-acceptance-1",
+    "game-loading-acceptance-1",
+    "mail-admin-design-1",
+    "mail-admin-acceptance-1"
+  ],
+  "artifacts": [
+    {
+      "id": "social-acceptance-1",
+      "category": "test",
+      "purpose": "multiplayer-kafra-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/social/browser-final.json",
+          "sha256": "870521d56fd719139a585a33d86a3f4904f0b518822f8eed688b933532dd7c42"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/browser-initial.json",
+          "sha256": "199385e5d7110f0df0ad08cd7ac84e8f3554998dd79e6e42195e6f7a8b9a21ef"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/channels-final.png",
+          "sha256": "d2cbf699578839fc218d158b319f0fd6a020393d4c6de8bcea8168aadfe6f859"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/coop-run-guest.png",
+          "sha256": "0b1b7b60072df229a598c3739a0152ae9b1f3f6513769891accb089965f38e74"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/coop-run-host.png",
+          "sha256": "cdcdd32d5fc41195ed0d114299a00e58992fd1d2a11b2b52bf97fe10d765cb0a"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/kafra-applied.png",
+          "sha256": "18c2711c56cd007d7fff6cb00ade33563d974916b70d67cb15988aefd0e6ef2a"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/kafra-cleared.png",
+          "sha256": "a4487038b6bc0c40651f92919a70ff381edd970945710d08e0e45835b019d83b"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/kafra-empty.png",
+          "sha256": "81ef2c7e548d2c15b6857563a869a8e2257475967b1749e1e396a14166a51bac"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/kafra-page-reload.png",
+          "sha256": "d2e0382bae323e4f3380ff658d5486f77212ddea472d92e3b52b6c5135da29b2"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/kafra-relogin.png",
+          "sha256": "b91d036b250270d0ea6a6260896e51e4c1724a5832c9f78fbd9bc96b3a3696b9"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/kafra-reopened.png",
+          "sha256": "0a32e03a1322199620bf4bfc5a4575cbbe126993743fd749bbf651865fc3d03a"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/live-smoke.json",
+          "sha256": "259f7375cbee7fc782d2719d2451da80c34a799f43e2a80aa0f78a7446b91af6"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/party-lobby.png",
+          "sha256": "9fe763c2fedb228061577395d684dd4612e0faddc11d023ed56e4e284e82c504"
+        },
+        {
+          "path": "docs/ai-team/evidence/social/verification.json",
+          "sha256": "d1992a5b1dd0268e69cc133d694159a8c2ed87a08c8239002a81126d67445b09"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "Current deployed multiplayer and Kafra acceptance evidence"
+    },
+    {
+      "id": "chest-assets-acceptance-1",
+      "category": "test",
+      "purpose": "dynamic-runitem-icon-repair",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/chest-assets/achievements.png",
+          "sha256": "446540aa77999c41e50ae2b3082f7cf19d8e85001629fe18d90d209b9b15c8d4"
+        },
+        {
+          "path": "docs/ai-team/evidence/chest-assets/after.json",
+          "sha256": "5825c8f580cc5592ef6e52090211b65fc2334e871246cdd22fbd5e9c6cb4c527"
+        },
+        {
+          "path": "docs/ai-team/evidence/chest-assets/before.json",
+          "sha256": "42320a16af25479d7c9c2cbad4a3fa5d9ff2ad619887dcb71367099d8de3664a"
+        },
+        {
+          "path": "docs/ai-team/evidence/chest-assets/chest-after.png",
+          "sha256": "51d442c1ba1e3ddcccfd7fecca076e17025c05b25043c9c9519f8310db27296b"
+        },
+        {
+          "path": "docs/ai-team/evidence/chest-assets/live.json",
+          "sha256": "c4e00ed469cbd55029b8c3dee6bf4105fd1b3436833d5d06e6760064403b3995"
+        },
+        {
+          "path": "docs/ai-team/evidence/chest-assets/sources.json",
+          "sha256": "a613c8f83f9fd1d63c3b4becee40768763ba5a44f0c933523efb8005848d770f"
+        },
+        {
+          "path": "docs/ai-team/evidence/chest-assets/tower-after.png",
+          "sha256": "9c0d8a7fa753fdc7fbf4a80f2aa29d646e2dd3da62e6c0d30445c86a9ff2a458"
+        },
+        {
+          "path": "docs/ai-team/evidence/chest-assets/tower-before.png",
+          "sha256": "17ec104534baa0c434c14dbfdef27d5142072851749a1ab6abb49f34fe986840"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "Current deployed repair acceptance evidence"
+    },
+    {
+      "id": "second-job-talents-acceptance-1",
+      "category": "test",
+      "purpose": "second-job-talents-and-planner",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/browser.json",
+          "sha256": "c9f9a3e161474258a64ee487f301fbff4a500f31d3bf6d2120f4394317e46470"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/live-mobile.png",
+          "sha256": "982f12c7d614173277f1f791958213ebcee33a18983f8ad7860e0db928fde409"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/live-planner.png",
+          "sha256": "3d20fae5fda49323640c2437980c4aa9e31b1f8c3575b658dc9477a7f8acddf3"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/live.json",
+          "sha256": "f6c0e511bc6a0ca2f7568936093578020e2873301050d89aa838cc1b79a44635"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/planner-knight-50.png",
+          "sha256": "577e914fd4f0854b55ddab5aa087d2a3069dd7446f991b08b7a4a6e53bc56415"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/verification.json",
+          "sha256": "b7aec7aaa3e79098a289f17b0864b7dd0f5b10b468183d7edc796c87fb874d3a"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/wiki-deity.png",
+          "sha256": "19cd00cf3ef08f6f603c68123bcddd484a9cf04e87655565c20ff9f4763e1247"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/wiki-jobs.png",
+          "sha256": "82be9bdbbfadb87d7b21f2456833115db09b3f6ea507bb4d114ce3fb28e91c97"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/wiki-skills.png",
+          "sha256": "a6c41dae84680d2556094ddede02cdff81e6712cff863fcddd8d6ef8f5f0a22a"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/wizard-relogin.png",
+          "sha256": "9b0d411b1806a1749a93384fa55da28cd71d1cb9a296136109482167e35427e8"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-job-talents/wizard-saved.png",
+          "sha256": "36cd5a7b845d5c3104def347f3721adb001fb2a127263d469d00937accd2476b"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "Current deployed repair acceptance evidence"
+    },
+    {
+      "id": "game-loading-acceptance-1",
+      "category": "test",
+      "purpose": "startup-asset-loading-repair",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/game-loading/battle.png",
+          "sha256": "ca062fde57ee083c71801dfba6446a54bcca296d8d67f5efbfc48fcedfc627b6"
+        },
+        {
+          "path": "docs/ai-team/evidence/game-loading/before.json",
+          "sha256": "ed49e2d8cb743b89eb945eab90904a68b00eecf707bf0647f4f78585393c698b"
+        },
+        {
+          "path": "docs/ai-team/evidence/game-loading/before.png",
+          "sha256": "4241e35ee456a7acf7f7010e61842e5600d772b8d2e506bb75dac8fb9ec50797"
+        },
+        {
+          "path": "docs/ai-team/evidence/game-loading/city.png",
+          "sha256": "c5cd0bc10092684b0cfcd8462d22967a4889cceded957ea72f81a0d0583f032b"
+        },
+        {
+          "path": "docs/ai-team/evidence/game-loading/cleanup.json",
+          "sha256": "3ab422c5afa6c7affb07e1a6c879b7714fdd3d3a82876ad65ebc31cfcf7b21ac"
+        },
+        {
+          "path": "docs/ai-team/evidence/game-loading/normal-ready.png",
+          "sha256": "4177c6fc493460d8055ddb0fa1fcb20b167dbc9c3b47c9a80f27d2906c1c02c7"
+        },
+        {
+          "path": "docs/ai-team/evidence/game-loading/normal.json",
+          "sha256": "cde6e14e68dbc38880b625cf0c95362c921425732ed8459604a80eca6f243300"
+        },
+        {
+          "path": "docs/ai-team/evidence/game-loading/recovered.json",
+          "sha256": "a789fd56f8b6e891728f488880a5a3f6da7ac016ee236372e2bc57bd6f09fa40"
+        },
+        {
+          "path": "docs/ai-team/evidence/game-loading/recovered.png",
+          "sha256": "02535ad409a57e33ca295804c9031f62864d8845864be9f7eb12cbc755e4f6b6"
+        },
+        {
+          "path": "docs/ai-team/evidence/game-loading/verification.json",
+          "sha256": "d588c5d16e05310dd266979d4c6a147179edc7755565d5012100b8af600bf8fc"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "Current startup repair acceptance; prior feature evidence preserved as history"
+    },
+    {
+      "id": "mail-admin-design-1",
+      "category": "design",
+      "purpose": "mail-rewards-and-multiple-administrators",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/design/versions/mail-v1.3/mail-admin.html",
+          "sha256": "cb78cbffc6f528df4952f8ac72bae0b3957504c16595ef7ef5780915f3b7e7cd"
+        },
+        {
+          "path": "docs/ai-team/design/versions/mail-v1.3/mail-admin.css",
+          "sha256": "a9093847099754d5fef4172ae8b9ac9a26cbe092bd46e3c429203296747c068e"
+        },
+        {
+          "path": "docs/ai-team/design/versions/mail-v1.3/mail-admin.js",
+          "sha256": "e07a945900e093a560968f3d57190496c09186df5e54b53da104868912e0f2b3"
+        },
+        {
+          "path": "docs/ai-team/design/Preview-Mail-Admin.bat",
+          "sha256": "ed0332fad3cf0178b18da7d582e59a0bfb65caea2df5d970b73af942a300903d"
+        },
+        {
+          "path": "docs/ai-team/design/access.css",
+          "sha256": "36ca22feeeeec3c736c80d923d90526d4d183f2242d334f18e873dcb3494d23f"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/access-desktop.png",
+          "sha256": "5f33e9be6db508d384cf0b87f2ce4a4a4cf31cec0c188cc5802e99cd76810fcb"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/access-mobile.png",
+          "sha256": "d99d80b6cc51121ad2b65ba30bf2de6b68a2f56b71e50c63a8fb53b9a5761913"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-create-mobile.png",
+          "sha256": "893b4959d914c2c18533cc242bb8f2d231140f552d374e2724f83e1e27c7633b"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-create.png",
+          "sha256": "7a7d8e357f716a4a004e563edd0fd771b1acd11c5bc2284687dfee747b5217a8"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-delete.png",
+          "sha256": "ea5537381e869124ef79e695d1d8330994095bce805b8a873b76a6e917587811"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-disable.png",
+          "sha256": "eb8168d974b8b4bb2db66e7336944423173140985a8e4c0a303694ea9723c7c6"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admins-desktop.png",
+          "sha256": "ccb2dcebca7dfef854a3c63d5ec925a88835fc161bcb0ed3583129cdacc82561"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admins-mobile.png",
+          "sha256": "8c32eec0800030f527f0bc654e8a95716c02a4a64fc4404b0571a9049ed5bea1"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/all-recipients-desktop.png",
+          "sha256": "50a5c83cf7a99ddbe1d972c83a677e9e6cd74bb65c62d4cef9ce63279a170046"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/all-recipients-mobile.png",
+          "sha256": "7322ffa0ee954078924d3b9b4adc419f5395e780d551e5eef1227245cb9b4afb"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/attachments-desktop.png",
+          "sha256": "6f16c944073ba0eb0d1198c6baf2315392ec2ee68a53687919795d5e37ffb855"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/attachments-mobile.png",
+          "sha256": "d1e2a7a9d630c381cf34a45026fd269e95ffba4d10704f666271a999adb5fd22"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/compose-desktop.png",
+          "sha256": "ce8fd292af966d3f2dc8f119df1fc21b1f262606dbb694eee2c90a426c3bb21d"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/compose-mobile.png",
+          "sha256": "59f9967c777708720025f16b8dc8309ce77d7a11d43d15b21d479a5143976d74"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/confirmation-desktop.png",
+          "sha256": "ec22c0c8ba6f5a7372f227c01a0dfc9aaf9fff1f93dd4866fae92e42fc107098"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/confirmation-mobile.png",
+          "sha256": "8a600aef0fcd7ceec62f450824ecb5858c40253cf9146cc0d7030307cfe0bd6c"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/history-desktop.png",
+          "sha256": "96bea1a958a6d0e86d79b86af659cf876484af7d4e484cbf4320edc00ee60828"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/history-detail.png",
+          "sha256": "6f0e071734e56b5df6cb30a26f8ed086a0c6062fb3555258595ba7d6be502999"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/history-mobile.png",
+          "sha256": "3b454f2dfdaf35dc40b663a1414e0c277a643d37f877de3dc017fce335fdf5e4"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/login-desktop.png",
+          "sha256": "981669fd629dfd14674e96a332b75c864e43db5dfec7e59de4c1bfb8a9e8c4e1"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/login-mobile.png",
+          "sha256": "d911a988de9180294f0c68f9c108f66466665d8b4323d3568db82e097cde90b9"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/mail-desktop.png",
+          "sha256": "5eb40483ee8815245542d04cbbb95fce846e74d7eb324693ddfbbce20974de13"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/mail-mobile.png",
+          "sha256": "c1e3bcab91820d4d7a2493b48f45cf846fb7ac4781df0e62d0021f24864ddc84"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/overview-desktop.png",
+          "sha256": "08c0920c9efe75e6bfb4dbe89423ea5f02f3cd6f276903ab9585c68900c45bee"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/qa.json",
+          "sha256": "1473465f574b305a6a087dc5333e6266c539af64cd58b806a51a48468732a474"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/recipients-desktop.png",
+          "sha256": "1138c6124ffd5e52d33385a05c40c4b921d8580d8bee447c078f7524b7974669"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/review-flow.png",
+          "sha256": "090cbf2c6c37597a8d157a755d6b7a21803a132cc10086fbd667132522ad0ee0"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/send-failure.png",
+          "sha256": "69af4a1db606af191510dbe6f64e3e7b7e06b91c4fa84fa86b07c75234cfa814"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "User-confirmed V1.3 original design and render evidence; archived sources retained after necessary readability and real pet-rule corrections"
+    },
+    {
+      "id": "mail-admin-acceptance-1",
+      "category": "test",
+      "purpose": "mail-admin-production-and-login-social-hide",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "admin_accounts.py",
+          "sha256": "a5cb2de717b4b637076874b37d764e5e242e0032d9c3757dbaa6c4f1cd4217b5"
+        },
+        {
+          "path": "mail_rewards.py",
+          "sha256": "a8d8497b665f4f8a012d89e49c6b13cb99235d327c53afecd41b0bb4bbe71f71"
+        },
+        {
+          "path": "mail-schema.sql",
+          "sha256": "df7913dc8079795418eaf6fd51271ee615a4957d6f862bab3989842550a75a0a"
+        },
+        {
+          "path": "standalone.py",
+          "sha256": "16296c482d236d6172c2a339b5f45aa27bdfed90ccafb65b4835d32d3a918277"
+        },
+        {
+          "path": "scripts/access_admin.py",
+          "sha256": "b26247b4a08d262d5f3e793838166531ec45be896df7a066400f5e78c0341762"
+        },
+        {
+          "path": "scripts/access-manage.py",
+          "sha256": "ff03a0734226068580f875ab12d893808b202d89f4020c40b32b12f53bee117d"
+        },
+        {
+          "path": "scripts/setup-admin.py",
+          "sha256": "f7fff3e9f2a1d881daa2dd42919540b9702f127e581c108c54f4650fd8420dbc"
+        },
+        {
+          "path": "scripts/mail-rules.js",
+          "sha256": "0ca889659d3f7ef516fd25eca818f2101515e24135feee8a6738178be467dd45"
+        },
+        {
+          "path": "scripts/native-ledger.mjs",
+          "sha256": "bae8aa309a1441d7fe0e96888c0fe6f2381ba69fcd07cef0a4e90872d474bf4f"
+        },
+        {
+          "path": "scripts/prepare-client.py",
+          "sha256": "55426971accb6fcf659a74f25554255901909d34b8c33ad14d7abfc36f2f4a22"
+        },
+        {
+          "path": "scripts/test-admin-accounts.py",
+          "sha256": "74716f5a4f1b5a06d610c4b9b7b68704007539eef1f6e87147f8c8a3e9d4e568"
+        },
+        {
+          "path": "scripts/test-access-admin.py",
+          "sha256": "23694454e5986255b4a96dcd9bc96226afc066ae0907e1269145d4a755e816a8"
+        },
+        {
+          "path": "scripts/test-mail-service.py",
+          "sha256": "16fe178a575b40b4ca48f250b5e66c8d9a5ccd1b530111c38bcc846bc059e6cb"
+        },
+        {
+          "path": "scripts/test-mail-rules.mjs",
+          "sha256": "95765e9bc9b72dd84b537115be70287d28994d4b76dfe60fff498133dc55f0c9"
+        },
+        {
+          "path": "scripts/test-client-deployment.py",
+          "sha256": "5449cc605a00ee9c601d3a801376633939bfd4b710cf3324554e37397321e9a2"
+        },
+        {
+          "path": "tools/access-admin/index.html",
+          "sha256": "64a95f4b3061d97466f0bcb44029ae98e754c3a642f5de42a3acb7732f407f6c"
+        },
+        {
+          "path": "tools/access-admin/mail.js",
+          "sha256": "a4d86499c08674901bfcbf52eef8504a02347747ddea00db7b8aadf828891ed9"
+        },
+        {
+          "path": "tools/access-admin/mail.css",
+          "sha256": "82028602f19b42ff0b1471a5c7aa6af87d5448b1c944fb0a74f1074da3e664f4"
+        },
+        {
+          "path": "client/index.html",
+          "sha256": "20bba3472ad986c8a0dd2e6f2b246767a2eed0acb3e506808939677e0e37316a"
+        },
+        {
+          "path": "client/build/main-BhDiOjbR.js",
+          "sha256": "0998c6718c9a12439ae1c3d467ca5e31ee2af1be59b773c1bc52e9e9c3f96358"
+        },
+        {
+          "path": "Dockerfile",
+          "sha256": "448d956a1624b333d7349df7ae9f08e9759669df751f0389e2b17f183d8d9d5c"
+        },
+        {
+          "path": "docs/ai-team/mail-admin-guide.md",
+          "sha256": "1e6e93149d94de398037a7e98df1139020dc81b941433d7798afa03f674c75a1"
+        },
+        {
+          "path": "docs/ai-team/mail-ui-review.md",
+          "sha256": "ea44c425b16e5c01cba411f145d24bfbec51f47f20673502a13ba8344dc07d0f"
+        },
+        {
+          "path": "docs/ai-team/design/mail-admin.html",
+          "sha256": "34859ebef6813ff290323d19127cb3f882acb93bba838809f44734c928adf698"
+        },
+        {
+          "path": "docs/ai-team/design/mail-admin.css",
+          "sha256": "82028602f19b42ff0b1471a5c7aa6af87d5448b1c944fb0a74f1074da3e664f4"
+        },
+        {
+          "path": "docs/ai-team/design/mail-admin.js",
+          "sha256": "3d316144c83661927c92eacf7bcf7a42520c9dde25e96ce8f907cee0fd8940df"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/admins-mobile.png",
+          "sha256": "caece997813e88163b62d5e68e0792a3c6aa6c6d4868aae05b7bb468819ba75d"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/all-preview-mobile.png",
+          "sha256": "1bdc1b17e4652e7382e61447e46a016b6dff33fe80672e3cce676458c4e45adf"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/browser.json",
+          "sha256": "58b74876065d355c7dc68550f02e16a07a50db4a7ad880b41f99a2e55b247ac6"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/canonical-contrast-hover.png",
+          "sha256": "f5184e9d013c25bfa1d1e1fe1eb26a211bb9f35be32b66024d3374f0ca368c8e"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/cleanup.json",
+          "sha256": "76202f6a64ba546a6c9aceac16b160adbe6baaf1896b2f4e83168d459d3432d8"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/contrast-desktop.png",
+          "sha256": "835a7db75f8a82873b3372518fd012ff11672a1c73a902e9f004d86136dafea9"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/contrast-hover-desktop.png",
+          "sha256": "265a142cdb73abb0dce260b582cc9779b5f6415d3d904521a410e182d81b58b8"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/contrast-hover-mobile.png",
+          "sha256": "b2b0a228a871dd7d90352109e523998900d73bf499daa9f2932f0ffd837576a8"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/contrast-mobile.png",
+          "sha256": "cbb345ee798340a864b14d8bfa438fd694bc41c1b1955844563b306261bfc57d"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/contrast.json",
+          "sha256": "5371f9a544c178067ed5aaeefbf3047223a3f2eb4425b286fb446dc7e00d7816"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/deployment.json",
+          "sha256": "7704f33e295a9a6babb586d6aea97a892a7c62b7653dfc4506c6ef45145dbcad"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/history-desktop.png",
+          "sha256": "8c7ec6f2b27eac47dc56bc37335088d7865c1ec702babfdb672634ad64d5b3fb"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/history-detail.png",
+          "sha256": "8f5d0c3dc70e54354f38435401d5929506e4a81503c54cffac02fb26b6f94f9e"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/history-mobile.png",
+          "sha256": "203c429aa8fff5a1c998c5eed340d02829da4f6851f26eb2eaccc94075fa0196"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/login-social-hidden.png",
+          "sha256": "4117d3ebeafa5971c8ba418da79bc2c0046dbaa352a0658ec722f5a49379dff1"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/persisted-claim.json",
+          "sha256": "454eab05fe4063a4d3d5279cde7036ce85aa98025fcaa2f5128f11d295180ee6"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/player-claimed.png",
+          "sha256": "c8f3d27408950d78df15d7189cae289eae7abfcb5d79b15935f57ccc1283eaec"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/player-inbox.png",
+          "sha256": "ce239d4ab6e114ee83a14dc1a92069ad45a1c496592212120da17e293baf21d2"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/preview-desktop.png",
+          "sha256": "ac59680be95b4d806016c44e6d434d4fe316a4dbd6bbded9c8942c3d70b892f1"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-admin/verification.json",
+          "sha256": "8da0bf23bdb8506de10e9128dc09a3d35e315701d0dcceb3052821f6685237d4"
+        }
+      ],
+      "depends_on": [
+        "mail-admin-design-1"
+      ],
+      "protected_reason": "MAIL01/R32 source, browser/DB verification, review fixes and native deployment; no formal player test mail"
+    }
+  ]
+}

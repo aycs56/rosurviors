@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-02T13:56:36.906Z",
+  "service": {
+    "service": "YaoROPrivateService",
+    "start": "Automatic",
+    "account": "NT AUTHORITY\\LocalService",
+    "installed_at": "2026-12-02T13:43:17.402344+00:00",
+    "health_interval_seconds": 600,
+    "max_restart_attempts": 3
+  },
+  "proxyStartup": {
+    "name": "AI Taiwan Stock Predictor Services",
+    "state": "Ready",
+    "user": "SYSTEM",
+    "enabled": true,
+    "triggers": [
+      "MSFT_TaskBootTrigger"
+    ]
+  },
+  "scmFailureActions": [
+    "restart:10000ms",
+    "restart:10000ms",
+    "restart:10000ms",
+    "none"
+  ],
+  "scmStopStartPassed": true,
+  "ownedPortsClosedOnStop": [
+    8787,
+    55433
+  ],
+  "realWebFailureRecoveredAttempts": 1,
+  "originalCaddyRoutesPreserved": 5,
+  "publicDnsIPv4": "122.116.101.243",
+  "externalMobile": {
+    "source": "user confirmation in conversation",
+    "wifiDisabled": true,
+    "loginPage": true,
+    "noCertificateWarning": true
+  },
+  "wholePcRebootTested": false
+}

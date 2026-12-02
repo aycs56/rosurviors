@@ -1,0 +1,979 @@
+{
+  "api": [
+    [
+      {
+        "path": "/api/visit",
+        "status": 200
+      },
+      {
+        "path": "/api/login",
+        "status": 200
+      },
+      {
+        "path": "/api/save",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/lobbies",
+        "status": 401
+      },
+      {
+        "path": "/api/mail",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/run",
+        "status": 200
+      },
+      {
+        "path": "/api/env",
+        "status": 200
+      },
+      {
+        "path": "/api/op",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/env",
+        "status": 200
+      },
+      {
+        "path": "/api/env",
+        "status": 200
+      },
+      {
+        "path": "/api/save",
+        "status": 200
+      },
+      {
+        "path": "/api/op",
+        "status": 200
+      },
+      {
+        "path": "/api/mail",
+        "status": 200
+      },
+      {
+        "path": "/api/presets",
+        "status": 200
+      },
+      {
+        "path": "/api/presets/save",
+        "status": 200
+      },
+      {
+        "path": "/api/presets",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/presets/rename",
+        "status": 200
+      },
+      {
+        "path": "/api/save",
+        "status": 200
+      },
+      {
+        "path": "/api/presets",
+        "status": 200
+      },
+      {
+        "path": "/api/save",
+        "status": 200
+      },
+      {
+        "path": "/api/presets/save",
+        "status": 200
+      },
+      {
+        "path": "/api/presets/save",
+        "status": 200
+      },
+      {
+        "path": "/api/presets",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/presets/save",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      }
+    ],
+    [
+      {
+        "path": "/api/visit",
+        "status": 200
+      },
+      {
+        "path": "/api/login",
+        "status": 200
+      },
+      {
+        "path": "/api/save",
+        "status": 200
+      },
+      {
+        "path": "/api/save",
+        "status": 403
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/lobbies",
+        "status": 401
+      },
+      {
+        "path": "/api/mail",
+        "status": 200
+      },
+      {
+        "path": "/api/run",
+        "status": 200
+      },
+      {
+        "path": "/api/env",
+        "status": 200
+      },
+      {
+        "path": "/api/env",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/op",
+        "status": 200
+      },
+      {
+        "path": "/api/env",
+        "status": 200
+      },
+      {
+        "path": "/api/save",
+        "status": 200
+      },
+      {
+        "path": "/api/op",
+        "status": 200
+      },
+      {
+        "path": "/api/mail",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/visit",
+        "status": 200
+      },
+      {
+        "path": "/api/save",
+        "status": 200
+      },
+      {
+        "path": "/api/enter",
+        "status": 200
+      },
+      {
+        "path": "/api/mail",
+        "status": 200
+      },
+      {
+        "path": "/api/lobbies",
+        "status": 401
+      },
+      {
+        "path": "/api/save",
+        "status": 200
+      }
+    ]
+  ],
+  "errors": [
+    [],
+    []
+  ],
+  "packets": [
+    {
+      "welcome": 2,
+      "friends": 2,
+      "party": 11,
+      "join": 2,
+      "moves": 2,
+      "partyCheck": 1,
+      "partyStart": 1,
+      "runWelcome": 1,
+      "runJoin": 1,
+      "run.me": 723,
+      "leave": 1
+    },
+    {
+      "welcome": 2,
+      "friends": 2,
+      "party": 5,
+      "partyAsk": 1,
+      "partyCheck": 1,
+      "partyStart": 1,
+      "runWelcome": 1,
+      "run.me": 474,
+      "run.mobs": 473,
+      "run.go": 1,
+      "run.over": 1,
+      "moves": 15
+    }
+  ],
+  "handshakes": [
+    [
+      {
+        "t": "welcome",
+        "id": 104,
+        "players": [],
+        "channel": 1
+      },
+      {
+        "t": "party",
+        "p": null
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 104,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "partyCheck",
+        "trip": {
+          "stage": "prontera",
+          "diff": {
+            "count": 1,
+            "damage": 1,
+            "hp": 1,
+            "speed": 1,
+            "events": 1,
+            "pick": 1,
+            "bank": 0,
+            "easy": 0,
+            "pace": 1,
+            "bossUp": 0,
+            "revenge": 0,
+            "totem": 0,
+            "caster": 0
+          }
+        },
+        "ready": [
+          104
+        ]
+      },
+      {
+        "t": "partyStart",
+        "trip": {
+          "stage": "prontera",
+          "diff": {
+            "count": 1,
+            "damage": 1,
+            "hp": 1,
+            "speed": 1,
+            "events": 1,
+            "pick": 1,
+            "bank": 0,
+            "easy": 0,
+            "pace": 1,
+            "bossUp": 0,
+            "revenge": 0,
+            "totem": 0,
+            "caster": 0
+          }
+        }
+      },
+      {
+        "t": "runWelcome",
+        "me": 104,
+        "host": 104,
+        "mates": []
+      },
+      {
+        "t": "runJoin",
+        "m": {
+          "mid": 105,
+          "name": "QAGuest",
+          "look": {
+            "job": "swordsman",
+            "gender": "m",
+            "hair": 1,
+            "hairColor": 0,
+            "cloth": 0,
+            "equip": {
+              "weapon": 1101,
+              "shield": 2101
+            }
+          }
+        }
+      },
+      {
+        "t": "welcome",
+        "id": 104,
+        "players": [],
+        "channel": 1
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 104,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": true
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": false,
+              "channel": 0,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 104,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": true
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": false,
+              "channel": 0,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 104,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": true
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 104,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": true
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 104,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 104,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": false,
+              "channel": 0,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 104,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": false,
+              "channel": 0,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 104,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": false,
+              "channel": 0,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "party",
+        "p": null
+      }
+    ],
+    [
+      {
+        "t": "welcome",
+        "id": 105,
+        "players": [
+          {
+            "id": 104,
+            "name": "QAHost",
+            "look": {
+              "job": "swordsman",
+              "gender": "m",
+              "hair": 1,
+              "hairColor": 0,
+              "cloth": 0,
+              "equip": {
+                "weapon": 1101,
+                "shield": 2101
+              }
+            },
+            "x": 2048,
+            "y": 2378,
+            "f": 192
+          }
+        ],
+        "channel": 1
+      },
+      {
+        "t": "party",
+        "p": null
+      },
+      {
+        "t": "partyAsk",
+        "id": 104,
+        "name": "QAHost",
+        "lb": 1
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 105,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "partyCheck",
+        "trip": {
+          "stage": "prontera",
+          "diff": {
+            "count": 1,
+            "damage": 1,
+            "hp": 1,
+            "speed": 1,
+            "events": 1,
+            "pick": 1,
+            "bank": 0,
+            "easy": 0,
+            "pace": 1,
+            "bossUp": 0,
+            "revenge": 0,
+            "totem": 0,
+            "caster": 0
+          }
+        },
+        "ready": [
+          104
+        ]
+      },
+      {
+        "t": "partyStart",
+        "trip": {
+          "stage": "prontera",
+          "diff": {
+            "count": 1,
+            "damage": 1,
+            "hp": 1,
+            "speed": 1,
+            "events": 1,
+            "pick": 1,
+            "bank": 0,
+            "easy": 0,
+            "pace": 1,
+            "bossUp": 0,
+            "revenge": 0,
+            "totem": 0,
+            "caster": 0
+          }
+        }
+      },
+      {
+        "t": "runWelcome",
+        "me": 105,
+        "host": 104,
+        "mates": [
+          {
+            "mid": 104,
+            "name": "QAHost",
+            "look": {
+              "job": "swordsman",
+              "gender": "m",
+              "hair": 1,
+              "hairColor": 0,
+              "cloth": 0,
+              "equip": {
+                "weapon": 1101,
+                "shield": 2101
+              }
+            }
+          }
+        ]
+      },
+      {
+        "t": "welcome",
+        "id": 105,
+        "players": [
+          {
+            "id": 104,
+            "name": "QAHost",
+            "look": {
+              "job": "swordsman",
+              "gender": "m",
+              "hair": 1,
+              "hairColor": 0,
+              "cloth": 0,
+              "equip": {
+                "weapon": 1101,
+                "shield": 2101
+              }
+            },
+            "x": 2048,
+            "y": 2378,
+            "f": 192
+          }
+        ],
+        "channel": 1
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 105,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": true
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 105,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": true
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            }
+          ]
+        }
+      },
+      {
+        "t": "party",
+        "p": {
+          "me": 105,
+          "leader": 104,
+          "members": [
+            {
+              "mid": 104,
+              "id": 104,
+              "name": "QAHost",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            },
+            {
+              "mid": 105,
+              "id": 105,
+              "name": "QAGuest",
+              "job": "swordsman",
+              "promotion": null,
+              "gender": "m",
+              "level": 30,
+              "jobLevel": 20,
+              "gs": 0,
+              "online": true,
+              "channel": 1,
+              "inRun": false
+            }
+          ]
+        }
+      }
+    ]
+  ],
+  "checks": {
+    "partyAccepted": true,
+    "sharedRun": true,
+    "returnedToCity": true,
+    "presetSavedReopenedRenamedAppliedCleared": true,
+    "fullCombatBalance": false
+  }
+}

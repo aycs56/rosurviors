@@ -16,13 +16,18 @@ globalThis.location={href:'http://localhost/',hostname:'localhost',search:'',ori
 Object.defineProperty(globalThis,'navigator',{value:{userAgent:'node',platform:'Linux',hardwareConcurrency:2},configurable:true});
 try {
   const chunks=[];for await(const c of process.stdin)chunks.push(c);
-  const {doc,body,run}=JSON.parse(Buffer.concat(chunks).toString('utf8'));
+  const {doc,body,run,mail}=JSON.parse(Buffer.concat(chunks).toString('utf8'));
   const m=await import('../native-engine.mjs');
-  const result=m.nativeTransaction(doc,body,run);
+  let result;
+  if(mail){
+    const {readFileSync}=await import('node:fs');
+    const manifest=JSON.parse(readFileSync(new URL('../client/assets/manifest.json',import.meta.url),'utf8'));
+    result=m.nativeMail(doc,mail,manifest);
+  }else result=m.nativeTransaction(doc,body,run);
   // On Linux a pipe write is asynchronous; exiting early truncates large saves.
   await new Promise((resolve,reject)=>process.stdout.write(JSON.stringify(result),error=>error?reject(error):resolve()));
   process.exit(0);
 }catch(e){
-  process.stderr.write(['bad','missing','unsupported'].includes(e.message)?e.message:'native');
+  process.stderr.write(['bad','missing','unsupported','mailFull'].includes(e.message)?e.message:'native');
   process.exit(1);
 }

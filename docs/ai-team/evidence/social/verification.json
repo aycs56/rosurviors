@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Taipei",
+  "baseline": "d5f62828e0ecf0994a880bba2ffe0443002394e6",
+  "client_build": "9742f92f6",
+  "runtime": {
+    "aiohttp": "3.14.5",
+    "psycopg": "3.3.9"
+  },
+  "tests": [
+    {
+      "script": "scripts/test-social-presets.py",
+      "passed": 14
+    },
+    {
+      "script": "scripts/test-social-lifecycle.py",
+      "passed": 1
+    },
+    {
+      "script": "scripts/test-access-http.py",
+      "passed": 10
+    }
+  ],
+  "review": "Final independent read-only review: no blocking findings in scoped changes",
+  "service": {
+    "name": "YaoROPrivateService",
+    "state": "Running",
+    "start": "Auto",
+    "account": "NT AUTHORITY\\LocalService",
+    "health": true,
+    "web_port": 8787,
+    "database_port": 55433,
+    "monitor_interval_seconds": 600,
+    "max_restarts": 3
+  },
+  "source_sha256": {
+    "standalone.py": "14a80a5bd4f32d267298d76d3771d430310ffb5e40e00e17e8d2123c8785708d",
+    "social.py": "f60a66ae992416cd39b387802e7fede9b943b95951f5f7274b9379ed290c67dc",
+    "Dockerfile": "e226328b1e1daa8e723602c24516ea409cf1653e36e51e0cefcd41475721e75b",
+    "scripts/test-social-presets.py": "b49143be5e0eaeda592682621258fbc685253d11f7705f68478544ce5d170971",
+    "scripts/test-social-lifecycle.py": "06a8094a50a02fcdea23123f4504ec26c2f96050cad81d79ae4cd6c495977284",
+    "scripts/test-access-http.py": "2daefd4b9d1faadb69bec99db5eeabb7f409d814998e37442ec6e28a88da53f6",
+    "client/build/main-BhDiOjbR.js": "a62051a24f9ad398af0505416166b1aecb38924e961cb027a1517cb48cf6f24c"
+  },
+  "evidence_sha256": {
+    "browser-final.json": "870521d56fd719139a585a33d86a3f4904f0b518822f8eed688b933532dd7c42",
+    "browser-initial.json": "199385e5d7110f0df0ad08cd7ac84e8f3554998dd79e6e42195e6f7a8b9a21ef",
+    "channels-final.png": "d2cbf699578839fc218d158b319f0fd6a020393d4c6de8bcea8168aadfe6f859",
+    "coop-run-guest.png": "0b1b7b60072df229a598c3739a0152ae9b1f3f6513769891accb089965f38e74",
+    "coop-run-host.png": "cdcdd32d5fc41195ed0d114299a00e58992fd1d2a11b2b52bf97fe10d765cb0a",
+    "kafra-applied.png": "18c2711c56cd007d7fff6cb00ade33563d974916b70d67cb15988aefd0e6ef2a",
+    "kafra-cleared.png": "a4487038b6bc0c40651f92919a70ff381edd970945710d08e0e45835b019d83b",
+    "kafra-empty.png": "81ef2c7e548d2c15b6857563a869a8e2257475967b1749e1e396a14166a51bac",
+    "kafra-page-reload.png": "d2e0382bae323e4f3380ff658d5486f77212ddea472d92e3b52b6c5135da29b2",
+    "kafra-relogin.png": "b91d036b250270d0ea6a6260896e51e4c1724a5832c9f78fbd9bc96b3a3696b9",
+    "kafra-reopened.png": "0a32e03a1322199620bf4bfc5a4575cbbe126993743fd749bbf651865fc3d03a",
+    "live-smoke.json": "259f7375cbee7fc782d2719d2451da80c34a799f43e2a80aa0f78a7446b91af6",
+    "party-lobby.png": "9fe763c2fedb228061577395d684dd4612e0faddc11d023ed56e4e284e82c504"
+  },
+  "limits": [
+    "Short two-player run only, no full-run combat/loot balance acceptance",
+    "Formal HTTPS/WSS checked from host, not two independent mobile networks",
+    "Initial guest save 403 not reproduced with captured body; subsequent gear saves 200",
+    "Existing game logout 400 observed; no claim of game session revocation acceptance",
+    "Docker COPY verified statically; container build not run",
+    "Second-job P1 findings remain separate"
+  ]
+}

@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import secrets
 from aiohttp import web,WSMsgType
+from access_web import AccessWebSocket, same_origin
 from psycopg.types.json import Jsonb
 
 ROOT=Path(__file__).resolve().parent
@@ -28,9 +29,8 @@ class Worker:
             except asyncio.TimeoutError:self.process.kill();await self.process.wait()
 
 async def websocket(request,connect,authenticate,Reject):
-    origin=request.headers.get('Origin')
-    if origin and origin!=f'{request.scheme}://{request.host}':return web.json_response({'error':'origin'},status=403)
-    ws=web.WebSocketResponse(max_msg_size=256*1024,heartbeat=30)
+    if not same_origin(request):return web.json_response({'error':'origin'},status=403)
+    ws=AccessWebSocket(max_msg_size=256*1024,heartbeat=30)
     await ws.prepare(request)
     worker=None;row=None;aid=None
     async with slots:

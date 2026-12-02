@@ -1,0 +1,260 @@
+{
+  "tower": [
+    {
+      "src": "assets/runitems/e_dmg.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/e_crit.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/e_critdmg.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/p_dmg.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/e_dot.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/p_cd.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/e_cast.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/b_cast.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/e_area.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/p_reach.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/b_plenty.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/b_double.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/e_dmg.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/b_dmg.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/e_hp.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/e_armor.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/e_dodge.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/p_regen.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/b_lifesteal.png",
+      "ok": true
+    },
+    {
+      "src": "assets/runitems/p_speed.png",
+      "ok": true
+    }
+  ],
+  "runItems": [
+    {
+      "id": "p_regen",
+      "ok": true
+    },
+    {
+      "id": "p_cd",
+      "ok": true
+    },
+    {
+      "id": "p_hp",
+      "ok": true
+    },
+    {
+      "id": "p_armor",
+      "ok": true
+    },
+    {
+      "id": "p_area",
+      "ok": true
+    },
+    {
+      "id": "p_pickup",
+      "ok": true
+    },
+    {
+      "id": "p_greed",
+      "ok": true
+    },
+    {
+      "id": "p_discovery",
+      "ok": true
+    },
+    {
+      "id": "p_speed",
+      "ok": true
+    },
+    {
+      "id": "p_cast",
+      "ok": true
+    },
+    {
+      "id": "p_reach",
+      "ok": true
+    },
+    {
+      "id": "p_dmg",
+      "ok": true
+    },
+    {
+      "id": "e_crit",
+      "ok": true
+    },
+    {
+      "id": "e_dmg",
+      "ok": true
+    },
+    {
+      "id": "e_hp",
+      "ok": true
+    },
+    {
+      "id": "e_critdmg",
+      "ok": true
+    },
+    {
+      "id": "e_surprise",
+      "ok": true
+    },
+    {
+      "id": "e_dot",
+      "ok": true
+    },
+    {
+      "id": "e_dodge",
+      "ok": true
+    },
+    {
+      "id": "e_cast",
+      "ok": true
+    },
+    {
+      "id": "e_area",
+      "ok": true
+    },
+    {
+      "id": "e_armor",
+      "ok": true
+    },
+    {
+      "id": "b_dmg",
+      "ok": true
+    },
+    {
+      "id": "b_regen",
+      "ok": true
+    },
+    {
+      "id": "b_cd",
+      "ok": true
+    },
+    {
+      "id": "b_lifesteal",
+      "ok": true
+    },
+    {
+      "id": "b_double",
+      "ok": true
+    },
+    {
+      "id": "b_plenty",
+      "ok": true
+    },
+    {
+      "id": "b_cast",
+      "ok": true
+    },
+    {
+      "id": "b_area",
+      "ok": true
+    },
+    {
+      "id": "b_reach",
+      "ok": true
+    },
+    {
+      "id": "b_wisdom",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "chest": {
+    "method": "Original game onChest renderer with deterministic isolated QA choices",
+    "images": [
+      {
+        "src": "assets/runitems/p_regen.png",
+        "ok": true
+      },
+      {
+        "src": "assets/runitems/e_crit.png",
+        "ok": true
+      },
+      {
+        "src": "assets/runitems/b_cd.png",
+        "ok": true
+      },
+      {
+        "src": "assets/runitems/p_regen.png",
+        "ok": true
+      },
+      {
+        "src": "assets/runitems/e_crit.png",
+        "ok": true
+      },
+      {
+        "src": "assets/runitems/b_cd.png",
+        "ok": true
+      },
+      {
+        "src": "assets/runitems/b_cd.png",
+        "ok": true
+      },
+      {
+        "src": "assets/runitems/e_crit.png",
+        "ok": true
+      },
+      {
+        "src": "assets/runitems/p_regen.png",
+        "ok": true
+      },
+      {
+        "src": "assets/runitems/e_crit.png",
+        "ok": true
+      }
+    ]
+  }
+}

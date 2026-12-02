@@ -1,0 +1,167 @@
+{
+  "origin": "https://rosurviors.desktoppetstudio.com",
+  "anonymous_status": 401,
+  "authenticated_images": [
+    {
+      "path": "assets/runitems/p_regen.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_cd.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_hp.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_armor.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_area.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_pickup.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_greed.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_discovery.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_speed.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_cast.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_reach.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/p_dmg.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/e_crit.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/e_dmg.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/e_hp.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/e_critdmg.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/e_surprise.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/e_dot.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/e_dodge.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/e_cast.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/e_area.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/e_armor.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/b_dmg.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/b_regen.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/b_cd.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/b_lifesteal.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/b_double.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/b_plenty.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/b_cast.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/b_area.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/b_reach.png",
+      "status": 200,
+      "sha256_match": true
+    },
+    {
+      "path": "assets/runitems/b_wisdom.png",
+      "status": 200,
+      "sha256_match": true
+    }
+  ],
+  "temporary_entrance_removed": true
+}

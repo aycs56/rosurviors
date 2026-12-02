@@ -15,6 +15,9 @@ import time
 from aiohttp import web, WSMsgType
 import psycopg
 import tower
+import mail_rewards
+from access_web import AccessGate, AccessWebSocket, same_origin
+from social import SocialHub, SOCIAL_KEY
 from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
 
@@ -32,7 +35,7 @@ def native(doc,body,run=None):
         raise Reject(code,501 if code=='unsupported' else 400)
     return json.loads(result.stdout)
 
-def connect(): return psycopg.connect(DSN,row_factory=dict_row)
+def connect(): return psycopg.connect(DSN,row_factory=dict_row,connect_timeout=3)
 def password_hash(password,salt=None):
     salt=salt or secrets.token_hex(16)
     return salt+':'+hashlib.scrypt(password.encode(),salt=bytes.fromhex(salt),n=16384,r=8,p=1).hex()
@@ -92,8 +95,9 @@ def validate_projection(old_doc,new_doc):
             definition=RULES['items'].get(str(item.get('itemId')),{})
             owner=item.get('owner')
             # The shipped character creator may supply a starter without an owner field.
-            candidates=[c for cid,c in chars.items() if cid not in existing and c['job'] in definition.get('jobs',[])]
-            if not definition.get('starter') or not candidates or owner is not None and owner not in chars:raise Reject('authority',403)
+            # Shared starter armor has no jobs restriction in the preserved rules.
+            candidates=[c for cid,c in chars.items() if cid not in existing and (not definition.get('jobs') or c['job'] in definition['jobs'])]
+            if not definition.get('starter') or not candidates or owner is not None and owner not in {c['id'] for c in candidates}:raise Reject('authority',403)
             if item.get('quality',0)!=0 or item.get('affixes',[]):raise Reject('authority',403)
     def total_cards(account):
         counts={}
@@ -230,20 +234,28 @@ def dispatch(method,action,b,token):
             if old:
                 if old['digest']!=digest:raise Reject('intent',409)
                 return client_reply(old['reply'])
+            if op=='mail':
+                try: a=mail_rewards.claim(con,a,b.get('id'))
+                except mail_rewards.MailError as error: raise Reject(str(error)) from None
+                reply=save_reply(a)
+                con.execute('INSERT INTO localro.writes VALUES(%s,%s,%s,%s)',(aid,wid,digest,Jsonb(reply)))
+                return reply
             result=native(a['doc'],b)
             a=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(result.pop('doc')),aid)).fetchone()
             reply=save_reply(a)|result
             con.execute('INSERT INTO localro.writes VALUES(%s,%s,%s,%s)',(aid,wid,digest,Jsonb(reply)))
             return reply
-        if action=='mail':return {'mail':[],'unread':0,'pending':0}
-        if action.startswith('mail/'):return {'ok':True}
+        if action=='mail' or action.startswith('mail/'):
+            if method!=('GET' if action=='mail' else 'POST'):raise Reject('method',405)
+            try: return mail_rewards.player_mail(con,aid,action,b)
+            except mail_rewards.MailError as error:raise Reject(str(error)) from None
         if action=='presets' or action.startswith('presets/'):
             cid=b.get('char');chars=json.loads(a['doc'].get('characters.v1','[]'))
             if not any(c['id']==cid for c in chars):raise Reject('missing',404)
             key='presets:'+cid
             row=con.execute('SELECT value FROM localro.services WHERE account=%s AND key=%s',(aid,key)).fetchone()
             slots=row['value'] if row else [None]*10
-            if action=='presets':return {'presets':slots}
+            if action=='presets':return {'presets':[value|{'slot':slot} for slot,value in enumerate(slots) if value is not None]}
             if action=='presets/forget':slots=[None]*10
             else:
                 slot=b.get('slot')
@@ -276,7 +288,6 @@ def dispatch(method,action,b,token):
             con.execute('INSERT INTO localro.writes VALUES(%s,%s,%s,%s)',(aid,wid,digest,Jsonb(reply)))
             return reply
         if action=='ladder':return {'rows':[],'me':[],'season':'local'}
-        if action=='lobbies':return {'lobbies':[{'id':1,'n':1,'max':2000}]}
         raise Reject('unsupported',501)
 
 def run_cap(stage,request):
@@ -300,8 +311,7 @@ def validate_run(run,body):
 
 async def api(request):
     try:
-        origin=request.headers.get('Origin')
-        if origin and origin!=f'{request.scheme}://{request.host}':raise Reject('origin',403)
+        if not same_origin(request):raise Reject('origin',403)
         action=request.match_info['action']
         if request.method not in ('GET','POST','PUT'):raise Reject('method',405)
         if action in ('register','login'):
@@ -312,7 +322,10 @@ async def api(request):
         b=dict(request.query) if request.method=='GET' else await request.json()
         if not isinstance(b,dict):raise Reject('bad')
         bounded(b)
-        value=await asyncio.to_thread(dispatch,request.method,action,b,request.headers.get('x-session',''))
+        # Server selection precedes game login; AccessGate still requires the
+        # invited player's entrance cookie for this population-only summary.
+        if action=='lobbies':value=request.app[SOCIAL_KEY].lobbies()
+        else:value=await asyncio.to_thread(dispatch,request.method,action,b,request.headers.get('x-session',''))
         return web.json_response(value,headers={'Cache-Control':'no-store'})
     except Reject as e:return web.json_response(e.body,status=e.status)
     except (ValueError,TypeError,KeyError,OverflowError):return web.json_response({'error':'bad'},status=400)
@@ -322,34 +335,28 @@ async def api(request):
 
 async def socket(request):
     if request.query.get('endless')=='1':return await tower.websocket(request,connect,authenticate,Reject)
-    ws=web.WebSocketResponse(max_msg_size=32768,heartbeat=30)
-    await ws.prepare(request)
-    uid=None
-    async for msg in ws:
-        if msg.type!=WSMsgType.TEXT:continue
-        try:
-            data=json.loads(msg.data);bounded(data)
-            if uid is None:
-                if data.get('t')!='hello':await ws.close(code=1008);break
-                def auth():
-                    with connect() as con:return authenticate(con,data.get('token',''))['id']
-                uid=await asyncio.to_thread(auth)
-                await ws.send_json({'t':'welcome','id':str(uid),'players':[],'channel':1})
-                await ws.send_json({'t':'friends','list':[],'asks':[]})
-            elif data.get('t')=='channels':await ws.send_json({'t':'channels','c':[{'id':1,'n':1}],'me':1})
-        except (ValueError,Reject):await ws.close(code=1008);break
-    return ws
+    return await request.app[SOCIAL_KEY].socket(request)
 
 async def index(request):return web.FileResponse(ROOT/'client/index.html')
 
-def main():
+def create_app():
     with connect() as con:con.execute((ROOT/'standalone-schema.sql').read_text('utf8'))
+    mail_rewards.MailStore(connect).initialize()
     app=web.Application(client_max_size=8*1024*1024)
+    hub=SocialHub(connect,authenticate,Reject,bounded,RULES['stages'])
+    app[SOCIAL_KEY]=hub
+    app.on_startup.append(hub.start)
+    app.on_shutdown.append(hub.shutdown)
+    AccessGate(connect,os.environ.get('COFFEE_PUBLIC_ORIGIN','https://rosurviors.desktoppetstudio.com')).install(app)
     app.router.add_route('*','/api/{action:.*}',api)
     app.router.add_get('/ws',socket)
     app.router.add_get('/ws-run',socket)
     app.router.add_get('/',index)
     app.router.add_static('/',ROOT/'client',show_index=False)
-    web.run_app(app,host='0.0.0.0',port=8786,access_log=None)
+    return app
+
+def main():
+    app=create_app()
+    web.run_app(app,host=os.environ.get('COFFEE_HOST','127.0.0.1'),port=int(os.environ.get('COFFEE_PORT','8786')),access_log=None)
 
 if __name__=='__main__':main()

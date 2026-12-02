@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-03",
+  "runtime": "Windows native Python 3.13 / Node 24 / PostgreSQL 18",
+  "tests": {
+    "admin_accounts": 5,
+    "admin_http": 7,
+    "mail_postgresql": 6,
+    "client_generation": 3,
+    "native_mail_rules": "passed; 1204 catalog entries; preservation and capacity checked",
+    "remember_login": 11
+  },
+  "review": {
+    "adminAuthRaces": "fixed with regression",
+    "mailSaveLockOrder": "KEY SHARE; concurrency regression passed",
+    "uncertain409": "back and retained draft verified",
+    "MAILUI01": "closed by independent visual reviewer; 6.05:1"
+  },
+  "formal": {
+    "service": "YaoROPrivateService",
+    "healthy": true,
+    "monitorSeconds": 600,
+    "recoveryAttempts": 0,
+    "noTestMail": true
+  },
+  "sourceHashes": {
+    "admin_accounts.py": "a5cb2de717b4b637076874b37d764e5e242e0032d9c3757dbaa6c4f1cd4217b5",
+    "mail_rewards.py": "a8d8497b665f4f8a012d89e49c6b13cb99235d327c53afecd41b0bb4bbe71f71",
+    "mail-schema.sql": "df7913dc8079795418eaf6fd51271ee615a4957d6f862bab3989842550a75a0a",
+    "standalone.py": "16296c482d236d6172c2a339b5f45aa27bdfed90ccafb65b4835d32d3a918277",
+    "scripts/access_admin.py": "b26247b4a08d262d5f3e793838166531ec45be896df7a066400f5e78c0341762",
+    "scripts/access-manage.py": "ff03a0734226068580f875ab12d893808b202d89f4020c40b32b12f53bee117d",
+    "scripts/setup-admin.py": "f7fff3e9f2a1d881daa2dd42919540b9702f127e581c108c54f4650fd8420dbc",
+    "scripts/mail-rules.js": "0ca889659d3f7ef516fd25eca818f2101515e24135feee8a6738178be467dd45",
+    "scripts/native-ledger.mjs": "bae8aa309a1441d7fe0e96888c0fe6f2381ba69fcd07cef0a4e90872d474bf4f",
+    "scripts/prepare-client.py": "55426971accb6fcf659a74f25554255901909d34b8c33ad14d7abfc36f2f4a22",
+    "scripts/test-admin-accounts.py": "74716f5a4f1b5a06d610c4b9b7b68704007539eef1f6e87147f8c8a3e9d4e568",
+    "scripts/test-access-admin.py": "23694454e5986255b4a96dcd9bc96226afc066ae0907e1269145d4a755e816a8",
+    "scripts/test-mail-service.py": "16fe178a575b40b4ca48f250b5e66c8d9a5ccd1b530111c38bcc846bc059e6cb",
+    "scripts/test-mail-rules.mjs": "95765e9bc9b72dd84b537115be70287d28994d4b76dfe60fff498133dc55f0c9",
+    "scripts/test-client-deployment.py": "5449cc605a00ee9c601d3a801376633939bfd4b710cf3324554e37397321e9a2",
+    "tools/access-admin/index.html": "64a95f4b3061d97466f0bcb44029ae98e754c3a642f5de42a3acb7732f407f6c",
+    "tools/access-admin/mail.js": "a4d86499c08674901bfcbf52eef8504a02347747ddea00db7b8aadf828891ed9",
+    "tools/access-admin/mail.css": "82028602f19b42ff0b1471a5c7aa6af87d5448b1c944fb0a74f1074da3e664f4",
+    "client/index.html": "20bba3472ad986c8a0dd2e6f2b246767a2eed0acb3e506808939677e0e37316a",
+    "client/build/main-BhDiOjbR.js": "0998c6718c9a12439ae1c3d467ca5e31ee2af1be59b773c1bc52e9e9c3f96358",
+    "Dockerfile": "448d956a1624b333d7349df7ae9f08e9759669df751f0389e2b17f183d8d9d5c"
+  },
+  "unverified": [
+    "Docker",
+    "Other browser engines",
+    "Large audience load",
+    "Full keyboard journey",
+    "Earlier second-job balance and P1 findings"
+  ]
+}

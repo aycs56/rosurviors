@@ -1,0 +1,33 @@
+{
+  "version": "V1.2",
+  "requirement": "R17",
+  "approval": "User confirmed the V1.2 preview and requested implementation in this conversation, 2026-12-02",
+  "sourceSha256": {
+    "index.html": "c33b15067fc4b66bfb72cec36f5ceeb63222a42587cf91050c07ce110774f698",
+    "access.css": "36ca22feeeeec3c736c80d923d90526d4d183f2242d334f18e873dcb3494d23f",
+    "access.js": "cfa1f75db6f3e1cbf2ec44c46cb25fff03a9fcdac6da1672b08128f78fed8757"
+  },
+  "pmCoverage": "passed",
+  "designerReview": "passed: confirmed label, checkbox, hint, focus and responsive layout",
+  "tests": {
+    "nodePrivacyAndRaceScenarios": 11,
+    "adminHttpTests": 5,
+    "publicHttpsUi": [
+      "failed login does not save",
+      "success saves username/preference only",
+      "password provider fills fields without signing in",
+      "opt-out removes site preference"
+    ],
+    "adminUi": [
+      "remember preference",
+      "logout clears current password",
+      "reopen fills fields from credential provider"
+    ],
+    "mobileHorizontalOverflow": false,
+    "pageErrors": []
+  },
+  "limits": [
+    "Credential-provider UI tests use a test double. Native password-manager prompt and persistence across full browser restart were not verified.",
+    "Actual save and autofill depend on browser support, settings and user consent."
+  ]
+}

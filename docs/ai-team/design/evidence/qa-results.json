@@ -1,0 +1,119 @@
+{
+  "functionalGroupsPassed": 22,
+  "scope": "design-only memory simulation",
+  "runtimeErrors": [],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "screen": "admin-login",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "screen": "player-login",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "screen": "admin",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "admin-login",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "player-login",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "admin",
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "screen": "admin-login",
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "screen": "player-login",
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "screen": "admin",
+      "overflow": false
+    }
+  ],
+  "date": "2026-12-02",
+  "localFilePreview": true,
+  "modalFocusTrap": true,
+  "chromium": "151.0.7922.34",
+  "playwright": "1.62.1",
+  "functionalChecks": [
+    "管理員錯誤登入",
+    "密碼顯示／隱藏",
+    "管理員成功登入",
+    "搜尋／零結果",
+    "狀態篩選",
+    "新增焦點／Escape",
+    "重複帳號",
+    "密碼不符",
+    "新增成功",
+    "停用焦點／取消",
+    "停用成功",
+    "停用登入拒絕",
+    "重新啟用／登入",
+    "刪除名稱驗證",
+    "刪除成功",
+    "連線重試",
+    "空名單",
+    "失敗重試",
+    "管理逾時",
+    "工具關閉",
+    "登出",
+    "無JS錯誤"
+  ],
+  "correctedFindings": [
+    "hash-only preview navigation did not change screen: added hashchange handler",
+    "confirmation icon selector used an ID helper: corrected selector",
+    "native dialog Tab could leave document for browser chrome: added bounded Tab cycle"
+  ],
+  "artifactHashes": {
+    "index.html": "180a96c26562864edd9824f41c86d55405a2d6544301346658cf5a1bbb1c62b3",
+    "access.css": "2350035ce53a53c8c5ea46238fd093238af20f01c4fb00d5821455e96bec4f40",
+    "access.js": "db8b3989f31edfd3535c2ec8dd2cba60c24c11b9ebb4bb599113e00eceaa7548"
+  },
+  "contrastChecks": [
+    {
+      "name": "secondary",
+      "foreground": "#52627a",
+      "background": "#dcecff",
+      "ratio": 5.16
+    },
+    {
+      "name": "input-border",
+      "foreground": "#7e8faa",
+      "background": "#fcfdff",
+      "ratio": 3.23
+    }
+  ],
+  "visualAdjustment": {
+    "location": "secondary text and field borders",
+    "round": 1,
+    "reason": "increase text and field boundary contrast"
+  }
+}

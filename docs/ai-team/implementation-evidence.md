@@ -1,0 +1,108 @@
+# 私人入口與原生服務驗證紀錄
+
+2026-12-02；任務 coffee-private-access-20261202。基準／HEAD `d5f62828e0ecf0994a880bba2ffe0443002394e6`，現有 master 工作樹，未建立 worktree。依需求 v5、已確認 V1.1 設計；使用者指示「確認這版繼續實作，但 咖啡 RO 改成 堯 の RO」。原 V1 在 `design/versions/v1/`。
+
+## 完成與證據
+
+| 範圍 | 實際證據 |
+| --- | --- |
+| 設計 | 22 組模擬互動、9 組畫面尺寸；使用者確認，品牌及原生啟動說明同步 |
+| 入口 | 全路由／API／WS 伺服器驗證；Host／Origin、防偽造 forwarded headers、cookie、noindex、限速與撤銷測試 |
+| 管理 | 真實 loopback HTTP 管理員登入；launch key + session；CRUD、啟用／停用、搜尋與手機排版；原生 helper 真 DB CRUD 後移除自建驗證帳號 |
+| 遊戲 | QA 建立 QaPersist、save 200、進普隆德拉、正常 WS、/api/run 與 /api/env 200、戰鬥；重載後角色選單可見 QaPersist。截圖 `design/evidence/product/` |
+| 原生 runtime | Python 3.13.17、PG 18.7、Node 24.19.0、WinSW 2.14.2；正式來源與 SHA256 在 runtime-lock；aiohttp 3.14.5／psycopg 3.3.9 |
+| 程序恢復 | 先核對擁有權，再故意中斷本專案 web 子程序，要求立即檢查；狀態 recovered、attempts 1；正式 DB 未刪除 |
+| 系統服務 | 使用者第二次管理員安裝 exit 0；Win32_Service=Running/Auto/NT AUTHORITY LocalService；private health=true |
+| 正常關閉 | 直接 sc stop，WinSW stoparguments 生效，遊戲8787及DB55433 listener全部關閉；再次 start 後健康 |
+| 監測 | 每600秒；RecoveryPolicy最多3次，失敗鎖定不無限重試；測試涵蓋例外／提前成功／後續故障／手動恢復 |
+| Caddy | 原持久設定與live相符；原SHA256 ac7b2b012b8a0fcfc1dfb17e32f5e5cc593aa35e55aa8ba2f3c669ed487d7df9；備份、validate、reload通過；新增後原5站路由語意保留 |
+| Caddy開機 | 管理員安裝唯讀取得既有task：SYSTEM、enabled true、MSFT_TaskBootTrigger；未修改其他專案排程 |
+| 正式HTTPS／WSS | 臨時入口帳號實測登入、Secure/HttpOnly/SameSite cookie、bundle 200、WSS升級；刪除後WS關閉、資源401，臨時帳號及憑證檔已移除。遊戲自身帳號仍獨立驗證 |
+| DNS／外網 | 使用者新增A，公共DNS=122.116.101.243；本機HTTPS憑證驗證成功，未登入303至入口；使用者手機關Wi-Fi確認登入頁且無憑證警告 |
+
+## 自動化測試
+
+以專案 Python 3.13.17 執行，QA DB 名稱 `coffee_access_qa`，未指向正式 DB：
+
+| 測試 | 數量／結果 |
+| --- | --- |
+| test-access.py | 5 通過 |
+| test-access-http.py | 10 通過 |
+| test-access-admin.py | 4 通過 |
+| test-client-deployment.py | 2 通過 |
+| test-starter-projection.py | 3 通過 |
+| test-trade-projection.py | 3 通過 |
+| test-service-monitor.py | 4 通過 |
+| test-native-service.py | 3 通過 |
+
+共34項通過。HTTP debug slow-callback訊息與撤銷前未送tower hello的日誌不是測試失敗。需要Docker的歷史transfer/equipment測試未跑，不以這些測試替代所有玩法驗收。
+
+## 發現、修正與審查
+
+- 實際遊戲首次保存被403拒絕：共用新手盾／衣服沒有jobs欄位，舊投影驗證排除；修正共用裝備判定並保留角色歸屬、職業、等級限制，3項回歸通過。
+- 唯讀審查發現 malformed normal WS 可能漏清理、QA factory在名稱守門前建schema；均修正並測試。
+- 原生審查發現WinSW參數相加、LocalService讀不到使用者Node、初始化中斷跳步、Windows日誌handle阻擋輪替；4項已修正，重審無新blocker。
+- 實際第一次管理員安裝停在ACL：數值SID須加星號；以自有暫存檔實測正確語法、加安裝日誌後，使用者第二次安裝成功。
+- UI自動化失敗曾來自尚在載入即斷言，以及測試工具把fragment誤加key=；修正測試順序／URL，沒有以改產品遮掩測試錯誤。
+
+## 安全與驗證界線
+
+正式密碼只保留scrypt雜湊，不寫前端／文件／Git。管理員檔ACL僅使用者／SYSTEM／Administrators；runtime私密值額外給LocalService只讀。公開服務不提供管理頁或helper。正式服務與QA資料分開，測試帳號只用於驗收。
+
+尚未實測整機重新開機或關機、登入畫面當下連線、長時間負載、全玩法／塔結算／搬家匯入、完整素材授權。web工具外部抓取未成功，故外網成功證據明確記為使用者手機回報，不冒充自動探測。Git作者未設定，未提交／推送；工作樹成果保留。
+
+最後靜態檢查保留原版產生物CRLF，使用 `git -c core.whitespace=cr-at-eol diff --check`；未改成整份壓縮JS重寫。Caddy原五站有效路由一致。UI最終來源及尺寸證據在 `design/evidence/v1.1-results.json`。
+
+收尾：QA browser harness（8896／8897）、設計預覽（8898）、風格庫（8899）與QA PostgreSQL（55432）已停止，查核只剩正式8787／55433 listener。測試資料保留在忽略的var/qa-*，未刪除正式資料。最終唯讀審查無阻擋交付項目，11份Markdown來源連結皆存在。
+
+## v6／V1.2 記住帳號密碼追加驗收
+
+使用者已確認V1.2後才接入產品。玩家與管理員登入新增預設不勾選的記住帳密選項。網站只存username／enabled，登入成功後將同一次送出的密碼交給PasswordCredential/store。silent get只填欄位，不自動登入。管理端改用固定127.0.0.1:8790並SO_EXCLUSIVEADDRUSE排他綁定；正式CLI已實測啟動在該loopback來源。
+
+新增Node驗證11種隱私／回填／競態／不支援／拒絕／逾時情況通過；管理HTTP增加第二listener不能重用埠，現在5項通過（原34項Python總數增加為35）。實際HTTPS玩家登入失敗不保存、成功只存帳號偏好、再次開啟回填、取消清除；QA管理登入／登出清空當前密碼／重開回填通過，手機無水平溢位及pageerror。憑證提供者使用test double，不冒充OS密碼管理員實際跨重啟驗收。
+
+唯讀審查發現送出途中修改密碼、初始化前已有其他帳號、Windows埠重用三項P2；新增回歸先重現失敗，再修正並通過。最終重審無剩餘阻擋問題。產品與canonical CSS一致，對照圖片及來源雜湊在design/evidence/v1.2-results.json。設計來源保留V1、V1.1及目前V1.2，未超過三版。
+
+## R18：密碼8–128字元
+
+依使用者明確指示同步新增帳號的前後端、HTML限制／提示、canonical設計與文件；共用驗證的setup-admin提示亦一致，未執行設定或重設管理員。新增邊界測試先重現8字元拒絕，再修正；CredentialTests 4項通過。透過實際後台UI與原生helper建立一次性8／128字元密碼帳號，正式HTTPS登入均200；7／129字元拒絕。臨時帳號已依測試名單精確移除，沒有操作其他帳號。證據及雜湊見design/evidence/password-length-results.json，截圖見design/evidence/product/password-length-8-128.png。
+
+## 二轉開放檢查：2026-12-02
+
+本次為可開放性稽核，沒有產品修正。14 職業／42 專精／1,050 圖示／84 技能建構與原生城堡結算通過；既有二轉 HTTP 合約 6 項通過。新增 5 個負向／對照案例中，無副本轉職遭 400 拒絕；另 4 個案例暴露門檻／權威驗證缺口，詳見 [報告](second-job-readiness.md) 與 [HTTP 保存後讀回證據](evidence/second-job-http-audit.json)。這次結果是「正式開放未通過」，不能沿用私人入口審查的無阻擋結論到遊戲二轉系統。
+
+獨立唯讀審查同樣確認角色／勝利證據及職業經驗驗算缺口；未確認其他技能空殼或被動接線缺陷，但未完成全技能實戰、平衡、塔／多人驗收。QA 專用 55432／8897，自建帳號按 ID 清除並核對原 QA 帳號集合不變。正式服務與資料未修改。
+
+## R19–R20：多人與卡普拉修復
+
+已完成並部署至正式 Windows 服務。新增 SocialHub；修正 lobbies 的 client header 契約、頻道 tuples、玩家與隊伍同步、runWelcome／同房 relay、取消清理與主機交接；卡普拉回覆改為有 slot 的非空項目，保留現有資料。
+
+14 項 HTTP／WS／DB 合約、1 項取消競態、10 項入口保護共25項通過；實際雙瀏覽器組隊與共同進退場、三欄預設操作、卸裝後套用保存、整頁刷新／退出再登入讀回。正式 HTTPS/WSS 已另測雙玩家互見、邀請、同房 relay、host 交接、預設讀寫隔離；fixture 按 ID 刪除。獨立審查未留本次阻擋。
+
+完整失敗／修訂／驗收、已知邊界與證據來源集中在 [多人與卡普拉修復](social-presets-repair.md)。單次初始化 save403 未定位與既有 logout400 另列，不擴張為全遊戲驗收。未改動已確認介面、Caddy、玩家資料或二轉規則。
+
+## R21–R23：2026-12-03圖示與二轉配點
+
+寶箱及塔強化缺圖同源於32個runitems動態路徑未收錄；補齊原站PNG、鎖定大小與SHA256，2項鏡像／實檔回歸通過。實際寶箱持有列及選項10圖、塔20圖、全部32解碼與正式HTTPS精確雜湊通過。成就圓圈是完成標記，未改造為圖片。詳見 [圖示證據](chest-assets-repair.md)。
+
+二轉真實解鎖原本存在，保留其條件；新增一轉／新角色外職天賦與spec拒絕。原騎士／十字軍騎兵容量不足5與20，修正共用門檻2與19；全42專精合法配50、原生保存validator、8路線完整退點通過。42根節點／繼承／超rank／專精邊界及原14職業／1,050圖示／84技能建構回歸通過；另3部署生成、3新手投影、三bundle語法檢查通過。
+
+QA14個合法舊promotion經登入遷移，真實巫師選專精及學習後save200，DB與全新瀏覽器登入皆保留1/1；一轉UI仍二轉鎖定。圖書館三個相關區塊dev標記／警告為0。模擬頁保留原加減點、預算、前置、互斥、重置；正式頁正常重載／新手機context可用、各108圖解碼，四個變更HTML／JS與本地SHA256一致，入口及noindex/no-store生效。詳見 [配點證據與限制](second-job-talents.md)。
+
+唯讀重審未見本次新增阻擋；沒有以此解除前次兩項P1或宣稱戰鬥平衡驗收。正式靜態／原生產物已部署，沒有重啟服務或修改玩家存檔。正式臨時入口、兩個QA遊戲帳號及其關聯資料精確清除；原兩個QA fixture與原入口保留，QA8897／55432停止、正式healthy。測試／來源雜湊登錄artifacts.json，本地作者未設定，無commit／push。
+
+## R24／LOAD01：前台遊戲載入
+
+使用者提供啟動失敗截圖；服務healthy，正常新頁可成功，但單一圖片503注入可重現相同失敗。原初次2,353個工作全部啟動、沒有單項重試；原版測試4/6失敗。改為原RA佇列8個工作、暫時錯誤最多3次、JSON查HTTP，永久／權限／未知事件保持失敗，終止後不再領新工作。最終7項資產載入、3項生成及二轉depth／unlock通過。
+
+正式一個圖片503與一個JSON502各2次請求自動恢復；自有測試帳號註冊、建立角色、進城及戰鬥／結算可用。去掉攔截後一般重載保留登入、HTTP/pageerror均0，重新進城；正式shared hash與本地相同，試配騎士3點正常。獨立審查無阻擋，兩項測試補強已採用。
+
+詳見 [載入修復與界線](game-loading-repair.md)。臨時正式入口／遊戲帳號及其關聯行已精確刪除，其他玩家未寫入，瀏覽器關閉、正式服務未重啟。原始上游502與Windows PG487的確切因果未獨立定位；本次不是全網路／主機根治宣告。
+# MAIL01 設計階段（2026-12-03）
+
+v11 範圍已確認；新可視 V1.3 尚待使用者確認。新增 docs/ai-team/design/mail-admin.{html,css,js}、Preview-Mail-Admin.bat，47 項設計互動與尺寸檢查通過，page errors 0；證據在 design/evidence/mail-v1.3/qa.json 與同目錄截圖。此階段只改 docs／功能主檔／工作規範，正式後台與遊戲程式、DB、憑證未更動。模擬寄信／管理員不產生網路或持久寫入。
+
+實際來源：standalone.py:241 空信箱；scripts/access_admin.py 單一憑證與單一 session；原 main 的 E9／M9 提供 mailbox 顯示與附件契約，qB 送 /api/op op=mail。後續須實作實際交易、唯一領取、身分與管理員保護，不能將此設計證據當產品驗收。臨時只讀 Node 查目錄程序已停止，Playwright QA 瀏覽器在設計收尾關閉；無新 HTTP 預覽常駐。既有 Git 作者缺失未解除，不偽造提交。
+
+## MAIL01／R32 產品證據（2026-12-03）
+5個管理員資料層＋7個HTTP＋6個真實QA PostgreSQL＋3個生成測試＋native附件規則通過。原生規則含1204項目錄、5類附件、唯一gear uid、原存檔欄位／寵物保留及容量拒絕。瀏覽器真實操作見 evidence/mail-admin；丟失寄送回應重試同token、過期草稿返回、已領取與DB素材5／兩件新長劍、原3件初始裝備與1角色保留。正式HTTPS登入200、遊戲HTML200；管理員匿名API401；正式郵件0，沒有寄給真實玩家。前台登入4個X／Discord元素均hidden。UI disabled及hover修正、6.05:1對比另記mail-ui-review.md。

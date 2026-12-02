@@ -1,0 +1,29 @@
+{
+  "browser": "151.0.7922.34",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "consoleErrors": [],
+  "journeys": [
+    "administrator login",
+    "create enable disable delete administrator",
+    "protected primary has no disable/delete controls",
+    "edit mail and multiple item quantities",
+    "selected recipient delivery",
+    "all accounts delivery",
+    "lost response retry reuses delivery",
+    "expired uncertain preview permits back and retains draft",
+    "real game mail claim",
+    "saved character and starter equipment preserved",
+    "social buttons hidden desktop and mobile markup"
+  ],
+  "database": "coffee_access_qa",
+  "productionPlayerMailSent": false
+}

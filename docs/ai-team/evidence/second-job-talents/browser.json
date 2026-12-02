@@ -1,0 +1,36 @@
+{
+  "date_local": "2026-12-03",
+  "environment": "Isolated PostgreSQL coffee_access_qa:55432 and HTTP 127.0.0.1:8897; real prepared client via Playwright Chromium",
+  "game": {
+    "fixture": "14 valid legacy promotion characters owned by this QA run; not 14 live castle victories",
+    "migrated_second_jobs": 14,
+    "wizard": {
+      "job_level": 1,
+      "specialization": 0,
+      "talent": "wizard.0.s1",
+      "save_http_status": 200,
+      "database_rank": 1,
+      "fresh_browser_login_rank": "1/1"
+    },
+    "unpromoted_swordsman_tab": "二轉 🔒"
+  },
+  "simulator": {
+    "knight_points": "50/50",
+    "crusader_points": "50/50",
+    "dependent_root_refund_rejected": true,
+    "wizard_other_specialization_rejected": true,
+    "right_click_refund": true,
+    "remove_mode": true,
+    "reset": true,
+    "reload_resets": true,
+    "ui_languages_checked": ["es", "en", "zh-TW"],
+    "development_warning_in_these_languages": false,
+    "player_save_written_by_simulator": false
+  },
+  "wiki": {
+    "skills": {"development_badges": 0, "development_warning": false},
+    "jobs": {"development_badges": 0, "development_warning": false},
+    "deity": {"development_badges": 0, "development_warning": false}
+  },
+  "scope": "Actual UI observations recorded during the session; production cache/resource/mobile evidence is in live.json. Full combat, balance and previous castle/XP validation findings remain outside this acceptance."
+}

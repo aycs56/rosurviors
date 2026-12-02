@@ -1,0 +1,111 @@
+{
+  "verified_utc": "2026-12-02T16:44:33.068084+00:00",
+  "base_commit": "d5f62828e0ecf0994a880bba2ffe0443002394e6",
+  "branch": "master",
+  "commit_created": false,
+  "reason": "Existing Git author identity unavailable; no fabricated author or remote push",
+  "tests": {
+    "python": {
+      "client_deployment": 3,
+      "runitem_assets": 2,
+      "starter_projection": 3
+    },
+    "native_unlock": "rank-1 new/existing boundaries and 42 promoted specialization allocations",
+    "native_depth": "42 legal 50-point builds, each accepted by native save validator; 8 knight/crusader path combinations with refund/cap checks",
+    "original_rules": "14 jobs and castle settlements, 1050 icons, 84 skill constructors, 42 loadouts",
+    "node_syntax": "three modified client bundles passed"
+  },
+  "review": "Independent read-only review found no new blocking issue in this patch; previous castle and XP P1 findings remain open",
+  "cleanup": {
+    "temporary_formal_entrance_deleted": true,
+    "qa_owned_game_accounts_deleted": true,
+    "original_qa_accounts": [
+      "qa_keep_character",
+      "qa_play2026"
+    ],
+    "original_qa_entrance_preserved": true,
+    "qa_http_stopped": true,
+    "qa_postgres_stopped": true,
+    "formal_service": "healthy; no restart in this repair"
+  },
+  "sources": [
+    {
+      "path": "scripts/prepare-client.py",
+      "sha256": "4c2f48da2274fa6c85f48a57b1f43d5e3a16ab09e60d7e133b33bd73de6c7c3a"
+    },
+    {
+      "path": "scripts/native-api.js",
+      "sha256": "4e1fc217f2f23a080ebfe06a371704417d8fbe86f2854c967d07380a649f7515"
+    },
+    {
+      "path": "scripts/talent-tier.js",
+      "sha256": "dec5f63fa4c2ce5e641841580df524a17df0f86ce4ed8dfa7e3b7e66e231c751"
+    },
+    {
+      "path": "scripts/test-second-job-unlock.mjs",
+      "sha256": "b451331991b739ea7f2abbdc840840005f9e405fc3ec6bc9c2cefc26cdd7de3e"
+    },
+    {
+      "path": "scripts/test-second-job-depth.mjs",
+      "sha256": "792f4ee81043db2dc096069613af72f7bb5379b4191ec865eaee2dccb623ada6"
+    },
+    {
+      "path": "scripts/test-second-job-rules.mjs",
+      "sha256": "cd964a0f57dcb37d0d6798dbb2208f15d78e24d8a17bcc12abfbd789aa0b1873"
+    },
+    {
+      "path": "scripts/test-client-deployment.py",
+      "sha256": "e0725d192ac3107184844e77fa204192e28f0cba5e635c7fa362c38d2894ec8b"
+    },
+    {
+      "path": "scripts/test-starter-projection.py",
+      "sha256": "ea11f619d4c59e5d849fc5a99ab3dc05047a07de8fa1b12d430d986f97b0bbb1"
+    },
+    {
+      "path": "scripts/mirror-official.py",
+      "sha256": "784654054f55e3f38a96ccde3653a280a6fa27f1b2f85b65e47cba308c714699"
+    },
+    {
+      "path": "scripts/test-runitem-assets.py",
+      "sha256": "da8734c0c7fcdc8a2ef9ca3ae4dddd3d216553d059e2d50af4b08d89d37c8222"
+    },
+    {
+      "path": "reference/talents.html",
+      "sha256": "a232084a04c1b6e4e89263d0ed2a3ce12c2b9c782546df726081ca1e54fd999a"
+    },
+    {
+      "path": "reference/talents.js",
+      "sha256": "7dd44f75c1570221bd6f8c11d56562802f2a59c66724761274738ae57f9bed99"
+    },
+    {
+      "path": "reference/shared.js",
+      "sha256": "83087b4ecd2c472c9e02047932cc336ea26aea770d78f9e86ef6396091a561ee"
+    },
+    {
+      "path": "reference/assets-lock.json",
+      "sha256": "75dc20c6044b5849f0952d5b5efa5c5bd12eee6da0ac9a91a801a52619c50b1b"
+    },
+    {
+      "path": "client/build/main-BhDiOjbR.js",
+      "sha256": "4419e981e75146edb91dfbf9b2343e867d31c70df876c2f545f4c214096af98d"
+    },
+    {
+      "path": "client/build/soul_linker-B1Cg7XXW.js",
+      "sha256": "fc1b926fa32703cc96fa23c3ccaec46f16017f53936c78948176aff42678bd9c"
+    },
+    {
+      "path": "client/build/talents-DiDeCrXP.js",
+      "sha256": "b19d27258107e4a5ae7742d49cd5dac29ecad8cb53ade9b62936e2181ca5e1b9"
+    },
+    {
+      "path": "client/talents.html",
+      "sha256": "e97ee3646c1ae4265a045acb191bbf515069793b3ca44826e28ad0b273f63ecb"
+    }
+  ],
+  "limitations": [
+    "No full-skill combat, long-session or class-balance acceptance",
+    "Existing castle result/character binding and second-job XP authority P1 findings unresolved",
+    "PNG files had no original pinned hashes before recovery; newly fetched original-source bytes are now pinned"
+  ],
+  "final_packaging_note": "Preserved original shared-bundle LF format; staged diff is 11 additions/1 removal, avoiding unrelated shader whitespace churn. Deployment generation tests and syntax rechecked."
+}

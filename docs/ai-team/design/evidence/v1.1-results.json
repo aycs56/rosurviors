@@ -1,0 +1,37 @@
+{
+  "revision": "V1.1",
+  "approvedBrand": "堯 の RO",
+  "designShots": [
+    "player-login-1440-v1.1.png",
+    "admin-login-1440-v1.1.png",
+    "admin-1440-v1.1.png",
+    "player-login-390-v1.1.png",
+    "admin-login-390-v1.1.png",
+    "admin-390-v1.1.png",
+    "player-login-360-v1.1.png",
+    "admin-login-360-v1.1.png",
+    "admin-360-v1.1.png"
+  ],
+  "sourceSha256": {
+    "index.html": "10baaa8efa168db00209e3880f5cdc046dae659130e42266b5a614cd68d66354",
+    "access.css": "2350035ce53a53c8c5ea46238fd093238af20f01c4fb00d5821455e96bec4f40",
+    "access.js": "cfa1f75db6f3e1cbf2ec44c46cb25fff03a9fcdac6da1672b08128f78fed8757"
+  },
+  "product": {
+    "mobileOverflow": false,
+    "searchPassed": true,
+    "createPassed": true,
+    "savedCharacterReloaded": "QaPersist",
+    "httpsLogin": true,
+    "secureCookie": true,
+    "publicBundle200": true,
+    "wssUpgrade": true,
+    "revocationClosesSocket": true,
+    "revokedAssetStatus": 401,
+    "pageErrors": []
+  },
+  "limits": [
+    "headless Chromium only",
+    "full PC reboot not performed"
+  ]
+}

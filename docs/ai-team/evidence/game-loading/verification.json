@@ -1,0 +1,53 @@
+{
+  "verified_utc": "2026-12-02T17:17:01.914947+00:00",
+  "defect": "LOAD01",
+  "requirement": "R24",
+  "baseline_commit": "d5f62828e0ecf0994a880bba2ffe0443002394e6",
+  "implementation": "8 startup workers, at most 3 attempts per transient failure, 250/500 ms backoff; no auth/save API changes",
+  "tests": {
+    "initial_red": "4/6 failed before product changes",
+    "asset_loading_final": "7/7 passed; actual prepared method/scheduler/helpers with texture+JSON concurrency",
+    "client_deployment": "3/3 passed",
+    "second_job_depth": "42 complete builds + 8 path combinations passed",
+    "second_job_unlock": "42 specialization allocations and rank-1 boundaries passed",
+    "shared_syntax": "Node --check passed"
+  },
+  "review": "Read-only review found no blocking issue; artifact-helper and JSON concurrency coverage suggestions implemented and 7 tests passed",
+  "live": "See recovered.json and normal.json; injected failures recovered, ordinary reload had no HTTP/page errors, registered own disposable account entered city/battle and re-entered city",
+  "privacy": "Anonymous bundle HEAD returned 401; original no-store/noindex kept",
+  "cleanup": "See cleanup.json; only owned temporary account/entrance removed, browser closed, formal service healthy and not restarted",
+  "limitations": [
+    "Original user browser/network event not captured",
+    "Uninjected 502 origin not independently established; interception can affect request timing",
+    "Existing in-flight work can finish after terminal failure; queued work is stopped",
+    "Unknown legacy Image.onerror fails closed",
+    "No long-run combat/balance or prior castle/XP P1 acceptance"
+  ],
+  "git": "Changes staged only; existing author identity missing; no fabricated commit or push",
+  "sources": [
+    {
+      "path": "scripts/asset-loading.js",
+      "sha256": "a6f3624c15ba2c2c8ece22b86ab3c384cac0a1aa6bf0c32589dae9a21a855300"
+    },
+    {
+      "path": "scripts/prepare-client.py",
+      "sha256": "cc7a7fe4cc9f073b0b85a7fe1c320108546c76b6ea3411a3765d4e9fa35179ef"
+    },
+    {
+      "path": "scripts/test-asset-loading.mjs",
+      "sha256": "d4d89c1eb83daf27997dbeaa7f39f8ec349fac5a682dee24fdd1ac90df400888"
+    },
+    {
+      "path": "scripts/test-client-deployment.py",
+      "sha256": "770b073670a02f163f24ecc0bbc37e97cb6295e2e506540b426e6e6789d2413e"
+    },
+    {
+      "path": "client/build/soul_linker-B1Cg7XXW.js",
+      "sha256": "8c729f11b86d5b9b673d71c36729b2376fb881459376a10f5cf964ce89c43047"
+    },
+    {
+      "path": "reference/shared.js",
+      "sha256": "83087b4ecd2c472c9e02047932cc336ea26aea770d78f9e86ef6396091a561ee"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "checks": [
+    {
+      "id": "p_regen",
+      "path": "assets/runitems/p_regen.png",
+      "status": 404
+    },
+    {
+      "id": "p_cd",
+      "path": "assets/runitems/p_cd.png",
+      "status": 404
+    },
+    {
+      "id": "p_hp",
+      "path": "assets/runitems/p_hp.png",
+      "status": 404
+    },
+    {
+      "id": "p_armor",
+      "path": "assets/runitems/p_armor.png",
+      "status": 404
+    },
+    {
+      "id": "p_area",
+      "path": "assets/runitems/p_area.png",
+      "status": 404
+    },
+    {
+      "id": "p_pickup",
+      "path": "assets/runitems/p_pickup.png",
+      "status": 404
+    },
+    {
+      "id": "p_greed",
+      "path": "assets/runitems/p_greed.png",
+      "status": 404
+    },
+    {
+      "id": "p_discovery",
+      "path": "assets/runitems/p_discovery.png",
+      "status": 404
+    },
+    {
+      "id": "p_speed",
+      "path": "assets/runitems/p_speed.png",
+      "status": 404
+    },
+    {
+      "id": "p_cast",
+      "path": "assets/runitems/p_cast.png",
+      "status": 404
+    },
+    {
+      "id": "p_reach",
+      "path": "assets/runitems/p_reach.png",
+      "status": 404
+    },
+    {
+      "id": "p_dmg",
+      "path": "assets/runitems/p_dmg.png",
+      "status": 404
+    },
+    {
+      "id": "e_crit",
+      "path": "assets/runitems/e_crit.png",
+      "status": 404
+    },
+    {
+      "id": "e_dmg",
+      "path": "assets/runitems/e_dmg.png",
+      "status": 404
+    },
+    {
+      "id": "e_hp",
+      "path": "assets/runitems/e_hp.png",
+      "status": 404
+    },
+    {
+      "id": "e_critdmg",
+      "path": "assets/runitems/e_critdmg.png",
+      "status": 404
+    },
+    {
+      "id": "e_surprise",
+      "path": "assets/runitems/e_surprise.png",
+      "status": 404
+    },
+    {
+      "id": "e_dot",
+      "path": "assets/runitems/e_dot.png",
+      "status": 404
+    },
+    {
+      "id": "e_dodge",
+      "path": "assets/runitems/e_dodge.png",
+      "status": 404
+    },
+    {
+      "id": "e_cast",
+      "path": "assets/runitems/e_cast.png",
+      "status": 404
+    },
+    {
+      "id": "e_area",
+      "path": "assets/runitems/e_area.png",
+      "status": 404
+    },
+    {
+      "id": "e_armor",
+      "path": "assets/runitems/e_armor.png",
+      "status": 404
+    },
+    {
+      "id": "b_dmg",
+      "path": "assets/runitems/b_dmg.png",
+      "status": 404
+    },
+    {
+      "id": "b_regen",
+      "path": "assets/runitems/b_regen.png",
+      "status": 404
+    },
+    {
+      "id": "b_cd",
+      "path": "assets/runitems/b_cd.png",
+      "status": 404
+    },
+    {
+      "id": "b_lifesteal",
+      "path": "assets/runitems/b_lifesteal.png",
+      "status": 404
+    },
+    {
+      "id": "b_double",
+      "path": "assets/runitems/b_double.png",
+      "status": 404
+    },
+    {
+      "id": "b_plenty",
+      "path": "assets/runitems/b_plenty.png",
+      "status": 404
+    },
+    {
+      "id": "b_cast",
+      "path": "assets/runitems/b_cast.png",
+      "status": 404
+    },
+    {
+      "id": "b_area",
+      "path": "assets/runitems/b_area.png",
+      "status": 404
+    },
+    {
+      "id": "b_reach",
+      "path": "assets/runitems/b_reach.png",
+      "status": 404
+    },
+    {
+      "id": "b_wisdom",
+      "path": "assets/runitems/b_wisdom.png",
+      "status": 404
+    }
+  ],
+  "source": "pinned runtime runItems definitions"
+}

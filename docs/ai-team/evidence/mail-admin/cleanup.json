@@ -1,0 +1,15 @@
+{
+  "qaDatabase": "coffee_access_qa",
+  "testGameAccountsRemoved": 2,
+  "testMailBatchesRemoved": 3,
+  "fixtureFilesRemoved": [
+    "var/mail-ui-admin.json",
+    "var/mail-ui-admin.sqlite3",
+    "var/mail-ui-connection.json",
+    "var/mail-browser-qa.py",
+    "var/mail-ui-review.py",
+    "var/mail-probe.mjs",
+    "var/mail-city.png"
+  ],
+  "formalMailSent": false
+}

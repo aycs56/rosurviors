@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>堯 の RO｜私人入口與帳號管理・設計預覽</title>
+  <link rel="stylesheet" href="access.css">
+  <script src="access.js" defer></script>
+</head>
+<body>
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M5 8h12v7a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V8Zm12 1h1a3 3 0 0 1 0 6h-1M4 21h15M8 2v2m4-2v2m4-2v2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2m2-15a3 3 0 0 1 0 6m1 4a4 4 0 0 1 3 4v1"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M12 16v5m-5 0h10"/></symbol>
+  <symbol id="i-exit" viewBox="0 0 24 24"><path d="M10 3H4v18h6m4-14 5 5-5 5M8 12h11"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 8a8 8 0 1 0 0 8M20 3v5h-5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="m12 3 10 18H2L12 3Zm0 6v5m0 3v1"/></symbol>
+</defs></svg>
+
+<aside id="review-bar" class="review-bar" data-design-only="true">
+  <div class="review-title"><strong>設計說明｜不納入產品</strong><span>Glassmorphism · V1.1</span></div>
+  <nav aria-label="預覽畫面"><button data-view="player-login">玩家登入</button><button data-view="admin-login">管理員登入</button><button data-view="admin">帳號管理</button><button id="flow-toggle" aria-expanded="false">操作流程與測試</button></nav>
+</aside>
+<aside id="review-details" class="review-details" data-design-only="true" hidden>
+  <strong>設計說明｜不納入產品</strong>
+  <p data-demo-content="true">示意資料｜實作時替換：所有帳號與操作僅存在這個預覽的記憶體中，重新整理即還原。請勿輸入真實密碼。</p>
+  <p>預覽帳密：玩家 <code>momo</code>；管理員 <code>admin</code>；示意密碼皆為 <code>PreviewOnly123!</code>。</p>
+  <div class="flow" aria-label="可操作畫面流程">
+    <div><b>玩家路徑</b><button data-view="player-login">A 玩家登入</button><svg class="icon"><use href="#i-arrow"/></svg><span>入口驗證</span><svg class="icon"><use href="#i-arrow"/></svg><span>既有遊戲</span></div>
+    <div><b>本機路徑</b><span>雙擊 bat</span><svg class="icon"><use href="#i-arrow"/></svg><button data-view="admin-login">B 管理員登入</button><svg class="icon"><use href="#i-arrow"/></svg><button data-view="admin">C 帳號管理</button><svg class="icon"><use href="#i-arrow"/></svg><span>D 新增／E 停用、刪除 → C</span></div>
+  </div>
+  <div class="scenario-controls"><span>狀態預覽</span><button data-scenario="offline">連線失敗</button><button data-scenario="expired">管理登入逾時</button><button data-scenario="closed">工具已關閉</button><button data-scenario="empty">空名單</button><button data-scenario="save-fail">下次儲存失敗</button><button data-scenario="reset">還原示意資料</button></div>
+  <p>錯誤登入可直接輸入其他帳密；停用、刪除與取消皆可操作。正式後台由本機 bat 啟動，玩家頁沒有管理入口。</p>
+  <p id="review-status" role="status" hidden></p>
+</aside>
+
+<div id="product" class="product">
+  <header class="topbar glass">
+    <div class="brand"><span class="brand-mark"><svg class="icon"><use href="#i-coffee"/></svg></span><span>堯 の RO<small id="brand-context">私人遊戲空間</small></span></div>
+    <div id="public-marker" class="small-label"><svg class="icon"><use href="#i-lock"/></svg>受邀玩家專屬</div>
+    <div id="local-marker" class="top-actions" hidden><span class="pill local"><svg class="icon"><use href="#i-monitor"/></svg>本機管理</span><button id="logout" class="quiet" hidden><svg class="icon"><use href="#i-exit"/></svg>登出</button></div>
+  </header>
+
+  <main id="screen-player-login" class="auth-layout screen" data-screen="A" data-requirement="R3 R13">
+    <section class="auth-story"><span class="eyebrow">YAO RO / PRIVATE SPACE</span><h1>下一場冒險，<br>從<span class="gradient-text">這裡開始。</span></h1><p class="lead">留一個位置，給一起冒險的朋友。<br>使用受邀帳號，回到你的遊戲時光。</p><div class="story-note"><span class="soft-icon"><svg class="icon"><use href="#i-shield"/></svg></span><div><b>這裡是私人遊戲空間</b><p>需要帳號時，請聯絡主機管理者。</p></div></div><p class="domain">rosurviors.desktoppetstudio.com</p></section>
+    <section class="auth-card glass" aria-labelledby="player-title"><span class="card-kicker">WELCOME BACK</span><h2 id="player-title">登入遊戲空間</h2><p class="muted">輸入管理者提供的入口帳號與密碼。</p><form id="player-form" novalidate>
+      <label for="player-name">帳號</label><input id="player-name" name="username" autocomplete="username" maxlength="32" placeholder="輸入你的帳號" required>
+      <label for="player-password">密碼</label><div class="password-field"><input id="player-password" name="password" type="password" autocomplete="current-password" maxlength="128" placeholder="輸入密碼" required><button class="eye" type="button" data-toggle="player-password" aria-label="顯示玩家密碼" aria-pressed="false"><svg class="icon"><use href="#i-eye"/></svg></button></div>
+      <label class="remember-field" for="player-remember" data-requirement="R17"><input id="player-remember" type="checkbox" aria-describedby="player-remember-help"><span>記住帳號密碼</span></label>
+      <p id="player-remember-help" class="remember-help">由瀏覽器的密碼管理員儲存。</p>
+      <p id="player-error" class="alert error" role="alert" hidden></p>
+      <button class="primary full" type="submit">登入並進入<svg class="icon"><use href="#i-arrow"/></svg></button>
+    </form><p class="form-foot">入口登入後，仍會使用遊戲內的帳號與角色。</p></section>
+  </main>
+
+  <main id="screen-admin-login" class="auth-layout screen" data-screen="B" data-requirement="R12 R13" hidden>
+    <section class="auth-story"><span class="eyebrow">YAO RO / LOCAL CONSOLE</span><h1>你的小天地，<br><span class="gradient-text">由你管理。</span></h1><p class="lead">新增受邀玩家、調整登入資格。<br>讓每一次進入，都在你的掌握之中。</p><div class="story-note"><span class="soft-icon"><svg class="icon"><use href="#i-monitor"/></svg></span><div><b>只在這台電腦開啟</b><p>此管理工具不會透過遊戲網址公開。</p></div></div><p class="domain">YAO RO · 本機帳號管理工具</p></section>
+    <section class="auth-card glass" aria-labelledby="admin-title"><span class="card-kicker">ADMINISTRATOR</span><h2 id="admin-title">管理員登入</h2><p class="muted">登入後即可管理玩家的入口帳號。</p><p id="admin-notice" class="alert" role="status" hidden></p><form id="admin-form" novalidate>
+      <label for="admin-name">管理員帳號</label><input id="admin-name" name="username" autocomplete="username" maxlength="32" placeholder="輸入管理員帳號" required>
+      <label for="admin-password">管理員密碼</label><div class="password-field"><input id="admin-password" name="password" type="password" autocomplete="current-password" maxlength="128" placeholder="輸入管理員密碼" required><button class="eye" type="button" data-toggle="admin-password" aria-label="顯示管理員密碼" aria-pressed="false"><svg class="icon"><use href="#i-eye"/></svg></button></div>
+      <label class="remember-field" for="admin-remember" data-requirement="R17"><input id="admin-remember" type="checkbox" aria-describedby="admin-remember-help"><span>記住帳號密碼</span></label>
+      <p id="admin-remember-help" class="remember-help">由瀏覽器的密碼管理員儲存。</p>
+      <p id="admin-error" class="alert error" role="alert" hidden></p><button class="primary full" type="submit">登入管理後台<svg class="icon"><use href="#i-arrow"/></svg></button>
+    </form><p class="form-foot">忘記管理員密碼時，請在主機重新設定。</p></section>
+  </main>
+
+  <main id="screen-admin" class="dashboard screen" data-screen="C" data-requirement="R11 R12 R13" hidden>
+    <div class="page-heading"><div><span class="eyebrow">ACCESS MANAGEMENT</span><h1>帳號管理</h1><p class="muted">管理可以進入遊戲的帳號與登入資格。</p></div><button id="add-account" class="primary"><svg class="icon"><use href="#i-plus"/></svg>新增帳號</button></div>
+    <div class="stats" data-demo-content="true"><section class="stat glass"><span class="stat-icon blue"><svg class="icon"><use href="#i-users"/></svg></span><div><p>全部帳號</p><b id="total-count">4</b><small>位受邀玩家</small></div></section><section class="stat glass"><span class="stat-icon green"><svg class="icon"><use href="#i-check"/></svg></span><div><p>啟用中</p><b id="active-count">3</b><small>可登入遊戲</small></div></section><section class="stat glass"><span class="stat-icon amber"><svg class="icon"><use href="#i-pause"/></svg></span><div><p>已停用</p><b id="disabled-count">1</b><small>暫停登入資格</small></div></section></div>
+    <p id="admin-status" class="alert success" role="status" hidden></p>
+    <section class="account-panel glass" aria-labelledby="account-title">
+      <div class="panel-heading"><div><h2 id="account-title">玩家入口帳號</h2><p>這份名單管理進入資格，與遊戲角色存檔分開。</p></div><button id="refresh" class="quiet"><svg class="icon"><use href="#i-refresh"/></svg>重新整理</button></div>
+      <div class="filters"><div class="search-field"><label class="sr-only" for="search">搜尋帳號</label><svg class="icon"><use href="#i-search"/></svg><input id="search" type="search" placeholder="搜尋帳號" autocomplete="off"></div><div class="filter-group" role="group" aria-label="依帳號狀態篩選"><button data-filter="all" aria-pressed="true">全部</button><button data-filter="active" aria-pressed="false">啟用中</button><button data-filter="disabled" aria-pressed="false">已停用</button></div></div>
+      <div id="table-container"><table><thead><tr><th scope="col">帳號</th><th scope="col">狀態</th><th scope="col">建立日期</th><th scope="col">最後登入</th><th scope="col" class="actions-heading">操作</th></tr></thead><tbody id="account-rows" data-demo-content="true"></tbody></table></div>
+      <div id="list-state" class="empty-state" role="status" hidden><span class="empty-icon"><svg class="icon"><use href="#i-users"/></svg></span><h3 id="list-state-title"></h3><p id="list-state-text"></p><button id="list-state-action" class="secondary"></button></div>
+      <div class="panel-footer"><span id="result-count" aria-live="polite"></span><span>密碼不會顯示在帳號清單中</span></div>
+    </section>
+    <div class="bottom-note"><svg class="icon"><use href="#i-shield"/></svg><p>停用或刪除會撤銷這個帳號的登入資格。角色與存檔會保留。</p></div>
+  </main>
+
+  <section id="game-ready" class="ready-card glass screen" data-design-only="true" hidden><span class="soft-icon"><svg class="icon"><use href="#i-check"/></svg></span><h1>入口驗證完成</h1><p>設計說明｜不納入產品</p><p>正式版會接續既有遊戲。此處只示意登入成功，不會啟動遊戲或寫入存檔。</p><button class="secondary" data-view="player-login">返回玩家登入</button></section>
+  <footer class="page-footer">堯 の RO<span>一個留給朋友的遊戲空間</span></footer>
+</div>
+
+<dialog id="create-dialog" class="glass" aria-labelledby="create-title" data-screen="D" data-requirement="R11"><div class="dialog-heading"><span class="soft-icon"><svg class="icon"><use href="#i-plus"/></svg></span><button class="icon-button" data-close="create-dialog" aria-label="關閉新增帳號"><svg class="icon"><use href="#i-close"/></svg></button></div><h2 id="create-title">新增入口帳號</h2><p class="muted">建立後即可把帳密交給受邀玩家。</p><form id="create-form" novalidate>
+  <label for="new-name">帳號</label><input id="new-name" autocomplete="off" maxlength="32" aria-describedby="name-help" required placeholder="例如：coffee_friend"><p id="name-help" class="field-help">3–32 個英文字母、數字、底線或連字號。</p>
+  <label for="new-password">密碼</label><div class="password-field"><input id="new-password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required aria-describedby="password-help" placeholder="至少 8 個字元"><button class="eye" type="button" data-toggle="new-password" aria-label="顯示新帳號密碼" aria-pressed="false"><svg class="icon"><use href="#i-eye"/></svg></button></div><p id="password-help" class="field-help">8–128 個字元；建立後不會顯示密碼。</p>
+  <label for="new-confirm">確認密碼</label><input id="new-confirm" type="password" autocomplete="new-password" maxlength="128" required placeholder="再次輸入密碼">
+  <p id="create-error" class="alert error" role="alert" hidden></p><p class="create-note"><svg class="icon"><use href="#i-check"/></svg>新帳號會設為「啟用中」。</p><div class="dialog-actions"><button type="button" class="secondary" data-close="create-dialog">取消</button><button type="submit" class="primary">建立帳號</button></div>
+</form></dialog>
+<dialog id="confirm-dialog" class="glass" aria-labelledby="confirm-title" data-screen="E" data-requirement="R11"><div class="dialog-heading"><span class="danger-icon"><svg class="icon" id="confirm-icon"><use href="#i-trash"/></svg></span><button class="icon-button" data-close="confirm-dialog" aria-label="關閉確認視窗"><svg class="icon"><use href="#i-close"/></svg></button></div><h2 id="confirm-title"></h2><p id="confirm-description" class="muted"></p><div class="consequence"><svg class="icon"><use href="#i-shield"/></svg><span>遊戲角色與存檔會保留。</span></div><label id="delete-label" for="delete-name">請輸入帳號名稱確認刪除</label><input id="delete-name" autocomplete="off"><p id="confirm-error" class="alert error" role="alert" hidden></p><div class="dialog-actions"><button class="secondary" id="cancel-confirm" data-close="confirm-dialog">取消</button><button class="danger" id="confirm-action"></button></div></dialog>
+</body>
+</html>

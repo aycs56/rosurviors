@@ -1,0 +1,109 @@
+# Discover 探索與驗證紀錄
+
+日期：2026-12-02（Asia/Taipei）。專案：`D:\coffee-surviors`。來源：`https://github.com/hauserJr/coffee-surviors.git`。產品基準：`d5f62828e0ecf0994a880bba2ffe0443002394e6`。
+
+## 範圍與角色決策
+
+使用者明確要求：以 `ai-dev-team-orchestrator` 的 discover 模式讀懂 coffee-surviors，建立專案地圖與程式碼閱讀指南，以實際程式碼為依據，標註來源路徑與未驗證事項，只新增說明文件，不修改產品程式碼。
+
+- 分類：產品 `game`，本次交付 `docs`；變更風險 low，深度 standard；探索涵蓋資料／身分驗證程式，但沒有這些行為的修改或執行。
+- 沿用使用者已明確指定的兩份文件目標；無待決架構／業務範圍，不額外要求重複需求確認。
+- PM 定義範圍與證據；技術負責人追蹤程式；Technical Writer 編排導讀；QA 核對來源與 Git 變更。角色在目前會話依序執行，沒有啟動子代理、跨廠商 runner 或額外模型呼叫。
+- 實際套用：`ai-dev-team-orchestrator`、`project-work-governance`、`gamedev-router`（識別保存的自訂 JS 遊戲及輔助匯出工具）、`speak-human-tw`（保留來源、限制與技術名稱）、`verification-before-completion`（交付前證據）。各角色所需候選不超過五項，不擴張 Skill 清單。
+- 未套用 `game-docs`：交付是架構／程式導讀，沒有要求新 GDD。未套用 UI 設計、引擎實作、auto-doc CLI、資安稽核或外部研究流程。
+- CEO／UIUX／Release 不另產出文件：沒有商業決策、產品規劃、視覺更動或發布。既有 `DEVELOPMENT.md` 是歷史來源，不改寫。
+
+## 需求覆蓋與完成條件
+
+| ID | 要求 | 對應交付 | 完成條件 |
+| --- | --- | --- | --- |
+| R1 | 建立專案地圖 | [project-map.md](project-map.md) | 能找到目前入口、另一套路徑、目錄責任、產生鏈、資料／API 與工具界線 |
+| R2 | 建立程式閱讀指南 | [code-reading-guide.md](code-reading-guide.md) | 有閱讀順序、符號錨點、實際呼叫鏈、測試與啟動前置條件 |
+| R3 | 以程式為據，標註來源及未驗證 | 兩份文件、[功能主檔](../../專案功能主檔.md) | 本地連結與行號有效；程式觀察、歷史聲明與未實跑事項分開 |
+| R4 | 只新增說明文件 | 本紀錄列出的五份 Markdown | 原追蹤檔內容不變，沒有 runtime 產生物、玩家資料或設定改動 |
+
+| 工作 | 負責角色 | 依賴 | 驗證 |
+| --- | --- | --- | --- |
+| 讀取基線與工作流程、建立必要工作規範 | PM | 使用者範圍、Git／啟動檔 | 基準與寫入邊界清楚 |
+| 追蹤主線、另一條主線、資料與腳本 | 技術負責人 | 專案前置檢查 | 每項關係回到定義／呼叫處 |
+| 撰寫地圖、指南與現況索引 | Technical Writer | 程式探索證據 | 中文校對保留數字、來源與不確定性 |
+| 核對文件／來源、精準本地提交 | QA／PM | 五份文件 | 文件驗證、差異檢查、本地 commit |
+
+這是一個文件交付階段；使用者讀者任務為「從地圖辨識主入口 → 依指南追一條功能鏈 → 找到資料與測試 → 看清未驗證範圍」。不以文件驗收宣稱遊戲已驗收。
+
+## 主機與能力證據
+
+| 項目 | 本次證據／層級 |
+| --- | --- |
+| 主工具與執行 | Codex 主會話的 exec_command／apply_patch；PowerShell 5.1.26100.10068、Git 2.54.0.windows.1 實際版本輸出 |
+| 目錄／分支 | `D:\coffee-surviors`、`master`；開始時索引與工作樹乾淨，與 origin/master 同步 |
+| 權限 | 主機宣告 danger-full-access、approval never、網路啟用；實際讀取與必要文件寫入成功。未以此推定第三方／DB／子 CLI 可用 |
+| 模型 | Codex 設定檔為 `gpt-6-astra`、effort `xhigh`；目前會話精確模型型號沒有可核實的 runtime metadata，未聲稱已切換或改設定 |
+| Python／Node | `py -3 --version`：3.12.7；`node --version`：v24.19.0。容器來源要求 Python 3.12、Node 22，未執行容器確認 |
+| Docker | `Get-Command docker` 未找到；未查 daemon、容器或外部主機。不等於斷言整台機器未安裝 |
+| 私人／產生檔 | `.env`、`var/`、`native-engine.mjs` 開始時不存在；不生成、不探查玩家資料 |
+| 網路／外部系統 | 本次探索只讀本地 checkout；沒有連官網、外部模型、帳號或資料庫 |
+
+沒有新增／更新 Skill；因此不進行 Codex／Claude Code／Antigravity Skill 轉換或相容性宣稱。已安裝 Skill 的「發現／閱讀／實際套用」與產品 runtime 可用性分開記錄。
+
+## 已取得的靜態證據
+
+- `git ls-files`：基準 9,674 個追蹤檔，`client/` 9,388、`reference/` 6、`public/` 221、`scripts/` 31、`tools/` 4、`docs/` 1。
+- 啟動鏈：Start-Coffee → prepare-client → Compose → Dockerfile CMD `standalone.py`；另一套 server/public 路徑不在該 COPY／CMD。
+- JSON 讀取：rules 有 306 個 items、147 個 monsters、13 個 stages；assets-lock 的 build 為 `9742f92f6`，檔案 9,385 筆、failed 0。這不是逐檔下載／hash 驗收。
+- SHA-256：`reference/shared.js` 與 `client/build/soul_linker-B1Cg7XXW.js` 均為 `83087b4ecd2c472c9e02047932cc336ea26aea770d78f9e86ef6396091a561ee`。
+- SHA-256：`reference/main.js` 為 `fc528e6c489a6bf0251a2498f76ca8a957c4215d550c6559f4b9c94fed23039d`；目前 `client/build/main-BhDiOjbR.js` 為 `4545dc8231672b7747ae8f428619211779039bbe942cf412b08fe30bd63038a6`。本次沒有重生 bundle，不宣稱已驗證產生結果完全相符。
+- 程式閱讀涵蓋 Python 主入口、SQL、補丁與 Node 橋接、搬家／恢復、測試前置條件，以及 bundle 的指定符號。未逐行稽核所有壓縮程式／vendor 或逐張檢查素材。
+- 原始碼搜尋首次使用 `scripts/test-*.py` 遭 Windows 路徑萬用字元錯誤；改用 `rg --glob` 成功取得測試索引。這是唯讀搜尋語法問題，不是產品測試失敗。
+
+## 文件驗證
+
+| 檢查 | 實際結果 | 範圍與限制 |
+| --- | --- | --- |
+| Python 內嵌唯讀驗證：逐一解析本次 Markdown 相對連結與 `#L`／章節錨點 | PASS：237 個相對連結、113 個來源行號，缺失 0 | 檔案／目錄存在、行號未越界、文件章節匹配；來源內容另經人工交叉閱讀 |
+| UTF-8、程式碼區塊 | PASS：五份文件可讀，無替代字元、fence 成對 | 靜態 Markdown 檢查；Mermaid 以文字核對節點與來源，未做圖形渲染驗收 |
+| 原始碼導覽的 AST 解析 | PASS：25 份追蹤 Python 原始檔均可解析 | 只用 `ast.parse`，沒有 import／執行產品；不代表單元／整合測試通過 |
+| `git diff --exit-code HEAD --`（暫存前） | PASS：原追蹤檔無差異 | 與五份未追蹤新文件清單合看，確認只新增說明文件 |
+| 暫存差異與最終範圍檢查 | PASS：`git diff --cached --check` 無錯誤，五個路徑全為新增 Markdown；無未暫存修改 | 再驗 237 個連結／113 個行號通過；`.env`、`var/`、`native-engine.mjs` 仍不存在 |
+| 讀者任務與文字校對 | PASS：由主入口一路追到保存／原生操作／二轉／搬家來源及對應測試 | QA 依 R1–R4 回讀，保留歷史證據與 U1–U8；沒有替遊戲作功能驗收 |
+| 遊戲測試、瀏覽器、DB、建置、部署 | SKIPPED | 本次限新增文件；Docker 指令未解析到、native engine／私人 fixture 缺少；採來源與依賴盤點 |
+
+內嵌驗證工具的前兩次執行未通過：先因 PowerShell 5 管線編碼使程式中的中文字面路徑變成問號，再因 Python encoding 名稱誤用 `utf8-sig`。改為從 Git UTF-8 清單取得路徑並使用 `utf-8-sig` 後，完整檢查才通過；前兩次不計 PASS，未改任何產品檔案。
+
+## 產物清單與保留
+
+| 文件 | 用途／維護方式 |
+| --- | --- |
+| [工作規範.md](../../工作規範.md) | 專案流程與本次邊界；根目錄固定檔 |
+| [專案功能主檔.md](../../專案功能主檔.md) | 唯一功能現況索引；分列來源、實作與驗證 |
+| [project-map.md](project-map.md) | 專案結構／資料流的固定文件 |
+| [code-reading-guide.md](code-reading-guide.md) | 開發者閱讀順序與測試索引 |
+| [team-run.md](team-run.md) | 本次需求覆蓋、證據與產物清單 |
+
+以上全為持續維護的 Markdown 說明來源；沒有生成安裝包、測試日誌批次或設計版次。為遵守「只新增說明文件」，清單留在本紀錄，沒有另建 JSON 管理檔／驗證腳本。既有離線教學、截圖、素材與開發手冊保留原樣，未將其擅自歸類為可刪除快照。沒有本次產物超過三版的情況，也沒有進行清理。
+
+## 本地提交與限制
+
+整合目標是現有 `master`。五份新增文件已驗證並精準暫存；執行 `git commit -m "docs: map project architecture and code reading paths"` 時，Git 回覆 `Author identity unknown`／`unable to auto-detect email address`。查詢 `user.name`／`user.email` 無設定，HEAD 仍為產品基準，沒有建立 commit。
+
+目前狀態為「文件交付已驗證；本地提交待作者資訊」。已向使用者請求姓名與 email，預計只設定此儲存庫；不編造身分、不沿用歷史作者冒名、不改全域設定，未在原因解除前重試。作者資訊到位後再完成本地提交。沒有 worktree、臨時分支或預覽程序需要清理，不 push／不建立 PR。
+
+完整 runtime 未驗證清單見 [專案地圖 U1–U8](project-map.md#7-未驗證與接手時的缺口)。Docker、私人 QA fixture、Node 版本與 Mac 實機等限制不妨礙完成這次來源導讀，但不能據此宣稱新電腦已能遊玩或所有產品測試通過。
+
+## 目前檢查點：私人服務與管理後台
+
+需求已更新 v5、設計 V1.1 已確認，原生服務與私人HTTPS已部署。上方 discover 紀錄保留為歷史，不代表目前只有文件變更。
+
+當前輸出及證據以 [implementation-evidence.md](implementation-evidence.md)、[service-enablement.md](service-enablement.md)、[功能主檔](../../專案功能主檔.md) 為準。34項自動化測試、真實遊戲／保存、正式HTTPS/WSS、使用者手機外網確認、系統服務正常停啟均已通過。Windows Service Auto/LocalService、Caddy既有SYSTEM BootTrigger；整機重開機尚未實測。
+
+審查依 requesting-code-review Skill 明確要求，由 review_private_access 唯讀代理完成；沒有跨廠商調度。審查發現已修正並重審通過；第一次管理員安裝ACL失敗修正後，使用者第二次exit0，核對實際狀態成功。沒有繞過OS權限。
+
+Git作者仍缺失，未提交／推送。QA／預覽只停止本任務擁有的程序；正式服務保留。預覽來源、V1原版、V1.1證據及產品截圖均保留，未超過三版；沒有清理不明素材。
+# MAIL01 2026-12-03
+
+Profile game／web-admin，risk high，depth deep；變更 UI、API、持久資料、管理身分與必要部署。PM、CEO、設計、工程、QA、安全、文件在同會話執行，無新子代理或外部模型。已確認需求 v11；新可視版本待確認。實際主機為 PowerShell 5.1、workspace D:\coffee-surviors、danger-full-access／approval never，工具讀寫已可用，Windows 非管理員的既有界線保留。
+
+本階段 Top 5／選用：PM 為 governance、brainstorming、pm-expert、requirements-format、speak-human-tw，分別處理專案前置／範圍／故事／格式／文案；設計為 html-mockup-sketcher、speak-human-tw、taste-skill、ui-component-demo、ui-ux-designer，前三套用，後兩沿用既有風格與閱讀必要元件參考，不重選樣式。QA 為 playwright-interactive、verification-before-completion、requesting-code-review、security-best-practices、systematic-debugging，本階段僅用瀏覽器設計驗證，後續按實作證據選最小集合。未進行技能修改、套件安裝或遠端推送；Git 作者缺失仍為先前已知提交阻擋。
+
+## MAIL01 正式實作與複查（2026-12-03）
+主代理依已讀 orchestrator／executing-plans inline完成；既有review_private_access以requesting-code-review指派唯讀安全與UI/UX審查，沒有額外模型或外部runtime。發現管理員驗證競態、寄信鎖順序、UI不確定狀態409、disabled對比等，均保留原因及測試；impeccable檢視核准與產品實圖，必要hover修正有PM有限重規劃。QA原生22項檢查與實際旅程完成；正式先備份再重啟，其他網站/Caddy未動。Scope與限制見mail-admin-guide.md。Git作者缺失仍未commit，不假稱已提交。

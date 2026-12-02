@@ -1,0 +1,15 @@
+{
+  "publicLoginStatus": 200,
+  "formalMailCounts": {
+    "mail_batches": 0,
+    "mail_deliveries": 0
+  },
+  "primaryEnabledProtected": true,
+  "legacyCredentialUnchanged": true,
+  "localOnlyAdminPort": 8790,
+  "backup": "var/backups/before-mail-admin-20261203-021651.dump",
+  "publicGameHTML": 200,
+  "publicSocialHideRule": true,
+  "formalAdminPage": 200,
+  "anonymousAdminAPI": 401
+}

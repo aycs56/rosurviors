@@ -1,0 +1,14 @@
+{
+  "disabledStyle": {
+    "color": "rgb(64, 88, 121)",
+    "background": "rgb(227, 235, 247)",
+    "image": "none",
+    "opacity": "1"
+  },
+  "contrast": 6.05,
+  "baselineStates": [
+    "disabled",
+    "disabled:hover"
+  ],
+  "enabledGradientPreserved": true
+}

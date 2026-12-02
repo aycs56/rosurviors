@@ -1,0 +1,471 @@
+{
+  "scope": "static definitions and native rules; not browser combat acceptance",
+  "existing_rules_output": "PASS 14 second jobs and native castle settlements, 1050 talent icons, 84 skill constructors, 42 specialization loadouts",
+  "jobs": [
+    {
+      "id": "knight",
+      "base": "swordsman",
+      "name": "Knight",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "brandish_spear",
+            "charge_attack"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "pierce",
+            "spear_boomerang"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "auto_counter",
+            "bowling_bash"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "crusader",
+      "base": "swordsman",
+      "name": "Crusader",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "spear_quicken",
+            "shield_charge"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "holy_cross",
+            "grand_cross"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "shield_boomerang",
+            "auto_guard"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "wizard",
+      "base": "mage",
+      "name": "Wizard",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "meteor_storm",
+            "fire_pillar"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "frost_nova",
+            "storm_gust"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "jupitel_thunder",
+            "lord_of_vermilion"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "sage",
+      "base": "mage",
+      "name": "Sage",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "volcano",
+            "deluge"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "earth_spike",
+            "heavens_drive"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "hindsight",
+            "abracadabra"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "hunter",
+      "base": "archer",
+      "name": "Hunter",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "blitz_beat",
+            "detecting"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "claymore_trap",
+            "sandman"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "beast_strafing",
+            "phantasmic_arrow"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "bard",
+      "base": "archer",
+      "name": "Bard",
+      "name_female": "Dancer",
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "arrow_vulcan",
+            "dissonance"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "lullaby",
+            "lokis_veil"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "drum_battlefield",
+            "siegfried"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "priest",
+      "base": "acolyte",
+      "name": "Priest",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "sanctuary",
+            "safety_wall"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "benedictio",
+            "magnus_exorcismus"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "impositio",
+            "magnificat"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "monk",
+      "base": "acolyte",
+      "name": "Monk",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "call_spirits",
+            "finger_offensive"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "chain_combo",
+            "combo_finish"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "fury",
+            "asura_strike"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "assassin",
+      "base": "thief",
+      "name": "Assassin",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "sonic_blow",
+            "grimtooth"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "enchant_poison",
+            "venom_dust"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "cloaking",
+            "venom_knife"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "rogue",
+      "base": "thief",
+      "name": "Rogue",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "back_stab",
+            "raid"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "divest_weapon",
+            "intimidate"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "steal_coin",
+            "graffiti"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "blacksmith",
+      "base": "merchant",
+      "name": "Blacksmith",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "axe_tornado",
+            "axe_boomerang"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "weapon_perfection",
+            "rush_quake"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "greed",
+            "ore_discovery"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "alchemist",
+      "base": "merchant",
+      "name": "Alchemist",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "acid_terror",
+            "demonstration"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "call_homunculus",
+            "summon_flora"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "potion_pitcher",
+            "chemical_protection"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "star_gladiator",
+      "base": "taekwon",
+      "name": "Star Gladiator",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "warmth_sun",
+            "solar_burst"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "full_moon_kick",
+            "new_moon_kick"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "falling_star",
+            "union"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    },
+    {
+      "id": "soul_linker",
+      "base": "taekwon",
+      "name": "Soul Linker",
+      "name_female": null,
+      "branches": [
+        {
+          "branch": 0,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "esma",
+            "estin"
+          ]
+        },
+        {
+          "branch": 1,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "estun",
+            "kaizel"
+          ]
+        },
+        {
+          "branch": 2,
+          "talent_nodes": 25,
+          "skill_ids": [
+            "kaahi",
+            "kaupe"
+          ]
+        }
+      ],
+      "passives_without_effect_definition": []
+    }
+  ],
+  "unique_learned_skills": 84,
+  "skills_without_update": [],
+  "effect_definition_check": "stat function or mod object; presence does not prove gameplay effect"
+}

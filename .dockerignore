@@ -5,5 +5,8 @@ scripts
 !scripts/native-ledger.mjs
 !scripts/native-host.mjs
 !scripts/native-tower.mjs
+!scripts/access-manage.py
+docs/ai-team
+tools/access-admin
 __pycache__
 .git

@@ -41,6 +41,13 @@ manifest=json.loads((ROOT/'reference/manifest.json').read_text('utf8'))
 queue={p for p,_ in shell}|{'assets/manifest.json','legal.html','credits.html','talents.html','favicon.ico'}
 extensions=re.compile(r'\.(?:json|png|webp|jpg|jpeg|wav|mp3|ogg|bin|glb|gltf|wasm|woff2?)$',re.I)
 queue.update('assets/'+p for p in strings(manifest) if extensions.search(p))
+# The pinned shared bundle assigns these images dynamically; neither its
+# manifest nor JSON dependencies declare them. Chest and tower UI reuse them.
+shared=(ROOT/'reference/shared.js').read_text('utf8')
+runitems=re.findall(r'mt\(\{id:"([a-z][a-z0-9_]*)"[^{};]*?slot:"(?:potion|elixir|blessing)"',shared)
+if len(set(runitems))!=32:
+    raise ValueError('Pinned run-item definitions changed; review dynamic asset coverage')
+queue.update('assets/runitems/'+item+'.png' for item in runitems)
 queue.update({'splash/geffen.jpg','splash/geffen-mask.svg'})
 if (OUT/'rules.json').exists():
     rules=json.loads((OUT/'rules.json').read_text('utf8'))

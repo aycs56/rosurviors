@@ -1,0 +1,612 @@
+{
+  "initialFresh": {
+    "button": "開始遊戲！",
+    "bad": [],
+    "failures": [],
+    "errors": []
+  },
+  "fault": {
+    "injected503Url": "assets/fxtex/tex_poisonbottle.png",
+    "injectedCount": 1,
+    "button": "遊戲無法載入。按此重試。",
+    "bad": [
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_noble.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/munak_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/dokebi.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/picky_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/poring_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/nine_tail.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/munak_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/king_dramoh.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_icemine.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/smokie_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/dokebi_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/deviace.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/strouf.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/str/str_bubble4/str.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_flarespear.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_lady2.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_lightningspear.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_desperado.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/poison_spore.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/str/str_meteor2/str.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_magicbullet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/str/str_meteor3/str.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_dead4.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_firepillar.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/chest_silver.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/str/str_venomsplasher/str.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_leaf.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_spear.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_freezingspear.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/greatest_general.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/str/str_bubble2/str.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_poisonhit.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/moonlight_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/bon_gun_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/sohee_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/hyegun_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_librarian.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_postman.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_weapons.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/chung_e.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/iron_fist.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/flora.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/dancing_dragon.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/spring_rabbit.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/cat_o_nine_tail_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/wanderer.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/petite.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/petite_sky.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/argos.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/argiope.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/kobold_banner.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/wooden_golem.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/stone_shooter.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/live_peach_tree.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/bacsojin.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_lantern_girl.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/dark_snake_lord_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/kobold_2.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/kobold_3.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/coco.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/dark_snake_lord.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/goblin_2.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/rice_cake_boy.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/kapha.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/goblin_4.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/goblin_3.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/kobold_leader.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/the_paper.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/goblin_5.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/goblin_archer.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/goblin_leader.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/steam_goblin.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/kobold_archer.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/goblin_king.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/leaf_cat.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/t3_totem.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/petite_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/petite_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/t3_caster.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/goblin_leader_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_jeweler.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_smith.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_vending.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_king.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_king_hurt.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_princess.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_cook.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_butler.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_jester.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_dead1.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_minstrel.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_dead3.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_dead4.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_dead5.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/orc_lady.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/high_orc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/chest_silver.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_petkeeper.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_dead6.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/poring_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/lunatic_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/drops_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/savage_babe_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/picky_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/cramp.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/marine_sphere.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/merman.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/kraken.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_mandragora_atk.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/kraken_leg.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_stylist.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/mastering_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/whisper_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/vagabond_wolf.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/skeleton_general.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_tripleaction.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_spread.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_freezingspear.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_poisonhit.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_arrow.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_particle1.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_particle6.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/summon_mandragora.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/homun_vanilmirth.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/chest_wood.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_vendor.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_kafra.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_knight.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/sohee_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/cat_o_nine_tail.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/tarou_bite.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/king_dramoh.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/sohee_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/nine_tail_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/fx_emotion.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_dead2.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/bon_gun_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/hyegun_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/cat_o_nine_tail_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/angeling_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/npc_librarian.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/munak_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/baby_desert_wolf_acc.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/roda_frog.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/willow_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/ui_cursor.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/dokebi_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/sprites/bon_gun_pet.json",
+        "status": 502
+      },
+      {
+        "url": "https://rosurviors.desktoppetstudio.com/assets/fxtex/tex_poisonbottle.png",
+        "status": 503
+      }
+    ],
+    "errors": []
+  }
+}

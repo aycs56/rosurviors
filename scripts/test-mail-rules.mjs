@@ -1,0 +1,37 @@
+import './native-host.mjs';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+try {
+  const engine=await import('../native-engine.mjs');
+  assert.equal(typeof engine.nativeMail,'function','Server-only mail rules are missing');
+  const manifest=JSON.parse(readFileSync(new URL('../client/assets/manifest.json',import.meta.url)));
+  const call=(doc,request)=>engine.nativeMail(doc,request,manifest);
+  const catalog=call({}, {action:'catalog'}).items;
+  assert.ok(catalog.length>200);
+  assert.ok(catalog.find(i=>i.key==='gear:1101'));
+  assert.ok(catalog.find(i=>i.key==='ore:985'));
+  assert.ok(catalog.find(i=>i.key==='pet:poring'));
+  assert.ok(catalog.find(i=>i.key==='jewel:g.str.0'));
+  assert.throws(()=>call({}, {action:'compile',entries:[{key:'runitem:cooldown',count:1}]}));
+  for(const n of [0,-1,1.5,11])assert.throws(()=>call({}, {action:'compile',entries:[{key:'gear:1101',count:n}]}));
+  const entries=[{key:'gear:1101',count:2},{key:'ore:985',count:5},{key:'card:4001',count:3},{key:'pet:poring',count:1},{key:'jewel:g.str.0',count:4}];
+  const compiled=call({}, {action:'compile',entries});
+  assert.equal(compiled.attach.gear.length,2);
+  const before={'account.v1':JSON.stringify({inventory:[],cards:{},materials:{},kafra:0,unlocks:[]})};
+  const first=call(before,{action:'grant',entries}).doc;
+  const other=call(before,{action:'grant',entries}).doc;
+  const a=JSON.parse(first['account.v1']),b=JSON.parse(other['account.v1']);
+  assert.equal(a.inventory.length,2);assert.equal(a.materials['985'],5);assert.equal(a.cards['4001'],3);assert.equal(a.jewels['g.str.0'],4);
+  assert.equal(new Set([...a.inventory,...b.inventory].map(g=>g.uid)).size,4);
+  assert.notDeepEqual(first,before);
+  assert.ok(first['pets.v1']);
+  assert.ok(JSON.parse(first['pets.v1']).pets.poring);
+  const preserved={'account.v1':JSON.stringify({...a,kafra:72}),'characters.v1':'[]','qa-marker.v1':'{"keep":true}','pets.v1':first['pets.v1']};
+  const kept=call(preserved,{action:'grant',entries:[{key:'pet:poring',count:1}]}).doc;
+  assert.equal(JSON.parse(kept['account.v1']).kafra,72);
+  assert.equal(kept['qa-marker.v1'],preserved['qa-marker.v1']);
+  assert.equal(kept['pets.v1'],preserved['pets.v1']);
+  assert.throws(()=>call({'account.v1':JSON.stringify({...a,materials:{985:1e15}})},{action:'grant',entries:[{key:'ore:985',count:1}]}),/mailFull/);
+  console.log(JSON.stringify({ok:true,catalog:catalog.length,attachments:5,uniqueEquipment:4}));
+  process.exit(0);
+} catch(error) {console.error(error.message);process.exit(1);}

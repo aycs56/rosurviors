@@ -26,6 +26,15 @@ export function nativeTransaction(doc, b, run=null) {
     for(const c of JSON.parse(b.next['characters.v1']??'[]')) {
       const old=before.get(c.id),definition=Ie(c.job);
       if(definition.id!==c.job)fail();
+      // First-job pages stay locked until an actual promotion. Enforce that
+      // boundary for both registration and saves, not only in the UI.
+      if((definition.rank??1)<2) {
+        if(c.spec!==undefined)fail();
+        for(const id of Object.keys(c.talents??{})) {
+          const t=It[id];
+          if(!t||!ao(c.job).includes(t.job))fail();
+        }
+      }
       if(!old){if(definition.rank>=2||c.promotion||c.localSecondJob)fail();continue;}
       if(c.job!==old.job) {
         const expected=structuredClone(old);

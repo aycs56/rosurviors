@@ -1,0 +1,72 @@
+{
+  "origin": "https://rosurviors.desktoppetstudio.com",
+  "anonymousRedirect": "/access/login",
+  "files": [
+    {
+      "path": "talents.html",
+      "status": 200,
+      "cache": "no-store",
+      "robots": "noindex, nofollow, noarchive, nosnippet",
+      "sha256": "e97ee3646c1ae4265a045acb191bbf515069793b3ca44826e28ad0b273f63ecb",
+      "exactMatch": true
+    },
+    {
+      "path": "build/talents-DiDeCrXP.js",
+      "status": 200,
+      "cache": "no-store",
+      "robots": "noindex, nofollow, noarchive, nosnippet",
+      "sha256": "b19d27258107e4a5ae7742d49cd5dac29ecad8cb53ade9b62936e2181ca5e1b9",
+      "exactMatch": true
+    },
+    {
+      "path": "build/soul_linker-B1Cg7XXW.js",
+      "status": 200,
+      "cache": "no-store",
+      "robots": "noindex, nofollow, noarchive, nosnippet",
+      "sha256": "fc1b926fa32703cc96fa23c3ccaec46f16017f53936c78948176aff42678bd9c",
+      "exactMatch": true
+    },
+    {
+      "path": "build/main-BhDiOjbR.js",
+      "status": 200,
+      "cache": "no-store",
+      "robots": "noindex, nofollow, noarchive, nosnippet",
+      "sha256": "4419e981e75146edb91dfbf9b2343e867d31c70df876c2f545f4c214096af98d",
+      "exactMatch": true
+    }
+  ],
+  "errors": [],
+  "allocation": "點數：3/50",
+  "warmReload": {
+    "title": "天賦樹 · 堯 の RO",
+    "points": "點數：0/50",
+    "tiers": [
+      "2",
+      "10",
+      "15",
+      "19",
+      "25",
+      "30",
+      "35",
+      "40",
+      "45"
+    ]
+  },
+  "freshMobile": {
+    "title": "天賦樹 · 堯 の RO",
+    "points": "點數：1/50",
+    "devBadges": 0,
+    "horizontalPageOverflow": false
+  },
+  "icons": {
+    "count": 108,
+    "failed": []
+  },
+  "mobileIcons": {
+    "count": 108,
+    "failed": []
+  },
+  "final_http_recheck_utc": "2026-12-02T16:46:30.010689+00:00",
+  "final_http_recheck_note": "Shared bundle retains original LF line endings; behavior unchanged from browser acceptance. Four final HTTP bodies rechecked exactly.",
+  "temporary_entrance_removed": true
+}

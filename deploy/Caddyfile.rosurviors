@@ -1,0 +1,12 @@
+# Add this site to the existing Caddyfile; do not replace the other sites.
+# Publish only after the local protected service and DNS are ready.
+rosurviors.desktoppetstudio.com {
+    encode zstd gzip
+    header {
+        X-Robots-Tag "noindex, nofollow, noarchive, nosnippet"
+        Referrer-Policy "no-referrer"
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "DENY"
+    }
+    reverse_proxy 127.0.0.1:8787
+}
