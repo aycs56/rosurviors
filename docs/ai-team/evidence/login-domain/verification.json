@@ -1,0 +1,26 @@
+{
+  "origin": "https://rosurviors.desktoppetstudio.com",
+  "browser": "151.0.7922.34",
+  "desktop": {
+    "viewport": [
+      1440,
+      1000
+    ],
+    "text": "rosurviors.desktoppetstudio.com",
+    "href": null,
+    "fits": true,
+    "pageOverflow": false
+  },
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "visible": false,
+    "pageOverflow": false
+  },
+  "checks": {
+    "existingGeneratorTests": 3,
+    "gameAccountCreated": false
+  }
+}

@@ -8,7 +8,8 @@
     "game-loading-acceptance-1",
     "mail-admin-design-1",
     "mail-admin-acceptance-1",
-    "performance-review-1"
+    "performance-review-1",
+    "login-domain-acceptance-1"
   ],
   "artifacts": [
     {
@@ -574,6 +575,36 @@
       ],
       "depends_on": [],
       "protected_reason": "Current optimization candidates and scan evidence; all OPT items pending implementation"
+    },
+    {
+      "id": "login-domain-acceptance-1",
+      "category": "test",
+      "purpose": "login-domain-badge",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "scripts/prepare-client.py",
+          "sha256": "292d08e949d67de45b6a4b686498ed53f54e1b79690d83cfa2ff2ec1153a4944"
+        },
+        {
+          "path": "client/index.html",
+          "sha256": "5e49a7c3bf34e28d39105418376d2261401a1b586e437d43e20522814bb7185f"
+        },
+        {
+          "path": "docs/ai-team/evidence/login-domain/desktop-badge.png",
+          "sha256": "00e36fe1e52ff0e65cfc6b54bc819bae7f161019a0d8a3e199cc50ef6423acf9"
+        },
+        {
+          "path": "docs/ai-team/evidence/login-domain/mobile-login.png",
+          "sha256": "d2f4edef7b9589e8e457ff9ea898042af9ab6f7a75a14e43340ac62983795502"
+        },
+        {
+          "path": "docs/ai-team/evidence/login-domain/verification.json",
+          "sha256": "231905c8b318ef2be602d386919e3a47bfa5be447e11d54aff816bc3da5bee8e"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "R33 user-requested domain label; live HTTPS desktop/mobile evidence and reproducible generator"
     }
   ]
 }

@@ -1,5 +1,6 @@
 """Apply explicit local/private-domain adaptations to the preserved build."""
 from pathlib import Path
+from html import escape
 import json
 import os
 import re
@@ -111,6 +112,9 @@ native+='\n'+(ROOT/'scripts/native-simulation-api.js').read_text('utf8')
 native+='\n'+(ROOT/'scripts/mail-rules.js').read_text('utf8')
 (ROOT/'native-engine.mjs').write_text(native,'utf8')
 html=(ROOT/'reference/index.html').read_text('utf8')
+domain_badge='<span class="sp-tag light">ro-survivors.com</span>'
+assert html.count(domain_badge)==1, 'Login domain badge changed'
+html=html.replace(domain_badge,f'<span class="sp-tag light">{escape(parsed.netloc.lower())}</span>')
 html=re.sub(r'<link[^>]*href="https://fonts\.[^"]*"[^>]*>','',html)
 html=re.sub(r'<link[^>]*rel="canonical"[^>]*>','',html)
 html=re.sub(r'<meta[^>]*(?:property="og:[^"]+"|name="twitter:[^"]+")[^>]*>','',html)
