@@ -173,3 +173,8 @@ R41最終驗收：隔離PostgreSQL10項、實際瀏覽器28項及獨立邊界29�
 驗證修正：測試先展開既有詞條details才能選詞條；手機左右空間不足時初版提示會遮住圖片，已改在上／下可用空間定位並重驗第二次點按；只做1次有證據的定位修整。UI/UX依impeccable／Taste及speak-human-tw檢查清晰度、焦點、文字與既有Glassmorphism；canonical圖片對齊實際素材、詞條範例直接保存原生計算結果。獨立審查指出QA靜態host的編碼路徑穿越，已改為解碼後resolve＋允許目錄包含判定，複核無P1/P2；另比對65種canonical指定詞條配置一致。
 
 正式只原子替換native-engine並重新啟動本機管理後台，遊戲browser bundles完全不變，遊戲服務／監測未重啟且健康。備份var/backups/before-mail-tooltip-20261203/native-engine.mjs。正式新JS/CSS雜湊匹配、匿名查詢401、原生卡片數值讀回通過；未改玩家存檔、遊戲機率或經驗倍率。證據：[browser checks](evidence/mail-tooltip/checks.json)、[production](evidence/mail-tooltip/production.json)、[source hashes](evidence/mail-tooltip/source-hashes.json)。範圍限制：只驗現有Chromium桌面／觸控模擬，未驗其他瀏覽器；本輪未重跑寄信／領取流程，既有獎勵編譯規則回歸已通過。
+
+
+## R52 五職業、全關卡及二轉（2026-12-03）
+
+已修復、驗收並部署。槍手／跆拳道／忍者及拳聖／悟靈士的 10 個一般／節慶關卡各逐幀通關，加隱王及 T3 共 60 場，真 PG 保存／重試／再開局均通過；保存 100 件裝備。真瀏覽器主矩陣 56 入口，加第二轉職分支、兩職塔與兩技能場景共 61 旅程；包含七次完整劇情與 12 新技能畫面。修正滿月踢額外次數、新月踢兩範圍節點、艾斯敦範圍缺效，以 secondTalentRules=1 保留舊局重播；28 技能、150 合法配點、兩轉繼承 50 點及獨立複審通過。槍手／忍者未新增二轉或塔資格。正式 HTTPS 雜湊／健康、備份及入口清理通過，QA55432 停止。長流程使用合法高階 QA 裝備、生存及定位輔助；未混稱玩家存活率、平衡、所有塔樓層或 Safari 實機全驗。既有二轉 P1 保持列管。[完整證據與界線](extended-stage-readiness.md)。

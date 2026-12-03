@@ -1,0 +1,1450 @@
+{
+  "ok": true,
+  "effects": [
+    {
+      "job": "star_gladiator",
+      "id": "full_moon_kick",
+      "node": "star_gladiator.1.s1bf",
+      "mod": {
+        "dmg": 0.3,
+        "cd": 0,
+        "count": 1,
+        "cast": 0,
+        "double": 0,
+        "bolts": 0,
+        "targets": 0,
+        "area": 0,
+        "areaRun": 0,
+        "reach": 0,
+        "pierce": 0,
+        "speed": 0,
+        "duration": 0,
+        "splash": 0,
+        "splashR": 0,
+        "cone": 0,
+        "hit": {}
+      },
+      "hits": 2,
+      "damage": 1517,
+      "near": 2010,
+      "far": 0,
+      "checks": [],
+      "hash": "dfd2ca37"
+    },
+    {
+      "job": "star_gladiator",
+      "id": "new_moon_kick",
+      "node": "star_gladiator.1.s2b3",
+      "mod": {
+        "dmg": 0,
+        "cd": 0,
+        "count": 0,
+        "cast": 0,
+        "double": 0,
+        "bolts": 0,
+        "targets": 0,
+        "area": 0.2,
+        "areaRun": 0,
+        "reach": 0,
+        "pierce": 0,
+        "speed": 0,
+        "duration": 0,
+        "splash": 0,
+        "splashR": 0,
+        "cone": 0,
+        "hit": {}
+      },
+      "hits": 1,
+      "damage": 810,
+      "near": 569,
+      "far": 0,
+      "checks": [],
+      "hash": "c4943a2c"
+    },
+    {
+      "job": "star_gladiator",
+      "id": "new_moon_kick",
+      "node": "star_gladiator.1.s2bf",
+      "mod": {
+        "dmg": 1.5,
+        "cd": 0,
+        "count": 0,
+        "cast": 0,
+        "double": 0,
+        "bolts": 0,
+        "targets": 0,
+        "area": 0.5,
+        "areaRun": 0,
+        "reach": 0,
+        "pierce": 0,
+        "speed": 0,
+        "duration": 0,
+        "splash": 0,
+        "splashR": 0,
+        "cone": 0,
+        "hit": {}
+      },
+      "hits": 1,
+      "damage": 2025,
+      "near": 1422,
+      "far": 0,
+      "checks": [],
+      "hash": "313519de"
+    },
+    {
+      "job": "soul_linker",
+      "id": "estun",
+      "node": "soul_linker.1.s1bf",
+      "mod": {
+        "dmg": 1.5,
+        "cd": 0,
+        "count": 0,
+        "cast": 0,
+        "double": 0,
+        "bolts": 0,
+        "targets": 0,
+        "area": 0.5,
+        "areaRun": 0,
+        "reach": 0,
+        "pierce": 0,
+        "speed": 0,
+        "duration": 0,
+        "splash": 0,
+        "splashR": 0,
+        "cone": 0,
+        "hit": {}
+      },
+      "hits": 1,
+      "damage": 1297,
+      "near": 1417,
+      "far": 0,
+      "checks": [],
+      "hash": "299f4ba4"
+    }
+  ],
+  "combat": [
+    {
+      "job": "star_gladiator",
+      "id": "atk_fist",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 39,
+      "damage": 2510,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "atk_fist",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 39,
+      "damage": 7399,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "warmth_sun",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 3,
+      "damage": 15187,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "warmth_sun",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 3,
+      "damage": 36972,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "solar_burst",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 3,
+      "damage": 6808,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "solar_burst",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 3,
+      "damage": 9615,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "full_moon_kick",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 3,
+      "damage": 3885,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "full_moon_kick",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 3,
+      "damage": 8833,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "new_moon_kick",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 3,
+      "damage": 2333,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "new_moon_kick",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 4,
+      "damage": 6565,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "falling_star",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 3,
+      "damage": 3728,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "falling_star",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 4,
+      "damage": 8129,
+      "support": false
+    },
+    {
+      "job": "star_gladiator",
+      "id": "union",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 0,
+      "damage": 0,
+      "support": true
+    },
+    {
+      "job": "star_gladiator",
+      "id": "union",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 0,
+      "damage": 0,
+      "support": true
+    },
+    {
+      "job": "soul_linker",
+      "id": "atk_rod",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 24,
+      "damage": 1942,
+      "support": false
+    },
+    {
+      "job": "soul_linker",
+      "id": "atk_rod",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 26,
+      "damage": 5378,
+      "support": false
+    },
+    {
+      "job": "soul_linker",
+      "id": "esma",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 3,
+      "damage": 1202,
+      "support": false
+    },
+    {
+      "job": "soul_linker",
+      "id": "esma",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 3,
+      "damage": 36321,
+      "support": false
+    },
+    {
+      "job": "soul_linker",
+      "id": "estin",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 3,
+      "damage": 3130,
+      "support": false
+    },
+    {
+      "job": "soul_linker",
+      "id": "estin",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 3,
+      "damage": 11269,
+      "support": false
+    },
+    {
+      "job": "soul_linker",
+      "id": "estun",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 3,
+      "damage": 2158,
+      "support": false
+    },
+    {
+      "job": "soul_linker",
+      "id": "estun",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 3,
+      "damage": 2248,
+      "support": false
+    },
+    {
+      "job": "soul_linker",
+      "id": "kaizel",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 0,
+      "damage": 0,
+      "support": true
+    },
+    {
+      "job": "soul_linker",
+      "id": "kaizel",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 0,
+      "damage": 0,
+      "support": true
+    },
+    {
+      "job": "soul_linker",
+      "id": "kaahi",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 0,
+      "damage": 0,
+      "support": true
+    },
+    {
+      "job": "soul_linker",
+      "id": "kaahi",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 0,
+      "damage": 0,
+      "support": true
+    },
+    {
+      "job": "soul_linker",
+      "id": "kaupe",
+      "upgrades": 0,
+      "rank": 1,
+      "casts": 0,
+      "damage": 0,
+      "support": true
+    },
+    {
+      "job": "soul_linker",
+      "id": "kaupe",
+      "upgrades": 9,
+      "rank": 10,
+      "casts": 0,
+      "damage": 0,
+      "support": true
+    }
+  ],
+  "promotions": [
+    {
+      "job": "star_gladiator",
+      "jobLevel": 1,
+      "jobExp": 0,
+      "baseJobLevel": 50,
+      "inheritedPoints": 50,
+      "towerEligible": true
+    },
+    {
+      "job": "soul_linker",
+      "jobLevel": 1,
+      "jobExp": 0,
+      "baseJobLevel": 50,
+      "inheritedPoints": 50,
+      "towerEligible": true
+    }
+  ],
+  "builds": [
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s1",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s2",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.p0",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.p1",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.p2",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.p3",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.p4",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.p5",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.p6",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s1a1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s1a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s1a3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s1af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s1b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s1b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s1b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s1bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s2a1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s2a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s2a3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s2af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s2b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s2b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s2b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.0.s2bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s1",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s2",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.p0",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.p1",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.p2",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.p3",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.p4",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.p5",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.p6",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s1a1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s1a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s1a3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s1af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s1b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s1b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s1b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s1bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s2a1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s2a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s2a3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s2af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s2b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s2b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s2b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.1.s2bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s1",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s2",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.p0",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.p1",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.p2",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.p3",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.p4",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.p5",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.p6",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s1a1",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s1a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s1a3",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s1af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s1b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s1b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s1b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s1bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s2a1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s2a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s2a3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s2af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s2b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s2b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s2b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "target": "star_gladiator.2.s2bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s1",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s2",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.p0",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.p1",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.p2",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.p3",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.p4",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.p5",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.p6",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s1a1",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s1a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s1a3",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s1af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s1b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s1b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s1b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s1bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s2a1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s2a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s2a3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s2af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s2b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s2b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s2b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.0.s2bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s1",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s2",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.p0",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.p1",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.p2",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.p3",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.p4",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.p5",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.p6",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s1a1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s1a2",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s1a3",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s1af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s1b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s1b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s1b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s1bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s2a1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s2a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s2a3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s2af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s2b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s2b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s2b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.1.s2bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s1",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s2",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.p0",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.p1",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.p2",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.p3",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.p4",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.p5",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.p6",
+      "rank": 5,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s1a1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s1a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s1a3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s1af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s1b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s1b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s1b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s1bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s2a1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s2a2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s2a3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s2af",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s2b1",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s2b2",
+      "rank": 3,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s2b3",
+      "rank": 2,
+      "newPoints": 50,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "target": "soul_linker.2.s2bf",
+      "rank": 1,
+      "newPoints": 50,
+      "saved": true
+    }
+  ],
+  "scope": "12 second-job active skills and two equipped basic attacks at base and nine legal card upgrades; original damage, cooldown and support hooks; isolated single-node effect probes distinct from 150 legal talent saves; two original promotion/migration/serialization paths preserve 50 first-job points"
+}

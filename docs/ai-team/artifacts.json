@@ -22,7 +22,8 @@
     "all-stage-settlement-1",
     "party-loot-1",
     "extended-jobs-1",
-    "extended-gear-1"
+    "extended-gear-1",
+    "extended-stages-1"
   ],
   "artifacts": [
     {
@@ -1817,6 +1818,796 @@
         "party-loot-1"
       ],
       "protected_reason": "R51 approved seven missing sources, original runtime/PG/browser acceptance and production evidence; initial QA failure is historical and explained in canonical release notes."
+    },
+    {
+      "id": "extended-stages-1",
+      "category": "test",
+      "purpose": "extended-stage-readiness",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/extended-stage-readiness.md",
+          "sha256": "596d3c4a32f327bf2e5b06940c3dc5435cf009743d8720fe0b21f2f84e957976"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/browser-skills.json",
+          "sha256": "91c0107d1aaeddd6690f7b573c524fb7974b5beddb6e34d65b75c1df2d1a6248"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/browser-soul_linker.json",
+          "sha256": "7ae86cceab2aeb110fc59f4f71ff8fa085e32ab58253d968fe0adecc0c5756b0"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/browser-tower.json",
+          "sha256": "7ecc657b560cca090d72a747c313211cd57f193e61c6af6d0381cdb501e8f32f"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/browser.json",
+          "sha256": "511f826c6b18ddd9c1f602eb97dcd10121dd5816ccd44e69194ef5c77c85765a"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/checks.json",
+          "sha256": "ef978a9785d8a1bb9e9c80e66b105f2ed5663f00ea0c3710593f81a16f552cb8"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/fixtures.json",
+          "sha256": "bacb7f4adae9a74e73b8cb441291a6b27a177a0ea32c4d67f49c3c62922bac33"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/browser.json",
+          "sha256": "98888bf4599cfce28a64f9a8f1ae4e8d7fe4c217f317c5c342cc9902e1c06a8e"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/byalan-combat.png",
+          "sha256": "217870df8de6423858c12704f81d4e06e817dfea9636a35073802cccf9712765"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/byalan-settlement.png",
+          "sha256": "7e0ac027abc6402eecaf4f311076a7cc6cb9299fd7ae6d0291729b10dbe0ecd7"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/geffen-combat.png",
+          "sha256": "41ad1009270ca83bffdc60ca9f647f1d1dec2e03c1bd74f8fbd27a812f470246"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/geffen-settlement.png",
+          "sha256": "341f9137753cb5ba3a3d99d8c3094ebd110742d37efa8c09459f179589e27384"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/goblin_camp-combat.png",
+          "sha256": "54cd07e2727f5cfdb45587e056fee6f00833de7cdb5b8e0c8c5e807c5f315020"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/goblin_camp-settlement.png",
+          "sha256": "735f4f8a08769e1f167bd4d77aa36a829f45020d551b44374213203f662bbc5d"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/goblin_throne-combat.png",
+          "sha256": "eb7bd995785680c74ae14033869b83f9957375a269a8d01113e7ef5e131bc0d7"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/goblin_throne-settlement.png",
+          "sha256": "d7736c20f6bdb7872b113ca81f7996cea3d778ffbed6e1a0f667ee0d9f506120"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/louyang-combat.png",
+          "sha256": "be498f3c0dbe3c197a1808f631bc9baf4af05d214b0aaac7c83757fca3030787"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/louyang-settlement.png",
+          "sha256": "a88bb001939124e465839f7ff028aade3d4e00ef84f2003ba9a8ffac757c7216"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/payon-combat.png",
+          "sha256": "420371001a0a4b9b55997249e790784aa8234ae5793b69f17e8c139939c5fde3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/payon-settlement.png",
+          "sha256": "16ba2fec91ef39dd1d62b18c28d5a9253e23cb98b07cbe09eea35804ed904ad9"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/payon_cave-combat.png",
+          "sha256": "edd84d4fb7c4e204695cb055ed40fa1b85e57c7ed2e1ac0488126cc005eed572"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/payon_cave-settlement.png",
+          "sha256": "c73eeb9d2657d5e9c239555780139c740653fecd99619756082efb7a019087a9"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/player-boot-failure.png",
+          "sha256": "e220ee4b290a2ea0efa6510d6ec2139a3f27ba0b79bd5e8167cb16b796158b93"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/player-failure.json",
+          "sha256": "af0ddd0fbfe52b8149ca3102992b180a83fc8b2dfde96028eeb717a77b603404"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/player-lobby.png",
+          "sha256": "24d5f6d18dc70d1c8723874fdc01d5e1d4b887074fd7bd24f020b60e0adcca6c"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/player-ready.png",
+          "sha256": "14972db1e23b615eb95293d87b3c7b4e75660ea0c31ef24d3379cc68f6a49176"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/prontera-combat.png",
+          "sha256": "4ff30cab0bd2737065c859edf2ab1b9163c867df4a9eb87caaba0599660b449a"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/prontera-settlement.png",
+          "sha256": "fd7a6dadfa359c9c2df3206292eb5507af02faab6e8ed6a08e042d96288b4e81"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/prt_castle-progress.png",
+          "sha256": "f579044c4fc21cf91ee622902b5a15ba6e03ce77eec69bd73eb886ede65a9e85"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/prt_castle-settlement.png",
+          "sha256": "d758786b4662a0cba5122e699eadfcde209b490cb1468845bebb4e6ac5fbc600"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/requests.json",
+          "sha256": "c4239f7828ff914c34a32144496b107679b820597e2ec35939be5d30d803a76a"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/sewer-combat.png",
+          "sha256": "605bd4e37a1bd5f8a435d169342918e3b083672ec14d6c45c7ff87691e70a9f7"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/sewer-settlement.png",
+          "sha256": "20e33793f83f3cba3aca6bfc8b2689d262358088486a0d3d8a4900c8dbc28e12"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/sunken-combat.png",
+          "sha256": "c7877147b409ab940f620105f474a0470a063d53c53b6ccfc2c09e34716fc4c2"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/sunken-settlement.png",
+          "sha256": "f60d70d51eb719c51be0341cc211eff620023fe50252e6055d1123e949b84242"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/sunken_story-progress.png",
+          "sha256": "c6fea96b4b60ae085e8715b82cd8ac48fbebfd58e3c3a979a138edc9a80ee329"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/gunslinger/sunken_story-settlement.png",
+          "sha256": "29b3bc61c240649982200392d0381462ee7433921186f7cae36dd55f8c9e7ee3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/independent-review.json",
+          "sha256": "3ed2811cf4a6e6d9814ed055ac6ff279f719ab321428d9600441232ff4c1d4d2"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/native.json",
+          "sha256": "734a17d7af505242e1b06543191d265f5cecded6d01fd875484f7a4d0b0a1bca"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/browser.json",
+          "sha256": "d15a1d30025ff68157a83a2a90e8064d4c411bde1fc91e5eb4ec545402038f0f"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/byalan-combat.png",
+          "sha256": "cd4d7e6887133a12faac3e440f68e1de78d65080ae787d51f19e765e5ecdb345"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/byalan-settlement.png",
+          "sha256": "0b402f143d69415393c708e214fb723278cb2ae58c3c9c58f1e95d74b9c44998"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/geffen-combat.png",
+          "sha256": "8292941db7eb73cbddb68c053518ebca46ef4a5cebc4d74f09c6f579e14006c1"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/geffen-settlement.png",
+          "sha256": "1972c23e9fd31b5b6dc178493740c46d30919b5c2e1e24ab5a5454b6ed471355"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/goblin_camp-combat.png",
+          "sha256": "cf0d3b59d0434aa1b592777d84a1fa5c745c316169d0bdaedb399ec1fbc7c301"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/goblin_camp-settlement.png",
+          "sha256": "9d15685918435c78d1f7763a83f31328b4f43273178fdb4167242fc3dc8256fd"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/goblin_throne-combat.png",
+          "sha256": "80f0e219ea88ea750e96b6da831ed0b42f3343238ff82fd1fdab4869ca606acf"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/goblin_throne-settlement.png",
+          "sha256": "a54e725db9224e0884cc36420c6c28117c31331d4e12ab43fcb3938f15e8c06b"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/louyang-combat.png",
+          "sha256": "b9fa84a8547594fab5b7e55568302ab77cdfe3386cd97ee0150ef75073fefae7"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/louyang-settlement.png",
+          "sha256": "13e7060f48bc1c5866217fa1257203f14ac8c7d307bcbd2db3cd7d92020a2f68"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/payon-combat.png",
+          "sha256": "344f14d8078392ad7bc2e407405d5d27380b68432e9cf185feb313eb30d145ad"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/payon-settlement.png",
+          "sha256": "03f3127bcc986db83a39436d4cf367568a7686f663dad616a33d8a684d44cac0"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/payon_cave-combat.png",
+          "sha256": "e3bc5c49b4adf1de689e853074e1afa2bb67a6d76390f9492db0076e3e9af7a2"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/payon_cave-settlement.png",
+          "sha256": "48e961c5b352d40ba7de538fa083de825912a3e8e758bc66e63610b25f0c6ba4"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/player-lobby.png",
+          "sha256": "4f40886ec5f3391ab16cb8b52127d2a3d3f9d3cdbfa99aed35f316df0ad92790"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/player-ready.png",
+          "sha256": "271911375bf87ae0b6ce90a105f8b6a7acb053f294630c0c0c015757b4e2b80f"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/prontera-combat.png",
+          "sha256": "da3b0e7b8ec792ce667137958bd45dae1efbc208dc42dd9b63442f8e23b4b7fd"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/prontera-settlement.png",
+          "sha256": "4547c33a8a0d404f91cc3a2f486f1182e61fd4a8f8974ea4c04bc6f543077ee1"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/prt_castle-progress.png",
+          "sha256": "edab728b88f3b88d42b71d085ab7b061d4c55fe7d3706b1eb68eed3d735feede"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/prt_castle-settlement.png",
+          "sha256": "069549d3e75d09303e3586e8432d6f8e143be55f44f0e82d3cd23182c91f4967"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/requests.json",
+          "sha256": "67481641128fc07699a6a0ca57035a86dea821409f04fbd99cf2678fc6250098"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/sewer-combat.png",
+          "sha256": "6ec87610daa2142012b47bce33a03b79ecc63412db1a65c6c132c8422f8aac0f"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/sewer-settlement.png",
+          "sha256": "660e64e318f076d5c00eb21a2dff1359847a1c02251c7ed770adf9f944006f9e"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/sunken-combat.png",
+          "sha256": "b411a970921938d8f1071302fe0882ae24bd705f3b6c72964f91c150cfef7876"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/sunken-settlement.png",
+          "sha256": "d4c28fc26b88d02629e17ee031d5a8048145d3ab3c35bcc587fe0ed96c534bec"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/sunken_story-progress.png",
+          "sha256": "2cda6dfd55ca112de01c246390fdf6d919635c74c3c18d506338d08dcfe09b85"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/ninja/sunken_story-settlement.png",
+          "sha256": "807773551ae03aca640dd0d58acd1766f68fb420ff6366ffa6ef92240ef6541f"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/production.json",
+          "sha256": "5315620a8cecca96043ef69d05958c98ab7761dca6aa31b52ab91b8c1957884b"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/second-effects-baseline.json",
+          "sha256": "865d88af337bf96707e1943356ee4d453c8c93fa2667bb5958bd5888f7741ed4"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/second-effects-legacy.json",
+          "sha256": "865d88af337bf96707e1943356ee4d453c8c93fa2667bb5958bd5888f7741ed4"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/second-effects-new.json",
+          "sha256": "afa537ac6952953a23aede2389dbbda5236fabb4920f8c5f243aa0065b28a3f2"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/second-skills.json",
+          "sha256": "7defd0e3332aa0c9f24ceba927338ea2a13212aa8750672a1b892168630eb4bc"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/settlement.json",
+          "sha256": "f6c61919c5b9bfef9e5343e7acee150960bbaaf1e491398b8e5711c79418d47c"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/browser.json",
+          "sha256": "ed7cac3531d26952286df541604455dc15060987f3a7adc4a51abc238aeb2765"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/byalan-combat.png",
+          "sha256": "02b0d13bde06f50887501a24e2a3715c45faf0a4ed801525a5df0bccc2c46677"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/byalan-settlement.png",
+          "sha256": "6cb1d255efed4a9e38d74c3221a1ab0c235363989c687ace559854b40ff67c30"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/geffen-combat.png",
+          "sha256": "8602dec4cf3cc81d25a7191c00ac2fa4b4c1020dc11377bba8d725217aaf9039"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/geffen-settlement.png",
+          "sha256": "3ff07472c8f8af487304feceb9918b7b9b3c254aa13746df5b34b2e9e660c959"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/goblin_camp-combat.png",
+          "sha256": "59bb199a00b4b8c042ec9255d0b069e74b7b891d120b0c96e880ca97727f43bd"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/goblin_camp-settlement.png",
+          "sha256": "35b45968fd442cced4a949373ed9d78e47d66a5b81c1c1edbfb6211b1a7b83ae"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/goblin_throne-combat.png",
+          "sha256": "e80a84abc2e7bbf843f2c6133e08af572af23b29ca7fea35c6958b93a9701f6e"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/goblin_throne-settlement.png",
+          "sha256": "0ee6b633be5be2ea7f6628f67386e685b33665c779054d296c3d5be58164f910"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/louyang-combat.png",
+          "sha256": "cbb20d08e978ca794191b6029baa4e12615d93cbc48b1b9713948c547dd2d1e7"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/louyang-settlement.png",
+          "sha256": "67a28aba1166feb628992933d667152b69413ed7a563f3943579570202c20b05"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/payon-combat.png",
+          "sha256": "2744636429019af88e66be9a9e7f122c2bf0bb450dcf197946b108294f2c0d8a"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/payon-settlement.png",
+          "sha256": "a1f20da4f8c19825c28075875a5b711233c867512a9ab8c882cbe1200828b374"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/payon_cave-combat.png",
+          "sha256": "6c807dfb6bfee86941e458b605e850647ace7f3e4d8eaff8c486e9b358411cf7"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/payon_cave-settlement.png",
+          "sha256": "8f6eafdadc6b83e00888d9ad8626aa3eee386b2b4debac3aad608c237091a9fc"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/player-lobby.png",
+          "sha256": "67f8c99090a95abe96c546471c6b4eac39ba00594995b7a09568858c8aba9479"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/player-ready.png",
+          "sha256": "7676baa56ad7ae1e1500e7abc96d89211fb0f7ee18b526174dde4223571f520f"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/prontera-combat.png",
+          "sha256": "5e5356f6cadd519c6494cddda39efed74b4414cc559ef0203e3c0afcdf6733b3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/prontera-settlement.png",
+          "sha256": "21718ee706b083391c30aae54792b9333fb132ce03e502139e5b08299758b56c"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/requests.json",
+          "sha256": "8da8f00f5b97f7530e59543ed0853b8c09b8d41c53b45dcfc3f258a9a7f433ab"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/sewer-combat.png",
+          "sha256": "5b4c3554ec08a6c42d32f598b445679ce9ff5c9f179b8dd844e55b0c5c22130d"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/sewer-settlement.png",
+          "sha256": "95ebb19082f61ee087e0be8d8a51ba1c0a319fbe217df63493383272eff25318"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/sunken-combat.png",
+          "sha256": "1149f152ac951f277f15d6685b5b016ee0825dd64384cd1c74f7dc3dc4e8ba68"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker/sunken-settlement.png",
+          "sha256": "fe9e34e6436a6d8a79fda2d885eb447d450289780131cb803b574d1bb3372463"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/browser.json",
+          "sha256": "b7dd935bf33dabc8c56e590a846bb3aeeab7e72ae51d4b01b5353ae294e08092"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/esma.png",
+          "sha256": "2ef00be71d75de38765485b8d787bb44450310d92b1ccb48beee7b0dec55e157"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/estin.png",
+          "sha256": "448354691a18a0b1cfe94723e60e2bb9349457a26a99ff770ef1e87352fed2f9"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/estun.png",
+          "sha256": "132dd722c8d6fefb9bcfa1f45d84cf30233315fbb43b0c2d34ee40dc46e85608"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/kaahi.png",
+          "sha256": "110a940f79ccffd480556011639b58c8126283c6aa56210457e20c857f83925e"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/kaizel.png",
+          "sha256": "85d3d9f94ef681e9ca50039dfa3709b79704ab926f23230c60332aa65bea46d9"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/kaupe.png",
+          "sha256": "2e30f8e85cad457e4a635c859a2c59e92e3d0d25208218fa53e6384f60f24c12"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/player-lobby.png",
+          "sha256": "6e6f04b9d8c8afae3e86c87d75badc81126596894398cf4b25d28ddfd8e1cb60"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/player-ready.png",
+          "sha256": "009a44f5aba9fa79461977a9fffeb863d6f13642d7fc22cf810d9aeb01ec4dff"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/prontera-combat.png",
+          "sha256": "f47339d14f3ca5331ffcb2e340f155e33e5e5f7e6fe9e69581e7ea816358d1a6"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/prontera-settlement.png",
+          "sha256": "c3f36444f366929f420cd71dd64cfe24177c41ca672b6abffb8b812db82f4af3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-skills/requests.json",
+          "sha256": "ff966c4cae802ecf166cbd3d3758cfe3cf7f522ad9eb6349d92d9eb124515a72"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-tower/browser.json",
+          "sha256": "4b47d986fe8dbdcb7c98f0dc4876a541f4ba24be042d377dc6f9621458847c70"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-tower/player-lobby.png",
+          "sha256": "802bdecd05b671c71b80363e013c2ea0b4370420bec309016f81fdc79525e74d"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-tower/player-ready.png",
+          "sha256": "b32c11b58288fc5ac92a24340721163eb8313d471929d44d4b9a69f81b231310"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-tower/requests.json",
+          "sha256": "2fd922b4f3651b56a76c16f36d2455b76c91e6c4cfd4934afd841e1371aff73a"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-tower/tower-restored.png",
+          "sha256": "befdcb5de0fdc6ebc0393cefeb0f5c6bd3a60545cc693d0240a25bcd4f4c8ad3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/soul_linker-tower/tower-saved.png",
+          "sha256": "093967f9fe4fa78c604eefc300e7f7cb5aab66675765c9da698ca0032e2279c7"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/source-hashes.json",
+          "sha256": "37e679bf7750673b27a4afbc3cfbe575844abe1a582f31ae3906b58ba0e21b9b"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/browser.json",
+          "sha256": "b76061ca1a1f5fd7bb0aa3504efca99801ae13d9a3f5e5d7b5cd758bc9c47eb0"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/byalan-combat.png",
+          "sha256": "0dbf251d8ad27d3e28a42810e05bcacaf8544e1966e85725677084ee8e7b02a5"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/byalan-settlement.png",
+          "sha256": "2530f0095ce631fc087e0dcf7ca350d8dfd0d521b57191043b72f56e6d95f952"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/geffen-combat.png",
+          "sha256": "c98f78ddad25fee539f2c5ddcf5e61c095cadb0f96c5769716935f711dc6c1a1"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/geffen-settlement.png",
+          "sha256": "da53b637abc61ef760e1518677e6c5a1d08ce39372b4e97365a150c035d17b85"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/goblin_camp-combat.png",
+          "sha256": "20397c1551c2a5761f649394f5a98f18093b3ac4bdaa4ab453fbfbfb7d61d74b"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/goblin_camp-settlement.png",
+          "sha256": "93c59a478e8324c11ae6a84fd79e143f0370ed2e689afb223e86de3253771f3e"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/goblin_throne-combat.png",
+          "sha256": "ef1f056adadeefb9d12fd8660f6fcee4467207fa38db915658d1965e1c28f3e7"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/goblin_throne-settlement.png",
+          "sha256": "9a37a3057bb41871738b611220cc169dd54899cd86d3223749046b2640a1e02d"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/louyang-combat.png",
+          "sha256": "04fd59080547d092d1a3bd6bb6b7b18eb3ebff0a16ccb004b7ca18a858061563"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/louyang-settlement.png",
+          "sha256": "21dbb22819b41dd87eb7939a620e19d62a79769d87b42135712116f4b1d73847"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/payon-combat.png",
+          "sha256": "533852a0b89ba2e196f733f78597fe1dfa8139afaaaf755e3ce4d38d035665bd"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/payon-settlement.png",
+          "sha256": "512c5cfd526f5911d40fa6a138840392f119dad5b86612f08253a8b4506effab"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/payon_cave-combat.png",
+          "sha256": "a6ee883bec362cabe75bf916d6257d13f888025eefa22272770229b9380a245e"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/payon_cave-settlement.png",
+          "sha256": "4c084f29f3e86822913b1f6e27e57b7ac37c3c1420de8d71e8360a1b36fa71f3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/player-lobby.png",
+          "sha256": "ab2366d598be800d4b50ae2191de0ff391014caf56ee8a6a77fb4249cfd22740"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/player-ready.png",
+          "sha256": "8f15a91653630b62e800dfbecf93ed6ba12ea3f2aac993f2a98551c9c666eaaa"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/prontera-combat.png",
+          "sha256": "7ea2518a94214a58acc823d99f132cbd1724719492b9ab2a3210a91f6f07431a"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/prontera-settlement.png",
+          "sha256": "98604940190c2b6ff365e8372ba00d602d71abda865acccf05acff2d5c506ecc"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/requests.json",
+          "sha256": "98c4da1cdbac8159fa42c0da2adb24769c710d7399d05c248f87a704544ffbcc"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/sewer-combat.png",
+          "sha256": "fd47416fa983031979ae755fbb21a7de47c12c4b8ffbdc1814d4d03b25f28f4d"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/sewer-settlement.png",
+          "sha256": "370c4da63a9f39332f6c67dc545791609e43b27d7e0d1c5dc04fdf2d75f70fe0"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/sunken-combat.png",
+          "sha256": "5ef57746c5f1140d84b71c49bbedc0e4d9f048e6b723739b55946a425cac3384"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator/sunken-settlement.png",
+          "sha256": "88846e803f02089159d0995278a54cb571cc978d87bf6219f7cc8bae819f7d58"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/browser.json",
+          "sha256": "ec217e2ee1bf3db78e8513e6ad1d4a6e6ee7c5b1e3d269bd908904c0b99ee6bd"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/falling_star.png",
+          "sha256": "87f9f09b104ce65d0df167f9de63f564ae9bfbe0c3e37a041500ab4bb15dcf68"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/full_moon_kick.png",
+          "sha256": "effe612065db98958c57f4a5c5f78e150b5a0241a877c6622c28d745d0ce295e"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/new_moon_kick.png",
+          "sha256": "f389de3179ae3e82f54c918e0699e780474adaf5199384ff63675aa74f478f0c"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/player-lobby.png",
+          "sha256": "bcc059940fe22f0a7fd652a8b75d12ddc0bd05e55ffdc5f9828db7f39e9f77a6"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/player-ready.png",
+          "sha256": "56745b8fa40f8803aa9f998ee47371439e0ff326ee7f87d19fce91dfb6676626"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/prontera-combat.png",
+          "sha256": "8fd050de1c083c84de2f608956c93de0b0c876f49911a47db6ead52f2056e571"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/prontera-settlement.png",
+          "sha256": "b4736cf9dec5f337fc30ac9afecff99c5a7c31ce6c54be698220574f38f87f61"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/requests.json",
+          "sha256": "3ad2e7618a9da07c77f208eb09a6a11c23f7ca3a4625308d7e72108ccbdcd384"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/solar_burst.png",
+          "sha256": "1e2be31e03b3a7e1f1817ba446d6aa5235b2fc7c10132b0aaf08bf4b65340259"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/union.png",
+          "sha256": "eaec2f50d0fe88ac6c23ddf9bfa354b20143c4bdc33f2ce21130d8830aec68c6"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-skills/warmth_sun.png",
+          "sha256": "4c9ae2a4d8607f62d8511ed204505567dd748f417b362b8ada538b1f42104152"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-tower/browser.json",
+          "sha256": "366c70e00c9dc52b17a461076a6d33fa4b566fcb8a7ccfccd7369243bc9da212"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-tower/player-boot-failure.png",
+          "sha256": "c0c46e44349134de0cd434bb100731bbaccb4080d02c2b0bd098472f8d956bc3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-tower/player-failure.json",
+          "sha256": "e0f85f918d3257d8bbbc1f0b14e40ac5020cfad1b6f79361dca25dcc0940f858"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-tower/player-lobby.png",
+          "sha256": "b72d991915843e00e384b3ba0fa87d1de13267624089adb0e4880107a7e702d3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-tower/player-ready.png",
+          "sha256": "49785c2c2f399ebeff13b93c712dc504c962b84d89133a518d1ab1dd43fa4259"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-tower/requests.json",
+          "sha256": "38f9eacd2b9840043a9b40820a2971b886d5596e3d4b5ff4ee9f422a46bcf0fb"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-tower/tower-restored.png",
+          "sha256": "ee462680aa425cbd6dc4fc84e22a90eae3003e053a42f9f1e61ab200733d9bff"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/star_gladiator-tower/tower-saved.png",
+          "sha256": "d8d02fe9cad2b7092d88c9aeb354df74a32abdb0d350aef3aa6b4b44fce51dbf"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/browser.json",
+          "sha256": "9e4d7d5fc561e377b33a913714e231dc13558a7c51efc23ce47d00dae967e060"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/byalan-combat.png",
+          "sha256": "c4c859bb9f243468133d697e002984bd44bd2273929b5ca5fd9ce48eb82ba0d3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/byalan-settlement.png",
+          "sha256": "c5fdcd33dd4dda31b5eade1739f429458d096e775bed611df2ce0b5494d35efe"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/geffen-combat.png",
+          "sha256": "9d3500e0e5acee8fd71b237cc73b74b2eca59185bbe0f5d58838513ba865eed8"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/geffen-settlement.png",
+          "sha256": "8e84f05d9c8ab57e444927f6ee311ea714baba2bfc995ed093be258b2348dc4a"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/goblin_camp-combat.png",
+          "sha256": "5131522cef4c2d9f71502c8d1cbe1f450bcd72e26468358ef0c97634f35dde73"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/goblin_camp-settlement.png",
+          "sha256": "ccccd59f6d74c36e539bf814538439fc96f5aa7c02c71d96e9d5a9b7f7a1faa8"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/goblin_throne-combat.png",
+          "sha256": "d8337679f086be306cde06dc773a432a3ce86751583218905562c70eea4b870c"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/goblin_throne-settlement.png",
+          "sha256": "178ee9792d82705715ff1af51e6138d07152901679d5825376ecf83d20c58972"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/louyang-combat.png",
+          "sha256": "df87617b12eb5dd8702ab5fcc3ee2e5a2c919216e248b838903109cded0c76f0"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/louyang-settlement.png",
+          "sha256": "9e16ee7d4f342ed6ece46868223bd56ea8191409292212f6adad531c0ae6914a"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/payon-combat.png",
+          "sha256": "307ae781be8d4382509a7aa3fed083b0c0abd01ee525900e0fe8d4ffdbf01214"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/payon-settlement.png",
+          "sha256": "6528dd9b5af41050d029736aa22baabc3b3c9c6f254403cc0a0833f951b85425"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/payon_cave-combat.png",
+          "sha256": "91053d23ac04ff907decaa7a85e7147b9e534f9a5fa4752504ba8c371a6a01b8"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/payon_cave-settlement.png",
+          "sha256": "b2a109ca2956e884c4812d9b2123dce9f222056f57505c77b3b5de68e8709a07"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/player-lobby.png",
+          "sha256": "6a31588c59274a59b930cc014517ae825a2ea05684282e01336684488c823150"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/player-ready.png",
+          "sha256": "4933ee07ab59967857bf083e1428446895206de0ad08b724458ab7193bd1724d"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/prontera-combat.png",
+          "sha256": "a50e506a89086fec61d4f3d5d371f13323d80e65be7e00eebd1bc42ff24a5007"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/prontera-settlement.png",
+          "sha256": "b34fc896bd30a2320b1c84f303eddb04d0570917686cb37e145cadd2e1cc1c3a"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/prt_castle-progress.png",
+          "sha256": "f17d2fab1b125e96028deb03d5ab7a453b8090cdb2adaff537c7b01e556c1980"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/prt_castle-settlement.png",
+          "sha256": "26d760428b9e9c10c91ebc00e5e66f889e50d01b5d0439d6c2741167338a204e"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/requests.json",
+          "sha256": "8e00833b6678e8dfb55e6825a69d5e78fadcd5bd5623514d7b571398793f7470"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/sewer-combat.png",
+          "sha256": "bbded50e3936ae5a3080bc5911f3dc767273df230944a5c7382538a85e278e40"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/sewer-settlement.png",
+          "sha256": "60ec727971c03bc553518b1b18f26f4405ce4296893154132d210a11e4db8a5b"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/sunken-combat.png",
+          "sha256": "804da6c1252246c093f81b2520f54096b0efcd7ba004bf051fae93073038e6cd"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/sunken-settlement.png",
+          "sha256": "47e1a5e7375adb7a7522a112f4d9483cd9bff59d50f6f12e2eb69dc23d2df492"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/sunken_story-progress.png",
+          "sha256": "99033bc724468dfc338e70142021b0c1a18f1b5e1349b1e8c0ed667795d88df2"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon/sunken_story-settlement.png",
+          "sha256": "bea823497b5649e9a02e4fe88e543fb1bc3db7abf7fcebe194d5176c10fbdca2"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon-soul_linker/browser.json",
+          "sha256": "c1a6d863c23fc1c3141a70712c7124cf1467f56c7c5f4f749de0ba908e823765"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon-soul_linker/player-lobby.png",
+          "sha256": "843211505838032a2615ef4cc6c60473a22d7c54109c3218d6c0ed9542fd9f52"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon-soul_linker/player-ready.png",
+          "sha256": "cac24cf7c01a0f6915561f7d71dfc9202f39944673c3d8bd7090cc716c5b5a8a"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon-soul_linker/prt_castle-progress.png",
+          "sha256": "70537fc251a135489f861fd5dd59489106140a9a21cbebe8d934da5f0a3c469d"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon-soul_linker/prt_castle-settlement.png",
+          "sha256": "70b31a3171866c2abbec1763d18c1614804636c3f611200c88299c2f3ca642bb"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-stages/taekwon-soul_linker/requests.json",
+          "sha256": "435915cb4df425571323aa00eecaebdc4703b056a02b01eef52c438a27d857ee"
+        }
+      ],
+      "depends_on": [
+        "extended-jobs-1",
+        "extended-gear-1",
+        "party-loot-1"
+      ],
+      "protected_reason": "R52 accepted five-job stages, second-job skills/promotions, old replay compatibility, browser and production evidence. Historical QA fixture failures and test controls are explained in the canonical release record."
     }
   ]
 }

@@ -1,0 +1,220 @@
+{
+  "report": [
+    {
+      "job": "soul_linker",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.516666666666215,
+        "kills": 17,
+        "damage": 1467,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 28
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 10,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "sewer",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.49999999999955,
+        "kills": 12,
+        "damage": 1317,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 24
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 10,
+      "inventoryAfter": 12,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "sunken",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.466666666666217,
+        "kills": 14,
+        "damage": 1365,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 31
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 12,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "byalan",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.53333333333288,
+        "kills": 12,
+        "damage": 1947,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 28
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 13,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "payon",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.53333333333288,
+        "kills": 13,
+        "damage": 1835,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 31
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 13,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "payon_cave",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.49999999999955,
+        "kills": 12,
+        "damage": 2132,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 34
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 14,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "louyang",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.083333333332963,
+        "kills": 18,
+        "damage": 3926,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 38
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          },
+          {
+            "id": "heel_drop",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 17,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "geffen",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.083333333332906,
+        "kills": 11,
+        "damage": 2323,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 31
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 17,
+      "inventoryAfter": 18,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "goblin_camp",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.74999999999965,
+        "kills": 11,
+        "damage": 2926,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 30
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 18,
+      "inventoryAfter": 18,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "goblin_throne",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.916666666666305,
+        "kills": 13,
+        "damage": 3045,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 37
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 18,
+      "inventoryAfter": 19,
+      "jobAfter": "soul_linker"
+    }
+  ]
+}

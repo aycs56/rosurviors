@@ -1,0 +1,322 @@
+{
+  "report": [
+    {
+      "job": "ninja",
+      "stage": "sunken_story",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 31.416666666666163,
+      "clock": 304.4666666667184,
+      "kills": 1,
+      "damage": 6976,
+      "phases": [
+        "island",
+        "explore",
+        "rescue",
+        "ghostring",
+        "locks",
+        "enter",
+        "drake",
+        "end"
+      ],
+      "target": null,
+      "locks": [
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        }
+      ],
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 10,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.09999999999957,
+        "kills": 11,
+        "damage": 445,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 22
+          },
+          {
+            "id": "flaming_petals",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 10,
+      "inventoryAfter": 11,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "sewer",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.133333333332903,
+        "kills": 9,
+        "damage": 763,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 26
+          },
+          {
+            "id": "huuma",
+            "casts": 2
+          },
+          {
+            "id": "flaming_petals",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 11,
+      "inventoryAfter": 11,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "sunken",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.249999999999563,
+        "kills": 9,
+        "damage": 641,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 24
+          },
+          {
+            "id": "huuma",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 11,
+      "inventoryAfter": 12,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "byalan",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.466666666666217,
+        "kills": 7,
+        "damage": 882,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 41
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 13,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "payon",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.91666666666625,
+        "kills": 7,
+        "damage": 803,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 39
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 14,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "payon_cave",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.04999999999963,
+        "kills": 9,
+        "damage": 1194,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 45
+          },
+          {
+            "id": "kunai",
+            "casts": 2
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 14,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "louyang",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.416666666666334,
+        "kills": 17,
+        "damage": 3272,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 62
+          },
+          {
+            "id": "shuriken",
+            "casts": 6
+          },
+          {
+            "id": "kunai",
+            "casts": 4
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 15,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "geffen",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.583333333332934,
+        "kills": 4,
+        "damage": 803,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 38
+          },
+          {
+            "id": "flaming_petals",
+            "casts": 0
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 15,
+      "inventoryAfter": 15,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "goblin_camp",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.133333333333017,
+        "kills": 9,
+        "damage": 2026,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 47
+          },
+          {
+            "id": "shuriken",
+            "casts": 5
+          },
+          {
+            "id": "flaming_petals",
+            "casts": 1
+          },
+          {
+            "id": "lightning_strike",
+            "casts": 0
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 15,
+      "inventoryAfter": 16,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "goblin_throne",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.883333333332974,
+        "kills": 12,
+        "damage": 3173,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 60
+          },
+          {
+            "id": "flaming_petals",
+            "casts": 1
+          },
+          {
+            "id": "shuriken",
+            "casts": 5
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 16,
+      "inventoryAfter": 19,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "prt_castle",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 90.01666666666284,
+      "clock": 455.64999999991426,
+      "kills": 12,
+      "damage": 13580,
+      "phases": [
+        "intro",
+        "defend",
+        "highorc",
+        "end"
+      ],
+      "target": null,
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 19,
+      "inventoryAfter": 20,
+      "jobAfter": "ninja"
+    }
+  ]
+}

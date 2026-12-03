@@ -1,0 +1,132 @@
+{
+  "errors": [],
+  "failed": [
+    {
+      "path": "/assets/runitems/e_crit.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/runitems/b_double.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/runitems/p_armor.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/items/12202.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/runitems/b_dmg.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/items/1262.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/runitems/b_lifesteal.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/items/2629.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t31.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t32.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t29.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t30.png",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "requests": [
+    {
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/env",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    }
+  ],
+  "towerEligible": false
+}

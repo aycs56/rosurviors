@@ -1,0 +1,3399 @@
+{
+  "ok": true,
+  "report": [
+    {
+      "job": "gunslinger",
+      "stage": "prontera",
+      "rare": false,
+      "t3": false,
+      "time": 774.9333333329572,
+      "kills": 2796,
+      "mvps": [
+        "mastering"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "gwag1ziqmx7o5l1m",
+            "itemId": 2244,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 1
+              },
+              {
+                "stat": "cd",
+                "value": 0.01
+              }
+            ],
+            "ilvl": 8,
+            "tier": 1,
+            "isNew": true
+          },
+          {
+            "uid": "krfjk70emx7o5l1m",
+            "itemId": 2116,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 1
+              },
+              {
+                "stat": "area",
+                "value": 0.01
+              }
+            ],
+            "ilvl": 8,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4002,
+          4002
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "sewer",
+      "rare": false,
+      "t3": false,
+      "time": 544.9833333331663,
+      "kills": 1428,
+      "mvps": [
+        "golden_thief_bug"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "wrc5yi22mx7o5lob",
+            "itemId": 1105,
+            "cards": [
+              null
+            ],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 1
+              }
+            ],
+            "ilvl": 12,
+            "tier": 1,
+            "isNew": true
+          },
+          {
+            "uid": "q0crt3lpmx7o5lob",
+            "itemId": 2246,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 1
+              },
+              {
+                "stat": "cd",
+                "value": 0.01
+              }
+            ],
+            "ilvl": 12,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4296
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "sunken",
+      "rare": false,
+      "t3": false,
+      "time": 664.9999999997239,
+      "kills": 1853,
+      "mvps": [
+        "drake"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "9445v9thmx7o5mgu",
+            "itemId": 2503,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 15,
+            "tier": 1,
+            "isNew": true
+          },
+          {
+            "uid": "vruid6rcmx7o5mgv",
+            "itemId": 1125,
+            "cards": [
+              null,
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 1
+              },
+              {
+                "stat": "crit",
+                "value": 0.01
+              }
+            ],
+            "ilvl": 15,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "byalan",
+      "rare": false,
+      "t3": false,
+      "time": 794.983333332939,
+      "kills": 2497,
+      "mvps": [
+        "kraken"
+      ],
+      "gear": 0,
+      "granted": {
+        "gear": [],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "payon",
+      "rare": false,
+      "t3": false,
+      "time": 955.0166666661268,
+      "kills": 3610,
+      "mvps": [
+        "eddga"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "fnx52iu1mx7o5nq1",
+            "itemId": 2282,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 2
+              }
+            ],
+            "ilvl": 25,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "6jozuu8fmx7o5nq1",
+            "itemId": 2605,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 2
+              },
+              {
+                "stat": "dex",
+                "value": 2
+              },
+              {
+                "stat": "cd",
+                "value": 0.02
+              },
+              {
+                "stat": "flee",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 25,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4022
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "payon_cave",
+      "rare": false,
+      "t3": false,
+      "time": 995.033333332757,
+      "kills": 3677,
+      "mvps": [
+        "moonlight"
+      ],
+      "gear": 4,
+      "granted": {
+        "gear": [
+          {
+            "uid": "tt297k8hmx7o5omc",
+            "itemId": 2107,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "pg0e91f7mx7o5omc",
+            "itemId": 1505,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "sux69focmx7o5omd",
+            "itemId": 2603,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 2
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "qvgqeowhmx7o5omd",
+            "itemId": 2605,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4094,
+          4090
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "louyang",
+      "rare": false,
+      "t3": false,
+      "time": 1785.016666665372,
+      "kills": 1314,
+      "mvps": [
+        "bacsojin"
+      ],
+      "gear": 4,
+      "granted": {
+        "gear": [
+          {
+            "uid": "05j7ijc8mx7o5piq",
+            "itemId": 2323,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "kl538x95mx7o5pir",
+            "itemId": 18713,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 2
+              },
+              {
+                "stat": "str",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              },
+              {
+                "stat": "hp",
+                "value": 10
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "3ncyb5ejmx7o5pir",
+            "itemId": 13030,
+            "cards": [
+              null,
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "r8o9bsn3mx7o5pir",
+            "itemId": 2553,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 2
+              },
+              {
+                "stat": "int",
+                "value": 2
+              },
+              {
+                "stat": "area",
+                "value": 0.02
+              },
+              {
+                "stat": "flee",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4239,
+          4172
+        ],
+        "eggs": [],
+        "balls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "geffen",
+      "rare": false,
+      "t3": false,
+      "time": 1025.0166666660632,
+      "kills": 2107,
+      "mvps": [
+        "kobold_leader"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "9n4b4a0cmx7o5qbc",
+            "itemId": 2110,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 3
+              },
+              {
+                "stat": "dex",
+                "value": 3
+              },
+              {
+                "stat": "crit",
+                "value": 0.03
+              },
+              {
+                "stat": "armor",
+                "value": 1.2
+              }
+            ],
+            "ilvl": 34,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": [
+          9022
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "goblin_camp",
+      "rare": false,
+      "t3": false,
+      "time": 865.0333333328753,
+      "kills": 1335,
+      "mvps": [
+        "goblin_king"
+      ],
+      "gear": 3,
+      "granted": {
+        "gear": [
+          {
+            "uid": "n51hiqxlmx7o5r43",
+            "itemId": 2307,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 37,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "bh0yd9llmx7o5r43",
+            "itemId": 5089,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 37,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "wgd6a9hpmx7o5r43",
+            "itemId": 1158,
+            "cards": [
+              null,
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 3
+              },
+              {
+                "stat": "area",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 37,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "goblin_throne",
+      "rare": false,
+      "t3": false,
+      "time": 2455.0000000036484,
+      "kills": 1110,
+      "mvps": [
+        "goblin_king_t"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "v7m57n9mmx7o5s09",
+            "itemId": 2265,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 3
+              },
+              {
+                "stat": "crit",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "87620q1umx7o5s0a",
+            "itemId": 2265,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 3
+              },
+              {
+                "stat": "luk",
+                "value": 3
+              },
+              {
+                "stat": "area",
+                "value": 0.03
+              },
+              {
+                "stat": "hp",
+                "value": 15
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "prontera",
+      "rare": false,
+      "t3": false,
+      "time": 815.0166666662541,
+      "kills": 2653,
+      "mvps": [
+        "mastering"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "4xnvugp7mx7o5szj",
+            "itemId": 2355,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 1
+              },
+              {
+                "stat": "area",
+                "value": 0.01
+              }
+            ],
+            "ilvl": 8,
+            "tier": 1,
+            "isNew": true
+          },
+          {
+            "uid": "zms5qn77mx7o5szj",
+            "itemId": 2244,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 1
+              },
+              {
+                "stat": "area",
+                "value": 0.01
+              }
+            ],
+            "ilvl": 8,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "sewer",
+      "rare": false,
+      "t3": false,
+      "time": 635.0333333330844,
+      "kills": 1454,
+      "mvps": [
+        "golden_thief_bug"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "ahyeybe9mx7o5tvs",
+            "itemId": 2304,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 1
+              }
+            ],
+            "ilvl": 12,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "sunken",
+      "rare": false,
+      "t3": false,
+      "time": 885.0333333328571,
+      "kills": 1155,
+      "mvps": [
+        "drake"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "poh2x7s7mx7o5uiy",
+            "itemId": 2503,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 15,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "byalan",
+      "rare": false,
+      "t3": false,
+      "time": 1135.0333333326298,
+      "kills": 2203,
+      "mvps": [
+        "kraken"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "1abl143zmx7o5vl9",
+            "itemId": 2607,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 2
+              }
+            ],
+            "ilvl": 20,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "2n5p8c8jmx7o5vl9",
+            "itemId": 2607,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 2
+              },
+              {
+                "stat": "cd",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 20,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "payon",
+      "rare": false,
+      "t3": false,
+      "time": 1545.033333332257,
+      "kills": 1413,
+      "mvps": [
+        "eddga"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "yqdyyii9mx7o5weh",
+            "itemId": 2255,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 2
+              },
+              {
+                "stat": "area",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 25,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "payon_cave",
+      "rare": false,
+      "t3": false,
+      "time": 1965.033333331875,
+      "kills": 2529,
+      "mvps": [
+        "moonlight"
+      ],
+      "gear": 3,
+      "granted": {
+        "gear": [
+          {
+            "uid": "ut4fg1azmx7o5x7j",
+            "itemId": 2605,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "am358tlqmx7o5x7j",
+            "itemId": 2505,
+            "cards": [
+              null,
+              null
+            ],
+            "quality": 4,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 2
+              },
+              {
+                "stat": "vit",
+                "value": 2
+              },
+              {
+                "stat": "area",
+                "value": 0.02
+              },
+              {
+                "stat": "spd",
+                "value": 0.02
+              },
+              {
+                "stat": "skill",
+                "value": 0.12,
+                "skill": "counter_kick"
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "l6046uebmx7o5x7k",
+            "itemId": 5008,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 2
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4090
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "louyang",
+      "rare": false,
+      "t3": false,
+      "time": 5495.033333337517,
+      "kills": 1746,
+      "mvps": [
+        "bacsojin"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "6v6lzvekmx7o5y09",
+            "itemId": 2708,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 2
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "0r00igrkmx7o5y09",
+            "itemId": 18713,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 2
+              },
+              {
+                "stat": "vit",
+                "value": 2
+              },
+              {
+                "stat": "area",
+                "value": 0.02
+              },
+              {
+                "stat": "discovery",
+                "value": 0.06
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4195
+        ],
+        "eggs": [],
+        "balls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "geffen",
+      "rare": false,
+      "t3": false,
+      "time": 4225.033333355998,
+      "kills": 1640,
+      "mvps": [
+        "kobold_leader"
+      ],
+      "gear": 0,
+      "granted": {
+        "gear": [],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "goblin_camp",
+      "rare": false,
+      "t3": false,
+      "time": 3224.983333346786,
+      "kills": 1105,
+      "mvps": [
+        "goblin_king"
+      ],
+      "gear": 0,
+      "granted": {
+        "gear": [],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "goblin_throne",
+      "rare": false,
+      "t3": false,
+      "time": 5385.016666672452,
+      "kills": 531,
+      "mvps": [
+        "goblin_king_t"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "06eebufmmx7o60id",
+            "itemId": 2265,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 3
+              },
+              {
+                "stat": "agi",
+                "value": 3
+              },
+              {
+                "stat": "crit",
+                "value": 0.03
+              },
+              {
+                "stat": "discovery",
+                "value": 0.09
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "4q06k3l4mx7o60id",
+            "itemId": 1107,
+            "cards": [
+              null,
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 3
+              },
+              {
+                "stat": "crit",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "prontera",
+      "rare": false,
+      "t3": false,
+      "time": 815.0333333329207,
+      "kills": 2747,
+      "mvps": [
+        "mastering"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "j5s81t96mx7o618b",
+            "itemId": 2321,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 8,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "sewer",
+      "rare": false,
+      "t3": false,
+      "time": 635.0333333330844,
+      "kills": 1430,
+      "mvps": [
+        "golden_thief_bug"
+      ],
+      "gear": 0,
+      "granted": {
+        "gear": [],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "sunken",
+      "rare": false,
+      "t3": false,
+      "time": 855.0333333328844,
+      "kills": 1746,
+      "mvps": [
+        "drake"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "fwho2d5smx7o62r5",
+            "itemId": 13104,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 15,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "byalan",
+      "rare": false,
+      "t3": false,
+      "time": 885.0333333328571,
+      "kills": 2427,
+      "mvps": [
+        "kraken"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "laxd8gtomx7o63ib",
+            "itemId": 2104,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 2
+              }
+            ],
+            "ilvl": 20,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4049
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "payon",
+      "rare": false,
+      "t3": false,
+      "time": 1625.0333333321842,
+      "kills": 1597,
+      "mvps": [
+        "eddga"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "u0wb13hgmx7o64ca",
+            "itemId": 13046,
+            "cards": [
+              null,
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 2
+              },
+              {
+                "stat": "cd",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 25,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "payon_cave",
+      "rare": false,
+      "t3": false,
+      "time": 2185.0000000002105,
+      "kills": 1489,
+      "mvps": [
+        "moonlight"
+      ],
+      "gear": 0,
+      "granted": {
+        "gear": [],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "louyang",
+      "rare": false,
+      "t3": false,
+      "time": 2844.9833333419474,
+      "kills": 912,
+      "mvps": [
+        "bacsojin"
+      ],
+      "gear": 3,
+      "granted": {
+        "gear": [
+          {
+            "uid": "jzgxwj0bmx7o65x2",
+            "itemId": 28560,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 2
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "zfuygf28mx7o65x2",
+            "itemId": 28560,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 2
+              },
+              {
+                "stat": "cd",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "t23a3psdmx7o65x2",
+            "itemId": 1221,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": [],
+        "balls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "geffen",
+      "rare": false,
+      "t3": false,
+      "time": 4665.0333333495955,
+      "kills": 1575,
+      "mvps": [
+        "kobold_leader"
+      ],
+      "gear": 0,
+      "granted": {
+        "gear": [],
+        "cards": [
+          95093
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "goblin_camp",
+      "rare": false,
+      "t3": false,
+      "time": 2615.0166666723526,
+      "kills": 964,
+      "mvps": [
+        "goblin_king"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "0koquhsfmx7o67pg",
+            "itemId": 2617,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 3
+              },
+              {
+                "stat": "agi",
+                "value": 3
+              },
+              {
+                "stat": "crit",
+                "value": 0.03
+              },
+              {
+                "stat": "flee",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 37,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "rme8abg9mx7o67pg",
+            "itemId": 1460,
+            "cards": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "quality": 4,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 3
+              },
+              {
+                "stat": "vit",
+                "value": 3
+              },
+              {
+                "stat": "area",
+                "value": 0.03
+              },
+              {
+                "stat": "hp",
+                "value": 15
+              },
+              {
+                "stat": "basic",
+                "value": 0.15
+              }
+            ],
+            "ilvl": 37,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "goblin_throne",
+      "rare": false,
+      "t3": false,
+      "time": 6345.033333325148,
+      "kills": 991,
+      "mvps": [
+        "goblin_king_t"
+      ],
+      "gear": 5,
+      "granted": {
+        "gear": [
+          {
+            "uid": "jkd5w0edmx7o68id",
+            "itemId": 2253,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 3
+              },
+              {
+                "stat": "dex",
+                "value": 3
+              },
+              {
+                "stat": "cd",
+                "value": 0.03
+              },
+              {
+                "stat": "spd",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "egpq9lqmmx7o68id",
+            "itemId": 1416,
+            "cards": [
+              null,
+              null,
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 3
+              },
+              {
+                "stat": "vit",
+                "value": 3
+              },
+              {
+                "stat": "crit",
+                "value": 0.03
+              },
+              {
+                "stat": "spd",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "8m5a3yupmx7o68id",
+            "itemId": 2235,
+            "cards": [
+              null,
+              null
+            ],
+            "quality": 4,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 3
+              },
+              {
+                "stat": "dex",
+                "value": 3
+              },
+              {
+                "stat": "cd",
+                "value": 0.03
+              },
+              {
+                "stat": "hp",
+                "value": 15
+              },
+              {
+                "stat": "skill",
+                "value": 0.18,
+                "skill": "shuriken"
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "eu36kyyamx7o68ie",
+            "itemId": 2265,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 3
+              },
+              {
+                "stat": "crit",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "hyyshdxlmx7o68ie",
+            "itemId": 2235,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 3
+              },
+              {
+                "stat": "int",
+                "value": 3
+              },
+              {
+                "stat": "cd",
+                "value": 0.03
+              },
+              {
+                "stat": "armor",
+                "value": 1.2
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "prontera",
+      "rare": false,
+      "t3": false,
+      "time": 745.0333333329844,
+      "kills": 2762,
+      "mvps": [
+        "mastering"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "c6uhd39lmx7o69cc",
+            "itemId": 2424,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 1
+              },
+              {
+                "stat": "dex",
+                "value": 1
+              },
+              {
+                "stat": "area",
+                "value": 0.01
+              },
+              {
+                "stat": "discovery",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 8,
+            "tier": 1,
+            "isNew": true
+          },
+          {
+            "uid": "zwflnehvmx7o69cc",
+            "itemId": 2247,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 1
+              },
+              {
+                "stat": "area",
+                "value": 0.01
+              }
+            ],
+            "ilvl": 8,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "sewer",
+      "rare": false,
+      "t3": false,
+      "time": 534.9999999998421,
+      "kills": 1430,
+      "mvps": [
+        "golden_thief_bug"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "p4t4iw9imx7o6a2x",
+            "itemId": 2304,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 1
+              }
+            ],
+            "ilvl": 12,
+            "tier": 1,
+            "isNew": true
+          },
+          {
+            "uid": "y19k8jhdmx7o6a2y",
+            "itemId": 2292,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 1
+              },
+              {
+                "stat": "luk",
+                "value": 1
+              },
+              {
+                "stat": "crit",
+                "value": 0.01
+              },
+              {
+                "stat": "flee",
+                "value": 0.01
+              }
+            ],
+            "ilvl": 12,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4016
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "sunken",
+      "rare": false,
+      "t3": false,
+      "time": 664.9833333330572,
+      "kills": 1796,
+      "mvps": [
+        "drake"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "pi3po5jbmx7o6atq",
+            "itemId": 2505,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 1
+              }
+            ],
+            "ilvl": 15,
+            "tier": 1,
+            "isNew": true
+          },
+          {
+            "uid": "hjndutbmmx7o6atr",
+            "itemId": 5019,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 1
+              },
+              {
+                "stat": "agi",
+                "value": 1
+              },
+              {
+                "stat": "area",
+                "value": 0.01
+              },
+              {
+                "stat": "hp",
+                "value": 5
+              }
+            ],
+            "ilvl": 15,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "byalan",
+      "rare": false,
+      "t3": false,
+      "time": 804.9166666662633,
+      "kills": 2507,
+      "mvps": [
+        "kraken"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "bdxor3m4mx7o6bno",
+            "itemId": 2205,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 2
+              },
+              {
+                "stat": "cd",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 20,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "4m9f67bnmx7o6bno",
+            "itemId": 2509,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 20,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4049
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "payon",
+      "rare": false,
+      "t3": false,
+      "time": 964.949999999451,
+      "kills": 3430,
+      "mvps": [
+        "eddga"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "94rnvbhnmx7o6chc",
+            "itemId": 1117,
+            "cards": [
+              null,
+              null,
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 2
+              },
+              {
+                "stat": "int",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              },
+              {
+                "stat": "spd",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 25,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "payon_cave",
+      "rare": false,
+      "t3": false,
+      "time": 1154.9499999992784,
+      "kills": 3560,
+      "mvps": [
+        "moonlight"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "qn1iz47pmx7o6d7r",
+            "itemId": 2406,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 2
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4212
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "louyang",
+      "rare": false,
+      "t3": false,
+      "time": 1024.9166666660633,
+      "kills": 2909,
+      "mvps": [
+        "bacsojin"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "cpssfbz9mx7o6e56",
+            "itemId": 2700,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 2
+              },
+              {
+                "stat": "str",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              },
+              {
+                "stat": "flee",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "6ifxkeeumx7o6e57",
+            "itemId": 28560,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": [],
+        "balls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "geffen",
+      "rare": false,
+      "t3": false,
+      "time": 774.9499999996239,
+      "kills": 1922,
+      "mvps": [
+        "kobold_leader"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "lp3pc932mx7o6esz",
+            "itemId": 2316,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 3
+              }
+            ],
+            "ilvl": 34,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "goblin_camp",
+      "rare": false,
+      "t3": false,
+      "time": 704.9833333330208,
+      "kills": 1297,
+      "mvps": [
+        "goblin_king"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "a2um0u10mx7o6fh0",
+            "itemId": 2411,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 3
+              },
+              {
+                "stat": "area",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 37,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "goblin_throne",
+      "rare": false,
+      "t3": false,
+      "time": 1124.7833333326391,
+      "kills": 1045,
+      "mvps": [
+        "goblin_king_t"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "3ynq76romx7o6g7g",
+            "itemId": 2316,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 3
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "prontera",
+      "rare": false,
+      "t3": false,
+      "time": 755.0166666663087,
+      "kills": 2775,
+      "mvps": [
+        "mastering"
+      ],
+      "gear": 3,
+      "granted": {
+        "gear": [
+          {
+            "uid": "4pik3rp1mx7o6gym",
+            "itemId": 2355,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 1
+              }
+            ],
+            "ilvl": 8,
+            "tier": 1,
+            "isNew": true
+          },
+          {
+            "uid": "sjgy181imx7o6gym",
+            "itemId": 2424,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 1
+              },
+              {
+                "stat": "crit",
+                "value": 0.01
+              }
+            ],
+            "ilvl": 8,
+            "tier": 1,
+            "isNew": true
+          },
+          {
+            "uid": "lnuqv8rbmx7o6gym",
+            "itemId": 2207,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 1
+              },
+              {
+                "stat": "cd",
+                "value": 0.01
+              }
+            ],
+            "ilvl": 8,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4266
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "sewer",
+      "rare": false,
+      "t3": false,
+      "time": 504.9999999998694,
+      "kills": 1427,
+      "mvps": [
+        "golden_thief_bug"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "fqb5dwnemx7o6hpg",
+            "itemId": 2288,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 1
+              }
+            ],
+            "ilvl": 12,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4016,
+          4024
+        ],
+        "eggs": [
+          9138
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "sunken",
+      "rare": false,
+      "t3": false,
+      "time": 635.0166666664178,
+      "kills": 1847,
+      "mvps": [
+        "drake"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "ez9v3qzpmx7o6igi",
+            "itemId": 2308,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 1
+              }
+            ],
+            "ilvl": 15,
+            "tier": 1,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "byalan",
+      "rare": false,
+      "t3": false,
+      "time": 764.9999999996329,
+      "kills": 2510,
+      "mvps": [
+        "kraken"
+      ],
+      "gear": 0,
+      "granted": {
+        "gear": [],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "payon",
+      "rare": false,
+      "t3": false,
+      "time": 875.0166666661995,
+      "kills": 3586,
+      "mvps": [
+        "eddga"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "klt65a41mx7o6kat",
+            "itemId": 2221,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 25,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "d6kjbpo0mx7o6kat",
+            "itemId": 2282,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 25,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4098,
+          4010,
+          4037
+        ],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "payon_cave",
+      "rare": false,
+      "t3": false,
+      "time": 975.0166666661086,
+      "kills": 3605,
+      "mvps": [
+        "moonlight"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "jimj8c2xmx7o6l1u",
+            "itemId": 2603,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 2
+              },
+              {
+                "stat": "cd",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "9ziv1v1smx7o6l1u",
+            "itemId": 1648,
+            "cards": [
+              null,
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 2
+              },
+              {
+                "stat": "cd",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "louyang",
+      "rare": false,
+      "t3": false,
+      "time": 904.9833333328389,
+      "kills": 2994,
+      "mvps": [
+        "bacsojin"
+      ],
+      "gear": 4,
+      "granted": {
+        "gear": [
+          {
+            "uid": "9csdvm5smx7o6lpj",
+            "itemId": 2323,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 2
+              },
+              {
+                "stat": "str",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              },
+              {
+                "stat": "discovery",
+                "value": 0.06
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "ne447txrmx7o6lpj",
+            "itemId": 2323,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "8rvm2s6hmx7o6lpj",
+            "itemId": 20813,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 2
+              },
+              {
+                "stat": "int",
+                "value": 2
+              },
+              {
+                "stat": "cd",
+                "value": 0.02
+              },
+              {
+                "stat": "armor",
+                "value": 0.8
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "57d7h26emx7o6lpj",
+            "itemId": 2359,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 2
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": [],
+        "balls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "geffen",
+      "rare": false,
+      "t3": false,
+      "time": 714.9833333330117,
+      "kills": 1986,
+      "mvps": [
+        "kobold_leader"
+      ],
+      "gear": 0,
+      "granted": {
+        "gear": [],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "goblin_camp",
+      "rare": false,
+      "t3": false,
+      "time": 464.99999999990575,
+      "kills": 1192,
+      "mvps": [
+        "goblin_king"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "qzu5axylmx7o6nec",
+            "itemId": 2297,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 37,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "goblin_throne",
+      "rare": false,
+      "t3": false,
+      "time": 724.966666666336,
+      "kills": 1005,
+      "mvps": [
+        "goblin_king_t"
+      ],
+      "gear": 4,
+      "granted": {
+        "gear": [
+          {
+            "uid": "fg95uz53mx7o6o5f",
+            "itemId": 2511,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "xp283ot8mx7o6o5g",
+            "itemId": 2235,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 3
+              },
+              {
+                "stat": "area",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "xz6veit5mx7o6o5g",
+            "itemId": 2265,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 3
+              },
+              {
+                "stat": "int",
+                "value": 3
+              },
+              {
+                "stat": "crit",
+                "value": 0.03
+              },
+              {
+                "stat": "discovery",
+                "value": 0.09
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          },
+          {
+            "uid": "kku9jzfemx7o6o5g",
+            "itemId": 1207,
+            "cards": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "quality": 4,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 3
+              },
+              {
+                "stat": "int",
+                "value": 3
+              },
+              {
+                "stat": "crit",
+                "value": 0.03
+              },
+              {
+                "stat": "spd",
+                "value": 0.03
+              },
+              {
+                "stat": "skill",
+                "value": 0.12,
+                "skill": "bash"
+              }
+            ],
+            "ilvl": 40,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "louyang",
+      "rare": true,
+      "t3": false,
+      "time": 2880.0333333423937,
+      "kills": 1317,
+      "mvps": [
+        "bacsojin",
+        "dark_snake_lord"
+      ],
+      "gear": 4,
+      "granted": {
+        "gear": [
+          {
+            "uid": "utj2tljwmx7o6oze",
+            "itemId": 1518,
+            "cards": [
+              null,
+              null,
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "vit",
+                "value": 2
+              },
+              {
+                "stat": "dex",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              },
+              {
+                "stat": "spd",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "pz692cu7mx7o6ozf",
+            "itemId": 18713,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "str",
+                "value": 2
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "dpiiw923mx7o6ozf",
+            "itemId": 18893,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 2
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "79v2l0namx7o6ozf",
+            "itemId": 2553,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 2
+              },
+              {
+                "stat": "cd",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [
+          4239,
+          4172
+        ],
+        "eggs": [],
+        "balls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "gunslinger",
+      "stage": "geffen",
+      "rare": false,
+      "t3": true,
+      "time": 3645.0166666854675,
+      "kills": 1793,
+      "mvps": [
+        "kobold_leader"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "3f9hhu5jmx7o6psn",
+            "itemId": 2316,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 34,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "louyang",
+      "rare": true,
+      "t3": false,
+      "time": 4650.083333349813,
+      "kills": 2155,
+      "mvps": [
+        "bacsojin",
+        "dark_snake_lord"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "gctsr1g9mx7o6qgl",
+            "itemId": 18893,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 2
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "hej4qg5dmx7o6qgl",
+            "itemId": 2986,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 2
+              },
+              {
+                "stat": "agi",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              },
+              {
+                "stat": "hp",
+                "value": 10
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": [],
+        "balls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "taekwon",
+      "stage": "geffen",
+      "rare": false,
+      "t3": true,
+      "time": 5045.033333344066,
+      "kills": 2195,
+      "mvps": [
+        "kobold_leader"
+      ],
+      "gear": 0,
+      "granted": {
+        "gear": [],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "louyang",
+      "rare": true,
+      "t3": false,
+      "time": 6562.1499999886555,
+      "kills": 1616,
+      "mvps": [
+        "bacsojin",
+        "dark_snake_lord"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "nvkur0fpmx7o6ruv",
+            "itemId": 1221,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": [],
+        "balls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "ninja",
+      "stage": "geffen",
+      "rare": false,
+      "t3": true,
+      "time": 8245.0333332975,
+      "kills": 2900,
+      "mvps": [
+        "kobold_leader"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "ui18zcd3mx7o6slk",
+            "itemId": 2110,
+            "cards": [
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "luk",
+                "value": 3
+              },
+              {
+                "stat": "crit",
+                "value": 0.03
+              }
+            ],
+            "ilvl": 34,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "louyang",
+      "rare": true,
+      "t3": false,
+      "time": 1387.449999999067,
+      "kills": 2912,
+      "mvps": [
+        "bacsojin",
+        "dark_snake_lord"
+      ],
+      "gear": 2,
+      "granted": {
+        "gear": [
+          {
+            "uid": "iailjv28mx7o6td9",
+            "itemId": 28560,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "2ty3x2nkmx7o6tda",
+            "itemId": 1612,
+            "cards": [
+              null,
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "dex",
+                "value": 2
+              },
+              {
+                "stat": "crit",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": [],
+        "balls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "geffen",
+      "rare": false,
+      "t3": true,
+      "time": 1024.98333333273,
+      "kills": 1766,
+      "mvps": [
+        "kobold_leader"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "bxu66rynmx7o6u3i",
+            "itemId": 2406,
+            "cards": [],
+            "quality": 1,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 3
+              }
+            ],
+            "ilvl": 34,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "louyang",
+      "rare": true,
+      "t3": false,
+      "time": 996.7499999994221,
+      "kills": 3000,
+      "mvps": [
+        "bacsojin",
+        "dark_snake_lord"
+      ],
+      "gear": 4,
+      "granted": {
+        "gear": [
+          {
+            "uid": "ha5m0dk3mx7o6uv1",
+            "itemId": 2323,
+            "cards": [
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 2
+              },
+              {
+                "stat": "str",
+                "value": 2
+              },
+              {
+                "stat": "cd",
+                "value": 0.02
+              },
+              {
+                "stat": "hp",
+                "value": 10
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "3vwx3bpkmx7o6uv1",
+            "itemId": 2108,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "r1zq8ux5mx7o6uv1",
+            "itemId": 1166,
+            "cards": [
+              null,
+              null,
+              null
+            ],
+            "quality": 3,
+            "affixes": [
+              {
+                "stat": "int",
+                "value": 2
+              },
+              {
+                "stat": "luk",
+                "value": 2
+              },
+              {
+                "stat": "area",
+                "value": 0.02
+              },
+              {
+                "stat": "hp",
+                "value": 10
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          },
+          {
+            "uid": "59d95m1imx7o6uv1",
+            "itemId": 13152,
+            "cards": [
+              null,
+              null
+            ],
+            "quality": 2,
+            "affixes": [
+              {
+                "stat": "agi",
+                "value": 2
+              },
+              {
+                "stat": "area",
+                "value": 0.02
+              }
+            ],
+            "ilvl": 30,
+            "tier": 2,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": [],
+        "balls": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    },
+    {
+      "job": "soul_linker",
+      "stage": "geffen",
+      "rare": false,
+      "t3": true,
+      "time": 1515.0166666656175,
+      "kills": 961,
+      "mvps": [
+        "kobold_leader"
+      ],
+      "gear": 1,
+      "granted": {
+        "gear": [
+          {
+            "uid": "s7amtwarmx7o6vsx",
+            "itemId": 1416,
+            "cards": [],
+            "quality": 0,
+            "affixes": [],
+            "ilvl": 34,
+            "tier": 3,
+            "isNew": true
+          }
+        ],
+        "cards": [],
+        "eggs": []
+      },
+      "saved": true,
+      "retryOnce": true,
+      "nextRun": true
+    }
+  ],
+  "scope": "Original API and QA PostgreSQL settlement of actual native kills/drops and original qw records; QA run clock aged to match accelerated simulation; reward RNG unchanged."
+}

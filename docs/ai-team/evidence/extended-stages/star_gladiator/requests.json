@@ -1,0 +1,252 @@
+{
+  "errors": [],
+  "failed": [
+    {
+      "path": "/assets/maps/prontera_plaza/shadow.png",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "requests": [
+    {
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/env",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/rare",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    }
+  ],
+  "towerEligible": true
+}

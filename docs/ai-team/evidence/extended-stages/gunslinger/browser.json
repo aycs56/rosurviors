@@ -1,0 +1,290 @@
+{
+  "report": [
+    {
+      "job": "gunslinger",
+      "stage": "sunken_story",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 15.816666666667032,
+      "clock": 328.733333333363,
+      "kills": 1,
+      "damage": 7795,
+      "phases": [
+        "island",
+        "explore",
+        "rescue",
+        "ghostring",
+        "locks",
+        "enter",
+        "drake",
+        "end"
+      ],
+      "target": null,
+      "locks": [
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        }
+      ],
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 10,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.516666666666215,
+        "kills": 17,
+        "damage": 1094,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 31
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 10,
+      "inventoryAfter": 12,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "sewer",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.483333333332883,
+        "kills": 15,
+        "damage": 1561,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 35
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 14,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "sunken",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.483333333332883,
+        "kills": 15,
+        "damage": 1340,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 36
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 14,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "byalan",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.61666666666621,
+        "kills": 13,
+        "damage": 1936,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 39
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 16,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "payon",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.516666666666215,
+        "kills": 14,
+        "damage": 2233,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 42
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 16,
+      "inventoryAfter": 17,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "payon_cave",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.516666666666215,
+        "kills": 14,
+        "damage": 2394,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 45
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 17,
+      "inventoryAfter": 17,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "louyang",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.09999999999963,
+        "kills": 28,
+        "damage": 7529,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 53
+          },
+          {
+            "id": "triple_action",
+            "casts": 3
+          },
+          {
+            "id": "desperado",
+            "casts": 1
+          },
+          {
+            "id": "rapid_shower",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 17,
+      "inventoryAfter": 19,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "geffen",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.516666666666215,
+        "kills": 13,
+        "damage": 2696,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 45
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 19,
+      "inventoryAfter": 21,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "goblin_camp",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.533333333332937,
+        "kills": 12,
+        "damage": 2908,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 46
+          },
+          {
+            "id": "triple_action",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 21,
+      "inventoryAfter": 22,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "goblin_throne",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.966666666666246,
+        "kills": 13,
+        "damage": 3425,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 54
+          },
+          {
+            "id": "ground_drift",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 12,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "prt_castle",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 90.01666666666284,
+      "clock": 455.23333333324797,
+      "kills": 12,
+      "damage": 25228,
+      "phases": [
+        "intro",
+        "defend",
+        "highorc",
+        "end"
+      ],
+      "target": null,
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 13,
+      "jobAfter": "gunslinger"
+    }
+  ]
+}

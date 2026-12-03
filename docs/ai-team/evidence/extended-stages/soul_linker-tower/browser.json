@@ -1,0 +1,26 @@
+{
+  "report": [
+    {
+      "job": "soul_linker",
+      "stage": "endless",
+      "suspended": true,
+      "restored": true,
+      "settled": true,
+      "messages": [
+        {
+          "t": "started"
+        },
+        {
+          "t": "suspended"
+        },
+        {
+          "t": "resumed"
+        },
+        {
+          "t": "saved",
+          "status": "empty"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "report": [
+    {
+      "job": "taekwon",
+      "stage": "sunken_story",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 12.983333333333558,
+      "clock": 304.7500000000515,
+      "kills": 1,
+      "damage": 7043,
+      "phases": [
+        "island",
+        "explore",
+        "rescue",
+        "ghostring",
+        "locks",
+        "enter",
+        "drake",
+        "end"
+      ],
+      "target": null,
+      "locks": [
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        }
+      ],
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 8,
+      "inventoryAfter": 9,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.26666666666623,
+        "kills": 12,
+        "damage": 667,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 12
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 10,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "sewer",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.36666666666628,
+        "kills": 12,
+        "damage": 1117,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 19
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 10,
+      "inventoryAfter": 12,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "sunken",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.33333333333289,
+        "kills": 11,
+        "damage": 797,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 15
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 12,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "byalan",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.33333333333289,
+        "kills": 12,
+        "damage": 1640,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 30
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 14,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "payon",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.899999999999583,
+        "kills": 11,
+        "damage": 1561,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 29
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 14,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "payon_cave",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.399999999999554,
+        "kills": 9,
+        "damage": 1536,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 26
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 14,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "louyang",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.916666666666305,
+        "kills": 14,
+        "damage": 2360,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 43
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 16,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "geffen",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.083333333332963,
+        "kills": 8,
+        "damage": 2252,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 24
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 2
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 16,
+      "inventoryAfter": 17,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "goblin_camp",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.24999999999962,
+        "kills": 10,
+        "damage": 2317,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 31
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          },
+          {
+            "id": "roundhouse",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 17,
+      "inventoryAfter": 17,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "goblin_throne",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.16666666666629,
+        "kills": 15,
+        "damage": 9596,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 34
+          },
+          {
+            "id": "heel_drop",
+            "casts": 5
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          },
+          {
+            "id": "roundhouse",
+            "casts": 2
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 17,
+      "inventoryAfter": 20,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "prt_castle",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 90.01666666666284,
+      "clock": 518.3833333331905,
+      "kills": 12,
+      "damage": 16683,
+      "phases": [
+        "intro",
+        "defend",
+        "highorc",
+        "end"
+      ],
+      "target": null,
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 20,
+      "inventoryAfter": 21,
+      "jobAfter": "star_gladiator"
+    }
+  ]
+}

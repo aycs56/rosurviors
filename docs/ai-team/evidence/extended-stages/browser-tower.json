@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "report": [
+    {
+      "job": "star_gladiator",
+      "stage": "endless",
+      "suspended": true,
+      "restored": true,
+      "settled": true,
+      "messages": [
+        {
+          "t": "started"
+        },
+        {
+          "t": "suspended"
+        },
+        {
+          "t": "resumed"
+        },
+        {
+          "t": "saved",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "job": "soul_linker",
+      "stage": "endless",
+      "suspended": true,
+      "restored": true,
+      "settled": true,
+      "messages": [
+        {
+          "t": "started"
+        },
+        {
+          "t": "suspended"
+        },
+        {
+          "t": "resumed"
+        },
+        {
+          "t": "saved",
+          "status": "empty"
+        }
+      ]
+    }
+  ],
+  "assetErrors": [],
+  "scope": "Prepared QA progression/gear and god protection; original complete stories with automatic dialogue/positioning; normal stages combine real initial browser combat with explicit victory checkpoints; full tick combat verified separately in native suite. Tower uses original realtime ticks and WebSocket save/resume/exit. Not physical iPhone Safari."
+}

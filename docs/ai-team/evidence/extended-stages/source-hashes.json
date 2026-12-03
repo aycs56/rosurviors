@@ -1,0 +1,18 @@
+{
+  "baseCommit": "6d9aaf7171dc0b505dc0844338aa58835b5003c1",
+  "files": {
+    "probability_settings.py": "6ec62d3bcfb03d6401d9f9ab7c057ae59bb9dc43b5178ce5ef8841c8030d9a08",
+    "scripts/prepare-extended-jobs.py": "ee4cb2cb1a479046eb5c6eafb718879b898fd961c967364006da1d5f7cadb3a7",
+    "scripts/probability-rules.js": "4c41a8f2b06e879e5a7724db740137ad776c7d5cdd83acb1a42c59dcce4fcdb7",
+    "scripts/test-extended-stages.mjs": "bb7703a77863580cbd8e46b6d9edfcb7853c53de6a9ef97b05118dd58f839913",
+    "scripts/test-extended-stages-settlement.py": "b7773afcbec4e3a736dfe2333ee90203e213a22fe0d539667d2ae32272adaf1b",
+    "scripts/test-extended-stages-ui.py": "ef21019024723b8605a5ab1b7c1942397a8422d7207b739134c19147bf5d61a1",
+    "scripts/test-extended-stages-ui.cjs": "6672c29a9d02bde609e844a258479c1770f7a187ef88854dc2f8496bd55447b4",
+    "scripts/test-second-job-skills.mjs": "1523dd47486a29f4ab67b019d04a062e3950dabda75a1226e9b50db0afc1782c",
+    "client/build/main-BhDiOjbR.js": "942fd8a14d883629f60e8a2d2a565f6f203412372d22c701606b184b7a4a174a",
+    "client/build/soul_linker-B1Cg7XXW.js": "e82fa0c1744e1a8f2e7b78395d049c70c63d1ebd30c09ec4cbee3c88cbac892d",
+    "native-engine.mjs": "570b5775278e615ffcbb2d193925c514a994a68ef446dbb2afd775776c4fea93",
+    "client/rules.json": "413766446060faf9b15c90fe4b3d3326b312ed347d0fbaad5b2fe66fa5c58356",
+    "docs/ai-team/evidence/extended-stages/fixtures.json": "bacb7f4adae9a74e73b8cb441291a6b27a177a0ea32c4d67f49c3c62922bac33"
+  }
+}

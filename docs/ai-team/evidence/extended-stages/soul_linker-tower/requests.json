@@ -1,0 +1,99 @@
+{
+  "errors": [],
+  "failed": [
+    {
+      "path": "/api/endless",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/api/mail",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t1.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t2.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t3.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t4.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/bgm/prontera.mp3",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "reloadAborts": [
+    {
+      "path": "/api/endless",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/api/mail",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t1.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t2.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t3.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t4.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/bgm/prontera.mp3",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "requests": [
+    {
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    }
+  ],
+  "towerEligible": true,
+  "assetErrors": []
+}

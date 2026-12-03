@@ -1,0 +1,43 @@
+{
+  "reviewer": "/root/review_gear",
+  "mode": "independent read-only memory probes; no DB/service/product writes",
+  "baseline": "6d9aaf7171dc0b505dc0844338aa58835b5003c1",
+  "sharedSha256": "e82fa0c1744e1a8f2e7b78395d049c70c63d1ebd30c09ec4cbee3c88cbac892d",
+  "checks": {
+    "skillCasesNoGod": 28,
+    "legalTalentBuilds": 150,
+    "serializedPromotions": 2,
+    "unchangedUpgradeSequences": 14,
+    "legacySnapshots": 2,
+    "legacyEffectCases": 8,
+    "additionalPulse": true,
+    "splashRawRatio": 0.7,
+    "mainNotHitTwice": true,
+    "farNotHit": true,
+    "noTalentStillSingleWithGlobalArea3": true
+  },
+  "hashes": [
+    {
+      "node": "full_moon_kick capstone",
+      "old": "fee736b6",
+      "new": "713ea05c"
+    },
+    {
+      "node": "new_moon_kick area",
+      "old": "4e825d63",
+      "new": "de2cf73e"
+    },
+    {
+      "node": "new_moon_kick capstone",
+      "old": "cb39d2d1",
+      "new": "c8068f82"
+    },
+    {
+      "node": "estun capstone",
+      "old": "2d540aaf",
+      "new": "114e713d"
+    }
+  ],
+  "newBlockers": [],
+  "existingOpenIssues": "Shared second-job castle/growth authority proof P1 findings remain outside this normal-gameplay fix. Not claimed resolved."
+}

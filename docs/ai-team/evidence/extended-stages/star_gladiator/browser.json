@@ -1,0 +1,260 @@
+{
+  "report": [
+    {
+      "job": "star_gladiator",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.21666666666623,
+        "kills": 13,
+        "damage": 3566,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 11
+          },
+          {
+            "id": "heel_drop",
+            "casts": 2
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 8,
+      "inventoryAfter": 11,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "sewer",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.849999999999643,
+        "kills": 8,
+        "damage": 962,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 15
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 11,
+      "inventoryAfter": 12,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "sunken",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.5999999999996,
+        "kills": 8,
+        "damage": 717,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 11
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 13,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "byalan",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.816666666666254,
+        "kills": 9,
+        "damage": 1195,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 17
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 13,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "payon",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.999999999999577,
+        "kills": 11,
+        "damage": 1456,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 23
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 13,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "payon_cave",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.29999999999956,
+        "kills": 12,
+        "damage": 2640,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 26
+          },
+          {
+            "id": "roundhouse",
+            "casts": 2
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 13,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "louyang",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.79999999999959,
+        "kills": 31,
+        "damage": 9465,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 41
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 4
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 14,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "geffen",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.13333333333296,
+        "kills": 12,
+        "damage": 3545,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 25
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 3
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 16,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "goblin_camp",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.916666666666305,
+        "kills": 11,
+        "damage": 7113,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 16
+          },
+          {
+            "id": "heel_drop",
+            "casts": 4
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 2
+          },
+          {
+            "id": "roundhouse",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 16,
+      "inventoryAfter": 16,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "goblin_throne",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.083333333332963,
+        "kills": 16,
+        "damage": 10826,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 27
+          },
+          {
+            "id": "heel_drop",
+            "casts": 5
+          },
+          {
+            "id": "roundhouse",
+            "casts": 3
+          },
+          {
+            "id": "sprint",
+            "casts": 0
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 16,
+      "inventoryAfter": 19,
+      "jobAfter": "star_gladiator"
+    }
+  ]
+}

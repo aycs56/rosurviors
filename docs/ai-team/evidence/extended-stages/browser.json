@@ -1,0 +1,1413 @@
+{
+  "ok": true,
+  "report": [
+    {
+      "job": "gunslinger",
+      "stage": "sunken_story",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 15.816666666667032,
+      "clock": 328.733333333363,
+      "kills": 1,
+      "damage": 7795,
+      "phases": [
+        "island",
+        "explore",
+        "rescue",
+        "ghostring",
+        "locks",
+        "enter",
+        "drake",
+        "end"
+      ],
+      "target": null,
+      "locks": [
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        }
+      ],
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 10,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.516666666666215,
+        "kills": 17,
+        "damage": 1094,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 31
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 10,
+      "inventoryAfter": 12,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "sewer",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.483333333332883,
+        "kills": 15,
+        "damage": 1561,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 35
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 14,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "sunken",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.483333333332883,
+        "kills": 15,
+        "damage": 1340,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 36
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 14,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "byalan",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.61666666666621,
+        "kills": 13,
+        "damage": 1936,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 39
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 16,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "payon",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.516666666666215,
+        "kills": 14,
+        "damage": 2233,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 42
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 16,
+      "inventoryAfter": 17,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "payon_cave",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.516666666666215,
+        "kills": 14,
+        "damage": 2394,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 45
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 17,
+      "inventoryAfter": 17,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "louyang",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.09999999999963,
+        "kills": 28,
+        "damage": 7529,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 53
+          },
+          {
+            "id": "triple_action",
+            "casts": 3
+          },
+          {
+            "id": "desperado",
+            "casts": 1
+          },
+          {
+            "id": "rapid_shower",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 17,
+      "inventoryAfter": 19,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "geffen",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.516666666666215,
+        "kills": 13,
+        "damage": 2696,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 45
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 19,
+      "inventoryAfter": 21,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "goblin_camp",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.533333333332937,
+        "kills": 12,
+        "damage": 2908,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 46
+          },
+          {
+            "id": "triple_action",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 21,
+      "inventoryAfter": 22,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "goblin_throne",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.966666666666246,
+        "kills": 13,
+        "damage": 3425,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 54
+          },
+          {
+            "id": "ground_drift",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 12,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "gunslinger",
+      "stage": "prt_castle",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 90.01666666666284,
+      "clock": 455.23333333324797,
+      "kills": 12,
+      "damage": 25228,
+      "phases": [
+        "intro",
+        "defend",
+        "highorc",
+        "end"
+      ],
+      "target": null,
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 13,
+      "jobAfter": "gunslinger"
+    },
+    {
+      "job": "taekwon",
+      "stage": "sunken_story",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 12.983333333333558,
+      "clock": 304.7500000000515,
+      "kills": 1,
+      "damage": 7043,
+      "phases": [
+        "island",
+        "explore",
+        "rescue",
+        "ghostring",
+        "locks",
+        "enter",
+        "drake",
+        "end"
+      ],
+      "target": null,
+      "locks": [
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        }
+      ],
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 8,
+      "inventoryAfter": 9,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.26666666666623,
+        "kills": 12,
+        "damage": 667,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 12
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 10,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "sewer",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.36666666666628,
+        "kills": 12,
+        "damage": 1117,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 19
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 10,
+      "inventoryAfter": 12,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "sunken",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.33333333333289,
+        "kills": 11,
+        "damage": 797,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 15
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 12,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "byalan",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.33333333333289,
+        "kills": 12,
+        "damage": 1640,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 30
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 14,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "payon",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.899999999999583,
+        "kills": 11,
+        "damage": 1561,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 29
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 14,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "payon_cave",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.399999999999554,
+        "kills": 9,
+        "damage": 1536,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 26
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 14,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "louyang",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.916666666666305,
+        "kills": 14,
+        "damage": 2360,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 43
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 16,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "geffen",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.083333333332963,
+        "kills": 8,
+        "damage": 2252,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 24
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 2
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 16,
+      "inventoryAfter": 17,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "goblin_camp",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.24999999999962,
+        "kills": 10,
+        "damage": 2317,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 31
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          },
+          {
+            "id": "roundhouse",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 17,
+      "inventoryAfter": 17,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "goblin_throne",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.16666666666629,
+        "kills": 15,
+        "damage": 9596,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 34
+          },
+          {
+            "id": "heel_drop",
+            "casts": 5
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          },
+          {
+            "id": "roundhouse",
+            "casts": 2
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 17,
+      "inventoryAfter": 20,
+      "jobAfter": "taekwon"
+    },
+    {
+      "job": "taekwon",
+      "stage": "prt_castle",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 90.01666666666284,
+      "clock": 518.3833333331905,
+      "kills": 12,
+      "damage": 16683,
+      "phases": [
+        "intro",
+        "defend",
+        "highorc",
+        "end"
+      ],
+      "target": null,
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 20,
+      "inventoryAfter": 21,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "ninja",
+      "stage": "sunken_story",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 31.416666666666163,
+      "clock": 304.4666666667184,
+      "kills": 1,
+      "damage": 6976,
+      "phases": [
+        "island",
+        "explore",
+        "rescue",
+        "ghostring",
+        "locks",
+        "enter",
+        "drake",
+        "end"
+      ],
+      "target": null,
+      "locks": [
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        },
+        {
+          "on": true,
+          "charge": 1.5166666666666662
+        }
+      ],
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 10,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.09999999999957,
+        "kills": 11,
+        "damage": 445,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 22
+          },
+          {
+            "id": "flaming_petals",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 10,
+      "inventoryAfter": 11,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "sewer",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.133333333332903,
+        "kills": 9,
+        "damage": 763,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 26
+          },
+          {
+            "id": "huuma",
+            "casts": 2
+          },
+          {
+            "id": "flaming_petals",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 11,
+      "inventoryAfter": 11,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "sunken",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.249999999999563,
+        "kills": 9,
+        "damage": 641,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 24
+          },
+          {
+            "id": "huuma",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 11,
+      "inventoryAfter": 12,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "byalan",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.466666666666217,
+        "kills": 7,
+        "damage": 882,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 41
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 13,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "payon",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.91666666666625,
+        "kills": 7,
+        "damage": 803,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 39
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 14,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "payon_cave",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.04999999999963,
+        "kills": 9,
+        "damage": 1194,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 45
+          },
+          {
+            "id": "kunai",
+            "casts": 2
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 14,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "louyang",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.416666666666334,
+        "kills": 17,
+        "damage": 3272,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 62
+          },
+          {
+            "id": "shuriken",
+            "casts": 6
+          },
+          {
+            "id": "kunai",
+            "casts": 4
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 15,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "geffen",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.583333333332934,
+        "kills": 4,
+        "damage": 803,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 38
+          },
+          {
+            "id": "flaming_petals",
+            "casts": 0
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 15,
+      "inventoryAfter": 15,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "goblin_camp",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.133333333333017,
+        "kills": 9,
+        "damage": 2026,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 47
+          },
+          {
+            "id": "shuriken",
+            "casts": 5
+          },
+          {
+            "id": "flaming_petals",
+            "casts": 1
+          },
+          {
+            "id": "lightning_strike",
+            "casts": 0
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 15,
+      "inventoryAfter": 16,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "goblin_throne",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.883333333332974,
+        "kills": 12,
+        "damage": 3173,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 60
+          },
+          {
+            "id": "flaming_petals",
+            "casts": 1
+          },
+          {
+            "id": "shuriken",
+            "casts": 5
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 16,
+      "inventoryAfter": 19,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "ninja",
+      "stage": "prt_castle",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 90.01666666666284,
+      "clock": 455.64999999991426,
+      "kills": 12,
+      "damage": 13580,
+      "phases": [
+        "intro",
+        "defend",
+        "highorc",
+        "end"
+      ],
+      "target": null,
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 19,
+      "inventoryAfter": 20,
+      "jobAfter": "ninja"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.21666666666623,
+        "kills": 13,
+        "damage": 3566,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 11
+          },
+          {
+            "id": "heel_drop",
+            "casts": 2
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 8,
+      "inventoryAfter": 11,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "sewer",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.849999999999643,
+        "kills": 8,
+        "damage": 962,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 15
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 11,
+      "inventoryAfter": 12,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "sunken",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.5999999999996,
+        "kills": 8,
+        "damage": 717,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 11
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 13,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "byalan",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.816666666666254,
+        "kills": 9,
+        "damage": 1195,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 17
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 13,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "payon",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.999999999999577,
+        "kills": 11,
+        "damage": 1456,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 23
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 13,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "payon_cave",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.29999999999956,
+        "kills": 12,
+        "damage": 2640,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 26
+          },
+          {
+            "id": "roundhouse",
+            "casts": 2
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 13,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "louyang",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.79999999999959,
+        "kills": 31,
+        "damage": 9465,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 41
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 4
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 14,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "geffen",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.13333333333296,
+        "kills": 12,
+        "damage": 3545,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 25
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 3
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 16,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "goblin_camp",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.916666666666305,
+        "kills": 11,
+        "damage": 7113,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 16
+          },
+          {
+            "id": "heel_drop",
+            "casts": 4
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 2
+          },
+          {
+            "id": "roundhouse",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 16,
+      "inventoryAfter": 16,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "star_gladiator",
+      "stage": "goblin_throne",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.083333333332963,
+        "kills": 16,
+        "damage": 10826,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 27
+          },
+          {
+            "id": "heel_drop",
+            "casts": 5
+          },
+          {
+            "id": "roundhouse",
+            "casts": 3
+          },
+          {
+            "id": "sprint",
+            "casts": 0
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 16,
+      "inventoryAfter": 19,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.516666666666215,
+        "kills": 17,
+        "damage": 1467,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 28
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 10,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "sewer",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.49999999999955,
+        "kills": 12,
+        "damage": 1317,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 24
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 10,
+      "inventoryAfter": 12,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "sunken",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.466666666666217,
+        "kills": 14,
+        "damage": 1365,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 31
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 12,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "byalan",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.53333333333288,
+        "kills": 12,
+        "damage": 1947,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 28
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 12,
+      "inventoryAfter": 13,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "payon",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.53333333333288,
+        "kills": 13,
+        "damage": 1835,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 31
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 13,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "payon_cave",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.49999999999955,
+        "kills": 12,
+        "damage": 2132,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 34
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 13,
+      "inventoryAfter": 14,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "louyang",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.083333333332963,
+        "kills": 18,
+        "damage": 3926,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 38
+          },
+          {
+            "id": "counter_kick",
+            "casts": 0
+          },
+          {
+            "id": "heel_drop",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 14,
+      "inventoryAfter": 17,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "geffen",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.083333333332906,
+        "kills": 11,
+        "damage": 2323,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 31
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 17,
+      "inventoryAfter": 18,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "goblin_camp",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.74999999999965,
+        "kills": 11,
+        "damage": 2926,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 30
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 18,
+      "inventoryAfter": 18,
+      "jobAfter": "soul_linker"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "goblin_throne",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 28.916666666666305,
+        "kills": 13,
+        "damage": 3045,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 37
+          },
+          {
+            "id": "sprint",
+            "casts": 1
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 18,
+      "inventoryAfter": 19,
+      "jobAfter": "soul_linker"
+    }
+  ],
+  "assetErrors": [],
+  "scope": "Prepared QA progression/gear and god protection; original complete stories with automatic dialogue/positioning; normal stages combine real initial browser combat with explicit victory checkpoints; full tick combat verified separately in native suite. Tower uses original realtime ticks and WebSocket save/resume/exit. Not physical iPhone Safari."
+}

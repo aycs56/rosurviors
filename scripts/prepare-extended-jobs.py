@@ -37,6 +37,20 @@ def patch_main(source):
 
 
 def patch_shared(source):
+    # Versioned fixes: preserve the old upgrade pools and all old run replays.
+    # Full Moon's capstone already grants count, but Ao formerly ignored it.
+    source = replace_once(source,
+        '(o.ticks?n.count:0),u=o.grow',
+        '(o.ticks||this.id==="full_moon_kick"&&localSecondTalentVersion()?n.count:0),u=o.grow')
+    # These single-target skills have area talents but no base splash. Only
+    # a positive area modifier enables an 80px base impact; nearby enemies
+    # receive 70% damage, consistent with kt's existing default splash.
+    source = replace_once(source,
+        'u=((k=s.splash)==null?void 0:k.call(s,n))??0,m=u>0?',
+        'u=((k=s.splash)==null?void 0:k.call(s,n))??(this.id==="estun"&&localSecondTalentVersion()&&r.area>0?80:0),m=u>0?')
+    source = replace_once(source,
+        'e.damageEnemy(n,Do(e,o,58),Wo(e,o,{knock:200,fromX:i,fromY:l,...Ba.FIST})),!0}',
+        'e.damageEnemy(n,Do(e,o,58),Wo(e,o,{knock:200,fromX:i,fromY:l,...Ba.FIST})),localSecondTalentVersion()&&o.mod(e).area>0&&XP(e,n,Do(e,o,58)*.7,80*e.stats.areaMult*(1+o.mod(e).area),Wo(e,o,{knock:200,fromX:i,fromY:l,...Ba.FIST})),!0}')
     # Df is the preserved shared drop table used by the live client, Wiki and
     # authoritative native ledger. Existing entries/rates remain untouched.
     registration = 'for(const{id:t}of Object.values(Df).flat())if(im.has(t))'

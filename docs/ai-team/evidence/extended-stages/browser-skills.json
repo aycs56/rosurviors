@@ -1,0 +1,211 @@
+{
+  "ok": true,
+  "report": [
+    {
+      "job": "star_gladiator",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 29.883333333332917,
+        "kills": 12,
+        "damage": 800,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 12
+          },
+          {
+            "id": "tornado_kick",
+            "casts": 2
+          }
+        ],
+        "skills": [
+          {
+            "id": "warmth_sun",
+            "casts": 1,
+            "damage": 1317,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 0,
+              "kaahi": 0,
+              "kaupe": 0
+            }
+          },
+          {
+            "id": "solar_burst",
+            "casts": 3,
+            "damage": 1206,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 0,
+              "kaahi": 0,
+              "kaupe": 0
+            }
+          },
+          {
+            "id": "full_moon_kick",
+            "casts": 1,
+            "damage": 914,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 0,
+              "kaahi": 0,
+              "kaupe": 0
+            }
+          },
+          {
+            "id": "new_moon_kick",
+            "casts": 3,
+            "damage": 1858,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 0,
+              "kaahi": 0,
+              "kaupe": 0
+            }
+          },
+          {
+            "id": "falling_star",
+            "casts": 1,
+            "damage": 667,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 0,
+              "kaahi": 0,
+              "kaupe": 0
+            }
+          },
+          {
+            "id": "union",
+            "casts": 1,
+            "damage": 0,
+            "peaks": {
+              "damage": 0.2,
+              "haste": 20,
+              "speed": 0.15,
+              "kaizel": 0,
+              "kaahi": 0,
+              "kaupe": 0
+            }
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 8,
+      "inventoryAfter": 10,
+      "jobAfter": "star_gladiator"
+    },
+    {
+      "job": "soul_linker",
+      "stage": "prontera",
+      "flow": "real initial combat plus controlled original victory/loot checkpoint",
+      "combat": {
+        "time": 30.549999999999546,
+        "kills": 16,
+        "damage": 1296,
+        "casts": [
+          {
+            "id": "atk_rod",
+            "casts": 27
+          }
+        ],
+        "skills": [
+          {
+            "id": "esma",
+            "casts": 3,
+            "damage": 529,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 0,
+              "kaahi": 0,
+              "kaupe": 0
+            }
+          },
+          {
+            "id": "estin",
+            "casts": 1,
+            "damage": 493,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 0,
+              "kaahi": 0,
+              "kaupe": 0
+            }
+          },
+          {
+            "id": "estun",
+            "casts": 3,
+            "damage": 1073,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 0,
+              "kaahi": 0,
+              "kaupe": 0
+            }
+          },
+          {
+            "id": "kaizel",
+            "casts": 1,
+            "damage": 0,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 1,
+              "kaahi": 0,
+              "kaupe": 0
+            }
+          },
+          {
+            "id": "kaahi",
+            "casts": 1,
+            "damage": 0,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 1,
+              "kaahi": 1,
+              "kaupe": 0
+            }
+          },
+          {
+            "id": "kaupe",
+            "casts": 2,
+            "damage": 0,
+            "peaks": {
+              "damage": 0,
+              "haste": 0,
+              "speed": 0,
+              "kaizel": 0,
+              "kaahi": 0,
+              "kaupe": 3
+            }
+          }
+        ]
+      },
+      "saved": true,
+      "inventoryBefore": 9,
+      "inventoryAfter": 10,
+      "jobAfter": "soul_linker"
+    }
+  ],
+  "assetErrors": [],
+  "scope": "Prepared QA progression/gear and god protection; original complete stories with automatic dialogue/positioning; normal stages combine real initial browser combat with explicit victory checkpoints; full tick combat verified separately in native suite. Tower uses original realtime ticks and WebSocket save/resume/exit. Not physical iPhone Safari."
+}

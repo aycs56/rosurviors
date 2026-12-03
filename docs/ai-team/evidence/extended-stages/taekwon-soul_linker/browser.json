@@ -1,0 +1,28 @@
+{
+  "report": [
+    {
+      "job": "taekwon",
+      "stage": "prt_castle",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 90.01666666666284,
+      "clock": 530.2333333331798,
+      "kills": 12,
+      "damage": 14963,
+      "phases": [
+        "intro",
+        "defend",
+        "highorc",
+        "end"
+      ],
+      "target": null,
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 8,
+      "inventoryAfter": 9,
+      "jobAfter": "soul_linker"
+    }
+  ]
+}

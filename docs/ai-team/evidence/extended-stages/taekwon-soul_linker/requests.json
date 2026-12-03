@@ -1,0 +1,119 @@
+{
+  "errors": [],
+  "failed": [
+    {
+      "path": "/assets/items/12203.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/items/12203.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/items/1262.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/runitems/b_cd.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/icons/tk_run.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/items/12205.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/runitems/b_cast.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t38.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t37.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t39.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t40.png",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "reloadAborts": [
+    {
+      "path": "/assets/maps/prontera_plaza/models/t38.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t37.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t39.png",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/assets/maps/prontera_plaza/models/t40.png",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "requests": [
+    {
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/env",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    }
+  ],
+  "towerEligible": true,
+  "assetErrors": []
+}

@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "report": [
+    {
+      "job": "taekwon",
+      "stage": "prt_castle",
+      "flow": "complete original story with accelerated ticks, dialogue and navigation assist",
+      "done": false,
+      "state": "cutscene",
+      "phase": "end",
+      "time": 90.01666666666284,
+      "clock": 530.2333333331798,
+      "kills": 12,
+      "damage": 14963,
+      "phases": [
+        "intro",
+        "defend",
+        "highorc",
+        "end"
+      ],
+      "target": null,
+      "hp": [],
+      "saved": true,
+      "inventoryBefore": 8,
+      "inventoryAfter": 9,
+      "jobAfter": "soul_linker"
+    }
+  ],
+  "assetErrors": [],
+  "scope": "Prepared QA progression/gear and god protection; original complete stories with automatic dialogue/positioning; normal stages combine real initial browser combat with explicit victory checkpoints; full tick combat verified separately in native suite. Tower uses original realtime ticks and WebSocket save/resume/exit. Not physical iPhone Safari."
+}

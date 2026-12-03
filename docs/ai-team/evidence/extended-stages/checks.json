@@ -1,0 +1,96 @@
+{
+  "release": "R52",
+  "date": "2026-12-03",
+  "baseCommit": "6d9aaf7171dc0b505dc0844338aa58835b5003c1",
+  "accepted": true,
+  "native": {
+    "passed": 60,
+    "normalStageJobPairs": 50,
+    "rareAndT3": 10,
+    "evidence": "native.json",
+    "inputs": "fixtures.json"
+  },
+  "settlement": {
+    "passed": 60,
+    "gearSaved": 100,
+    "idempotentRetry": true,
+    "reloadAndNextRun": true,
+    "database": "isolated QA PostgreSQL 55432",
+    "evidence": "settlement.json"
+  },
+  "secondJobs": {
+    "combatCases": 28,
+    "fixedTalentEffects": 4,
+    "legalBuilds": 150,
+    "serializedPromotions": 2,
+    "preservedTaekwonPoints": 50,
+    "evidence": "second-skills.json"
+  },
+  "legacyCompatibility": {
+    "snapshots": 2,
+    "independentEffectCases": 8,
+    "upgradeSequencesUnchanged": 14,
+    "evidence": "independent-review.json"
+  },
+  "browser": {
+    "passedJourneys": 61,
+    "completeStories": 7,
+    "newSkillsRendered": 12,
+    "towerSaveRestoreJourneys": 2,
+    "engine": "Chromium",
+    "viewport": "390x844",
+    "reports": {
+      "browser.json": 56,
+      "browser-soul_linker.json": 1,
+      "browser-tower.json": 2,
+      "browser-skills.json": 2
+    }
+  },
+  "regressions": {
+    "probabilityValidationMethods": 6,
+    "clientDeploymentMethods": 3,
+    "passed": true
+  },
+  "production": {
+    "deployed": true,
+    "healthy": true,
+    "httpsVerified": true,
+    "sharedSha256": "e82fa0c1744e1a8f2e7b78395d049c70c63d1ebd30c09ec4cbee3c88cbac892d",
+    "backup": "var/backups/before-extended-stages-20261203",
+    "dumpBytes": 239213,
+    "dumpTocReadable": true,
+    "temporaryEntryRemoved": true,
+    "playerDocumentWrites": false,
+    "evidence": "production.json"
+  },
+  "qaShutdown": {
+    "ownedAccountsRemaining": 0,
+    "postgres55432Stopped": true
+  },
+  "scratchCleanup": {
+    "policy": "Only task-owned directories; after committing evidence, separate read-only resolved-path/reparse preflight, native PowerShell literal removal, then absence verification. Execution tracked in session tool results.",
+    "targets": [
+      "var/extended-stage-test",
+      "var/qa-extended-stage-build"
+    ],
+    "protectedUntouched": [
+      "var/qa-stage-settlement-build",
+      "var/run-settlement-test"
+    ]
+  },
+  "controls": [
+    "Legal high-level QA gear and talents; automatic level choices.",
+    "Full native 1/60 ticks through original win event; positioning helpers and survival protection after damage proof.",
+    "Browser normal stages use real initial combat plus controlled original victory checkpoint; stories use original flow with accelerated ticks and positioning.",
+    "Tower verifies save/restore, movement and final receipt, not every floor.",
+    "Old accepted native cases resume against identical input fixtures; new talent effects verified separately."
+  ],
+  "notClaimed": [
+    "Natural-player survival or build balance",
+    "Physical iPhone Safari validation",
+    "All tower floors or natural drop-rate distribution",
+    "Resolution of existing shared second-job castle/growth authority P1 findings"
+  ],
+  "sourceHashes": "source-hashes.json",
+  "remotePush": false
+}
