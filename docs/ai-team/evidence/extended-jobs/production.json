@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "session": "returning",
+      "visit": 1,
+      "status": 200,
+      "sha256": "942fd8a14d883629f60e8a2d2a565f6f203412372d22c701606b184b7a4a174a",
+      "cacheControl": "no-store"
+    },
+    {
+      "session": "returning",
+      "visit": 2,
+      "status": 200,
+      "sha256": "942fd8a14d883629f60e8a2d2a565f6f203412372d22c701606b184b7a4a174a",
+      "cacheControl": "no-store"
+    },
+    {
+      "session": "fresh",
+      "visit": 1,
+      "status": 200,
+      "sha256": "942fd8a14d883629f60e8a2d2a565f6f203412372d22c701606b184b7a4a174a",
+      "cacheControl": "no-store"
+    }
+  ],
+  "productionPlayerWrites": false,
+  "backup": "var/backups/before-extended-jobs-20261203",
+  "nativeSha256": "570b5775278e615ffcbb2d193925c514a994a68ef446dbb2afd775776c4fea93",
+  "sharedSha256": "ff6eaddf536880c1ecb7f8496b4090278adfa5e1e2b77c54f24fb5c4ec79723f",
+  "anonymousAssetStatus": 401,
+  "healthy": true,
+  "rewardSchemaVerified": true,
+  "newRunRuleMarker": 1,
+  "entryCleanup": true
+}

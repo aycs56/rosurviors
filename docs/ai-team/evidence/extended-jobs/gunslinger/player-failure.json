@@ -1,0 +1,81 @@
+{
+  "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   {\n+     error: 'net::ERR_ABORTED',\n+     path: '/assets/maps/prontera_plaza/models/t13.png'\n+   }\n+ ]\n- []\n",
+  "errors": [],
+  "failed": [
+    {
+      "path": "/assets/maps/prontera_plaza/models/t13.png",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "requests": [
+    {
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/name",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/env",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    }
+  ],
+  "visibleText": "RO\nSURVIVORS\n仙境傳說風格的生存遊戲\n角色選擇\nQAgunslinger\n神槍手\nBase Lv 2 · Job Lv 3\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n名稱: QAgunslinger\nJob: 神槍手\n遊玩次數: 1 (0 勝)\n最佳本局等級: 3\n怪物: 30\n遊玩時間: 0 分\n刪除\n改名\n移動\n排序\n⚙ 選項\n建立\n開始遊戲\n✎\nqa23a1230adca 角色 1/15\n成就\n0/109\n0 卡普拉點數\n離開\nWiki\n天賦\n最新消息\nZH-TW"
+}

@@ -42,7 +42,7 @@ def snapshot(con):
     if not row:
         return original_snapshot()
     return {'version': row['version'], 'values': validate(row['values']),
-            'experience': experience.snapshot(con), 'targetCardCap': 15}
+            'experience': experience.snapshot(con), 'targetCardCap': 15, 'extendedTalentRules': 1}
 
 
 class ProbabilityStore:

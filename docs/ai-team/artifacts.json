@@ -20,7 +20,8 @@
     "mail-tooltip-1",
     "run-settlement-1",
     "all-stage-settlement-1",
-    "party-loot-1"
+    "party-loot-1",
+    "extended-jobs-1"
   ],
   "artifacts": [
     {
@@ -1586,6 +1587,142 @@
         "all-stage-settlement-1"
       ],
       "protected_reason": "R49 accepted incense/shared-loot, browser and production evidence; historical fixture failures are explained in the canonical repair record."
+    },
+    {
+      "id": "extended-jobs-1",
+      "category": "test",
+      "purpose": "extended-jobs-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/browser.json",
+          "sha256": "952e232f31650ef11c5a022f0f9f88754b216f828a0a8277b312fc159b4fd9e8"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/checks.json",
+          "sha256": "c2252d3a573f6ec44cdcf8aa0896d72c8c6d9f7733cf907ec991a6eeb31cd49c"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/gunslinger/combat-mobile.png",
+          "sha256": "76f218049504b61fc656fd7566069dba41bb5422b04525606c7d37f997d3f089"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/gunslinger/create-mobile.png",
+          "sha256": "fcea4b2488c0b1e6a7924d7f8be0134ec9a3d070bd15dc89b2ac83c0e9a211d8"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/gunslinger/player-boot-failure.png",
+          "sha256": "a02783b12aa123292c1bc472878fc607a847074164b9c49b6e054a3687021335"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/gunslinger/player-failure.json",
+          "sha256": "273ca709ab31827d9644ec18b202e80a7f953b926f31722022b4441c397b72f3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/gunslinger/player-lobby.png",
+          "sha256": "4bd0eebf9418cdb0aed8d49d41ac15b8f5360dff7884f0fca1754443c2537f92"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/gunslinger/player-ready.png",
+          "sha256": "0c485d411206360047c1ef0954191dd68fe806abc37fea797f12594576bd6d7d"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/gunslinger/settlement-mobile.png",
+          "sha256": "d15642e8b9d7576b7f7f726c9cd7df3f3907e67dd3c9035d1901bdce7fc7b4e1"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/gunslinger/skills-mobile.png",
+          "sha256": "4f20f5ac4ec6847a292eec4d2cff4251612df04ee181706c3def3f28fd2a0623"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/native.json",
+          "sha256": "0e21615f9f28860e0a9506e48489b7a9ec10999ede3de007f4584f119924de4b"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/ninja/combat-mobile.png",
+          "sha256": "179cb0973f3ac68db715638666b82eced22b209e3858bb1569d997ddcbab6672"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/ninja/create-mobile.png",
+          "sha256": "6b7664c9c5be9fc8847b4b1168e5c4b66499637d64c8aa6d49833c6fa0b3df2d"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/ninja/player-lobby.png",
+          "sha256": "f34ca3e026258953fd4e872317768dc06870997dbe8f654602571ee372d38ab5"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/ninja/player-ready.png",
+          "sha256": "510bc9ec5f0a914b5e1403ee3fac0cf7edbbeff52cb642d37d33e8adc41808af"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/ninja/settlement-mobile.png",
+          "sha256": "0d0764c3f22f5fea191b55887d706e4c10efbbf9720f946846fac55e215dc8fe"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/ninja/skills-mobile.png",
+          "sha256": "4d56a18dd27a61f6b2f33b53b10e6471a6715817fdd60c6d62f0862375b9fdd3"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/production.json",
+          "sha256": "1224988f204d7f3036ec21f63d630c748c1b1680e02027a6aa6d6f1f7c899697"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/red-checks.txt",
+          "sha256": "0ccb79f91b17f30e1d15035554ee722f1353e7284b721b1558755afa50466842"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/replay-baseline.json",
+          "sha256": "c2282a766a1e4f7f806b62689224d1726a8805d22f7e94c68e0de582f4696be5"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/replay-legacy.json",
+          "sha256": "c2282a766a1e4f7f806b62689224d1726a8805d22f7e94c68e0de582f4696be5"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/replay-new.json",
+          "sha256": "eeca207a152d79cb9278bd6c083ae4790b1997e393dc1c4375c8b2510643a9c5"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/source-hashes.json",
+          "sha256": "12dd95ece2ed7789ea6b75483f30a2b25af63d599e44a9c416e24d7738fa2568"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/taekwon/combat-mobile.png",
+          "sha256": "4dd548ae7b1a73d7b089d372b9974aa296f91728d28024a780f9670be06f3448"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/taekwon/create-mobile.png",
+          "sha256": "3b28028cc8eef396290447d08766d23631c5f4606767e2558ed3cf5aadb4c5d2"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/taekwon/player-boot-failure.png",
+          "sha256": "04852c919bd77e0fd013039676a97212d133808bf2712acc0d528c5f4199d740"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/taekwon/player-failure.json",
+          "sha256": "dda33e227965b52f04234fedd1bb6cc5076c4cb7e28d1b2bd175d9715a537f9d"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/taekwon/player-lobby.png",
+          "sha256": "30791618087f7ef91cee03ed39c37f4342312cf0835cd50c3628a1d0c5db17f0"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/taekwon/player-ready.png",
+          "sha256": "ff940e8bb1151d55ba272d0f959ff361181d7fe530308109180c90068d59af04"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/taekwon/settlement-mobile.png",
+          "sha256": "373148580c92ba932e8d92c6a4ab3db7d40e76d060aac56847b217c806248cea"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-jobs/taekwon/skills-mobile.png",
+          "sha256": "0cd507788462c95a2a9e0d810ff1281c670fb76274eb1581192c63b31c51907c"
+        }
+      ],
+      "depends_on": [
+        "party-loot-1"
+      ],
+      "protected_reason": "R50 accepted three-job creation, skill runtime, old replay and production evidence; historical fixture failures explained in the canonical release record."
     }
   ]
 }

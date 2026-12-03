@@ -1,0 +1,708 @@
+{
+  "ok": true,
+  "report": [
+    {
+      "job": "gunslinger",
+      "locked": false,
+      "wiki": true,
+      "start": "triple_action",
+      "skills": [
+        {
+          "id": "triple_action",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "rapid_shower",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "spread_attack",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "desperado",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "ground_drift",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "tracking",
+          "kind": "weapon",
+          "create": "function"
+        }
+      ],
+      "talents": 47
+    },
+    {
+      "job": "taekwon",
+      "locked": false,
+      "wiki": true,
+      "start": "tornado_kick",
+      "skills": [
+        {
+          "id": "tornado_kick",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "heel_drop",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "roundhouse",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "counter_kick",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "sprint",
+          "kind": "weapon",
+          "create": "function"
+        }
+      ],
+      "talents": 46
+    },
+    {
+      "job": "ninja",
+      "locked": false,
+      "wiki": true,
+      "start": "shuriken",
+      "skills": [
+        {
+          "id": "shuriken",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "kunai",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "huuma",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "flaming_petals",
+          "kind": "weapon",
+          "create": "function"
+        },
+        {
+          "id": "lightning_strike",
+          "kind": "weapon",
+          "create": "function"
+        }
+      ],
+      "talents": 46
+    }
+  ],
+  "combat": [
+    {
+      "job": "gunslinger",
+      "id": "atk_gun",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 20,
+      "hits": 20,
+      "backHits": 0,
+      "damage": 207
+    },
+    {
+      "job": "gunslinger",
+      "id": "atk_gun",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 23,
+      "hits": 95,
+      "backHits": 0,
+      "damage": 1175
+    },
+    {
+      "job": "gunslinger",
+      "id": "triple_action",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 3,
+      "hits": 9,
+      "backHits": 0,
+      "damage": 163
+    },
+    {
+      "job": "gunslinger",
+      "id": "triple_action",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 4,
+      "hits": 44,
+      "backHits": 0,
+      "damage": 959
+    },
+    {
+      "job": "gunslinger",
+      "id": "rapid_shower",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 3,
+      "hits": 15,
+      "backHits": 0,
+      "damage": 233
+    },
+    {
+      "job": "gunslinger",
+      "id": "rapid_shower",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 3,
+      "hits": 46,
+      "backHits": 0,
+      "damage": 846
+    },
+    {
+      "job": "gunslinger",
+      "id": "spread_attack",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 3,
+      "hits": 6,
+      "backHits": 0,
+      "damage": 257
+    },
+    {
+      "job": "gunslinger",
+      "id": "spread_attack",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 3,
+      "hits": 6,
+      "backHits": 0,
+      "damage": 421
+    },
+    {
+      "job": "gunslinger",
+      "id": "desperado",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 3,
+      "hits": 24,
+      "backHits": 0,
+      "damage": 340
+    },
+    {
+      "job": "gunslinger",
+      "id": "desperado",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 3,
+      "hits": 36,
+      "backHits": 0,
+      "damage": 814
+    },
+    {
+      "job": "gunslinger",
+      "id": "ground_drift",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 2,
+      "hits": 4,
+      "backHits": 0,
+      "damage": 231
+    },
+    {
+      "job": "gunslinger",
+      "id": "ground_drift",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 2,
+      "hits": 16,
+      "backHits": 0,
+      "damage": 1238
+    },
+    {
+      "job": "gunslinger",
+      "id": "tracking",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 2,
+      "hits": 2,
+      "backHits": 0,
+      "damage": 262
+    },
+    {
+      "job": "gunslinger",
+      "id": "tracking",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 2,
+      "hits": 2,
+      "backHits": 0,
+      "damage": 426
+    },
+    {
+      "job": "taekwon",
+      "id": "atk_fist",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 22,
+      "hits": 22,
+      "backHits": 0,
+      "damage": 241
+    },
+    {
+      "job": "taekwon",
+      "id": "atk_fist",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 26,
+      "hits": 52,
+      "backHits": 0,
+      "damage": 829
+    },
+    {
+      "job": "taekwon",
+      "id": "tornado_kick",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 3,
+      "hits": 6,
+      "backHits": 0,
+      "damage": 237
+    },
+    {
+      "job": "taekwon",
+      "id": "tornado_kick",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 3,
+      "hits": 6,
+      "backHits": 0,
+      "damage": 389
+    },
+    {
+      "job": "taekwon",
+      "id": "heel_drop",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 3,
+      "hits": 3,
+      "backHits": 0,
+      "damage": 132
+    },
+    {
+      "job": "taekwon",
+      "id": "heel_drop",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 3,
+      "hits": 3,
+      "backHits": 0,
+      "damage": 253
+    },
+    {
+      "job": "taekwon",
+      "id": "roundhouse",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 3,
+      "hits": 6,
+      "backHits": 0,
+      "damage": 217
+    },
+    {
+      "job": "taekwon",
+      "id": "roundhouse",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 3,
+      "hits": 6,
+      "backHits": 0,
+      "damage": 358
+    },
+    {
+      "job": "taekwon",
+      "id": "counter_kick",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 2,
+      "hits": 4,
+      "backHits": 0,
+      "damage": 218
+    },
+    {
+      "job": "taekwon",
+      "id": "counter_kick",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 2,
+      "hits": 4,
+      "backHits": 0,
+      "damage": 441
+    },
+    {
+      "job": "taekwon",
+      "id": "sprint",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 3,
+      "hits": 0,
+      "backHits": 0,
+      "damage": 0
+    },
+    {
+      "job": "taekwon",
+      "id": "sprint",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 3,
+      "hits": 0,
+      "backHits": 0,
+      "damage": 0
+    },
+    {
+      "job": "ninja",
+      "id": "atk_dagger",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 27,
+      "hits": 27,
+      "backHits": 0,
+      "damage": 242
+    },
+    {
+      "job": "ninja",
+      "id": "atk_dagger",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 32,
+      "hits": 64,
+      "backHits": 0,
+      "damage": 826
+    },
+    {
+      "job": "ninja",
+      "id": "shuriken",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 3,
+      "hits": 6,
+      "backHits": 0,
+      "damage": 113
+    },
+    {
+      "job": "ninja",
+      "id": "shuriken",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 4,
+      "hits": 48,
+      "backHits": 0,
+      "damage": 1131
+    },
+    {
+      "job": "ninja",
+      "id": "kunai",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 3,
+      "hits": 9,
+      "backHits": 0,
+      "damage": 150
+    },
+    {
+      "job": "ninja",
+      "id": "kunai",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 3,
+      "hits": 33,
+      "backHits": 0,
+      "damage": 649
+    },
+    {
+      "job": "ninja",
+      "id": "huuma",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 2,
+      "hits": 8,
+      "backHits": 4,
+      "damage": 324
+    },
+    {
+      "job": "ninja",
+      "id": "huuma",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 2,
+      "hits": 48,
+      "backHits": 24,
+      "damage": 2275
+    },
+    {
+      "job": "ninja",
+      "id": "flaming_petals",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 2,
+      "hits": 8,
+      "backHits": 0,
+      "damage": 308
+    },
+    {
+      "job": "ninja",
+      "id": "flaming_petals",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 2,
+      "hits": 13,
+      "backHits": 0,
+      "damage": 661
+    },
+    {
+      "job": "ninja",
+      "id": "lightning_strike",
+      "rank": 1,
+      "upgrades": 0,
+      "casts": 2,
+      "hits": 4,
+      "backHits": 0,
+      "damage": 177
+    },
+    {
+      "job": "ninja",
+      "id": "lightning_strike",
+      "rank": 10,
+      "upgrades": 9,
+      "casts": 2,
+      "hits": 4,
+      "backHits": 0,
+      "damage": 274
+    }
+  ],
+  "branches": [
+    {
+      "job": "gunslinger",
+      "branch": 0,
+      "spent": 39,
+      "talents": {
+        "gunslinger.0.chain_action": 5,
+        "gunslinger.0.triple_dmg": 5,
+        "gunslinger.0.rapid_dmg": 3,
+        "gunslinger.0.triple_cd": 3,
+        "gunslinger.0.rapid_count": 2,
+        "gunslinger.0.gun_mastery": 3,
+        "gunslinger.0.triple_count": 2,
+        "gunslinger.0.rapid_cd": 3,
+        "gunslinger.0.fling": 2,
+        "gunslinger.0.basic_count": 1,
+        "gunslinger.0.gatling": 3,
+        "gunslinger.0.adjustment": 2,
+        "gunslinger.0.heat_barrel": 2,
+        "gunslinger.0.fire_dance": 2,
+        "gunslinger.0.full_buster": 1
+      }
+    },
+    {
+      "job": "gunslinger",
+      "branch": 1,
+      "spent": 43,
+      "talents": {
+        "gunslinger.1.madness": 5,
+        "gunslinger.1.spread_dmg": 5,
+        "gunslinger.1.desperado_dmg": 3,
+        "gunslinger.1.vest": 3,
+        "gunslinger.1.spread_area": 3,
+        "gunslinger.1.desperado_count": 2,
+        "gunslinger.1.spread_cd": 3,
+        "gunslinger.1.desperado_cd": 3,
+        "gunslinger.1.tough": 3,
+        "gunslinger.1.knockback": 2,
+        "gunslinger.1.dust": 2,
+        "gunslinger.1.slug": 2,
+        "gunslinger.1.p_alter": 2,
+        "gunslinger.1.mass_spiral": 2,
+        "gunslinger.1.banishing": 2,
+        "gunslinger.1.last_stand": 1
+      }
+    },
+    {
+      "job": "gunslinger",
+      "branch": 2,
+      "spent": 45,
+      "talents": {
+        "gunslinger.2.single_action": 5,
+        "gunslinger.2.tracking_dmg": 5,
+        "gunslinger.2.snake_eye": 5,
+        "gunslinger.2.tracking_cd": 3,
+        "gunslinger.2.drift_dmg": 3,
+        "gunslinger.2.sight": 3,
+        "gunslinger.2.headshot": 2,
+        "gunslinger.2.drift_area": 2,
+        "gunslinger.2.calm": 3,
+        "gunslinger.2.drift_cd": 3,
+        "gunslinger.2.tracking_count": 1,
+        "gunslinger.2.bullseye": 3,
+        "gunslinger.2.drift_stun": 2,
+        "gunslinger.2.magical_bullet": 2,
+        "gunslinger.2.fallen_angel": 2,
+        "gunslinger.2.hammer_of_god": 1
+      }
+    },
+    {
+      "job": "taekwon",
+      "branch": 0,
+      "spent": 43,
+      "talents": {
+        "taekwon.0.mild_wind": 5,
+        "taekwon.0.tornado_dmg": 5,
+        "taekwon.0.wind": 3,
+        "taekwon.0.tornado_cd": 3,
+        "taekwon.0.round_dmg": 3,
+        "taekwon.0.dizzy": 3,
+        "taekwon.0.round_area": 2,
+        "taekwon.0.lightness": 3,
+        "taekwon.0.whirl": 3,
+        "taekwon.0.round_cd": 3,
+        "taekwon.0.storm_eye": 3,
+        "taekwon.0.gale": 2,
+        "taekwon.0.warm": 2,
+        "taekwon.0.cyclone": 2,
+        "taekwon.0.typhoon": 1
+      }
+    },
+    {
+      "job": "taekwon",
+      "branch": 1,
+      "spent": 45,
+      "talents": {
+        "taekwon.1.kihop": 5,
+        "taekwon.1.heel_dmg": 5,
+        "taekwon.1.fist": 3,
+        "taekwon.1.heel_cd": 3,
+        "taekwon.1.counter_dmg": 3,
+        "taekwon.1.precision": 3,
+        "taekwon.1.concussion": 3,
+        "taekwon.1.counter_cd": 3,
+        "taekwon.1.vital": 2,
+        "taekwon.1.counter_area": 2,
+        "taekwon.1.flying": 3,
+        "taekwon.1.heel_area": 2,
+        "taekwon.1.combo": 3,
+        "taekwon.1.feeling": 2,
+        "taekwon.1.devil": 2,
+        "taekwon.1.celestial": 1
+      }
+    },
+    {
+      "job": "taekwon",
+      "branch": 2,
+      "spent": 40,
+      "talents": {
+        "taekwon.2.peaceful_break": 5,
+        "taekwon.2.tempered": 5,
+        "taekwon.2.breathing": 3,
+        "taekwon.2.sprint_cd": 3,
+        "taekwon.2.guard": 3,
+        "taekwon.2.sprint_dur": 2,
+        "taekwon.2.temper": 3,
+        "taekwon.2.dodge": 3,
+        "taekwon.2.meditation": 2,
+        "taekwon.2.mission": 2,
+        "taekwon.2.stride": 2,
+        "taekwon.2.iron_body": 2,
+        "taekwon.2.comfort": 2,
+        "taekwon.2.knowledge": 2,
+        "taekwon.2.soul_link": 1
+      }
+    },
+    {
+      "job": "ninja",
+      "branch": 0,
+      "spent": 40,
+      "talents": {
+        "ninja.0.dagger_throwing": 5,
+        "ninja.0.shuriken_dmg": 5,
+        "ninja.0.wrist": 3,
+        "ninja.0.shuriken_cd": 3,
+        "ninja.0.huuma_dmg": 3,
+        "ninja.0.shuriken_count": 2,
+        "ninja.0.huuma_cd": 3,
+        "ninja.0.zeny_throw": 3,
+        "ninja.0.pierce": 2,
+        "ninja.0.huuma_pierce": 2,
+        "ninja.0.barrage": 3,
+        "ninja.0.huuma_basic": 2,
+        "ninja.0.kunai_rain": 1,
+        "ninja.0.giant_wheel": 2,
+        "ninja.0.blaze_shuriken": 1
+      }
+    },
+    {
+      "job": "ninja",
+      "branch": 1,
+      "spent": 47,
+      "talents": {
+        "ninja.1.ninja_soul": 5,
+        "ninja.1.petals_dmg": 5,
+        "ninja.1.strike_dmg": 5,
+        "ninja.1.chakra": 3,
+        "ninja.1.petals_count": 2,
+        "ninja.1.strike_area": 3,
+        "ninja.1.petals_cd": 3,
+        "ninja.1.strike_cd": 3,
+        "ninja.1.expansion": 3,
+        "ninja.1.casting": 3,
+        "ninja.1.ice": 2,
+        "ninja.1.fire_dragon": 2,
+        "ninja.1.exorcism": 3,
+        "ninja.1.izayoi": 2,
+        "ninja.1.elements": 2,
+        "ninja.1.raigeki": 1
+      }
+    },
+    {
+      "job": "ninja",
+      "branch": 2,
+      "spent": 41,
+      "talents": {
+        "ninja.2.cicada": 5,
+        "ninja.2.kunai_dmg": 5,
+        "ninja.2.wind_feet": 3,
+        "ninja.2.kunai_cd": 3,
+        "ninja.2.vital_point": 3,
+        "ninja.2.kunai_count": 2,
+        "ninja.2.lethal": 2,
+        "ninja.2.illusion": 3,
+        "ninja.2.shadow": 2,
+        "ninja.2.mist": 2,
+        "ninja.2.kunai_poison": 3,
+        "ninja.2.tatami": 3,
+        "ninja.2.issen": 2,
+        "ninja.2.yamikumo": 2,
+        "ninja.2.kunai_storm": 1
+      }
+    }
+  ],
+  "huumaSingleCast": [
+    {
+      "returning": false,
+      "damage": 37
+    },
+    {
+      "returning": true,
+      "damage": 36
+    }
+  ]
+}

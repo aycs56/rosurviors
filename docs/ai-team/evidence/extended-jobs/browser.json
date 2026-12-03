@@ -1,0 +1,306 @@
+{
+  "ok": true,
+  "report": [
+    {
+      "job": "gunslinger",
+      "basic": {
+        "basic": "atk_gun",
+        "missing": false,
+        "casts": [
+          {
+            "id": "atk_gun",
+            "casts": 1
+          }
+        ]
+      },
+      "skills": [
+        {
+          "id": "triple_action",
+          "damage": 147,
+          "casts": 3,
+          "speed": 0,
+          "stageSeconds": 18.083333333333588,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 1.9565774804905312,
+          "casting": false
+        },
+        {
+          "id": "rapid_shower",
+          "damage": 146,
+          "casts": 2,
+          "speed": 0,
+          "stageSeconds": 28.08333333333302,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 1.9431995540691336,
+          "casting": false
+        },
+        {
+          "id": "spread_attack",
+          "damage": 349,
+          "casts": 1,
+          "speed": 0,
+          "stageSeconds": 29.116666666666294,
+          "state": "levelup",
+          "dead": false,
+          "trap": -1,
+          "timer": 6.929821627647718,
+          "casting": false
+        },
+        {
+          "id": "desperado",
+          "damage": 305,
+          "casts": 1,
+          "speed": 0,
+          "stageSeconds": 39.11666666666573,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 1.9363991081380654,
+          "casting": false
+        },
+        {
+          "id": "ground_drift",
+          "damage": 982,
+          "casts": 1,
+          "speed": 0,
+          "stageSeconds": 49.11666666666516,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 4.933110367892891,
+          "casting": false
+        },
+        {
+          "id": "tracking",
+          "damage": 116,
+          "casts": 1,
+          "speed": 0,
+          "stageSeconds": 59.11666666666459,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 1.933110367892902,
+          "casting": false
+        }
+      ],
+      "checks": [
+        "unlocked creation card",
+        "ordinary starter equipment saved",
+        "real rendered combat",
+        "all active skills in controlled browser arena",
+        "settlement saved",
+        "reload character retained"
+      ],
+      "errors": [],
+      "sceneAborts": [
+        {
+          "path": "/assets/maps/prontera_plaza/atlas.png",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "assetErrors": [],
+      "failedApi": []
+    },
+    {
+      "job": "taekwon",
+      "basic": {
+        "basic": "atk_fist",
+        "missing": false,
+        "casts": [
+          {
+            "id": "atk_fist",
+            "casts": 0
+          }
+        ]
+      },
+      "skills": [
+        {
+          "id": "tornado_kick",
+          "damage": 205,
+          "casts": 2,
+          "speed": 0,
+          "stageSeconds": 18.083333333333588,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 5.913154960981055,
+          "casting": false
+        },
+        {
+          "id": "heel_drop",
+          "damage": 88,
+          "casts": 2,
+          "speed": 0,
+          "stageSeconds": 28.08333333333302,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 1.9431995540691336,
+          "casting": false
+        },
+        {
+          "id": "roundhouse",
+          "damage": 227,
+          "casts": 1,
+          "speed": 0,
+          "stageSeconds": 29.116666666666294,
+          "state": "levelup",
+          "dead": false,
+          "trap": -1,
+          "timer": 6.929821627647718,
+          "casting": false
+        },
+        {
+          "id": "counter_kick",
+          "damage": 794,
+          "casts": 2,
+          "speed": 0,
+          "stageSeconds": 39.11666666666573,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 2.0598662207358,
+          "casting": false
+        },
+        {
+          "id": "sprint",
+          "damage": 0,
+          "casts": 1,
+          "speed": 0.35,
+          "stageSeconds": 49.11666666666516,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 7.896265328873732,
+          "casting": false
+        }
+      ],
+      "checks": [
+        "unlocked creation card",
+        "ordinary starter equipment saved",
+        "real rendered combat",
+        "all active skills in controlled browser arena",
+        "settlement saved",
+        "reload character retained"
+      ],
+      "errors": [],
+      "sceneAborts": [
+        {
+          "path": "/assets/maps/prontera_plaza/models/t8.png",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/maps/prontera_plaza/models/t6.png",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/maps/prontera_plaza/models/t7.png",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/maps/prontera_plaza/models/t5.png",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "assetErrors": [],
+      "failedApi": []
+    },
+    {
+      "job": "ninja",
+      "basic": {
+        "basic": "atk_dagger",
+        "missing": false,
+        "casts": [
+          {
+            "id": "atk_dagger",
+            "casts": 0
+          }
+        ]
+      },
+      "skills": [
+        {
+          "id": "shuriken",
+          "damage": 75,
+          "casts": 3,
+          "speed": 0,
+          "stageSeconds": 18.083333333333588,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 1.9565774804905312,
+          "casting": false
+        },
+        {
+          "id": "kunai",
+          "damage": 160,
+          "casts": 3,
+          "speed": 0,
+          "stageSeconds": 28.08333333333302,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 4.916555183946488,
+          "casting": false
+        },
+        {
+          "id": "huuma",
+          "damage": 312,
+          "casts": 1,
+          "speed": 0,
+          "stageSeconds": 31.08333333333285,
+          "state": "levelup",
+          "dead": false,
+          "trap": -1,
+          "timer": 6.946488294314385,
+          "casting": false
+        },
+        {
+          "id": "flaming_petals",
+          "damage": 368,
+          "casts": 1,
+          "speed": 0,
+          "stageSeconds": 41.083333333332284,
+          "state": "playing",
+          "dead": false,
+          "trap": -1,
+          "timer": 4.933110367892891,
+          "casting": false
+        },
+        {
+          "id": "lightning_strike",
+          "damage": 929,
+          "casts": 1,
+          "speed": 0,
+          "stageSeconds": 47.09999999999861,
+          "state": "levelup",
+          "dead": false,
+          "trap": -1,
+          "timer": 10.903065774804855,
+          "casting": false
+        }
+      ],
+      "checks": [
+        "unlocked creation card",
+        "ordinary starter equipment saved",
+        "real rendered combat",
+        "all active skills in controlled browser arena",
+        "settlement saved",
+        "reload character retained"
+      ],
+      "errors": [],
+      "sceneAborts": [
+        {
+          "path": "/assets/maps/prontera_plaza/shadow.png",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "assetErrors": [],
+      "failedApi": []
+    }
+  ],
+  "scope": "QA accounts only; eight seconds ordinary combat per job; up to 600 fixed updates per skill, some pause at levelup after a verified hit; not full-length playthroughs"
+}

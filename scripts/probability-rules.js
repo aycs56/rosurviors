@@ -1,10 +1,12 @@
 // Shared by the browser and original Node engine; settings originate at the server.
 const localProbabilityDefaults=__PROBABILITY_DEFAULTS__;
-let localCurrentRates={version:0,values:{...localProbabilityDefaults},targetCardCap:15};
-let localRunRates={version:0,values:{...localProbabilityDefaults},targetCardCap:15};
+let localCurrentRates={version:0,values:{...localProbabilityDefaults},targetCardCap:15,extendedTalentRules:1};
+let localRunRates={version:0,values:{...localProbabilityDefaults},targetCardCap:15,extendedTalentRules:1};
 // Some skill definitions are instantiated while the preserved module is loading.
 // A hoisted scalar avoids touching the later snapshot initialization in that phase.
 var localActiveTargetCap;
+var localActiveExtendedTalentRules;
+export function localExtendedTalentVersion(){return localActiveExtendedTalentRules??1;}
 export function localCardTargetLimit(){return localActiveTargetCap??15;}
 export function localExperienceValues(snapshot){
   if(snapshot==null)return {base:1,job:1};
@@ -24,14 +26,16 @@ export function localSetProbabilities(snapshot,scope='current') {
   for(const prefix of ['drop.normalGear','drop.bossOtherGear'])if(values[prefix+'Min']>values[prefix+'Max'])throw Error('bad');
   for(let ball=0;ball<3;ball++)if(keys.filter(k=>k.startsWith(`gacha.weight.${ball}.`)).reduce((n,k)=>n+values[k],0)<=0)throw Error('bad');
   if(snapshot.targetCardCap!==undefined&&snapshot.targetCardCap!==15)throw Error('bad');
+  if(snapshot.extendedTalentRules!==undefined&&snapshot.extendedTalentRules!==1)throw Error('bad');
   const safe={version:snapshot.version,values:{...values},
     ...(snapshot.experience!==undefined?{experience:localExperienceSnapshot(snapshot.experience)}:{}),
-    ...(snapshot.targetCardCap!==undefined?{targetCardCap:snapshot.targetCardCap}:{})};
-  if(scope==='run'){localRunRates=safe;localActiveTargetCap=safe.targetCardCap??4;}else localCurrentRates=safe;
+    ...(snapshot.targetCardCap!==undefined?{targetCardCap:snapshot.targetCardCap}:{}),
+    ...(snapshot.extendedTalentRules!==undefined?{extendedTalentRules:1}:{})};
+  if(scope==='run'){localRunRates=safe;localActiveTargetCap=safe.targetCardCap??4;localActiveExtendedTalentRules=safe.extendedTalentRules??0;}else localCurrentRates=safe;
 }
 export function localRunProbability(key,values=localRunRates.values){return values[key]/100;}
 export function localCurrentProbability(key){return localCurrentRates.values[key];}
-export function localProbabilitySnapshot(scope='run'){const s=scope==='run'?localRunRates:localCurrentRates;return {version:s.version,values:{...s.values},...(s.experience!==undefined?{experience:localExperienceSnapshot(s.experience)}:{}),...(s.targetCardCap!==undefined?{targetCardCap:s.targetCardCap}:{})};}
+export function localProbabilitySnapshot(scope='run'){const s=scope==='run'?localRunRates:localCurrentRates;return {version:s.version,values:{...s.values},...(s.experience!==undefined?{experience:localExperienceSnapshot(s.experience)}:{}),...(s.targetCardCap!==undefined?{targetCardCap:s.targetCardCap}:{}),...(s.extendedTalentRules!==undefined?{extendedTalentRules:1}:{})};}
 export function localWeightedCosmetic(ball,ids,random=Math.random){
   const weights=ids.map(id=>localCurrentRates.values[`gacha.weight.${ball}.${id}`]);
   if(weights.some(v=>!Number.isInteger(v)||v<0))throw Error('bad');

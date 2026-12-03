@@ -1,7 +1,7 @@
 // The existing integration mail is claimed through visible player UI.
 const path=require('node:path');
 const assert=require('node:assert/strict');
-module.exports=async function playerMailbox({browser,origin,player,title,evidence,expectedKafra=0,journey,existingCharacter=false}){
+module.exports=async function playerMailbox({browser,origin,player,title,evidence,expectedKafra=0,journey,existingCharacter=false,createCharacter}){
  assert.ok(/^http:\/\/127\.0\.0\.1:\d+$/.test(origin)&&!/:8787$/.test(origin));
  const context=await browser.newContext({viewport:{width:1440,height:1000},locale:'zh-TW'});
  const page=await context.newPage(),errors=[],failed=[],requests=[];
@@ -23,8 +23,9 @@ module.exports=async function playerMailbox({browser,origin,player,title,evidenc
   await page.screenshot({path:path.join(evidence,'player-ready.png')});
   await page.locator('#sp-play').click();
   await page.locator('#charselect').waitFor({state:'visible'});
-  if(!existingCharacter){await page.locator('#btn-create').click();await page.locator('#cc-name').fill('QA旅人');await page.locator('#cc-ok').click();}
-  await page.locator('#charcreate').waitFor({state:'hidden'});await page.locator('#btn-play').click();
+  let createdSlot;
+  if(!existingCharacter){const empty=page.locator('#slots .slot.empty').first();createdSlot=await empty.getAttribute('data-i');await empty.click();await page.locator('#btn-create').click();if(createCharacter)await createCharacter(page);else await page.locator('#cc-name').fill('QA旅人');await page.locator('#cc-ok').click();}
+  await page.locator('#charcreate').waitFor({state:'hidden'});if(createdSlot!==undefined)await page.locator('#slots .slot[data-i="'+createdSlot+'"]').click();await page.locator('#btn-play').click();
   await page.locator('body.in-lobby').waitFor({state:'visible',timeout:45000});
   const later=page.getByRole('button',{name:'現在不要',exact:true});
   // Once in town, dismiss this prompt explicitly; otherwise its interceptor

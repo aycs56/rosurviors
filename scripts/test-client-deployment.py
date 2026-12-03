@@ -22,7 +22,7 @@ class ClientDeploymentTests(unittest.TestCase):
         for name in ['prepare-client.py','second-jobs.js','loot-recovery.js','native-api.js','native-simulation-api.js','talent-tier.js','asset-loading.js','mail-rules.js','prepare-probability-client.py','probability-rules.js','prepare-mail-client.py','mail-affixes.js','prepare-progression-client.py']:
             shutil.copy2(ROOT/'scripts'/name,self.root/'scripts'/name)
         shutil.copy2(ROOT/'probability-defaults.json',self.root/'probability-defaults.json')
-        for name in ('prepare-party-client.py','party-loot-client.js'):
+        for name in ('prepare-party-client.py','party-loot-client.js','prepare-extended-jobs.py'):
             shutil.copy2(ROOT/'scripts'/name,self.root/'scripts'/name)
 
     def tearDown(self): self.temp.cleanup()

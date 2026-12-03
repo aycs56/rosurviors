@@ -1,0 +1,43 @@
+red.log
+[{"job":"gunslinger","locked":true,"wiki":false,"start":"triple_action","skills":[{"id":"triple_action","kind":"weapon","create":"function"},{"id":"rapid_shower","kind":"weapon","create":"function"},{"id":"spread_attack","kind":"weapon","create":"function"},{"id":"desperado","kind":"weapon","create":"function"},{"id":"ground_drift","kind":"weapon","create":"function"},{"id":"tracking","kind":"weapon","create":"function"}],"talents":47},{"job":"taekwon","locked":true,"wiki":false,"start":"tornado_kick","skills":[{"id":"tornado_kick","kind":"weapon","create":"function"},{"id":"heel_drop","kind":"weapon","create":"function"},{"id":"roundhouse","kind":"weapon","create":"function"},{"id":"counter_kick","kind":"weapon","create":"function"},{"id":"sprint","kind":"weapon","create":"function"}],"talents":46},{"job":"ninja","locked":true,"wiki":false,"start":"shuriken","skills":[{"id":"shuriken","kind":"weapon","create":"function"},{"id":"kunai","kind":"weapon","create":"function"},{"id":"huuma","kind":"weapon","create":"function"},{"id":"flaming_petals","kind":"weapon","create":"function"},{"id":"lightning_strike","kind":"weapon","create":"function"}],"talents":46}]
+node.exe : node:internal/modules/run_main:107
+位於 線路:2 字元:157
++ ... lyContinue; & var/runtime/node-v24.19.0-win-x64/node.exe scripts/test ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: gunslinger must be selectable without account unlocks
+
+true !== false
+
+    at file:///D:/coffee-surviors/scripts/test-extended-jobs.mjs:26:35 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: true,
+  expected: false,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.19.0
+
+red-talents.log
+[{"job":"gunslinger","locked":true,"wiki":false,"start":"triple_action","skills":[{"id":"triple_action","kind":"weapon","create":"function"},{"id":"rapid_shower","kind":"weapon","create":"function"},{"id":"spread_attack","kind":"weapon","create":"function"},{"id":"desperado","kind":"weapon","create":"function"},{"id":"ground_drift","kind":"weapon","create":"function"},{"id":"tracking","kind":"weapon","create":"function"}],"talents":47},{"job":"taekwon","locked":true,"wiki":false,"start":"tornado_kick","skills":[{"id":"tornado_kick","kind":"weapon","create":"function"},{"id":"heel_drop","kind":"weapon","create":"function"},{"id":"roundhouse","kind":"weapon","create":"function"},{"id":"counter_kick","kind":"weapon","create":"function"},{"id":"sprint","kind":"weapon","create":"function"}],"talents":46},{"job":"ninja","locked":true,"wiki":false,"start":"shuriken","skills":[{"id":"shuriken","kind":"weapon","create":"function"},{"id":"kunai","kind":"weapon","create":"function"},{"id":"huuma","kind":"weapon","create":"function"},{"id":"flaming_petals","kind":"weapon","create":"function"},{"id":"lightning_strike","kind":"weapon","create":"function"}],"talents":46}]
+node.exe : Heel reach talent must reach a previously unreachable enemy
+位於 線路:2 字元:90
++ ... T_ONLY='1'; & var/runtime/node-v24.19.0-win-x64/node.exe scripts/test ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Heel reach tale...reachable enemy:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+0 !== 1
+
+
+0 !== 1
+
+    at file:///D:/coffee-surviors/scripts/test-extended-jobs.mjs:74:70

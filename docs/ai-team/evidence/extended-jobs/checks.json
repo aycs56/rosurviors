@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "baseline": "9f27dac",
+  "nativeCombatCases": 38,
+  "talentBranches": 9,
+  "activeSkillsBrowser": 16,
+  "legacyReplayChecks": 48,
+  "buildChecks": 3,
+  "probabilityFields": 69,
+  "invalidProbabilityCases": 483,
+  "recoveryScenarios": 7,
+  "targetCardSkills": 59,
+  "targetCardUpgrades": 885,
+  "legacyCardRolls": 33600,
+  "experienceCombinations": 7,
+  "independentReview": "passed after legacy snapshot and damage attribution fixes",
+  "productionHealth": true,
+  "qaDatabaseStopped": true,
+  "scope": "See extended-jobs-release.md; controlled arenas and replay, not full long-run balance"
+}

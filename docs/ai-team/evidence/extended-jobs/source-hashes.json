@@ -1,0 +1,14 @@
+{
+  "scripts/prepare-extended-jobs.py": "bc4ad829e18cdc8c156d6f204e0404ad7d8ee6c4e0e365faf0d3886da3c0f88a",
+  "scripts/prepare-client.py": "020f576716f0fa175fa369688ca1828953b6325cf9419258e4dc6fb40ef0f349",
+  "scripts/probability-rules.js": "437a1a479a1f27ee35aa7c200fa39bc0a75b3e079ecf4555bc4a268696e2438f",
+  "probability_settings.py": "7e4a02c5ef157d8c88b0869a4997c197b1e9299fbfd827100687e5c79a9883cf",
+  "scripts/test-extended-jobs.mjs": "257f972d3e0edd62e7f0909e4722a8e102c4176f6532e3289fa2808610728731",
+  "scripts/test-extended-jobs-ui.cjs": "42c06399a7927da385b82ee34dc80cb57ef63c2eda5ec6c230ebf1d63fa2aa47",
+  "scripts/test-extended-jobs-ui.py": "32e6c78e80cc867108c1b5e96cc4402fe7102c083d5be0b807ad7c7809941fbe",
+  "scripts/test-game-boot.cjs": "cf96b549a3218de35d6e0d9c5022178793c199d9bf067d0734fe757f030a970a",
+  "scripts/test-client-deployment.py": "82ff8e7b3eabe77e2d6483b0978cab9ca648cef2a095d1aed972b26f43d05e49",
+  "client/build/main-BhDiOjbR.js": "942fd8a14d883629f60e8a2d2a565f6f203412372d22c701606b184b7a4a174a",
+  "client/build/soul_linker-B1Cg7XXW.js": "ff6eaddf536880c1ecb7f8496b4090278adfa5e1e2b77c54f24fb5c4ec79723f",
+  "native-engine.mjs": "570b5775278e615ffcbb2d193925c514a994a68ef446dbb2afd775776c4fea93"
+}
