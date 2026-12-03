@@ -110,3 +110,8 @@ Profile game／web-admin，risk high，depth deep；變更 UI、API、持久資�
 
 ## GitHub交付（2026-12-03）
 使用者明示目標aycs56/rosurviors，主代理依finishing-a-development-branch與project-work-governance完成來源、身分、remote、敏感樣式與大小檢查。目標為空公開倉庫，已驗證aycs56有push權限；本地程式提交`9b8207ceae4c40953554780ee6494b998dba35a8`，原origin保留為upstream。發布文件同步提交後僅推送master:main，不force；完成時比對遠端SHA與HEAD。原正式服務不需重啟，Skill未修改、沒有新增代理或額外模型呼叫。
+# v12／V1.4 設計檢查點（2026-12-03）
+
+承接R34–R40，game／web-admin、risk high（設定與獎勵持久化）、範圍UI／API／原生規則／資料。已讀功能主檔、工作規範、既有CEO報告與正式來源；沿用模型／框架／風格，不改Skill或跨廠商調度。主會話依ai-dev-team-orchestrator、brainstorming、html-mockup-sketcher、ui-component-demo參考、speak-human-tw、Taste／既有impeccable檢查進行來源探索與設計。既有review_private_access執行Skill要求的唯讀獨立設計／覆蓋審查，沒有外部CLI或新增模型設定。
+
+扭蛋粒度已取得使用者回覆：三池各自卡片／外觀比例、池內等機率。R34明確缺陷已修正CSS；新增17項設定、附件品質／精煉及49外觀完成記憶體預覽及51項瀏覽器／版面斷言，尚待視覺確認。目錄示例遺漏魔珠／碎片的review發現已補；一次hashchange未等待測試時序已定位重驗。正式admin8790當時停止，沒有啟動／登入或修改正式DB；正式遊戲不重啟。詳細來源、限制與版本見probability-mail-v12.md、ui-ux-spec.md及mail-v1.4-review.md。

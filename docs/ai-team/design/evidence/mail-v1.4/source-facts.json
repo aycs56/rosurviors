@@ -1,0 +1,352 @@
+{
+  "incense": {
+    "id": 7555,
+    "name": "Green Incense"
+  },
+  "pools": [
+    {
+      "ball": 0,
+      "name": "赤龍魔珠",
+      "currency": 25761,
+      "fragment": 22682,
+      "fragmentName": "紅色水晶碎片",
+      "cards": [
+        {
+          "id": 4210,
+          "name": "邪骸浪人卡片"
+        },
+        {
+          "id": 4259,
+          "name": "機木人卡片"
+        },
+        {
+          "id": 4227,
+          "name": "彈簧兔卡片"
+        },
+        {
+          "id": 4217,
+          "name": "猴桃木卡片"
+        }
+      ],
+      "cosmetics": [
+        {
+          "id": 2270,
+          "name": "草葉",
+          "image": "items/2270.png"
+        },
+        {
+          "id": 5062,
+          "name": "遮陽帽",
+          "image": "items/5062.png"
+        },
+        {
+          "id": 5064,
+          "name": "變身樹葉",
+          "image": "items/5064.png"
+        },
+        {
+          "id": 5126,
+          "name": "摩菲斯的頭巾",
+          "image": "items/5126.png"
+        },
+        {
+          "id": 5177,
+          "name": "獅子假面",
+          "image": "items/5177.png"
+        },
+        {
+          "id": 5213,
+          "name": "兔女郎髮圈",
+          "image": "items/5213.png"
+        },
+        {
+          "id": 5360,
+          "name": "修咖巴殷的黑貓耳朵",
+          "image": "items/5360.png"
+        },
+        {
+          "id": 5370,
+          "name": "蘭花頭飾",
+          "image": "items/5370.png"
+        },
+        {
+          "id": 5451,
+          "name": "黃金龍頭盔",
+          "image": "items/5451.png"
+        },
+        {
+          "id": 5452,
+          "name": "白銀龍頭盔",
+          "image": "items/5452.png"
+        },
+        {
+          "id": 5453,
+          "name": "青銅龍頭盔",
+          "image": "items/5453.png"
+        },
+        {
+          "id": 5531,
+          "name": "寶寶龍帽子",
+          "image": "items/5531.png"
+        },
+        {
+          "id": 5867,
+          "name": "睡貓",
+          "image": "items/5867.png"
+        },
+        {
+          "id": 5870,
+          "name": "兔耳蛋殼帽",
+          "image": "items/5870.png"
+        },
+        {
+          "id": 18691,
+          "name": "昇天黑龍",
+          "image": "items/18691.png"
+        },
+        {
+          "id": 18703,
+          "name": "草梗",
+          "image": "items/18703.png"
+        },
+        {
+          "id": 18707,
+          "name": "食人花頭飾",
+          "image": "items/18707.png"
+        },
+        {
+          "id": 18718,
+          "name": "玫瑰花髮圈",
+          "image": "items/18718.png"
+        },
+        {
+          "id": 19040,
+          "name": "竹葉帽子",
+          "image": "items/19040.png"
+        },
+        {
+          "id": 19465,
+          "name": "黃色櫻花帽",
+          "image": "items/19465.png"
+        },
+        {
+          "id": 19998,
+          "name": "(服飾)龍龜帽",
+          "image": "items/19998.png"
+        },
+        {
+          "id": 20033,
+          "name": "(服飾)道士冠",
+          "image": "items/20033.png"
+        },
+        {
+          "id": 20081,
+          "name": "(服飾)金屬龍頭盔",
+          "image": "items/20081.png"
+        },
+        {
+          "id": 20450,
+          "name": "(服飾)魅力牡丹頭飾",
+          "image": "items/20450.png"
+        },
+        {
+          "id": 31766,
+          "name": "(服飾)大牡丹花髮飾",
+          "image": "items/31766.png"
+        },
+        {
+          "id": 31798,
+          "name": "(服飾)貓熊寶貝",
+          "image": "items/31798.png"
+        },
+        {
+          "id": 31799,
+          "name": "(服飾)北極熊髮箍",
+          "image": "items/31799.png"
+        },
+        {
+          "id": 400633,
+          "name": "(服飾)牡丹帽",
+          "image": "items/400633.png"
+        },
+        {
+          "id": 400745,
+          "name": "(服飾)神龍大俠帽",
+          "image": "items/400745.png"
+        },
+        {
+          "id": 400919,
+          "name": "(服飾)花瓣兜帽",
+          "image": "items/400919.png"
+        },
+        {
+          "id": 410212,
+          "name": "(服飾)深淵湖水龍寶寶",
+          "image": "items/410212.png"
+        }
+      ]
+    },
+    {
+      "ball": 1,
+      "name": "銀龍魔珠",
+      "currency": 25764,
+      "fragment": 6481,
+      "fragmentName": "神聖岩石碎片",
+      "cards": [
+        {
+          "id": 4372,
+          "name": "白素貞卡片"
+        }
+      ],
+      "cosmetics": [
+        {
+          "id": 2206,
+          "name": "婚禮頭紗",
+          "image": "items/2206.png"
+        },
+        {
+          "id": 5092,
+          "name": "修女的帽子",
+          "image": "items/5092.png"
+        },
+        {
+          "id": 5149,
+          "name": "銀色提阿拉",
+          "image": "items/5149.png"
+        },
+        {
+          "id": 5285,
+          "name": "風車頭飾",
+          "image": "items/5285.png"
+        },
+        {
+          "id": 5464,
+          "name": "素貞娃娃頭飾",
+          "image": "items/5464.png"
+        },
+        {
+          "id": 5504,
+          "name": "RO 五週年紀念頭紗",
+          "image": "items/5504.png"
+        },
+        {
+          "id": 20490,
+          "name": "(服飾)浮華浪漫髮簪(藍)",
+          "image": "items/20490.png"
+        },
+        {
+          "id": 31865,
+          "name": "(服飾)日系公主波浪雙髮辮(紫)",
+          "image": "items/31865.png"
+        },
+        {
+          "id": 400965,
+          "name": "(服飾)神聖面紗",
+          "image": "items/400965.png"
+        }
+      ]
+    },
+    {
+      "ball": 2,
+      "name": "綠龍魔珠",
+      "currency": 25759,
+      "fragment": 11723,
+      "fragmentName": "綠色水晶碎片",
+      "cards": [
+        {
+          "id": 4330,
+          "name": "墨蛇君卡片"
+        }
+      ],
+      "cosmetics": [
+        {
+          "id": 5312,
+          "name": "哎喲泰雅霸王帽",
+          "image": "items/5312.png"
+        },
+        {
+          "id": 5364,
+          "name": "墨蛇君帽子",
+          "image": "items/5364.png"
+        },
+        {
+          "id": 5366,
+          "name": "國王帽子",
+          "image": "items/5366.png"
+        },
+        {
+          "id": 5411,
+          "name": "白蛇帽子",
+          "image": "items/5411.png"
+        },
+        {
+          "id": 5911,
+          "name": "(服飾)皇家羽飾",
+          "image": "items/5911.png"
+        },
+        {
+          "id": 19103,
+          "name": "古王的王冠",
+          "image": "items/19103.png"
+        },
+        {
+          "id": 20110,
+          "name": "(服飾)盤蜷蛇帽",
+          "image": "items/20110.png"
+        },
+        {
+          "id": 400374,
+          "name": "善惡冠冕(盧恩龍爵)",
+          "image": "items/400374.png"
+        },
+        {
+          "id": 410229,
+          "name": "(服飾)蛇神的水晶",
+          "image": "items/410229.png"
+        }
+      ]
+    }
+  ],
+  "qualities": [
+    "普通",
+    "優良",
+    "稀有",
+    "史詩",
+    "傳說",
+    "聖物"
+  ],
+  "refine": [
+    100,
+    100,
+    100,
+    100,
+    90,
+    80,
+    60,
+    40,
+    30,
+    20
+  ],
+  "gear": [
+    {
+      "id": 1101,
+      "name": "長劍",
+      "refinable": false
+    },
+    {
+      "id": 1201,
+      "name": "短劍",
+      "refinable": false
+    },
+    {
+      "id": 1102,
+      "name": "#1102",
+      "refinable": false
+    },
+    {
+      "id": 1604,
+      "name": "橡木魔杖",
+      "refinable": true
+    }
+  ]
+}

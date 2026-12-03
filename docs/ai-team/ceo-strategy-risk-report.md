@@ -55,3 +55,6 @@ PM 檢查：v3 對原生部署／開機與監測為 `usable`。系統服務及�
 - [Caddy HTTPS](https://caddyserver.com/docs/automatic-https)、[Docker Windows](https://docs.docker.com/desktop/setup/install/windows-install/)、[Microsoft WSL](https://learn.microsoft.com/en-us/windows/wsl/install)：部署約束。
 - [OWASP session 管理](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)、[CSRF](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)：入口與本機 API 的保護依據。
 - [使用者指定設計參考](https://uupm.cc/demo/saas-analytics-dashboard)：已在 Chromium 實際檢視淺色背景、白色磨砂表面、藍紫重點色；不將來源宣稱當成本產品能力。
+# v12 機率與附件擴充：既有決策適用性
+
+2026-12-03：仍是同一受邀私人遊戲、Windows與現有本機管理工具，沒有付款、收費或新增服務商。沿用前述方案；本次成本／風險重點是設定前後端一致、進行中副本的版本固定及郵件獎勵不重複。採現有PG持久化與版本比對、既有管理驗證及隔離QA；不加入額外框架／常駐服務。三池總類別比例符合使用者選擇，逐物品權重不納入。PM可用本補充進行v12規劃；授權查核與原遊戲未驗證項不因新增設定而改寫為已完成。

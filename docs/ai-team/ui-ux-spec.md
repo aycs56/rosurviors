@@ -151,3 +151,38 @@ R18局部規則更新：使用者直接指定8–128，canonical新增帳號對�
 
 ## V1.3 正式交付與可讀性修正（2026-12-03）
 原確認HTML SHA256 cb78cbffc6f528df4952f8ac72bae0b3957504c16595ef7ef5780915f3b7e7cd 保留於 design/versions/mail-v1.3/mail-admin.html。產品移除設計工具列／示意資料，使用相同HTML布局、CSS、SVG及遊戲原圖。資料標籤以真實帳號與1204項目錄替代示意；寵物依唯一解鎖規則每種1份。必要disabled/hover文字對比修正同步canonical與產品，6.05:1；原風格／流程與使用者授權不變。比較與修正紀錄見 [mail-ui-review.md](mail-ui-review.md)，實圖見 evidence/mail-admin/contrast*.png。R32以使用者截圖為明確刪減指示，隱藏兩個登入社群按鈕，無新增介面。
+
+## V1.4：機率設置及郵件屬性（待確認）
+
+需求 v12／R34–R40；本次仍用 Glassmorphism。canonical 為 `design/mail-admin.html`，新增 `mail-rates.css`、`mail-rates.js`，使用 `Preview-Rates-Mail.bat` 開啟。V1.3 初版及實際交付版分別保留 `versions/mail-v1.3`、`versions/mail-v1.3-delivered`，連同 V1.4 共三個設計來源版本。原始遊戲資料與技術界線見 [來源紀錄](probability-mail-v12.md)。
+
+### 新元件決策
+
+2026-12-03 已讀 canonical Atlas 的 [Number Input](https://huangchiyu.com/Vibe-UI-Atlas/components/number-input/)、[Select](https://huangchiyu.com/Vibe-UI-Atlas/components/select/)、[Tabs](https://huangchiyu.com/Vibe-UI-Atlas/components/tabs/)，並開啟本機共享 `component-pattern-library.html#picker-range`；沿用既有 Button／Alert／Confirmation Dialog 決策。
+
+- 精確機率採 Number Input（0–100、最多三位小數），單位始終顯示、可輸入 0。不用僅有 Slider 的模糊值；無效數值保留、標示 aria-invalid 與修正提示。共用 `picker-range`。
+- 品質採六選項 Select，精煉採 +0～+10 Select；不能精煉的裝備固定 +0，旁附原因。非裝備沒有品質／精煉欄位，防止誤認為適用。共用 `picker-range`，數量沿用原整數欄。
+- 機率使用三個平行 Tabs，箭頭、Home／End 切換、aria-selected／tabpanel 同步；每個設定單項還原但整份確認儲存。獎池明細用原生 details，主要卡片與外觀機率不隱藏於明細內。共用 `navigation-disclosure`。
+- 保留既有確認對話框，列修改前後值；失敗保留草稿與重試，版本衝突返回頁面並引導重新載入。捨棄／重新載入有未保存草稿時先確認。後端 audit 是 R39 的持久驗收項目，本版沒有新增查閱紀錄頁；「最近修改」不當作完整紀錄。
+
+### 畫面與驗收對照
+
+| 需求 | 預期結果／HTML 錨點 | 實際證據與 PM 覆蓋 |
+| --- | --- | --- |
+| R34 | history/admins filters 桌面上 padding24、手機18 | `spacing-{product,admin-product}-{desktop,mobile}.png`；兩頁正式 HTML/CSS 配示意資料，沒有登入或 DB 操作 |
+| R35 | `#rate-drop` 四項、`#rate-refine` 十項，預設值與生效說明 | `rates-drop-desktop.png`、`rates-refine-desktop.png`；十級與全17項還原實際操作 |
+| R36 | `#picked-summary` 數量、六品質、+0～+10；確認與詳情保留 | `mail-quality-{desktop,mobile}.png`、`mail-detail-desktop.png`；不可精煉固定0、屬性保留通過 |
+| R37 | `#catalog` 含49外觀、三種魔珠／碎片、六扭蛋卡，外觀解鎖說明 | 目錄依目前 native engine 讀取值，圖示全存在；搜尋與選取檢查見 checks.json |
+| R38 | `#rate-gacha` 三池獨立卡片率，外觀補100%，展示單件均勻機率 | `rates-gacha-{desktop,mobile}.png`、`gacha-pool-desktop.png`；0/100與池規則通過 |
+| R39 | `#rates-confirm`、`#rates-notice`、`[data-rate-reset]` 還原／差異確認／錯誤／衝突恢復 | `rates-confirm-desktop.png`、`rates-error-desktop.png`、checks.json；持久audit待後端 |
+| R40 | 生效時機說明與 `#review-flow`；正式保存、權限及交易驗收另列 | `review-flow.png`；不把記憶體成功視為正式服務成功 |
+
+上述圖片皆在 `design/evidence/mail-v1.4/`。Chromium 151.0.7922.34、scale1、1440×1000／390×844／360×800；51 項設計／排版斷言通過，pageerror0。一次即時讀取 hashchange 之前造成測試時序失敗，待 locator 可見後重新檢查通過，紀錄保留；不是被略過的產品錯誤。正式後台8790當時未啟動，因此 R34 採正式檔案與停止 script 的靜態 fixture 渲染，未宣稱真實帳號資料驗收。
+
+### 移交與設計複查
+
+UI/UX：既有字型／色票／圓角沿用；新頁內距26px、手機18px，機率欄至少44px高，欄位框與焦點無裁切。次文字 `#52627a` 對淡底保持既有對比，disabled `#405879`／`#e3ebf7` 沿用已驗證6.05:1；實際桌面／手機圖已目視。speak-human-tw 核對本次標題、控制、範圍、還原／儲存／衝突／失敗文字，單位、0%界線、遊戲名詞未改意義。Taste 此次新頁為初次產出0修訂；列表頂距為使用者明確指定的缺陷修復1次，未另改風格。
+
+PM 由主會話對照 v12 完整需求與上述實際互動證據，設計覆蓋通過；獨立唯讀 reviewer 發現目錄未提供魔珠／碎片示例，已補實際資料並操作選取。後端 audit 與真實遊戲效果列為相依實作後驗收，未以預覽通過。最終獨立複查結果及來源雜湊登記於 `mail-v1.4-review.md`。
+
+`#review-toolbar/#review-flow`、故障／衝突／逾時模擬與示意帳號都為 design-only，正式版排除；圖示／文字／欄位與版面承接，目錄由伺服器資料取代。HTML 仍 noindex/nofollow，不引入外部資源。**V1.4 尚未取得使用者視覺確認；正式新增 API／機率／獎勵尚未實作。**

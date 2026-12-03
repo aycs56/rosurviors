@@ -1,0 +1,238 @@
+{
+  "scope": "V1.4 in-memory design; production spacing HTML/CSS fixture only",
+  "engine": "Chromium 151.0.7922.34",
+  "viewports": [
+    [
+      1440,
+      1000
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      360,
+      800
+    ]
+  ],
+  "deviceScaleFactor": 1,
+  "checks": [
+    {
+      "name": "扭蛋餘額自動更新",
+      "ok": true
+    },
+    {
+      "name": "差異確認包含三種魔珠",
+      "ok": true
+    },
+    {
+      "name": "儲存成功",
+      "ok": true
+    },
+    {
+      "name": "單項還原保留其他設定",
+      "ok": true
+    },
+    {
+      "name": "越界保留並提示",
+      "ok": true
+    },
+    {
+      "name": "空白拒絕",
+      "ok": true
+    },
+    {
+      "name": "版本衝突保留草稿",
+      "ok": true
+    },
+    {
+      "name": "衝突後可重新載入",
+      "ok": true
+    },
+    {
+      "name": "十級精煉項目",
+      "ok": true
+    },
+    {
+      "name": "頁籤鍵盤End",
+      "ok": true
+    },
+    {
+      "name": "不可精煉物品固定0",
+      "ok": true
+    },
+    {
+      "name": "全部49件外觀",
+      "ok": true
+    },
+    {
+      "name": "確認信件保留品質精煉",
+      "ok": true
+    },
+    {
+      "name": "外觀解鎖提示",
+      "ok": true
+    },
+    {
+      "name": "發送紀錄保留品質精煉",
+      "ok": true
+    },
+    {
+      "name": "歷史列表頂部24px",
+      "ok": true
+    },
+    {
+      "name": "管理員列表頂部24px",
+      "ok": true
+    },
+    {
+      "name": "390px頁面無溢出",
+      "ok": true
+    },
+    {
+      "name": "手機附件對話框無溢出",
+      "ok": true
+    },
+    {
+      "name": "360px history無溢出",
+      "ok": true
+    },
+    {
+      "name": "360px admins無溢出",
+      "ok": true
+    },
+    {
+      "name": "360px rates無溢出",
+      "ok": true
+    },
+    {
+      "name": "產品歷史列表頂距24px",
+      "ok": true
+    },
+    {
+      "name": "產品手機頂距18px",
+      "ok": true
+    },
+    {
+      "name": "儲存失敗保留草稿",
+      "ok": true
+    },
+    {
+      "name": "儲存失敗可重試",
+      "ok": true
+    },
+    {
+      "name": "全部獎池圖片載入",
+      "ok": true
+    },
+    {
+      "name": "等值小數不算設定變更",
+      "ok": true
+    },
+    {
+      "name": "還原 drop.normalGear",
+      "ok": true
+    },
+    {
+      "name": "還原 drop.bossGear",
+      "ok": true
+    },
+    {
+      "name": "還原 drop.normalCard",
+      "ok": true
+    },
+    {
+      "name": "還原 drop.bossCard",
+      "ok": true
+    },
+    {
+      "name": "還原 refine.1",
+      "ok": true
+    },
+    {
+      "name": "還原 refine.2",
+      "ok": true
+    },
+    {
+      "name": "還原 refine.3",
+      "ok": true
+    },
+    {
+      "name": "還原 refine.4",
+      "ok": true
+    },
+    {
+      "name": "還原 refine.5",
+      "ok": true
+    },
+    {
+      "name": "還原 refine.6",
+      "ok": true
+    },
+    {
+      "name": "還原 refine.7",
+      "ok": true
+    },
+    {
+      "name": "還原 refine.8",
+      "ok": true
+    },
+    {
+      "name": "還原 refine.9",
+      "ok": true
+    },
+    {
+      "name": "還原 refine.10",
+      "ok": true
+    },
+    {
+      "name": "還原 gacha.0",
+      "ok": true
+    },
+    {
+      "name": "還原 gacha.1",
+      "ok": true
+    },
+    {
+      "name": "還原 gacha.2",
+      "ok": true
+    },
+    {
+      "name": "魔珠碎片香道具皆可選",
+      "ok": true
+    },
+    {
+      "name": "扭蛋六張卡片納入目錄",
+      "ok": true
+    },
+    {
+      "name": "逾時顯示登入與提示（等待切頁）",
+      "ok": true
+    },
+    {
+      "name": "重新登入保留機率草稿",
+      "ok": true
+    },
+    {
+      "name": "產品管理員手機頂距18px",
+      "ok": true
+    },
+    {
+      "name": "產品管理員桌面頂距24px",
+      "ok": true
+    }
+  ],
+  "initialAttempt": [
+    {
+      "name": "逾時顯示登入與提示",
+      "ok": false
+    }
+  ],
+  "initialAttemptCause": "Assertion ran before asynchronous hashchange; inspected destination and reran with locator wait, no product fix required",
+  "errors": [],
+  "limits": [
+    "No probability backend, persistence, reward grant or game play verification",
+    "Admin port 8790 was stopped; spacing inspected against product files with scripts blocked and fixture rows",
+    "No real accounts or messages were changed"
+  ]
+}

@@ -6,3 +6,6 @@
 @media(max-width:700px){.table-scroll table{min-width:0;display:block}.table-scroll thead{display:none}.table-scroll tbody{display:block}.table-scroll tr{display:block;padding:14px 18px;border-bottom:1px solid #d8e2f2}.table-scroll td{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:9px 0!important;border:0;flex-wrap:wrap;text-align:right}.table-scroll td::before{content:attr(data-label);font-size:11px;color:#52627a;font-weight:400;text-align:left}.table-scroll td:first-child{display:block;text-align:left;font-size:14px}.table-scroll td:first-child::before{display:block;margin-bottom:6px}.table-scroll td small{flex-basis:100%;text-align:left}.table-scroll .row-actions{margin-left:auto}.table-scroll td.empty-cell{display:block}.filters{gap:12px}}
 /* Disabled labels retain readable contrast on the confirmed light surface. */
 button:disabled,button:disabled:hover{opacity:1;background:#e3ebf7;color:#405879;box-shadow:none;border-color:#c3cfe2}
+/* These two panels start directly with filters instead of a panel heading. */
+#screen-history .account-panel>.filters,#screen-admins .account-panel>.filters{padding-top:24px}
+@media(max-width:700px){#screen-history .account-panel>.filters,#screen-admins .account-panel>.filters{padding-top:18px}}
