@@ -17,7 +17,8 @@
     "mail-kafra-3",
     "progression-1",
     "admin-launch-1",
-    "mail-tooltip-1"
+    "mail-tooltip-1",
+    "run-settlement-1"
   ],
   "artifacts": [
     {
@@ -1313,6 +1314,56 @@
       ],
       "depends_on": [],
       "protected_reason": "Current R45 read-only item explanations and native values, paired design/product browser checks and deployment."
+    },
+    {
+      "id": "run-settlement-1",
+      "category": "test",
+      "purpose": "run-loot-story-save-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/run-settlement/checks.json",
+          "sha256": "d9dc8aff5fdb02c69f0dd7107747992dfab20769683f2241514b16ba553720de"
+        },
+        {
+          "path": "docs/ai-team/evidence/run-settlement/loot-mobile.png",
+          "sha256": "80bd970807d772568958b4f760489293a07e4a33e78cc7de897f5f74ca9f6ea3"
+        },
+        {
+          "path": "docs/ai-team/evidence/run-settlement/picked-drop.png",
+          "sha256": "b474154d0d9ee18385bdbf901e7c728d8ac105afa6004d8776f44c6b9a9b24cd"
+        },
+        {
+          "path": "docs/ai-team/evidence/run-settlement/player-boot-failure.png",
+          "sha256": "25dde6bbf2f0c892c3d5b227fa4c34dd2eea7120d483e76ba59abaab6890d4b7"
+        },
+        {
+          "path": "docs/ai-team/evidence/run-settlement/player-failure.json",
+          "sha256": "c022dab15152cb26cbb7963d9785a788315a83e3c93e0f46e79a756b03607025"
+        },
+        {
+          "path": "docs/ai-team/evidence/run-settlement/player-lobby.png",
+          "sha256": "f2dc59f29bcf736d2d0c019536dc52008043f3209a8f14fa6c3c0fb9bda6de15"
+        },
+        {
+          "path": "docs/ai-team/evidence/run-settlement/player-ready.png",
+          "sha256": "7ffb2c149d4587e0b86906bcd8ee9752b5d91f0bc67c22985113e91aa4cc0853"
+        },
+        {
+          "path": "docs/ai-team/evidence/run-settlement/production.json",
+          "sha256": "5d782e5852ff6c78490ac0a1b9789464043aaba6f0e4125062b0abd193a33db6"
+        },
+        {
+          "path": "docs/ai-team/evidence/run-settlement/source-hashes.json",
+          "sha256": "f69f928641673de35d5dd96374de06dd2014075f9867fa9e086379b2b5b4db57"
+        },
+        {
+          "path": "docs/ai-team/evidence/run-settlement/story-mobile.png",
+          "sha256": "1bff830f2a39db46cae4b0660dc328268d54e0386bb09ad963115f08b65edb0d"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "R46/R47 final browser, production and source evidence; earlier harness failure recorded as resolved in the repair note."
     }
   ]
 }

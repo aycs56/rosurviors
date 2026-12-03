@@ -13,6 +13,37 @@ export function nativeSecondJobCastleSettlement(doc,id,job) {
 }
 export function nativeTransaction(doc, b, run=null) {
   if(run?.probabilities){localSetProbabilities(run.probabilities,'current');localSetProbabilities(run.probabilities,'run');}
+  if(b.op==='storyRewardSave') {
+    // Only the save endpoint supplies an account-owned run. Never trust an
+    // inventory addition merely because the client calls it a story reward.
+    const stage=St[run?.stage],fail=()=>{throw new Error('bad')};
+    if(!stage?.story||typeof run.id!=='string')fail();
+    const next=structuredClone(b.next),before=JSON.parse(doc['account.v1']??'{}'),after=JSON.parse(next['account.v1']??'{}');
+    const old=JSON.parse(doc['characters.v1']??'[]').find(c=>c.id===run.character_id);
+    const character=JSON.parse(next['characters.v1']??'[]').find(c=>c.id===run.character_id);
+    if(!old||!character)fail();
+    const existing=new Set((before.inventory??[]).map(item=>item.uid));
+    const added=(after.inventory??[]).filter(item=>!existing.has(item.uid));
+    if(!added.length)return {baseline:doc,doc:next,changed:false};
+    if(run.story_reward_claimed||added.length!==1||!character.stagesCleared?.includes(run.stage))fail();
+    const base=Ie(old.job).base??old.job;
+    const eligible=stage.jobWeapon&&!old.storyWeapon&&!old.storyWeaponIds?.length
+      ?TE[base]??[]:stage.reward&&!localSecondJobId(old)&&!old.stagesCleared?.includes(run.stage)?[stage.reward]:[];
+    const item=added[0],tier=xn(run.stage);
+    if(!eligible.includes(item.itemId)||typeof item.uid!=='string'||!item.uid||item.uid.length>80||
+      item.quality!==Or||item.ilvl!==Mh(run.stage)||item.tier!==tier||
+      !Array.isArray(item.cards)||item.cards.length!==tg(item.itemId,Or)||item.cards.some(Boolean)||
+      Object.keys(item).some(key=>!['uid','itemId','cards','quality','affixes','ilvl','tier','unid','isNew'].includes(key)))fail();
+    if(stage.jobWeapon&&(!character.storyWeapon||JSON.stringify(character.storyWeaponIds)!==JSON.stringify([item.itemId])))fail();
+    // Attribute values are generated here, including the old client's automatic
+    // missing-story-weapon repair. The submitted affixes never grant value.
+    const reward={uid:item.uid,itemId:item.itemId,cards:item.cards,quality:Or,
+      affixes:wh(Or,tier,item.itemId,old.job),ilvl:Mh(run.stage),tier,isNew:true};
+    after.inventory=after.inventory.map(value=>value.uid===item.uid?reward:value);
+    next['account.v1']=JSON.stringify(after);
+    const baseline={...doc,'account.v1':JSON.stringify({...before,inventory:[...(before.inventory??[]),reward]})};
+    return {baseline,doc:next,changed:true,reward:{uid:reward.uid,itemId:reward.itemId}};
+  }
   if(b.op==='secondJobsMigrate') {
     const next=structuredClone(doc),chars=JSON.parse(next['characters.v1']??'[]'),changed=[];
     for(const c of chars)if(localActivateSecond(c))changed.push(c.id);

@@ -1,0 +1,106 @@
+{
+  "checks": [
+    "real pickup records one pending drop",
+    "summon-containing loot HTTP 200",
+    "settlement displays granted item",
+    "loot persisted after return",
+    "third-story settlement allows next stage",
+    "both drop and story reward persisted",
+    "story reward identified by server",
+    "pending save guard cleared",
+    "reloaded save retains both items",
+    "no page errors"
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/env",
+      "status": 200
+    },
+    {
+      "path": "/api/env",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/env",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    }
+  ],
+  "scope": "QA browser with controlled end-of-stage checkpoints; not full-duration playthrough"
+}

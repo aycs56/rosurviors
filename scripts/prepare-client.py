@@ -63,6 +63,20 @@ for sentence in (
 source,count=re.subn(r'Sa\(S\("Los 2nd jobs están en desarrollo:[^\n]+?\),"warn"\)\+','',source)
 assert count==1,'Wiki second-job status paragraph changed'
 source+='\n'+(ROOT/'scripts/second-jobs.js').read_text('utf8')
+source+='\n'+(ROOT/'scripts/loot-recovery.js').read_text('utf8')
+# A rejected settlement is pending, not a successful zero-item roll. Preserve
+# its complete request for the same server receipt when retrying after reload.
+patch_once('async function gB(a){const e=se;', 'async function gB(a){localRememberLoot(a);const e=se;')
+patch_once('await Ys();const s=await et("POST","op",{op:"loot",key:a.key,kills:a.kills,secs:a.secs,disc:a.disc,...a.dr?{dr:a.dr}:{},...a.pt?{pt:a.pt}:{},...a.mh?{mh:a.mh}:{},...a.gs?{gs:1}:{},...a.sk?{sk:a.sk}:{}});',
+           'await Ys();if(!K4())return null;const s=await et("POST","op",localLootBody(a));')
+patch_once('return nh(a.key),mB', 'return null')
+patch_once('await Ys();const t=e.rk,s=await et("POST","op",{op:"loot",key:t.key,kills:t.kills,secs:t.secs,disc:t.disc,...t.dr?{dr:t.dr}:{},...t.sk?{sk:t.sk}:{}});',
+           'await Ys();if(!K4())return;const t=e.rk,s=await et("POST","op",localLootBody(t));')
+patch_once('catch(t){se===a&&t instanceof Ot&&t.status<500&&t.status!==429&&nh(e.rk.key)}', 'catch(t){}')
+patch_once('if(Date.now()-e.at>dB)return nh(e.rk.key);', '')
+patch_once('!!Wt(se.id).claim}const aB=', '!!Wt(se.id).claim||!!Wt(se.id).late}const aB=')
+patch_once('if(ka!=null&&ka.ended||await Ys(!1,!0),!sh())return!0;',
+           'if(ka!=null&&ka.ended||await Ys(!1,!0),!sh())return!0;const pending=se&&Wt(se.id);if(pending?.late&&!pending.claim&&!Gb&&!rp){await uB(se,pending.late);if(!sh())return!0;}')
 prefix='async function et(a,e,t,s=!1){if(!Yc())throw new Error("host");'
 assert source.count(prefix)==1
 source=source.replace(prefix,prefix+'let localOperationKey=null;if((e==="op"||e.startsWith("endless/"))&&t&&!["loot","tick","runstate"].includes(t.op)&&'+local_hosts+'.includes(location.hostname)){const k="local-operation:"+e+":"+JSON.stringify(t);localOperationKey=k;let id=sessionStorage.getItem(k);if(!id){id=crypto.randomUUID();sessionStorage.setItem(k,id)}t={...t,wid:id};}')

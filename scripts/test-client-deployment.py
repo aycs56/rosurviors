@@ -19,7 +19,7 @@ class ClientDeploymentTests(unittest.TestCase):
         self.root = Path(self.temp.name)
         for path in ['reference','scripts','client']: (self.root/path).mkdir()
         for name in ['main.js','index.html','talents.js','talents.html','shared.js']: shutil.copy2(ROOT/'reference'/name,self.root/'reference'/name)
-        for name in ['prepare-client.py','second-jobs.js','native-api.js','native-simulation-api.js','talent-tier.js','asset-loading.js','mail-rules.js','prepare-probability-client.py','probability-rules.js','prepare-mail-client.py','mail-affixes.js','prepare-progression-client.py']:
+        for name in ['prepare-client.py','second-jobs.js','loot-recovery.js','native-api.js','native-simulation-api.js','talent-tier.js','asset-loading.js','mail-rules.js','prepare-probability-client.py','probability-rules.js','prepare-mail-client.py','mail-affixes.js','prepare-progression-client.py']:
             shutil.copy2(ROOT/'scripts'/name,self.root/'scripts'/name)
         shutil.copy2(ROOT/'probability-defaults.json',self.root/'probability-defaults.json')
 

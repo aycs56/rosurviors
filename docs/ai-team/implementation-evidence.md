@@ -1,5 +1,9 @@
 # 私人入口與原生服務驗證紀錄
 
+## R46–R47 正式交付（2026-12-03）
+
+拾取結算與第三關保存修復已部署。以原函式／真PG先重現kills400、authority403及假空掉落；9項PG、前端恢復測試、9項鄰接Python、機率／進度回歸與10項實際瀏覽器checkpoint通過，手機實圖已檢視。獨立審查發現並修正故事重領與城堡資格；最終複審無阻擋。正式pg_dump與舊產物備份後正常服務重啟，HTTPS三次SHA相同、no-store、匿名401及健康通過。完整原因、命令、初期fixture失敗、驗收界線與證據見[結算修復](run-settlement-repair.md)。本輪僅本地提交，未推送遠端。
+
 2026-12-02；任務 coffee-private-access-20261202。基準／HEAD `d5f62828e0ecf0994a880bba2ffe0443002394e6`，現有 master 工作樹，未建立 worktree。依需求 v5、已確認 V1.1 設計；使用者指示「確認這版繼續實作，但 咖啡 RO 改成 堯 の RO」。原 V1 在 `design/versions/v1/`。
 
 ## 完成與證據

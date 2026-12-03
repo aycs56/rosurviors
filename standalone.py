@@ -88,6 +88,13 @@ def validate_projection(old_doc,new_doc):
     if len(after)!=len(new.get('inventory',[])) or not set(before)<=set(after):raise Reject('authority',403)
     existing={c['id'] for c in json.loads(old_doc.get('characters.v1','[]'))}
     chars={c['id']:c for c in json.loads(new_doc.get('characters.v1','[]'))}
+    for previous in json.loads(old_doc.get('characters.v1','[]')):
+        character=chars.get(previous['id'])
+        if not character:continue
+        if previous.get('storyWeapon') and not character.get('storyWeapon'):raise Reject('authority',403)
+        if previous.get('storyWeaponIds') and previous['storyWeaponIds']!=character.get('storyWeaponIds'):raise Reject('authority',403)
+        completed={stage for stage in previous.get('stagesCleared',[]) if RULES['stages'].get(stage,{}).get('story')}
+        if not completed<=set(character.get('stagesCleared',[])):raise Reject('authority',403)
     for uid,item in after.items():
         if uid in before:
             for field in ('itemId','quality','affixes','ilvl','tier','refine'):
@@ -169,7 +176,6 @@ def dispatch(method,action,b,token):
                     if v is None: doc.pop(k,None)
                     else: doc[k]=v
                 valid_doc(doc)
-            validate_projection(a['doc'],doc)
             proof=None
             if b.get('run'):
                 if not isinstance(b['run'],str) or not 1<=len(b['run'])<=80:raise Reject('bad')
@@ -177,6 +183,12 @@ def dispatch(method,action,b,token):
             elif isinstance(b.get('rk'),dict):
                 if not isinstance(b['rk'].get('key'),str) or not 1<=len(b['rk']['key'])<=80:raise Reject('bad')
                 proof=con.execute('SELECT * FROM localro.runs WHERE key=%s AND account=%s',(b['rk'].get('key'),aid)).fetchone()
+            projection_base=a['doc'];story_changed=False
+            if proof and RULES['stages'].get(proof['stage'],{}).get('story'):
+                claimed=con.execute("SELECT 1 FROM localro.runs WHERE account=%s AND character_id=%s AND stage=%s AND result ? 'storyReward' LIMIT 1",(aid,proof['character_id'],proof['stage'])).fetchone()
+                story=native(a['doc'],{'op':'storyRewardSave','next':doc},proof|{'story_reward_claimed':bool(claimed)})
+                projection_base=story['baseline'];doc=valid_doc(story['doc']);story_changed=story['changed']
+            validate_projection(projection_base,doc)
             native(a['doc'],{'op':'secondJobsValidate','next':doc,'castle':bool(proof and proof['stage']=='prt_castle'),'growth':bool(proof)})
             before_chars={c['id']:c for c in json.loads(a['doc'].get('characters.v1','[]'))}
             for character in json.loads(doc.get('characters.v1','[]')):
@@ -186,9 +198,16 @@ def dispatch(method,action,b,token):
             if b.get('run'):
                 run=con.execute('SELECT * FROM localro.runs WHERE id=%s AND account=%s FOR UPDATE',(b['run'],aid)).fetchone()
                 if not run: raise Reject('run',403)
-                con.execute('UPDATE localro.runs SET result=coalesce(result,%s) WHERE id=%s',(Jsonb({'settled':True}),run['id']))
+                if story_changed:
+                    con.execute("UPDATE localro.runs SET result=coalesce(result,'{}'::jsonb)||%s WHERE id=%s",(Jsonb({'settled':True,'storyReward':story['reward']}),run['id']))
+                else:
+                    con.execute('UPDATE localro.runs SET result=coalesce(result,%s) WHERE id=%s',(Jsonb({'settled':True}),run['id']))
+            elif story_changed:
+                # rk is used by an in-flight autosave; preserve the same receipt
+                # even if the final explicit run claim follows later.
+                con.execute("UPDATE localro.runs SET result=coalesce(result,'{}'::jsonb)||%s WHERE id=%s",(Jsonb({'storyReward':story['reward']}),proof['id']))
             row=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(doc),aid)).fetchone()
-            reply=client_reply({'rev':row['rev']})
+            reply=client_reply({'rev':row['rev'],**({'doc':doc} if story_changed else {})})
             con.execute('INSERT INTO localro.writes VALUES(%s,%s,%s,%s)',(aid,wid,digest,Jsonb(reply)))
             return reply
         if action in ('enter','env','questions/decline'):return {'ok':True}
@@ -248,7 +267,7 @@ def dispatch(method,action,b,token):
                 validate_run(r,b)
                 result=native(a['doc'],b,r|{'cap':run_cap(r['stage'],r['request'])})
                 a=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(result['doc']),aid)).fetchone()
-                receipt={'granted':result['granted'],'intent':intent}
+                receipt=(r['result'] or {})|{'granted':result['granted'],'intent':intent}
                 con.execute('UPDATE localro.runs SET result=%s WHERE id=%s',(Jsonb(receipt),r['id']))
                 return save_reply(a)|{'granted':result['granted']}
             wid=b.get('wid')
@@ -322,6 +341,14 @@ def run_cap(stage,request):
     if type(mult) not in (int,float) or not math.isfinite(mult) or not 1<=mult<=20:raise Reject('bad')
     return {'mob':max(4,math.ceil(4*mult)),'card':4,'boss':{RULES['monsters'][b['id']].get('group',b['id']):max(1,RULES['monsters'][b['id']].get('lootRolls',1)) for b in definition.get('bosses',[])}}
 
+# Preserved Sc/WF boss skills create these enemies outside waves.pool. Keep
+# this stage-scoped: a valid kill of a summon must not reject the whole reward.
+RUN_SUMMONS={
+    'prontera':{'chonchon'},  # Sc.dragon_fly / Kt
+    'byalan':{'kraken_leg'},  # Sc.kraken and WF.kraken / Kt
+    'geffen':{'argiope_egg','argiope_spawn','kobold_banner','kobold_runner'},  # wF/rF/lF
+}
+
 def validate_run(run,body):
     stage=RULES['stages'].get(run['stage'])
     if not stage:raise Reject('stage')
@@ -330,7 +357,7 @@ def validate_run(run,body):
     elapsed=time.time()-run['started'].timestamp()
     speed=run['request'].get('speed',1)
     if type(speed) is not int or speed not in (1,2,3) or seconds>elapsed*speed+10:raise Reject('clock')
-    pool={m for w in stage.get('waves',[]) for m in w['pool']}|{b['id'] for b in stage.get('bosses',[])}
+    pool={m for w in stage.get('waves',[]) for m in w['pool']}|{b['id'] for b in stage.get('bosses',[])}|RUN_SUMMONS.get(run['stage'],set())
     if any(m not in pool or type(n) is not int or n<0 for m,n in kills.items()):raise Reject('kills')
     if sum(kills.values())>max(100,seconds*100):raise Reject('kills')
 

@@ -1,0 +1,8 @@
+{
+  "native-engine.mjs": "38762e9b6f60068930764aeba5c3ecf93473faac264c96adf38ed0c688006f1f",
+  "client/build/main-BhDiOjbR.js": "3e2b48bdf3559967c7c62c00118e8dbb773bb3afca83ffd841cecc9153d7705b",
+  "standalone.py": "540d0abcded3929a88984db4eab81748427419cf9bff9974426d661e6a0b9d19",
+  "scripts/native-api.js": "055057aaff62fadd266cf15480c35cff9926f7ae1f8fda96af40dd913c385072",
+  "scripts/prepare-client.py": "b8744432e9af569b98e2000e12325024cda66d670d2f797d95e31e499ebe831c",
+  "scripts/loot-recovery.js": "f04cf0d810be16b91204d8255724d78a77dde5a917564f9d307786cd53dd7958"
+}

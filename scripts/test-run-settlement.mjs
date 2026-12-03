@@ -1,0 +1,28 @@
+// Exercise the preserved settlement functions, not hand-authored save shapes.
+import './native-host.mjs';
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {resolve,dirname} from 'node:path';
+import {pathToFileURL} from 'node:url';
+const engine=resolve(process.env.COFFEE_ENGINE_PATH||'native-engine.mjs');
+const work=resolve('var/run-settlement-test');mkdirSync(work,{recursive:true});
+const build=resolve(dirname(engine),'client/build');
+let source=readFileSync(engine,'utf8').replaceAll('from"./client/build/','from"'+pathToFileURL(build).href+'/');
+source+='\nexport const settlementQA={RI,ng,Fu,Wc,js,qw,q3,$w,St};\n';
+writeFileSync(resolve(work,'engine.mjs'),source);
+const {settlementQA:p}=await import(pathToFileURL(resolve(work,'engine.mjs')));
+const char={...p.RI('mage',false),id:'settlement-qa',name:'Settlement QA',job:'mage',slot:0,
+  starterGiven:true,level:12,jobLevel:20,look:{gender:'m',hair:1,hairColor:0,cloth:0},
+  record:{runs:0,wins:0,totalKills:0,bestTime:0,bestLevel:0,bestKills:0,totalTime:0}};
+const initial={'characters.v1':JSON.stringify([char]),'account.v1':JSON.stringify({inventory:[],materials:{},cards:{},kafra:0,unlocks:[]})};
+p.ng(1);p.Fu(initial);const c=p.js()[0],before=p.Wc();
+const reward=p.q3(c,'sunken_story')[0];assert.ok(reward);
+// Logged-in story rewards are unidentified until the server saves them.
+reward.affixes=[];reward.unid=true;p.$w(c,reward.id);
+p.qw(c,{time:530,level:29,kills:1489,bossKills:2,mvps:['drake'],stage:'sunken_story',win:true,
+  loot:[reward],cards:[],eggs:[],baseExp:100,jobExp:200,killsBy:{drake:1}});
+const next=p.Wc(),gear=JSON.parse(next['account.v1']).inventory;
+assert.equal(gear.length,1);assert.equal(gear[0].unid,true);
+writeFileSync(resolve(work,'story-fixture.json'),JSON.stringify({before,next,char:char.id,reward:reward.id}));
+console.log('Preserved story -> shared inventory fixture generated');
+process.exit(0);

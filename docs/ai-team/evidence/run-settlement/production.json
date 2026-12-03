@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "session": "returning",
+      "visit": 1,
+      "status": 200,
+      "sha256": "3e2b48bdf3559967c7c62c00118e8dbb773bb3afca83ffd841cecc9153d7705b",
+      "cacheControl": "no-store"
+    },
+    {
+      "session": "returning",
+      "visit": 2,
+      "status": 200,
+      "sha256": "3e2b48bdf3559967c7c62c00118e8dbb773bb3afca83ffd841cecc9153d7705b",
+      "cacheControl": "no-store"
+    },
+    {
+      "session": "fresh",
+      "visit": 1,
+      "status": 200,
+      "sha256": "3e2b48bdf3559967c7c62c00118e8dbb773bb3afca83ffd841cecc9153d7705b",
+      "cacheControl": "no-store"
+    }
+  ],
+  "anonymousAssetStatus": 401,
+  "healthy": true,
+  "entryCleanup": true,
+  "productionPlayerWrites": false,
+  "backup": "var/backups/before-run-settlement-20261203"
+}
