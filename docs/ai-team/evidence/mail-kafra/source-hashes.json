@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-03",
+  "requirement": "R41",
+  "baseCommit": "cd0b58b",
+  "scope": "Mail Kafra points with existing attachment UI and actual player claim",
+  "tests": {
+    "mailPostgresMethods": 10,
+    "browserAssertions": 28,
+    "independentBoundaryAssertions": 29,
+    "blockingReviewFindings": 0,
+    "sourceRules": "PASS, including KP boundaries, mixed attachments, legacy mail and renderer"
+  },
+  "resolvedHarnessFailure": "R41-QA1: double dismissal handler raced with explicit prompt click. Removed interceptor in town before explicit handling; final original journey passed. See harness-failure-before-fix.json.",
+  "unverified": [
+    "Other browser engines",
+    "Stress/load testing"
+  ],
+  "sources": [
+    {
+      "path": "scripts/mail-rules.js",
+      "sha256": "1566a92cdc1bb96274dec90c2df4cdf29dca0f5a7bb75dacb76320cb660e8b78"
+    },
+    {
+      "path": "scripts/test-mail-rules.mjs",
+      "sha256": "4384c9d91c35731db012eae6c2c219b9405b9b6d585cb039e29ed57bee8fbfaa"
+    },
+    {
+      "path": "scripts/test-mail-service.py",
+      "sha256": "5b1b331ce73a3e27f596046f43970dd0538e51bd38e488555537a568b6d4ab16"
+    },
+    {
+      "path": "scripts/test-admin-integration.cjs",
+      "sha256": "53326ce6cb0fab76eba5bfeab8820e2ef9cda6364ca64bbe4d10994ac8b7b787"
+    },
+    {
+      "path": "scripts/test-game-boot.cjs",
+      "sha256": "f9aca543215e7ddf90cabadb956927e3bb03d78fedc30cd892933475206f7894"
+    },
+    {
+      "path": "tools/access-admin/index.html",
+      "sha256": "2f4d57286bf8cae6e75e56d16fccfa1d2e3399e05cb2826e8d8dc74679225c20"
+    },
+    {
+      "path": "tools/access-admin/mail.js",
+      "sha256": "d3171e1c991d42bb231e3d5a46d99078fe7c222117fccd821354cae3b9ca2db2"
+    },
+    {
+      "path": "docs/ai-team/design/mail-admin.html",
+      "sha256": "09b225b1b49a6b7b77ebe9ec055d199de46ee4a7c62c5b0835cc45bbbc41f582"
+    },
+    {
+      "path": "docs/ai-team/design/mail-admin.js",
+      "sha256": "8ad2af11b5d3292b91a100d54f98cf795a34c937c2deed2ce59111bfbc3dd8e0"
+    }
+  ]
+}

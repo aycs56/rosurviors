@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "catalogCount": 1254,
+  "kafraMax": 999999999,
+  "compileKafra": 12345,
+  "nativeEngineSha256": "6ed2e3e840bfbbbab14ef6811a16de47d8651300e822144a5bbc14fc05cf81e2",
+  "sameAsQaEngine": true,
+  "gameFilesUnchanged": true,
+  "serviceRestartRequired": false,
+  "noProductionMailSent": true,
+  "backup": "var/backups/before-mail-kafra-20261203-120416",
+  "schema": "mail.v3",
+  "browserChecks": 28
+}

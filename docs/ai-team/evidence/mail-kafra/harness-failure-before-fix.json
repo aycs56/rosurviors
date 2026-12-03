@@ -1,0 +1,40 @@
+{
+  "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '現在不要', exact: true })\u001b[22m\n\u001b[2m    - found getByRole('button', { name: '現在不要', exact: true }), intercepting action to run the handler\u001b[22m\n\u001b[2m    - locator handler has finished, waiting for getByRole('button', { name: '現在不要', exact: true }) to be hidden\u001b[22m\n\u001b[2m    - interception handler has finished, continuing\u001b[22m\n",
+  "errors": [],
+  "failed": [],
+  "requests": [
+    {
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "path": "/api/name",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    }
+  ],
+  "visibleText": "QA旅人\n礦石商人\n武器商人\n鐵匠忽克連\n珠寶商\n遠征隊長\n事蹟記錄者\n寵物管理員\n節慶主持人\n預設組合卡普拉\n造型師\n圖書館員\n郵差\n塔之守護者\n普隆德拉\n噴泉廣場\n阿斯嘉特 · 頻道 1 · 1 名玩家\n好友\n角色 C\n切換角色 X\n⚙ Esc\n頻道\n一般\n交易\n已連線到阿斯嘉特，頻道 1。\n頻道\n−\n+\n與隊長交談 空格"
+}

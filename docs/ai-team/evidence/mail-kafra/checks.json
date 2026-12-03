@@ -1,0 +1,43 @@
+{
+  "scope": "Real isolated loopback AdminServer, QA PostgreSQL coffee_access_qa:55432, staged native engine; only disposable recipients.",
+  "playerClaim": "Visible player UI",
+  "stageSha256": "6ed2e3e840bfbbbab14ef6811a16de47d8651300e822144a5bbc14fc05cf81e2",
+  "checks": [
+    "isolated loopback admin port",
+    "real API returns 69 fields",
+    "real API renders all 49 cosmetic weights",
+    "zero Kafra amount stays on attachments with validation",
+    "real preview contains frozen per-piece rewards",
+    "review shows actual legendary refine and affix labels",
+    "Kafra reward is frozen in real preview",
+    "review shows Kafra amount",
+    "one selected QA player receives mail",
+    "persisted history retains real affix labels",
+    "unselected QA account receives no mail",
+    "selected account has one pending reward",
+    "private entrance login through UI",
+    "game login through UI",
+    "staged game assets fully load and play becomes ready",
+    "create QA character through UI",
+    "enter town through UI",
+    "walk to visible postman sprite",
+    "player inbox shows two legendary +10 gears and cosmetic",
+    "claim original test mail through player button",
+    "player save API reads claimed rewards",
+    "claim credits Kafra points",
+    "claim preserves both frozen gear pieces",
+    "claim unlocks cosmetic in cosmetic collection",
+    "repeat claim cannot duplicate gear",
+    "repeat claim does not duplicate Kafra points",
+    "separate PG read preserves claimed rewards",
+    "no browser runtime errors"
+  ],
+  "errors": [],
+  "cleanup": {
+    "helperExited": true,
+    "temporaryAdminsRemoved": true,
+    "ownedPlayersRemoved": true,
+    "rateBaselineRestored": false
+  },
+  "rateMode": "Read only; no rate writes or restore needed."
+}

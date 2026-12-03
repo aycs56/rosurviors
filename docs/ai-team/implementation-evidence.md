@@ -121,3 +121,8 @@ R35–R40 與詞條追加範圍已完成並部署至既有 Windows 原生服務�
 證據：[核心規則](evidence/probability-mail-core.json)、[管理API與玩家UI](evidence/admin-v14-integration/checks.json)、[正式部署](evidence/admin-v14-integration/production-checks.json)。當前來源雜湊記錄在同目錄source-hashes.json；舊設計及歷史驗收保留各自來源，未挪用成新驗收。
 
 限制：沒有實測整機重新開機、其他瀏覽器引擎、大量玩家／長局負載、塔suspend/cut清單介面，也不解決先前另列的二轉平衡與既有P1。完整塔重播本輪以30+1ticks驗證，不能據此聲稱任意長局完全驗收。
+
+
+2026-12-03 R41交付：郵件附件已加入卡普拉點數（每位1–999,999,999整數點）。既有W2分類／同列表格、W4預覽、H紀錄和玩家郵差支援點數；可單獨或與裝備／外觀混合，領取時累加帳號kafra且防重領。新含KP信標記mail.v3，使不支援KP的舊引擎拒絕領取而非漏發；新引擎仍讀既有mail.v2及舊entries信。沒有修改遊戲機率、增加新頁面或變動原遊戲UI。
+
+R41最終驗收：隔離PostgreSQL10項、實際瀏覽器28項及獨立邊界29項通過；無本輪P1/P2。實際玩家領取12,345KP、與傳說+10裝備／外觀混合、重新讀回及重複領取不加點已驗證；零數量有畫面驗證。新v3快照、v2相容已交叉審查。正式以已驗staging原生引擎原子替換，SHA相同，無需服務重啟且健康；未寄正式測試信。初次v3瀏覽器複驗遇測試雙重關閉提示競態，已修test-only並通過原旅程。證據：docs/ai-team/evidence/mail-kafra/{checks.json,production.json,source-hashes.json}。其他瀏覽器及壓力測試未執行。

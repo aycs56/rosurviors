@@ -3,6 +3,7 @@ export function nativeMail(doc, request, manifest) {
   re.manifest=manifest; Be.lang='zh-TW';
   const catalog=[];
   const add=(key,name,id,category,image,max,info='',extra={})=>catalog.push({key,name,id,category,image,max,info,...extra});
+  add('currency:kafra','卡普拉點數','KP','點數','icons/gd_kafracontract.png',999999999,'領取後加入帳號卡普拉點數；每位收件人 1–999,999,999 點');
   for(const def of Object.values(Ae))if(manifest.items[def.id])
     add('gear:'+def.id,wt(def.id),def.id,'裝備',manifest.items[def.id].icon,10,'普通 · 未精煉',{
       refinable:!!Zd(def),...(request.action==='catalog'?{affixChoices:Object.fromEntries(Ue.map((_,q)=>[q,localMailAffixSlots(def.id,q)]))}:{})});
@@ -32,7 +33,7 @@ export function nativeMail(doc, request, manifest) {
   if(request.action==='grant'&&request.attach!==undefined){
     // The stored preview is authoritative. Never regenerate its randomized attributes.
     attach=structuredClone(request.attach);
-    if(!attach||attach.schema!=='mail.v2'||!Array.isArray(attach.gear)||attach.gear.length>200||
+    if(!attach||!['mail.v2','mail.v3'].includes(attach.schema)||attach.schema==='mail.v3'&&attach.kafra===undefined||!Array.isArray(attach.gear)||attach.gear.length>200||
        !Array.isArray(attach.cosmetics)||attach.cosmetics.some(id=>!byKey.has('cosmetic:'+id))||
        !Array.isArray(attach.pets)||!attach.cards||!attach.jewels||!attach.ores)throw new Error('bad');
     for(const gear of attach.gear)if(!byKey.has('gear:'+gear.itemId)||!Number.isInteger(gear.quality)||gear.quality<0||gear.quality>5||
@@ -63,11 +64,18 @@ export function nativeMail(doc, request, manifest) {
     if(kind==='jewel')attach.jewels[id]=n;
     if(kind==='pet')attach.pets.push({item:$n[id].egg});
     if(kind==='cosmetic')attach.cosmetics.push(Number(id));
+    if(kind==='currency'&&id==='kafra'){attach.kafra=n;attach.schema='mail.v3';}
   }
   if(request.action==='compile')return {attach:entries.length?attach:null,selected};
   }
   ng(1);Fu(doc);
   const account=Pt();
+  if(attach.kafra!==undefined){
+    if(!Number.isSafeInteger(attach.kafra)||attach.kafra<1||attach.kafra>999999999)throw new Error('bad');
+    const total=account.kafra+attach.kafra;
+    if(!Number.isSafeInteger(account.kafra)||account.kafra<0||!Number.isSafeInteger(total)||total>1e15)throw new Error('mailFull');
+    account.kafra=total;
+  }
   if(account.inventory.length+attach.gear.length>20000)throw new Error('mailFull');
   for(const gear of attach.gear)account.inventory.push({...structuredClone(gear),uid:Eh(gear.itemId,gear.cards.length).uid,isNew:true});
   const addCounts=(dest,source)=>{for(const [key,n] of Object.entries(source)){

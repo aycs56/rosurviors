@@ -89,6 +89,30 @@ class MailTests(unittest.TestCase):
         account=json.loads(replies[-1]['doc']['account.v1'])
         self.assertEqual(len(account['inventory']),2);self.assertEqual(account['materials']['985'],5)
 
+    def test_kafra_only_snapshot_and_concurrent_claims_credit_once(self):
+        preview,receipt=self.send(self.draft(entries=[{'key':'currency:kafra','count':12345}]))
+        self.assertEqual(preview['attach']['kafra'],12345)
+        self.assertEqual(self.store.detail(receipt['id'])['attachments'][0]['count'],12345)
+        mid=self.api('mail')['mail'][0]['id']
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            list(pool.map(lambda n:self.api('op',{'op':'mail','id':mid,'wid':f'kp_parallel_{n}','attach':{'kafra':999999999}}),range(2)))
+        self.assertEqual(json.loads(self.api('save')['doc']['account.v1'])['kafra'],12345)
+        self.assertEqual(self.api('mail')['pending'],0)
+        second=self.api('mail',user=1)['mail'][0]['id']
+        self.api('op',{'op':'mail','id':second,'wid':'kp_other_account'},user=1)
+        self.assertEqual(json.loads(self.api('save',user=1)['doc']['account.v1'])['kafra'],12345)
+
+    def test_kafra_mixed_rewards_overflow_keeps_mail_and_original_save(self):
+        from psycopg.types.json import Jsonb
+        before=self.api('save')['doc'];account=json.loads(before['account.v1']);account['kafra']=1e15
+        before['account.v1']=json.dumps(account)
+        with self.connect() as con:con.execute('UPDATE localro.accounts SET doc=%s WHERE id=%s',(Jsonb(before),self.ids[0]))
+        self.send(self.draft(entries=[{'key':'currency:kafra','count':1},{'key':'gear:1104','count':1}]))
+        mid=self.api('mail')['mail'][0]['id']
+        with self.assertRaises(self.backend.Reject):self.api('op',{'op':'mail','id':mid,'wid':'kp_overflow_claim'})
+        self.assertEqual(self.api('save')['doc'],before)
+        self.assertEqual(self.api('mail')['pending'],1)
+
     def test_versioned_snapshot_and_selected_affixes_survive_two_claims_and_reload(self):
         entries=[{'key':'gear:1104','count':2,'quality':5,'refine':10,
                   'affixes':['str','agi','crit','hp','skill:bash']},

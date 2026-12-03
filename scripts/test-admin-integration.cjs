@@ -21,7 +21,8 @@ module.exports=async function integration(chromium){
  const next=()=>queued.length?Promise.resolve(queued.shift()):Promise.race([new Promise(resolve=>pending.push(resolve)),new Promise((_,reject)=>{const timer=setTimeout(()=>reject(Error('Isolated QA helper did not respond')),45000);timer.unref();})]);
  const command=async body=>{child.stdin.write(JSON.stringify(body)+'\n');const reply=await next();if(reply.ok===false)throw Error(reply.error);return reply;};
  let browser,boot;const checks=[],errors=[];let baseline,restored=false;
- const evidence=path.join(root,'docs/ai-team/evidence/admin-v14-integration');
+ const evidence=path.join(root,env.QA_KAFRA_MAIL==='1'?'docs/ai-team/evidence/mail-kafra':'docs/ai-team/evidence/admin-v14-integration');
+ const kafra=env.QA_KAFRA_MAIL==='1'?12345:0;
  await fs.mkdir(evidence,{recursive:true});
  const check=(name,value)=>{assert.ok(value,name);checks.push(name);};
  try{
@@ -60,24 +61,27 @@ module.exports=async function integration(chromium){
   await page.locator('#item-search').fill('1104');await page.locator('[data-item="gear:1104"]').check();await page.locator('#item-search').fill('2270');await page.locator('[data-item="cosmetic:2270"]').check();
   await page.locator('[data-count="gear:1104"]').fill('2');await page.locator('[data-quality="gear:1104"]').selectOption('4');await page.locator('[data-refine="gear:1104"]').selectOption('10');await page.locator('[data-affix-editor="gear:1104"] summary').click();
   for(const [slot,id] of [[0,'str'],[1,'agi'],[2,'crit'],[3,'hp'],[4,'basic']])await page.locator(`[data-affix="gear:1104"][data-slot="${slot}"]`).selectOption(id);
+  if(kafra){await page.locator('#item-filter').selectOption({label:'點數'});await page.locator('#item-search').fill('卡普拉');await page.locator('[data-item="currency:kafra"]').check();await page.locator('[data-count="currency:kafra"]').fill('0');await page.locator('#wizard-next').click();check('zero Kafra amount stays on attachments with validation',await page.locator('#step-2').isVisible()&&(await page.locator('#wizard-error').textContent()).includes('卡普拉'));await page.locator('[data-count="currency:kafra"]').fill(String(kafra));await page.locator('[data-count="currency:kafra"]').scrollIntoViewIfNeeded();await page.screenshot({path:path.join(evidence,'kafra-selected.png')});}
   await page.locator('#wizard-next').click();await page.locator('#player-search').fill(boot.players[0].name);await page.locator(`[data-player="${boot.players[0].id}"]`).check();
   const previewResponse=page.waitForResponse(r=>r.url().endsWith('/api/mail/preview'));
   await page.locator('#wizard-next').click();const preview=await (await previewResponse).json();check('real preview contains frozen per-piece rewards',preview.selected[0].gear.length===2&&preview.selected[0].affixLabels.length===2);
   await page.locator('#step-4').waitFor({state:'visible'});check('review shows actual legendary refine and affix labels',(await page.locator('#review-attachments').textContent()).includes('傳說 · 精煉 +10')&&(await page.locator('#review-attachments').textContent()).includes(preview.selected[0].affixLabels[0][0]));
+  if(kafra){check('Kafra reward is frozen in real preview',preview.attach.kafra===kafra);check('review shows Kafra amount',(await page.locator('#review-attachments').textContent()).includes('12,345'));}
   await page.screenshot({path:path.join(evidence,'mail-real-preview.png')});
   await page.locator('#send-consent').check();const sendResponse=page.waitForResponse(r=>r.url().endsWith('/api/mail/send'));await page.locator('#wizard-next').click();const receipt=await (await sendResponse).json();check('one selected QA player receives mail',receipt.delivered===1);
   await page.locator('#screen-history').waitFor({state:'visible'});await page.locator('#history-search').fill(boot.players[0].name);await page.locator('[data-detail]').first().click();await page.locator('#history-detail').waitFor({state:'visible'});check('persisted history retains real affix labels',(await page.locator('#detail-content').textContent()).includes(preview.selected[0].affixLabels[0][0]));await page.screenshot({path:path.join(evidence,'mail-real-history.png')});
   const inbox=await command({action:'inbox'}),other=await command({action:'inbox',player:1});check('unselected QA account receives no mail',other.mail.length===0);check('selected account has one pending reward',inbox.pending===1&&inbox.mail.length===1);
   let claim;
   if(env.QA_PLAYER_UI==='1'){
-   const playerResult=await require('./test-game-boot.cjs')({browser,origin:boot.gameOrigin,player:boot.players[0],title:preview.title,evidence});
+   const playerResult=await require('./test-game-boot.cjs')({browser,origin:boot.gameOrigin,player:boot.players[0],title:preview.title,evidence,expectedKafra:kafra});
    checks.push(...playerResult.checks);claim=playerResult.claimed;
   }else claim=await command({action:'claim',id:inbox.mail[0].id});
-  const account=JSON.parse(claim.doc['account.v1']);const frozen=preview.selected[0].gear;
+  const account=JSON.parse(claim.doc['account.v1']);if(kafra)check('claim credits Kafra points',account.kafra===kafra);const frozen=preview.selected[0].gear;
   const received=account.inventory.filter(item=>item.itemId===frozen[0].itemId&&item.quality===4&&item.refine===10);
   check('claim preserves both frozen gear pieces',received.length===2&&received.every((item,index)=>JSON.stringify(item.affixes)===JSON.stringify(frozen[index].affixes)));
   const cosmetics=JSON.parse(claim.doc['cosmetics.v1']);check('claim unlocks cosmetic in cosmetic collection',cosmetics.owned.some(id=>String(id)==='2270'));
   const again=await command({action:'claim',id:inbox.mail[0].id});check('repeat claim cannot duplicate gear',JSON.parse(again.doc['account.v1']).inventory.length===account.inventory.length);
+  if(kafra)check('repeat claim does not duplicate Kafra points',JSON.parse(again.doc['account.v1']).kafra===account.kafra);
   const stored=await command({action:'stored'});check('separate PG read preserves claimed rewards',JSON.stringify(stored.doc)===JSON.stringify(again.doc));
   check('no browser runtime errors',errors.length===0);
  }finally{

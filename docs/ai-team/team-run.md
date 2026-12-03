@@ -136,3 +136,13 @@ Task C（前端代理）：tools/access-admin內HTML／JS／CSS與必要新rates
 
 
 2026-12-03 最終交付：實作／QA／獨立審查完成：frontend與mail lane交叉核對，review lane找出持久撤銷及無world snapshot恢復兩個問題並已修復、回歸通過。主代理完成正式備份、SCM正常停啟、HTTPS產物SHA及健康監測驗證；沒有正式測試寄信、沒有外部付費模型呼叫、沒有重新提權或更改其他網站。
+
+
+R41：quick game/admin extension，基準cd0b58b。主代理負責PM、既有設計資料同步、實作與QA；完成後獨立code reviewer審核。來源/權限沿用現有PowerShell danger-full-access/never、僅QA55432寫測試資料；既有Windows服務保持運行。DoR：W2→W4→H及郵差領取復用，成功條件為正確累加KP且只入帳一次。DoD：規則、PG、真瀏覽器、來源雜湊、文件與本地commit。
+
+
+2026-12-03 R41交付：郵件附件已加入卡普拉點數（每位1–999,999,999整數點）。既有W2分類／同列表格、W4預覽、H紀錄和玩家郵差支援點數；可單獨或與裝備／外觀混合，領取時累加帳號kafra且防重領。新含KP信標記mail.v3，使不支援KP的舊引擎拒絕領取而非漏發；新引擎仍讀既有mail.v2及舊entries信。沒有修改遊戲機率、增加新頁面或變動原遊戲UI。
+
+R41-QA1：最後v3瀏覽器複驗在進城後等待「現在不要」逾時。畫面已在城內、JS/HTTP零錯誤，Playwright log證實addLocatorHandler先關閉按鈕、explicit click仍等待同按鈕，為測試攔截器競態；與KP產品程式無因果。PM修訂：進城後移除同一locator攔截器，再由單一顯式操作關閉提示；僅改test-game-boot.cjs，重跑原旅程，不弱化領取條件。第一次修正，證據mail-kafra/harness-failure-before-fix.json。
+
+R41最終驗收：隔離PostgreSQL10項、實際瀏覽器28項及獨立邊界29項通過；無本輪P1/P2。實際玩家領取12,345KP、與傳說+10裝備／外觀混合、重新讀回及重複領取不加點已驗證；零數量有畫面驗證。新v3快照、v2相容已交叉審查。正式以已驗staging原生引擎原子替換，SHA相同，無需服務重啟且健康；未寄正式測試信。初次v3瀏覽器複驗遇測試雙重關閉提示競態，已修test-only並通過原旅程。證據：docs/ai-team/evidence/mail-kafra/{checks.json,production.json,source-hashes.json}。其他瀏覽器及壓力測試未執行。

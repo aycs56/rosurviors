@@ -32,6 +32,21 @@ try {
   assert.ok(catalog.find(i=>i.key==='ore:985'));
   assert.ok(catalog.find(i=>i.key==='pet:poring'));
   assert.ok(catalog.find(i=>i.key==='jewel:g.str.0'));
+  const kp=catalog.find(i=>i.key==='currency:kafra');assert.equal(kp.category,'點數');assert.equal(kp.max,999999999);
+  const points=call({}, {action:'compile',entries:[{key:kp.key,count:12345}]});
+  assert.equal(points.attach.kafra,12345);assert.equal(points.selected[0].count,12345);
+  assert.equal(points.attach.schema,'mail.v3','Older engines must fail closed instead of dropping unknown KP rewards');
+  const funded={'account.v1':JSON.stringify({inventory:[],cards:{},materials:{},kafra:37,unlocks:[]})};
+  assert.equal(JSON.parse(call(funded,{action:'grant',attach:points.attach}).doc['account.v1']).kafra,12382);
+  for(const count of [0,-1,.5,'100',null,NaN,Infinity,1000000000]){
+    assert.throws(()=>call({}, {action:'compile',entries:[{key:kp.key,count}]}),/bad/);
+    assert.throws(()=>call(funded,{action:'grant',attach:{...points.attach,kafra:count}}),/bad/);
+  }
+  assert.throws(()=>call({}, {action:'compile',entries:[{key:kp.key,count:1},{key:kp.key,count:2}]}),/bad/);
+  assert.throws(()=>call({}, {action:'compile',entries:[{key:kp.key,count:1,quality:1}]}),/bad/);
+  const atLimit={'account.v1':JSON.stringify({inventory:[],cards:{},materials:{},kafra:1e15,unlocks:[]})};
+  assert.throws(()=>call(atLimit,{action:'grant',attach:points.attach}),/mailFull/);
+  if(engine.renderMail){assert.ok(engine.renderMail({attach:points.attach}).includes('12,345'));assert.ok(engine.mailClaimSummary({attach:points.attach}).includes('12,345'));}
   const cosmetics=catalog.filter(i=>i.key.startsWith('cosmetic:'));
   assert.equal(cosmetics.length,49,'All three cosmetic pools are available in mail');
   assert.equal(catalog.filter(i=>i.category==='扭蛋外觀').length,49,'The approved cosmetic filter must find every unlock');

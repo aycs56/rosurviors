@@ -1,7 +1,7 @@
 // The existing integration mail is claimed through visible player UI.
 const path=require('node:path');
 const assert=require('node:assert/strict');
-module.exports=async function playerMailbox({browser,origin,player,title,evidence}){
+module.exports=async function playerMailbox({browser,origin,player,title,evidence,expectedKafra=0}){
  assert.ok(/^http:\/\/127\.0\.0\.1:\d+$/.test(origin)&&!/:8787$/.test(origin));
  const context=await browser.newContext({viewport:{width:1440,height:1000},locale:'zh-TW'});
  const page=await context.newPage(),errors=[],failed=[],requests=[];
@@ -27,6 +27,9 @@ module.exports=async function playerMailbox({browser,origin,player,title,evidenc
   await page.locator('#charcreate').waitFor({state:'hidden'});await page.locator('#btn-play').click();
   await page.locator('body.in-lobby').waitFor({state:'visible',timeout:45000});
   const later=page.getByRole('button',{name:'現在不要',exact:true});
+  // Once in town, dismiss this prompt explicitly; otherwise its interceptor
+  // can consume the same click and leave that action waiting for a vanished UI.
+  await page.removeLocatorHandler(later);
   await later.waitFor({state:'visible',timeout:10000}).catch(()=>{});if(await later.isVisible())await later.click();
   await page.screenshot({path:path.join(evidence,'player-lobby.png')});
   const postman=page.locator('.lobby-name.npc').filter({hasText:'郵差'});
@@ -44,9 +47,11 @@ module.exports=async function playerMailbox({browser,origin,player,title,evidenc
   assert.equal(await page.locator('#mb-read [data-g]').count(),2);
   assert.ok((await page.locator('#mb-read [data-g]').first().getAttribute('title')).includes('傳說'));
   assert.ok((await page.locator('#mb-read [data-g]').first().getAttribute('title')).includes('+10'));
+  if(expectedKafra)assert.ok((await page.locator('#mb-read .kafra').textContent()).includes(expectedKafra.toLocaleString('zh-TW')));
   await page.screenshot({path:path.join(evidence,'player-mail-before-claim.png')});
   const operation=page.waitForResponse(r=>r.url().endsWith('/api/op')&&r.request().method()==='POST');
   await page.locator('#mb-claim').click();const response=await operation;assert.equal(response.status(),200);const claimed=await response.json();
+  if(expectedKafra)assert.equal(JSON.parse(claimed.doc['account.v1']).kafra,expectedKafra);
   await page.locator('#mb-claim').waitFor({state:'hidden'});await page.screenshot({path:path.join(evidence,'player-mail-claimed.png')});
   assert.equal(errors.length,0,errors.join('\n'));assert.equal(failed.length,0,JSON.stringify(failed));
   const save=await context.request.get(origin+'/api/save',{headers:{'x-session':token}});assert.equal(save.status(),200);

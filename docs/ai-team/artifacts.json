@@ -13,7 +13,8 @@
     "mail-admin-design-2",
     "mail-admin-design-4",
     "probability-mail-core-1",
-    "probability-mail-admin-2"
+    "probability-mail-admin-2",
+    "mail-kafra-3"
   ],
   "artifacts": [
     {
@@ -1151,6 +1152,54 @@
       "tested_stage_sha256": "39130367ae177d6b69f2a12ed4478e9a21f9330521577d7dd1c1fe3f771486b6",
       "current_source_capture": "docs/ai-team/evidence/admin-v14-integration/source-hashes.json",
       "source_hash_refresh_owner": "root; compare changed source files with actual final tests before refreshing capture"
+    },
+    {
+      "id": "mail-kafra-3",
+      "category": "test",
+      "purpose": "probability-mail-acceptance",
+      "sequence": 3,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/mail-kafra/checks.json",
+          "sha256": "bae37d56fb323972fe50893a35035292662cab366e24344bd42a69dcb1dd9231"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-kafra/harness-failure-before-fix.json",
+          "sha256": "a07bc96987076e9a9f7890e4571edfb8f9ed143fdc738bd81f5334f8837913c1"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-kafra/kafra-selected.png",
+          "sha256": "ebe80094fdff66f2778e198f58c5747d354892e698c5578d580f9a18d8911206"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-kafra/mail-real-history.png",
+          "sha256": "207aca7ab8d5fe886982158906be807ab833dc9333fc4762d17f76c2bcfd3bd6"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-kafra/mail-real-preview.png",
+          "sha256": "9f9a310c0f05c1bd56e5f2a4bb1dffcdd4e252685ffe45f42bda6f9b6fbcedf1"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-kafra/player-mail-before-claim.png",
+          "sha256": "b08dcd064c11c32c39077dc5e6803fcfbb44e30c750ebd72bc5cb96b477154dc"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-kafra/player-mail-claimed.png",
+          "sha256": "a83d2870426a6b92f44afb7fca41cd9650b73fc066dceb742dcdba26898b91d8"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-kafra/production.json",
+          "sha256": "55356d9c4cd1463bff3a7c3223dcb0fc3523017a0372efae8e83fdcd13bbf98d"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-kafra/source-hashes.json",
+          "sha256": "7e67bf57d7078c1b7cc08b6511ffea65fcc0e64da3c0c944a4f5431bea3a5866"
+        }
+      ],
+      "depends_on": [
+        "probability-mail-admin-2"
+      ],
+      "protected_reason": "Latest R41 Kafra attachment acceptance, exact source hashes and production verification; no production test mail."
     }
   ]
 }

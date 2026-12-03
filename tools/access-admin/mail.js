@@ -37,7 +37,7 @@ function bindAffixFields(){
  };
 }
 function attachmentError(){
- for(const [key,value] of attachments){const item=selectedItem(key);if(!item||!Number.isInteger(value.count)||value.count<1||value.count>item.max)return '請修正附件數量：裝備 1–10、寵物蛋／扭蛋外觀 1，其他附件 1–9,999，且必須是整數。';if(item.category==='裝備'&&(!Number.isInteger(value.quality)||value.quality<0||value.quality>5||!Number.isInteger(value.refine)||value.refine<0||value.refine>10||(!item.refinable&&value.refine!==0)))return '請選擇有效品質與精煉等級；無法精煉的裝備固定為 +0。';}
+ for(const [key,value] of attachments){const item=selectedItem(key);if(!item||!Number.isInteger(value.count)||value.count<1||value.count>item.max)return '請修正附件數量：裝備 1–10、寵物蛋／扭蛋外觀 1、卡普拉點數 1–999,999,999，其他附件 1–9,999，且必須是整數。';if(item.category==='裝備'&&(!Number.isInteger(value.quality)||value.quality<0||value.quality>5||!Number.isInteger(value.refine)||value.refine<0||value.refine>10||(!item.refinable&&value.refine!==0)))return '請選擇有效品質與精煉等級；無法精煉的裝備固定為 +0。';}
  return '';
 }
 
