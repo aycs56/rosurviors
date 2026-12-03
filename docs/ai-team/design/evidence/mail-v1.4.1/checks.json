@@ -1,0 +1,149 @@
+{
+  "scope": "V1.4.1 design only; no production probability API or reward changes",
+  "engine": "Chromium 151.0.7922.34",
+  "viewports": [
+    [
+      1440,
+      1000
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      360,
+      800
+    ]
+  ],
+  "checks": [
+    {
+      "name": "七項掉寶百分比欄位",
+      "ok": true
+    },
+    {
+      "name": "預設值與原程式一致",
+      "ok": true
+    },
+    {
+      "name": "最低高於最高拒絕",
+      "ok": true
+    },
+    {
+      "name": "上下限相等可用",
+      "ok": true
+    },
+    {
+      "name": "確認顯示真實百分比與類別",
+      "ok": true
+    },
+    {
+      "name": "49件外觀都有權重欄位",
+      "ok": true
+    },
+    {
+      "name": "權重3正確分配外觀99.9%",
+      "ok": true
+    },
+    {
+      "name": "權重0顯示0%且不參與抽取",
+      "ok": true
+    },
+    {
+      "name": "搜尋不改其他權重",
+      "ok": true
+    },
+    {
+      "name": "搜尋空結果有提示",
+      "ok": true
+    },
+    {
+      "name": "整池權重0阻止儲存",
+      "ok": true
+    },
+    {
+      "name": "單一外觀承接全部外觀機率",
+      "ok": true
+    },
+    {
+      "name": "小數權重遭拒",
+      "ok": true
+    },
+    {
+      "name": "越界權重遭拒",
+      "ok": true
+    },
+    {
+      "name": "差異包含外觀名稱",
+      "ok": true
+    },
+    {
+      "name": "權重不影響其他池",
+      "ok": true
+    },
+    {
+      "name": "單件還原預設1",
+      "ok": true
+    },
+    {
+      "name": "權重儲存失敗保留草稿",
+      "ok": true
+    },
+    {
+      "name": "權重失敗後重試儲存",
+      "ok": true
+    },
+    {
+      "name": "權重版本衝突不覆寫",
+      "ok": true
+    },
+    {
+      "name": "衝突重新載入已儲存權重",
+      "ok": true
+    },
+    {
+      "name": "隱藏錯誤可揭露定位",
+      "ok": true
+    },
+    {
+      "name": "390px頁面沒有橫向溢出",
+      "ok": true
+    },
+    {
+      "name": "390px權重列表沒有橫向溢出",
+      "ok": true
+    },
+    {
+      "name": "360px權重頁無溢出",
+      "ok": true
+    },
+    {
+      "name": "360px百分比頁無溢出",
+      "ok": true
+    },
+    {
+      "name": "掉寶區間0至0可用",
+      "ok": true
+    },
+    {
+      "name": "掉寶區間100至100可用",
+      "ok": true
+    },
+    {
+      "name": "還原導致區間衝突會標示",
+      "ok": true
+    },
+    {
+      "name": "兩項還原恢復合法預設",
+      "ok": true
+    },
+    {
+      "name": "精煉鄰近功能保留10項",
+      "ok": true
+    },
+    {
+      "name": "郵件品質精煉鄰近功能保留",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

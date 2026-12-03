@@ -115,3 +115,10 @@ Profile game／web-admin，risk high，depth deep；變更 UI、API、持久資�
 承接R34–R40，game／web-admin、risk high（設定與獎勵持久化）、範圍UI／API／原生規則／資料。已讀功能主檔、工作規範、既有CEO報告與正式來源；沿用模型／框架／風格，不改Skill或跨廠商調度。主會話依ai-dev-team-orchestrator、brainstorming、html-mockup-sketcher、ui-component-demo參考、speak-human-tw、Taste／既有impeccable檢查進行來源探索與設計。既有review_private_access執行Skill要求的唯讀獨立設計／覆蓋審查，沒有外部CLI或新增模型設定。
 
 扭蛋粒度已取得使用者回覆：三池各自卡片／外觀比例、池內等機率。R34明確缺陷已修正CSS；新增17項設定、附件品質／精煉及49外觀完成記憶體預覽及51項瀏覽器／版面斷言，尚待視覺確認。目錄示例遺漏魔珠／碎片的review發現已補；一次hashchange未等待測試時序已定位重驗。正式admin8790當時停止，沒有啟動／登入或修改正式DB；正式遊戲不重啟。詳細來源、限制與版本見probability-mail-v12.md、ui-ux-spec.md及mail-v1.4-review.md。
+
+## v12.1／V1.4.1 修訂（2026-12-03）
+
+使用者將掉寶改成實際百分比並追加外觀權重，更新canonical與需求後驗證，未實作正式後端。32項瀏覽器檢查與既有review_private_access獨立數學／DOM／7張實圖審查通過，無阻擋。新增來源與截圖見design/evidence/mail-v1.4.1；舊V1.4未確認稿已保存Git4f0382d，取代的機率截圖按雜湊退役、未變鄰近證據保留。沒有新設計風格候選、沒有改Skill或正式玩家資料。待本版視覺確認後接續正式實作。
+
+### V1.4.1附件同列補充
+使用者指示物品及數量／品質／精煉同列，標題統一固定第一列。canonical W2改語義表格與sticky表頭，手機局部橫捲；16項實際瀏覽器檢查通過。初次手機繼承樣式隱藏欄位造成逾時，已定位access.css全域規則並scoped修正，桌面／手機重跑通過。詞條問題已查原BJ/Zb，現行正式郵件無詞條；新稿依品質自動生成，沒有擅自加入手動編輯。正式不變，整合稿待視覺確認。

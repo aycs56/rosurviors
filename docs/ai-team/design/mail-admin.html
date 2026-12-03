@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>堯 の RO｜機率與郵件設計 V1.4</title><link rel="stylesheet" href="access.css"><link rel="stylesheet" href="mail-admin.css"><link rel="stylesheet" href="mail-rates.css"><script src="mail-admin.js" defer></script><script src="mail-rates.js" defer></script></head>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>堯 の RO｜機率與郵件設計 V1.4.1</title><link rel="stylesheet" href="access.css"><link rel="stylesheet" href="mail-admin.css"><link rel="stylesheet" href="mail-rates.css"><script src="mail-admin.js" defer></script><script src="mail-rates.js" defer></script></head>
 <body>
-<aside class="review-bar" id="review-toolbar" data-design-only="true"><div><b>設計說明｜不納入產品 · V1.4</b><p data-demo-content="true">示意資料｜實作時替換。只在記憶體模擬，不寄信、不變更機率或帳號；請勿輸入真實密碼。</p></div><nav><button id="show-flow">流程與驗收</button><button id="show-login">管理員登入</button><button id="demo-failure" aria-pressed="false">模擬失敗：關</button><button id="demo-rates-conflict">模擬設定衝突</button><button id="demo-expired">模擬登入逾時</button></nav></aside>
-<section id="review-flow" class="review-details" data-design-only="true" hidden><b>設計說明｜不納入產品</b><div class="flow"><div><a href="#login">L 管理員登入</a><span>→</span><a href="#mail">M 郵件獎勵</a><span>→</span><button id="flow-compose">W1 信件 → W2 附件 → W3 收件人 → W4 確認</button><span>→</span><a href="#history">H 發送紀錄</a></div><div><span>W1–W4 可返回／取消；輸入錯誤留在原步驟；發送失敗保留內容重試</span></div><div><a href="#rates">R 機率設置</a><span>→ R1 掉寶 / R2 精煉 / R3 扭蛋 → 調整或還原單項 → 確認儲存 → 成功；失敗保留草稿，版本衝突重新載入</span></div><div><a href="#admins">A 管理員名單</a><span>↔ 新增／停用／啟用／刪除確認；aycs56 受保護，登入者不可停刪自己</span></div><div><span>P 原遊戲郵差 → 收信 → 領附件 → 背包保存；重複領取拒絕、容量不足先整理背包</span></div></div><p>新增後台沿用原生 HTML／CSS／JS、Glassmorphism、系統字型及 SVG。玩家信箱沿用遊戲原畫面；此預覽不代表後端或防重複領取已完成。</p><p><a href="index.html#admin">原 V1.2 玩家入口管理預覽</a> · <a href="../ui-ux-spec.md">設計規格與來源</a></p></section>
+<aside class="review-bar" id="review-toolbar" data-design-only="true"><div><b>設計說明｜不納入產品 · V1.4.1</b><p data-demo-content="true">示意資料｜實作時替換。只在記憶體模擬，不寄信、不變更機率或帳號；請勿輸入真實密碼。</p></div><nav><button id="show-flow">流程與驗收</button><button id="show-login">管理員登入</button><button id="demo-failure" aria-pressed="false">模擬失敗：關</button><button id="demo-rates-conflict">模擬設定衝突</button><button id="demo-expired">模擬登入逾時</button></nav></aside>
+<section id="review-flow" class="review-details" data-design-only="true" hidden><b>設計說明｜不納入產品</b><div class="flow"><div><a href="#login">L 管理員登入</a><span>→</span><a href="#mail">M 郵件獎勵</a><span>→</span><button id="flow-compose">W1 信件 → W2 附件 → W3 收件人 → W4 確認</button><span>→</span><a href="#history">H 發送紀錄</a></div><div><span>W1–W4 可返回／取消；輸入錯誤留在原步驟；發送失敗保留內容重試</span></div><div><a href="#rates">R 機率設置</a><span>→ R1 掉寶百分比 / R2 精煉 / R3 扭蛋與外觀權重 → 調整或還原單項 → 確認儲存 → 成功；失敗保留草稿，版本衝突重新載入</span></div><div><a href="#admins">A 管理員名單</a><span>↔ 新增／停用／啟用／刪除確認；aycs56 受保護，登入者不可停刪自己</span></div><div><span>P 原遊戲郵差 → 收信 → 領附件 → 背包保存；重複領取拒絕、容量不足先整理背包</span></div></div><p>新增後台沿用原生 HTML／CSS／JS、Glassmorphism、系統字型及 SVG。玩家信箱沿用遊戲原畫面；此預覽不代表後端或防重複領取已完成。</p><p><a href="index.html#admin">原 V1.2 玩家入口管理預覽</a> · <a href="../ui-ux-spec.md">設計規格與來源</a></p></section>
 <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
 <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h7m4 0h5M4 17h3m4 0h9"/><circle cx="13" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol><symbol id="i-coffee" viewBox="0 0 24 24"><path d="M5 8h12v7a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V8Zm12 1h1a3 3 0 0 1 0 6h-1M4 21h15M8 2v2m4-2v2m4-2v2"/></symbol>
 <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2m2-15a3 3 0 0 1 0 6m1 4a4 4 0 0 1 3 4v1"/></symbol>
@@ -38,9 +38,10 @@
       <button id="rate-tab-gacha" role="tab" aria-selected="false" aria-controls="rate-gacha" data-rate-tab="gacha" tabindex="-1">扭蛋</button>
     </div>
     <div id="rate-drop" class="rate-pane" role="tabpanel" aria-labelledby="rate-tab-drop" tabindex="0" data-screen="R1">
-      <div class="rate-intro"><h2>基礎掉寶</h2><p>裝備倍率以每種怪物的原始機率為基準；卡片可直接設定百分比。</p></div>
-      <div class="rate-row-head" aria-hidden="true"><span>設定項目</span><span>目前設定</span><span>預設值</span><span></span></div><div id="drop-fields"></div>
-      <p class="rate-note">實際機率仍受難度與隊伍規則影響，且不超過 100%。每局掉落上限、原本不掉落的場合維持不變；儲存後從下一場副本開始套用。</p>
+      <div class="rate-intro"><h2>基礎掉寶</h2><p>直接輸入百分比，1 代表 1%。所有欄位皆可設定 0–100%，最多 3 位小數。</p></div>
+      <p class="drop-explainer">裝備欄位設定的是「每項候選裝備」的基礎機率。怪物有多項候選裝備時，整體掉裝備的機率會依獎池計算；這裡的數值不代表每次擊殺的總掉寶率。</p>
+      <div id="drop-fields"></div>
+      <p class="rate-note">難度與隊伍修正、每局掉落上限及原本不掉落的場合仍適用。區間內的機率依原有掉落權重計算，最低與最高可設為相同值。還原只改草稿；儲存後從下一場副本開始套用。</p>
     </div>
     <div id="rate-refine" class="rate-pane" role="tabpanel" aria-labelledby="rate-tab-refine" tabindex="0" data-screen="R2" hidden>
       <div class="rate-intro"><h2>精煉成功率</h2><p>設定升至各精煉等級的成功率。範圍 0–100%，可輸入至小數第 3 位。</p></div>
@@ -48,7 +49,7 @@
       <p class="rate-note">適用原本可精煉的武器與防具。材料消耗與失敗損失規則不變；儲存後的下一次精煉即使用新機率。</p>
     </div>
     <div id="rate-gacha" class="rate-pane" role="tabpanel" aria-labelledby="rate-tab-gacha" tabindex="0" data-screen="R3" hidden>
-      <div class="rate-intro"><h2>扭蛋獎池</h2><p>設定每種魔珠抽到卡片的機率，剩餘機率用於外觀。各池內的物品維持等機率。</p></div>
+      <div class="rate-intro"><h2>扭蛋獎池</h2><p>設定卡片機率，剩餘機率用於外觀。展開獎池可調整每件外觀的權重，並查看每抽機率。</p></div>
       <div id="gacha-fields"></div>
       <p class="rate-note">重複外觀依原規則轉成該池碎片；沒有新增保底。儲存後的下一次扭蛋即使用新機率。</p>
     </div>

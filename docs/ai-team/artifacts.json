@@ -11,7 +11,7 @@
     "performance-review-1",
     "login-domain-acceptance-1",
     "mail-admin-design-2",
-    "mail-admin-design-3"
+    "mail-admin-design-4"
   ],
   "artifacts": [
     {
@@ -633,18 +633,78 @@
       "protected_reason": "V1.3 delivered baseline before v12; preserves user-approved prior scope"
     },
     {
-      "id": "mail-admin-design-3",
+      "id": "mail-admin-design-4",
       "category": "design",
       "purpose": "mail-rewards-and-multiple-administrators",
-      "sequence": 3,
+      "sequence": 4,
       "files": [
+        {
+          "path": "docs/ai-team/design/Preview-Rates-Mail.bat",
+          "sha256": "ed0332fad3cf0178b18da7d582e59a0bfb65caea2df5d970b73af942a300903d"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/attachment-checks.json",
+          "sha256": "51200ab37a85e86da21cce5482680f72d37be333dce67d913ff9fe273631af23"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/attachments-header-scroll.png",
+          "sha256": "aa47e3f0dbdbd22bc7a5ea039976953d087afe9a99ab0a7247c53e4f720005b2"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/attachments-row-desktop.png",
+          "sha256": "89c0ea3193d7c75167d7b4482d87a79d9fdc4fbb2e886ff9d859e166b413a11d"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/attachments-row-mobile-left.png",
+          "sha256": "0c2e0d222a6ac9d58d794716c3b792bd55e6f6fe174952061e45917ce20fead3"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/attachments-row-mobile.png",
+          "sha256": "da8812c0b8f23c352cb2501c2a0e7b02a2b24516c93e5b664d6bf603f848c99b"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/checks.json",
+          "sha256": "8e2b52904c0a285b1a351589984ca9a3432156dbee25eb4dc79aa93286129509"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/drop-desktop.png",
+          "sha256": "474ea2fa0afbfaf1dd711872734575b7c1a35d7edc2e76119bab7f7ab249f57c"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/drop-mobile.png",
+          "sha256": "e01896ed6762d87090cdc7210331052887fd85ac5f1a79b7ede7bbe0bb46f8d1"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/drop-range-error.png",
+          "sha256": "960ec8b6f917a79a8d29b45bc9737a5b6e4d22fcb6b31b51aadf4801cdf56b2a"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/gacha-weights-desktop.png",
+          "sha256": "d9ab859311274bb0c347f99724aea5f2bfb9242014afd35ad272e7cb7cc88d6d"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/review-flow.png",
+          "sha256": "90a1bc27a1f5e4e734946f5928870bae6c4e37a26f46270628a96ab6dab13953"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/source-hashes.json",
+          "sha256": "ad2a4cbd6acdae344faad0ce4ffc838a0c5e48cd951ed5654e3a4dc083b2f0bc"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/weight-save-confirm.png",
+          "sha256": "08761057c4de186e061206ddef28377aff0b4370c5ac2fa9aa0f71a2a661681d"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/weights-empty-pool.png",
+          "sha256": "f119f9b272855b8d23c3b36ed81b9f1bfbc56970dc7af5cb6d02589e3ea5887e"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/weights-mobile.png",
+          "sha256": "fc181dc6585dbfb4db2bc26a9e7ad6627a859add9ba710864256835dbbd1d78a"
+        },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4/checks.json",
           "sha256": "a3a59add9156f5650ff58870587e9067ce923eec882ce4986bbae72147e265d1"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.4/gacha-pool-desktop.png",
-          "sha256": "d70ce3ecc30524e111277eeb710ca8449f2385325dd5a3da4c65701678962c05"
         },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4/history-desktop.png",
@@ -663,40 +723,12 @@
           "sha256": "1c58b86a742f5a8f8e74dfa928923f921b730e82d6125b0fca440dbdfcf69269"
         },
         {
-          "path": "docs/ai-team/design/evidence/mail-v1.4/rates-confirm-desktop.png",
-          "sha256": "89db97299ffa43dfb3cb5984b3c9f20691494309aeee25a2f3bbf70c8d92495d"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.4/rates-drop-desktop.png",
-          "sha256": "1d448498c334660f5d2919219d22c5c52e2192076d7e18ed1bcc8fef8837bf96"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.4/rates-error-desktop.png",
-          "sha256": "5f0adfcb16221e7f85a5a8b10331b1ce41420aa309dcc91bd35528898e6df672"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.4/rates-gacha-desktop.png",
-          "sha256": "338b242bfdf1832bfe83683cf18147614ecc583d4843d2f7d358d871e9a9e901"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.4/rates-gacha-mobile.png",
-          "sha256": "65e612a023a5695d41d5e66334e19934cf2fa3e478a675fa8a5613c6c7401039"
-        },
-        {
           "path": "docs/ai-team/design/evidence/mail-v1.4/rates-refine-desktop.png",
           "sha256": "00a50e5546534cf5ad55c9bab248ec9457ff590e5cf25ab128a49518a054fe84"
         },
         {
-          "path": "docs/ai-team/design/evidence/mail-v1.4/review-flow.png",
-          "sha256": "11f778281dbfa9b9f5bc19462a7ec11ca743061ca5bf5e596a36a48a94c213bf"
-        },
-        {
           "path": "docs/ai-team/design/evidence/mail-v1.4/source-facts.json",
           "sha256": "3b3fe6eb40276d6c51e03af29d49c6e3e08eb39304f616c3d2d497fc6a1bd048"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.4/source-hashes.json",
-          "sha256": "883d4ade03a4b553e9ed532e82e6a9f37755bec115059774ecc8df00cedab501"
         },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4/spacing-admin-product-desktop.png",
@@ -720,37 +752,33 @@
         },
         {
           "path": "docs/ai-team/design/mail-admin.html",
-          "sha256": "3a28cf7e8dcaa56dc52f82725c2be41f97198095513068258263cc71d5da2366"
+          "sha256": "33acf148cc0ea7820883354e617cc42ff8c57e3ff705511ef6157c00f2f5d919"
         },
         {
           "path": "docs/ai-team/design/mail-admin.js",
-          "sha256": "48136b1591545e29c935183465e7e26bebcb059a51dd5045be95c71efd7bf458"
+          "sha256": "fbdb5cb89ec824bcef47105f66f1d37073c328fa3ab0917a29ad75d40d189661"
         },
         {
           "path": "docs/ai-team/design/mail-rates.css",
-          "sha256": "2647df6ae1136b285b447d6539365f60dae1bbdc00c40b831d1ba65ebb8b586a"
+          "sha256": "48e10c21ac19d9654ea05dc5ea4781a05cafec7aca45ff62ea529e88dc308884"
         },
         {
           "path": "docs/ai-team/design/mail-rates.js",
-          "sha256": "8f5411340013187c33f86839d77b8008d413ea89a9501ccc39663026c8a2a696"
-        },
-        {
-          "path": "docs/ai-team/design/Preview-Rates-Mail.bat",
-          "sha256": "ed0332fad3cf0178b18da7d582e59a0bfb65caea2df5d970b73af942a300903d"
+          "sha256": "40090245b280c1961e2b2743b71f7f1bc401cde03747e45c7e150fdd94233e4c"
         },
         {
           "path": "docs/ai-team/mail-v1.4-review.md",
-          "sha256": "bc065d227d58dbea9a5e8d4e6ff590c7c2ae2bf06d9490d1144c0806c1708086"
+          "sha256": "e654f5c16bf42ba772e5a9942754dad7da8f99ddaa277403ad0b730bb3d1ca1e"
         },
         {
           "path": "docs/ai-team/probability-mail-v12.md",
-          "sha256": "d8179b3c34c9e880d3d4a5e81933ac24a818131da1831ac8f812a8d7ef831ca9"
+          "sha256": "a71f67df9b60e453e13958458bcb852bdd8e737b1dbce464edba70e3c9ba3934"
         }
       ],
       "depends_on": [
         "mail-admin-design-2"
       ],
-      "protected_reason": "V1.4 rendered design; PM and independent review passed; user confirmation pending, not production acceptance"
+      "protected_reason": "V1.4.1: direct drop percentages and 49 individual cosmetic weights; PM and independent review passed; user confirmation pending. Prior unconfirmed V1.4 recoverable at Git 4f0382d; unchanged neighboring evidence reused as historical baseline."
     }
   ]
 }

@@ -1,0 +1,87 @@
+{
+  "revision": "V1.4.1 attachment row revision",
+  "scope": "Design only; no API or game changes",
+  "browser": "151.0.7922.34",
+  "viewports": [
+    "1440x1000",
+    "390x844",
+    "360x800"
+  ],
+  "checks": [
+    {
+      "name": "單一共用表頭",
+      "pass": true
+    },
+    {
+      "name": "每件物品所有欄位同列",
+      "pass": true
+    },
+    {
+      "name": "非裝備品質精煉不適用",
+      "pass": true
+    },
+    {
+      "name": "不可精煉固定加零",
+      "pass": true
+    },
+    {
+      "name": "數量零阻止下一步",
+      "pass": true
+    },
+    {
+      "name": "確認頁保存數量品質精煉",
+      "pass": true
+    },
+    {
+      "name": "返回保留欄位值",
+      "pass": true
+    },
+    {
+      "name": "移除只影響該列",
+      "pass": true
+    },
+    {
+      "name": "外觀同列且上限一份",
+      "pass": true
+    },
+    {
+      "name": "內部捲動表頭固定",
+      "pass": true
+    },
+    {
+      "name": "390px整頁及對話框無橫向溢出",
+      "pass": true,
+      "detail": {
+        "page": 390,
+        "window": 390,
+        "dialog": 372,
+        "width": 372,
+        "table": 319,
+        "tableScroll": 678
+      }
+    },
+    {
+      "name": "手機固定表頭及局部橫向捲動",
+      "pass": true
+    },
+    {
+      "name": "手機右側欄位可操作",
+      "pass": true
+    },
+    {
+      "name": "360px無整頁及對話框橫向溢出",
+      "pass": true
+    },
+    {
+      "name": "清空附件顯示通知信提示",
+      "pass": true
+    },
+    {
+      "name": "零JavaScript錯誤",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "pageErrors": [],
+  "initialFailure": "Initial mobile check timed out: inherited access.css hides thead and cells 3/4 below 720px. Scoped table display rules restored; affected desktop/mobile checks repeated successfully."
+}

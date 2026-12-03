@@ -1,30 +1,40 @@
-# V1.4 設計審查（2026-12-03）
+# 機率與郵件設計審查：V1.4.1（2026-12-03）
 
-狀態：PM coverage passed／independent design review passed／user visual confirmation pending。
-基準需求 v12 R34–R40；仍是記憶體設計，非正式機率／獎勵功能驗收。
+狀態：PM coverage passed／independent design review passed／user visual confirmation pending。需求v12.1／R34–R40；V1.4.1取代前版待確認稿。正式掉率、扭蛋抽樣、DB與郵件領取未變更。
 
-| ID | 發現與處理 | 結果 |
+## 本次修訂與覆蓋
+
+| 需求 | 已渲染設計與行為 | 結果 |
 | --- | --- | --- |
-| R34-GAP | 兩個列表原 filters padding-top=0；作用域修為24px／手機18px，正式與設計同步；正式HTML/CSS配示意資料渲染，未啟動admin8790 | 已修正、渲染通過 |
-| V14-CATALOG | 獨立review指出新預覽僅有49外觀，缺魔珠／碎片選取示例；補3魔珠、3碎片、6卡片與Green Incense，實際圖檔及名稱來自native probe | P2關閉、獨立13筆資料／圖檔核對通過 |
-| V14-AUDIT | R39「保留變更紀錄」與UI最近一次修改不同；需求明列後端audit，本版不含歷程頁 | 設計界線已釐清，後端待實作 |
-| V14-TIMING | 一次檢查在hashchange完成前讀取畫面導致失敗；實際目標登入正常，改等待locator可見後確認，未修產品 | 測試時序原因與重驗保留checks.json |
+| R35直接百分比 | 七項預設與實際OX／mysteryDrop規則相符；兩組min≤max、0至100、預設值、適用分類與每項候選裝備說明 | PM／獨立審查passed |
+| R38外觀權重 | 49件獨立0–10000整數，預設1、0停抽；(100-card%)*weight/sum，總和0阻止儲存，卡片均勻 | PM／獨立數學矩陣passed |
+| R39操作與恢復 | 搜尋不改草稿、無結果提示、錯誤欄揭露／清搜尋／focus、單項還原、完整差異、失敗重試／版本衝突 | browser與獨立DOM檢查passed |
+| R36／附件同列 | 物品、數量、品質、精煉與移除同列，共用固定表頭；手機局部橫捲，原值保留 | 追加16項browser及獨立renderSelected檢查passed |
 
-主會話對照完整需求、原來源及全部必要設計狀態；51項設計／版面斷言通過、pageerror0，詳細在[evidence](design/evidence/mail-v1.4/checks.json)。獨立review_private_access只讀審查，實看桌面／手機／確認／錯誤／精煉與兩列表圖片，另以函式及記憶體DOM核對空白、NaN、Infinity、0%、100%、小數位、儲存失敗重試、版本衝突與重載。最終結論：P2可關閉，無剩餘設計阻擋。
+32項瀏覽器檢查通過，0 pageerror，見[checks.json](design/evidence/mail-v1.4.1/checks.json)。Chromium151、1440×1000／390×844／360×800、scale1。獨立review_private_access實看七張桌面／手機／錯誤／確認圖，另抽取實際函式測空白、NaN、Infinity、負值、小數、10001、0與10000、各池0/0.1/25/100%類別概率總和；無阻擋P1／P2。
 
-本次同位置沒有反覆視覺修訂：新頁初次產出；列表頂距1次明確缺陷修復。補目錄與數值等價比較為功能修正，沒有另選風格。
+最後補截圖曾因頁面停在郵件而等待不可見的機率頁籤逾時；改為明確開啟#rates後重新擷取，沒有改產品或略過錯誤截圖。最終圖片均確認對應機率頁。
 
-## 綁定來源
+## 版本與保留
 
-- `docs/ai-team/design/mail-admin.html`：`3a28cf7e8dcaa56dc52f82725c2be41f97198095513068258263cc71d5da2366`
+V1.3原稿、V1.3交付版、V1.4.1現役共三版。前V1.4未確認稿完整保存在Git `4f0382d`，舊的8個機率／流程／雜湊產物以inventory雜湊驗證後退役（7 PNG與Git逐位元相同；JSON內容相同、行尾正規化）；其他未改郵件／頂距／精煉證據保留，移交新entry作鄰近基線；舊W2品質截圖只作歷史對照，本次以attachments-row-*為準。舊51項檢查是歷史資料，不宣稱驗證了新百分比／權重。只有專案自產設計檔被退役，產品／素材／資料庫未刪除。恢復舊稿可使用 `git show 4f0382d:<相對路徑>`。
+
+
+## R36同列補充審查
+
+使用者追加明確排版指示，延續尚未交付的V1.4.1稿：物品／數量／品質／精煉／移除同列，單一固定表頭。16項瀏覽器檢查通過，0 pageerror，見[attachment-checks.json](design/evidence/mail-v1.4.1/attachment-checks.json)。桌面1440×1000及手機390×844／360×800；所有欄位保留獨立名稱，非裝備顯示不適用。
+
+第一次手機操作因既有access.css的thead／第3及第4欄隱藏規則逾時。已以computed style定位，PM保留同列需求，局部覆寫table結構display後重跑桌面／手機通過；沒有強制點擊被隱藏欄位。手機兩端截圖展示內部橫捲，外層對話框已捲至附件可完整操作位置。
+
+獨立review_private_access已檢查實際renderSelected輸出與新圖：5個scope=col表頭、捲動區域名稱與tabindex、數量／品質4／精煉10值保留、非裝備兩欄不適用、重新render不改原Map；未發現阻擋問題。機率JS沒有再改動，前次32項及獨立數學審查保持有效。詞條答覆依shared.js的BJ/Zb及現行mail-rules.js，未擅自新增手動詞條編輯器。
+
+## 本版來源雜湊
+
+- `docs/ai-team/design/mail-admin.html`：`33acf148cc0ea7820883354e617cc42ff8c57e3ff705511ef6157c00f2f5d919`
 - `docs/ai-team/design/mail-admin.css`：`ad27fe2ec581421627998d859bd5275b47b47fc472a735a7261691ce46b1551c`
-- `docs/ai-team/design/mail-admin.js`：`48136b1591545e29c935183465e7e26bebcb059a51dd5045be95c71efd7bf458`
-- `docs/ai-team/design/mail-rates.css`：`2647df6ae1136b285b447d6539365f60dae1bbdc00c40b831d1ba65ebb8b586a`
-- `docs/ai-team/design/mail-rates.js`：`8f5411340013187c33f86839d77b8008d413ea89a9501ccc39663026c8a2a696`
+- `docs/ai-team/design/mail-admin.js`：`fbdb5cb89ec824bcef47105f66f1d37073c328fa3ab0917a29ad75d40d189661`
+- `docs/ai-team/design/mail-rates.css`：`48e10c21ac19d9654ea05dc5ea4781a05cafec7aca45ff62ea529e88dc308884`
+- `docs/ai-team/design/mail-rates.js`：`40090245b280c1961e2b2743b71f7f1bc401cde03747e45c7e150fdd94233e4c`
 - `docs/ai-team/design/Preview-Rates-Mail.bat`：`ed0332fad3cf0178b18da7d582e59a0bfb65caea2df5d970b73af942a300903d`
 
-舊版來源在design/versions/mail-v1.3與mail-v1.3-delivered；本次render在design/evidence/mail-v1.4。保留各階段歷史，不將舊接受狀態挪給新介面。
-
-## 尚未完成
-
-V1.4使用者確認、機率持久API與前後端套用、版本快照／塔回放、郵件新schema、玩家信箱外觀渲染與真實領取、隔離整合驗收及必要部署仍待接續。沒有修改正式機率、寄送真實郵件或領取玩家物品。
+使用者視覺確認及正式API／設定持久化／原子交易／版本快照／權重抽樣與獎勵領取驗收仍未完成。新設計的儲存提示僅為記憶體模擬。
