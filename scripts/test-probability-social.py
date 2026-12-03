@@ -44,6 +44,9 @@ class ProbabilitySocial(unittest.IsolatedAsyncioTestCase):
         await helpers.SocialPresets.asyncSetUp(self)
         from probability_settings import ProbabilityStore
         self.rate_store = ProbabilityStore(self.backend.connect)
+        from experience_settings import ExperienceStore
+        self.experience_store = ExperienceStore(self.backend.connect)
+        self.experience_before = self.experience_store.get()
         self.rate_actor = {'id': 987654321, 'name': 'qa_probability_social_' + secrets.token_hex(6)}
         with self.backend.connect() as con:
             self.rate_before = con.execute('SELECT * FROM localro.probability_settings WHERE singleton=1').fetchone()
@@ -74,6 +77,10 @@ class ProbabilitySocial(unittest.IsolatedAsyncioTestCase):
                 con.execute('DELETE FROM localro.probability_audit WHERE actor_name=%s', (self.rate_actor['name'],))
                 con.execute('UPDATE localro.probability_settings SET version=%s,values=%s,updated_by=%s,updated_at=%s WHERE singleton=1',
                             (old['version'], Jsonb(old['values']), old['updated_by'], old['updated_at']))
+            if hasattr(self, 'experience_before'):
+                old=self.experience_before
+                con.execute('DELETE FROM localro.experience_audit WHERE actor_name=%s',(self.rate_actor['name'],))
+                con.execute('UPDATE localro.experience_settings SET version=%s,values=%s,updated_by=%s,updated_at=%s WHERE singleton=1',(old['version'],Jsonb(old['values']),old['updatedBy'],old['updatedAt']))
 
     async def restart(self):
         """Rebuild the app and its SocialHub, preserving only the real QA database."""
@@ -122,7 +129,10 @@ class ProbabilitySocial(unittest.IsolatedAsyncioTestCase):
         values['drop.normalCard'] = 100 if values['drop.normalCard'] != 100 else 0
         saved = await asyncio.to_thread(self.rate_store.save, self.rate_actor,
                                         {'version': current['version'], 'values': values})
-        return {'version': saved['version'], 'values': values}
+        xp=self.experience_store.get()
+        self.experience_store.save(self.rate_actor,{'version':xp['version'],'values':{'base':2 if xp['values']['base']!=2 else 3,'job':4 if xp['values']['job']!=4 else 5}})
+        from probability_settings import snapshot
+        with self.backend.connect() as con:return snapshot(con)
 
     def own_groups(self):
         with self.backend.connect() as con:

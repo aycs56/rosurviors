@@ -10,6 +10,7 @@ from psycopg.rows import dict_row
 from access_control import AccessError, AccessStore
 from mail_rewards import MailStore
 from probability_settings import ProbabilityStore
+from experience_settings import ExperienceStore
 
 
 def manage(store, body):
@@ -33,6 +34,11 @@ if __name__ == '__main__':
             store=ProbabilityStore(connect)
             if body['action']=='rates-get': result=store.get()
             elif body['action']=='rates-save': result=store.save(body['actor'],body)
+            else: raise AccessError('不支援的操作。')
+        elif isinstance(body,dict) and str(body.get('action','')).startswith('experience-'):
+            store=ExperienceStore(connect)
+            if body['action']=='experience-get': result=store.get()
+            elif body['action']=='experience-save': result=store.save(body['actor'],body)
             else: raise AccessError('不支援的操作。')
         elif isinstance(body,dict) and str(body.get('action','')).startswith('mail-'):
             store=MailStore(connect)

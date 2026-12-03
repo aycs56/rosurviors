@@ -149,6 +149,7 @@ class Handler(BaseHTTPRequestHandler):
                  '/mail.css': ('mail.css', 'text/css; charset=utf-8'),
                  '/mail.js': ('mail.js', 'text/javascript; charset=utf-8'),
                  '/rates.js': ('rates.js', 'text/javascript; charset=utf-8'),
+                 '/experience.js': ('experience.js', 'text/javascript; charset=utf-8'),
                  '/rates.css': ('rates.css', 'text/css; charset=utf-8'),
                  '/remember.js': ('../access-login/remember.js', 'text/javascript; charset=utf-8'),
                  '/app.js': ('app.js', 'text/javascript; charset=utf-8')}
@@ -190,6 +191,7 @@ class Handler(BaseHTTPRequestHandler):
                             '/api/mail/preview':'mail-preview','/api/mail/send':'mail-send',
                             '/api/mail/history':'mail-history','/api/mail/detail':'mail-detail'})
             actions.update({'/api/rates/get':'rates-get','/api/rates/save':'rates-save'})
+            actions.update({'/api/experience/get':'experience-get','/api/experience/save':'experience-save'})
             if self.path not in actions: return self.send(404, {'error': '找不到操作。'})
             return self.send(200, self.server.executor({**body, 'action': actions[self.path], 'actor':actor}))
         except AccessError as error: return self.send(error.status, {'error': str(error)})

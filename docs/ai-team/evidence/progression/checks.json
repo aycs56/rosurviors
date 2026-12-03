@@ -1,0 +1,56 @@
+{
+  "scope": "R42–R43 isolated QA coffee_access_qa:55432; staged engine only",
+  "date": "2026-12-03",
+  "rules": {
+    "targetSkills": 59,
+    "targetUpgrades": 885,
+    "legacyCardRollsCompared": 33600,
+    "experienceCombinations": 7,
+    "wikiCap": 15,
+    "legacyExperience": 1
+  },
+  "python": {
+    "experienceSettings": 5,
+    "probabilitySettingsRegression": 12,
+    "socialIncludingExperienceSnapshots": 10,
+    "towerReplay": 1,
+    "reproducibleClientBuild": 3
+  },
+  "nodeRegression": {
+    "probabilityFields": 69,
+    "invalidNumericCases": 483,
+    "gachaCases": 6,
+    "refineCases": 6,
+    "realGeneratedRecoveryScenarios": 7
+  },
+  "browser": {
+    "checks": 15,
+    "viewports": [
+      "1440x1000",
+      "390x844"
+    ],
+    "realRecoveryUI": {
+      "rawBase": 100,
+      "rawJob": 200,
+      "baseMultiplier": 2,
+      "jobMultiplier": 3,
+      "storedBase": 200,
+      "storedJob": 600
+    },
+    "fixture": "Owned QA run created by actual game; fixed earned EXP injected into QA saved checkpoint through authenticated save API, then visible recovery/claim and server readback."
+  },
+  "review": {
+    "reviewer": "review_experience_v15",
+    "legacyTowerP1": "fixed with frozen per-run targetCardCap; scoped re-review no new P1/P2"
+  },
+  "limitations": [
+    "Ordinary nonzero combat kill-to-settlement journey did not complete: three stationary QA attempts died at 3s with zero kills. Stopped strategy and switched to deterministic recovery fixture; no claim that combat survival/balance was fixed.",
+    "Existing ordinary XP client-trust boundary remains; this feature makes settings authoritative, not earned XP anti-cheat.",
+    "Browser clients must reload for the new rules; in-progress saved runs retain prior caps."
+  ],
+  "harnessCorrections": [
+    "Excluded non-casting passive definitions and corrected gainExp method boundary in source regression.",
+    "After stopping combat strategy: authenticated checkpoints belong in account doc, require Origin on save, and recovered reward copy uses Chinese 經驗 instead of EXP. Corrected the fixture/selector; actual 200/600 outcome verified."
+  ],
+  "cleanup": "Disposable admin/player/mail fixtures and temporary XP/audit changes restored by integration helper."
+}

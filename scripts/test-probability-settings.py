@@ -94,7 +94,11 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(ProbabilityStore(self.connect).get(),saved)
         audit=self.audit();self.assertEqual(len(audit),1)
         self.assertEqual(audit[0]['before_values'],self.before['values']);self.assertEqual(audit[0]['after_values'],values)
-        with self.connect() as con:self.assertEqual(snapshot(con),{'version':saved['version'],'values':values})
+        with self.connect() as con:
+            current=snapshot(con)
+            self.assertEqual({k:current[k] for k in ('version','values')},{'version':saved['version'],'values':values})
+            self.assertEqual(current['targetCardCap'],15)
+            self.assertEqual(set(current['experience']['values']),{'base','job'})
 
     def test_noop_preserves_version_timestamp_and_audit(self):
         before=self.store.get()

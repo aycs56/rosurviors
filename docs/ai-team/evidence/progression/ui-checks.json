@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "default base and job 1x",
+    "invalid multiplier shown inline",
+    "conflict preserves both draft values",
+    "separate base2/job3 persisted",
+    "single restore only changes draft",
+    "single restore persisted independently",
+    "mobile no horizontal overflow",
+    "anonymous settings read denied",
+    "player API does not expose admin route",
+    "new run gets server XP and +15 rules",
+    "visible recovered-run settlement applies base2 and job3",
+    "player base200/job600 persists in server save",
+    "game has no JavaScript errors",
+    "updated game login/select QA character/enter town works",
+    "no browser JavaScript errors"
+  ],
+  "errors": [],
+  "cleanup": true
+}

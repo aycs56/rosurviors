@@ -5,6 +5,7 @@ from pathlib import Path
 from copy import deepcopy
 from psycopg.types.json import Jsonb
 from access_control import AccessError
+import experience_settings as experience
 
 ROOT = Path(__file__).resolve().parent
 DEFINITION = json.loads((ROOT / 'probability-defaults.json').read_text('utf8'))
@@ -40,13 +41,15 @@ def snapshot(con):
     row = con.execute('SELECT version,values FROM localro.probability_settings WHERE singleton=1').fetchone()
     if not row:
         return original_snapshot()
-    return {'version': row['version'], 'values': validate(row['values'])}
+    return {'version': row['version'], 'values': validate(row['values']),
+            'experience': experience.snapshot(con), 'targetCardCap': 15}
 
 
 class ProbabilityStore:
     def __init__(self, connect): self.connect = connect
 
     def initialize(self):
+        experience.ExperienceStore(self.connect).initialize()
         with self.connect() as con:
             con.execute((ROOT/'probability-schema.sql').read_text('utf8'))
             con.execute('INSERT INTO localro.probability_settings(singleton,version,values) VALUES(1,0,%s) ON CONFLICT DO NOTHING', (Jsonb(DEFAULTS),))

@@ -69,10 +69,10 @@ async function api(action,data={}) {
 async function task(button,errorId,work){if(button.disabled)return;button.disabled=true;try{await work();}catch(e){notice(errorId,e.message,true);}finally{button.disabled=false;}}
 function showView(){
   if(!signedIn)return;
-  const requested=location.hash.slice(1),view=['access','mail','history','rates','admins'].includes(requested)?requested:'mail';
+  const requested=location.hash.slice(1),view=['access','mail','history','rates','experience','admins'].includes(requested)?requested:'mail';
   $('login-screen').hidden=true;$('console').hidden=false;$('logout').hidden=false;$('actor-label').hidden=false;
-  for(const name of ['access','mail','history','rates','admins']){$('screen-'+name).hidden=view!==name;document.querySelector(`[data-view="${name}"]`).setAttribute('aria-current',view===name?'page':'false');}
-  if(view==='rates')loadRates();if(view==='access')refreshEntrance();if(view==='history')refreshHistory();if(view==='admins')refreshAdmins();
+  for(const name of ['access','mail','history','rates','experience','admins']){$('screen-'+name).hidden=view!==name;document.querySelector(`[data-view="${name}"]`).setAttribute('aria-current',view===name?'page':'false');}
+  if(view==='rates')loadRates();if(view==='experience')loadExperience();if(view==='access')refreshEntrance();if(view==='history')refreshHistory();if(view==='admins')refreshAdmins();
 }
 window.addEventListener('hashchange',showView);
 $('login-form').onsubmit=async e=>{
@@ -80,13 +80,13 @@ $('login-form').onsubmit=async e=>{
   await task(e.currentTarget.querySelector('button'),'login-error',async()=>{
     await api('login',{username,password});await remembered.save(username,password);
     const status=await api('status');
-    if(currentActor&&currentActor!==status.actor.name){resetRates();draftOpen=false;preview=null;uncertain=false;attachments.clear();recipients.clear();$('mail-body').value='';$('mail-title').value='';}
+    if(currentActor&&currentActor!==status.actor.name){resetRates();resetExperience();draftOpen=false;preview=null;uncertain=false;attachments.clear();recipients.clear();$('mail-body').value='';$('mail-title').value='';}
     currentActor=status.actor.name;signedIn=true;$('actor-label').textContent=currentActor;$('login-password').value='';notice('login-error','');
     showView();
     if(draftOpen){$('wizard').showModal();renderStep();$('wizard-back').disabled=uncertain;}
   });
 };
-$('logout').onclick=()=>task($('logout'),'admin-status',async()=>{await api('logout');resetRates();draftOpen=false;preview=null;uncertain=false;items=[];players=[];admins=[];entranceAccounts=[];mailHistory=[];loginView('已登出管理後台。');});
+$('logout').onclick=()=>task($('logout'),'admin-status',async()=>{await api('logout');resetRates();resetExperience();draftOpen=false;preview=null;uncertain=false;items=[];players=[];admins=[];entranceAccounts=[];mailHistory=[];loginView('已登出管理後台。');});
 async function openComposer(){
   if(busy)return;busy=true;
   step=1;attachments=new Map();recipients=new Set();mode='selected';preview=null;uncertain=false;draftOpen=true;

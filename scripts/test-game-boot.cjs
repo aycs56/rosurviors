@@ -1,7 +1,7 @@
 // The existing integration mail is claimed through visible player UI.
 const path=require('node:path');
 const assert=require('node:assert/strict');
-module.exports=async function playerMailbox({browser,origin,player,title,evidence,expectedKafra=0}){
+module.exports=async function playerMailbox({browser,origin,player,title,evidence,expectedKafra=0,journey,existingCharacter=false}){
  assert.ok(/^http:\/\/127\.0\.0\.1:\d+$/.test(origin)&&!/:8787$/.test(origin));
  const context=await browser.newContext({viewport:{width:1440,height:1000},locale:'zh-TW'});
  const page=await context.newPage(),errors=[],failed=[],requests=[];
@@ -23,7 +23,7 @@ module.exports=async function playerMailbox({browser,origin,player,title,evidenc
   await page.screenshot({path:path.join(evidence,'player-ready.png')});
   await page.locator('#sp-play').click();
   await page.locator('#charselect').waitFor({state:'visible'});
-  await page.locator('#btn-create').click();await page.locator('#cc-name').fill('QA旅人');await page.locator('#cc-ok').click();
+  if(!existingCharacter){await page.locator('#btn-create').click();await page.locator('#cc-name').fill('QA旅人');await page.locator('#cc-ok').click();}
   await page.locator('#charcreate').waitFor({state:'hidden'});await page.locator('#btn-play').click();
   await page.locator('body.in-lobby').waitFor({state:'visible',timeout:45000});
   const later=page.getByRole('button',{name:'現在不要',exact:true});
@@ -32,6 +32,7 @@ module.exports=async function playerMailbox({browser,origin,player,title,evidenc
   await page.removeLocatorHandler(later);
   await later.waitFor({state:'visible',timeout:10000}).catch(()=>{});if(await later.isVisible())await later.click();
   await page.screenshot({path:path.join(evidence,'player-lobby.png')});
+  if(journey)return await journey({page,context,token,errors,failed,requests});
   const postman=page.locator('.lobby-name.npc').filter({hasText:'郵差'});
   await postman.waitFor({state:'visible'});
   // Walk south until the initially offscreen postman is in the camera view.

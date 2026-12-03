@@ -47,6 +47,7 @@ class IntegrationFixture:
         self.thread = None
         self.rate_baseline = None
         self.rate_writes = False
+        self.experience_baseline = None
         self.actor_ids = []
         self.game_loop = None
         self.game_runner = None
@@ -110,6 +111,8 @@ class IntegrationFixture:
 
     def execute(self, body):
         from access_control import AccessError
+        if body.get('action') == 'experience-save' and self.experience_baseline is None:
+            raise AccessError('QA experience writes require the integration phase lock.', 409)
         if body.get('action') == 'rates-save' and not self.rate_writes:
             raise AccessError('QA rate writes require the integration phase lock.', 409)
         # Never call access_admin.execute: it reads the formal runtime.json.
@@ -125,6 +128,23 @@ class IntegrationFixture:
         return value
 
     def command(self, body):
+        if body['action'] == 'prepare-experience-player':
+            # Existing QA seed only; copy into this fixture's disposable account.
+            from copy import deepcopy
+            from psycopg.types.json import Jsonb
+            with self.connect() as con:
+                source=con.execute("SELECT doc FROM localro.accounts WHERE name='qa_play2026'").fetchone()
+                doc=deepcopy(source['doc']);char=json.loads(doc['characters.v1'])[0]
+                char.update(id=self.prefix+'_xp',name='QA經驗驗收',level=90,exp=0,jobLevel=30,jobExp=0,
+                            stats={'str':60,'vit':60,'agi':20,'dex':20,'int':1,'luk':1},talents={})
+                doc['characters.v1']=json.dumps([char])
+                con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s',(Jsonb(doc),self.ids[0]))
+            return {'ok':True}
+        if body['action'] == 'allow-experience':
+            from experience_settings import ExperienceStore
+            store=ExperienceStore(self.connect);store.initialize()
+            self.experience_baseline=store.get()
+            return {'ok':True}
         if body['action'] == 'allow-rates':
             from probability_settings import ProbabilityStore
             self.rate_baseline = ProbabilityStore(self.connect).get()
@@ -160,6 +180,14 @@ class IntegrationFixture:
                     old = self.rate_baseline
                     con.execute('UPDATE localro.probability_settings SET version=%s,values=%s,updated_by=%s,updated_at=%s WHERE singleton=1',
                                 (old['version'], Jsonb(old['values']), old['updatedBy'], old['updatedAt']))
+        if self.experience_baseline is not None:
+            from psycopg.types.json import Jsonb
+            with self.connect() as con:
+                now=con.execute('SELECT * FROM localro.experience_settings WHERE singleton=1 FOR UPDATE').fetchone()
+                if now['updated_by'] in (self.prefix,self.prefix+'_h'):
+                    old=self.experience_baseline
+                    con.execute('UPDATE localro.experience_settings SET version=%s,values=%s,updated_by=%s,updated_at=%s WHERE singleton=1',(old['version'],Jsonb(old['values']),old['updatedBy'],old['updatedAt']))
+                con.execute('DELETE FROM localro.experience_audit WHERE actor_id=ANY(%s)',(self.actor_ids,))
         with self.connect() as con:
             if self.actor_ids:
                 con.execute('DELETE FROM localro.mail_deliveries WHERE batch IN (SELECT id FROM localro.mail_batches WHERE actor_id=ANY(%s))', (self.actor_ids,))

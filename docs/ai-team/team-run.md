@@ -146,3 +146,11 @@ R41：quick game/admin extension，基準cd0b58b。主代理負責PM、既有設
 R41-QA1：最後v3瀏覽器複驗在進城後等待「現在不要」逾時。畫面已在城內、JS/HTTP零錯誤，Playwright log證實addLocatorHandler先關閉按鈕、explicit click仍等待同按鈕，為測試攔截器競態；與KP產品程式無因果。PM修訂：進城後移除同一locator攔截器，再由單一顯式操作關閉提示；僅改test-game-boot.cjs，重跑原旅程，不弱化領取條件。第一次修正，證據mail-kafra/harness-failure-before-fix.json。
 
 R41最終驗收：隔離PostgreSQL10項、實際瀏覽器28項及獨立邊界29項通過；無本輪P1/P2。實際玩家領取12,345KP、與傳說+10裝備／外觀混合、重新讀回及重複領取不加點已驗證；零數量有畫面驗證。新v3快照、v2相容已交叉審查。正式以已驗staging原生引擎原子替換，SHA相同，無需服務重啟且健康；未寄正式測試信。初次v3瀏覽器複驗遇測試雙重關閉提示競態，已修test-only並通過原旅程。證據：docs/ai-team/evidence/mail-kafra/{checks.json,production.json,source-hashes.json}。其他瀏覽器及壓力測試未執行。
+
+R42–R43：基準0f91d91，game/web，延伸既有授權樣式與後台。主代理負責PM／UI／工程／QA／Release，唯讀review_experience_v15依requesting-code-review檢查。PowerShell full access/never，測試資料只寫QA55432，未修改Skill或調度外部runtime。新經驗倍率使用獨立CAS/audit表，於既有run快照附加巢狀experience。
+審查P1：無條件改卡片上限會使舊塔卡片/RNG重播偏離。PM修訂為新副本cap15、缺標記舊副本原規則，技能實例固定規則。第一次相容性修正觸發模組初始化TDZ；原因是技能定義在尾端let快照初始化前實例化。PM確認改為hoisted專用純量讀取，不搬動整個原始module；重建後完整33,600次原版抽卡序列相同，59種新上限測試仍通過。僅staging受影響，正式未部署失敗版。
+測試開發記錄：初次Node測試誤把passive當作castable、以及gainExp比對切到呼叫而非method；已依實際定義修正測試範圍。QA PostgreSQL首次以預設5432啟動，已依確認的data目錄停止並以55432重啟；未連到或修改正式55433。
+
+R43-QA戰鬥旅程停止並改案：三次嘗試的新建／準備角色皆在3秒死亡、0擊殺，沒有JS或API錯誤，不能以零經驗當作非零倍率成功證據。已停止重試此戰鬥策略。PM評估：本需求修改結算而非戰鬥，把驗收拆為原生qw真函式非零獨立倍率與保存＋真實瀏覽器的固定未完成關卡恢復／領取／後端讀回。使用自有隔離玩家、真HTTP建立run與遊戲產生的checkpoint，再於QA儲存建立已知100/200原始EXP fixture；不注入／更改產品戰鬥實作。原普通遊戲擊殺取得非零經驗未完成此輪端到端驗收，另列限制，不宣稱已解決3秒死亡原因。畫面與原失敗紀錄保留於var/qa-progression-build及本輪evidence；後續只驗固定資料的恢復結算，非重試相同戰鬥。
+
+R43最終玩家驗收：固定checkpoint在帳號doc而非localStorage，準備fixture需Origin，介面結果為繁中「經驗」而非EXP；三處test-only契約已逐項核對修正。原生非零倍率與真瀏覽器恢復顯示+200／+600、伺服器讀回exp=200/jobExp=600均通過。最後15項browser checks全部通過。

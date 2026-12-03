@@ -213,3 +213,6 @@ V1.4前版來源與被取代的機率截圖可從本機Git提交 `4f0382d` 精�
 - PM覆蓋：使用者要求的同列與固定第一列表頭、原R36品質／精煉及R37外觀流程均通過本次設計檢查。仍待整合V1.4.1視覺確認後接正式產品。
 
 W2-border補正：使用者指出表頭左右白帶。picked-table-scroll padding改0、scrollbar-gutter改auto；文字／控制仍使用td/th內距。1440px無溢出時表頭左右距內框均0px（原4／19px），6項邊框／sticky／手機檢查通過。共享W2/picked-summary視覺調整2／3，保留同列改版為前次1；本次停止於符合要求，原V1.4.1確認仍待使用者。最新附件截圖已同路徑更新，前次可由3176af0還原。
+
+## V1.5 / E、E1：基礎經驗值
+沿用使用者已核准Glassmorphism與直接採用設計的授權；E新增於既有功能選單，列／倍率欄／還原／footer及E1差異確認皆復用R系列的元件責任與狀態，不新增風格選擇。canonical mail-admin.html與正式index.html使用相同E/E1片段，並共用正式experience.js（canonical僅memory api樣本）。已逐句檢查繁中說明、0倍語意、當局快照與塔不適用範圍；未把設計工具列搬入產品。PM覆蓋R43：讀取／載入失敗→編輯／錯誤→確認→保存／409保留→單項還原／捨棄→登出清草稿。設計與產品1440×1000、390×844實圖比對，同列欄位及手機堆疊清楚，無水平溢出。來源見evidence/progression/design-desktop.png、admin-desktop.png、admin-mobile.png；不需美術素材。
