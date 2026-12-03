@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-03",
+  "requirement": "R44",
+  "baseCommit": "95643cd",
+  "cause": "Previous deployment background admin PID 2892 still owns 8790; old launcher always tried a new listener and failed instead of reopening.",
+  "tests": {
+    "httpMethods": 11,
+    "originalReproducer": "RED exit1 before fix; GREEN exit0 with original listener after fix",
+    "foreignSpoof": "RED public constant success was accepted; GREEN domain-separated HMAC rejects foreign 200 and redirects",
+    "review": "P2 listener identity finding fixed; scoped reviewer found no remaining P1/P2",
+    "normalExit": "Own key is removed before releasing exclusive port"
+  },
+  "production": {
+    "ManageAccessBatExit": 0,
+    "adminPid": 19184,
+    "reopenHmacVerified": true,
+    "unauthenticatedAdminStatus": 401,
+    "adminPageHasExperienceMenu": true,
+    "gameHealthy": true,
+    "gameMonitorPid": 32724,
+    "gameRestarted": false
+  },
+  "sources": [
+    {
+      "path": "scripts/access_admin.py",
+      "sha256": "95869847099cb355e84562bcf4c239a7ede8d927f7e53e0f89f4acd3fcc1368c"
+    },
+    {
+      "path": "scripts/test-access-admin.py",
+      "sha256": "ea4c08a05981d63752defb34811c40c06c3e92460bf44d182a7cc791c0553c34"
+    },
+    {
+      "path": "Manage-Access.bat",
+      "sha256": "142a8ee6648a3076ac581d079aceda62553402262a36ad9eedd650da97eccc0b"
+    }
+  ]
+}

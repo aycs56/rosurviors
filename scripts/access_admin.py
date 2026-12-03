@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import hmac
+import http.client
 from http.cookies import SimpleCookie
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
@@ -12,14 +13,58 @@ import secrets
 import socket
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 import webbrowser
 
 ROOT = Path(__file__).resolve().parents[1]
+ADMIN_PORT = 8790
+# Keep the launch key in the Windows user's profile, not the shared project tree.
+LAUNCH_STATE = Path(os.environ.get('LOCALAPPDATA', Path.home())) / 'YaoRO' / (
+    'admin-' + hashlib.sha256(str(ROOT).encode()).hexdigest()[:16] + '.json')
 sys.path.insert(0, str(ROOT))
 from access_control import AccessError, LoginLimiter, verify_password
 from admin_accounts import AdminAccounts
+
+
+def launch_proof(key, direction, nonce):
+    return hmac.new(key.encode('ascii'), (direction + ':' + nonce).encode('ascii'), hashlib.sha256).hexdigest()
+
+
+def save_launch_key(key):
+    LAUNCH_STATE.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+    with tempfile.NamedTemporaryFile(mode='w', encoding='utf8', dir=LAUNCH_STATE.parent, delete=False) as stream:
+        temporary = Path(stream.name)
+        json.dump({'key': key}, stream)
+    try: os.replace(temporary, LAUNCH_STATE)
+    finally: temporary.unlink(missing_ok=True)
+
+
+def reopen_console(no_browser=False):
+    connection = None
+    try:
+        key = json.loads(LAUNCH_STATE.read_text('utf8'))['key']
+        if not isinstance(key, str) or not re.fullmatch(r'[A-Za-z0-9_-]{43}', key): return False
+        origin = f'http://127.0.0.1:{ADMIN_PORT}'
+        # Authenticate the listener without disclosing the saved key to a port squatter.
+        nonce = secrets.token_urlsafe(32)
+        connection = http.client.HTTPConnection('127.0.0.1', ADMIN_PORT, timeout=2)
+        connection.request('POST', '/api/launch', '{}', {
+            'Content-Type': 'application/json', 'Origin': origin,
+            'X-Launch-Nonce': nonce, 'X-Launch-Proof': launch_proof(key, 'request', nonce)})
+        response = connection.getresponse()
+        if response.status != 200: return False
+        body = json.loads(response.read(4096))
+        if not isinstance(body, dict) or body.get('ok') is not True or not hmac.compare_digest(
+                body.get('proof', ''), launch_proof(key, 'response', nonce)):
+            return False
+        if not no_browser: webbrowser.open(origin + '/#' + key)
+        return True
+    except (OSError, ValueError, KeyError, TypeError, http.client.HTTPException):
+        return False
+    finally:
+        if connection: connection.close()
 
 
 def execute(body):
@@ -158,7 +203,12 @@ class Handler(BaseHTTPRequestHandler):
         return self.send(200, (ROOT / 'tools/access-admin' / name).read_bytes(), mime)
 
     def do_POST(self):
-        if not self.local() or self.headers.get('Origin') != self.server.origin or not hmac.compare_digest(self.headers.get('X-Admin-Key', '').encode(), self.server.key.encode()):
+        probe = self.path == '/api/launch'
+        nonce = self.headers.get('X-Launch-Nonce', '')
+        authorized = (bool(re.fullmatch(r'[A-Za-z0-9_-]{43}', nonce)) and hmac.compare_digest(
+            self.headers.get('X-Launch-Proof', '').encode(), launch_proof(self.server.key, 'request', nonce).encode())
+            if probe else hmac.compare_digest(self.headers.get('X-Admin-Key', '').encode(), self.server.key.encode()))
+        if not self.local() or self.headers.get('Origin') != self.server.origin or not authorized:
             return self.send(403, {'error': '此頁的啟動授權已失效，請重新執行 Manage-Access.bat。'})
         if self.headers.get('Content-Type', '').split(';')[0] != 'application/json':
             return self.send(415, {'error': '不支援的內容格式。'})
@@ -170,6 +220,8 @@ class Handler(BaseHTTPRequestHandler):
             self.connection.settimeout(10)
             body = json.loads(self.rfile.read(size))
             if not isinstance(body, dict): raise AccessError('操作格式不正確。')
+            if probe:
+                return self.send(200, {'ok': True, 'proof': launch_proof(self.server.key, 'response', nonce)})
             if self.path == '/api/login':
                 token = self.server.login(body.get('username'), body.get('password'))
                 cookie = f'{self.server.cookie_name}={token}; HttpOnly; SameSite=Strict; Path=/'
@@ -205,19 +257,32 @@ def main():
     parser.add_argument('--no-browser', action='store_true')
     args = parser.parse_args()
     # Stable origin lets this browser retain its opt-in and password-manager entry.
-    try: server = AdminServer(port=8790)
+    try: server = AdminServer(port=ADMIN_PORT)
     except (FileNotFoundError, ValueError, KeyError):
         print('請先執行 Setup-Admin.bat 設定管理員，或檢查本機管理員設定。')
         return 1
     except OSError:
-        print('管理工具的 8790 連接埠已被使用。請關閉先前的管理工具視窗，再執行 Manage-Access.bat。')
+        if reopen_console(args.no_browser):
+            print('管理後台已在執行。' + ('可繼續使用既有頁面。' if args.no_browser else '已重新開啟管理頁面，請登入。'))
+            return 0
+        print('管理工具的 8790 連接埠已被使用，但無法確認既有後台。請關閉舊版管理工具後再執行 Manage-Access.bat；其他程式不會被自動關閉。')
+        return 1
+    try: save_launch_key(server.key)
+    except OSError:
+        server.server_close()
+        print('無法保存本機啟動授權，請確認使用者資料夾可寫入。')
         return 1
     print('堯 の RO 帳號管理已啟動。請保留此視窗；完成後按 Ctrl+C 關閉。', flush=True)
     print(server.origin, flush=True)
     if not args.no_browser: webbrowser.open(server.origin + '/#' + server.key)
     try: server.serve_forever()
     except KeyboardInterrupt: pass
-    finally: server.server_close()
+    finally:
+        try:
+            if json.loads(LAUNCH_STATE.read_text('utf8')).get('key') == server.key:
+                LAUNCH_STATE.unlink(missing_ok=True)
+        except (OSError, ValueError, AttributeError): pass
+        finally: server.server_close()
     return 0
 
 

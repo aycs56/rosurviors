@@ -156,3 +156,7 @@ R43-QA戰鬥旅程停止並改案：三次嘗試的新建／準備角色皆在3�
 R43最終玩家驗收：固定checkpoint在帳號doc而非localStorage，準備fixture需Origin，介面結果為繁中「經驗」而非EXP；三處test-only契約已逐項核對修正。原生非零倍率與真瀏覽器恢復顯示+200／+600、伺服器讀回exp=200/jobExp=600均通過。最後15項browser checks全部通過。
 
 R42–R43正式發布：來源ab35873，備份完成後正常停啟Windows服務及本機後台。正式Base／Job為1／1，原69機率版本1保持；HTTPS雙bundle和native-engine與QA SHA相同。匿名asset401、登入noindex、監測healthy/600秒/0重試。自有臨時入口帳號已刪除，無正式玩家或郵件測試。關閉本輪QA55432，不影響正式55433。證據登記progression-1；本輪未執行GitHub push。
+
+R44 intake：畫面顯示8790被占用。核對2892為本專案Python scripts/access_admin.py，由上輪部署背景啟動；main原邏輯在bind失敗後直接exit1，且launch key僅在記憶體，造成bat無法重開。採最小修復：每checkout／使用者launch state、直接loopback驗證後開browser；保留帳密和排他綁定。新增真HTTP回歸先觀察main exit1失敗，再修正至exit0；10項HTTP回歸通過。獨立review_admin_reopen唯讀審查。
+
+R44 release：review發現固定成功回覆可由外來listener冒充，PM採nonce＋方向分離HMAC，以RED/GREEN冒充200測試驗證修復；複核無P1/P2。最終11項HTTP通過。正常退出的狀態清除先於port釋放，以避免新舊程序競態。正式只更新本專案管理程序；實際bat exit0、HMAC重開成功、API未登入401。遊戲supervisor未換、健康。來源與驗證在evidence/admin-launch.json；無GitHub push、無新Skill變更。

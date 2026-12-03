@@ -15,7 +15,8 @@
     "probability-mail-core-1",
     "probability-mail-admin-2",
     "mail-kafra-3",
-    "progression-1"
+    "progression-1",
+    "admin-launch-1"
   ],
   "artifacts": [
     {
@@ -1255,6 +1256,20 @@
       ],
       "depends_on": [],
       "protected_reason": "Current R42-R43 skill target caps and independent server EXP settings acceptance; legacy replay and production verification."
+    },
+    {
+      "id": "admin-launch-1",
+      "category": "test",
+      "purpose": "admin-launch-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/admin-launch.json",
+          "sha256": "5c577818dd1e816d517160808cdd0f0885fcaa83f5ec040dd1c8437359ce7f26"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "Current R44 launch/reopen behavior and authentication acceptance."
     }
   ]
 }

@@ -138,3 +138,8 @@ R41最終驗收：隔離PostgreSQL10項、實際瀏覽器28項及獨立邊界29�
 獨立審查發現舊塔重播相容問題，已依每場固定上限修正；複核無新 P1/P2。完整限制見 [checks.json](evidence/progression/checks.json)，真實 UI 結果見 [ui-checks.json](evidence/progression/ui-checks.json)。
 
 部署前備份 `var/backups/before-progression-20261203/coffee.dump` 及舊產物；正常停止／啟動本專案 Windows 服務，監測回報 healthy、600 秒、0 次重試。管理後台已重新啟動。正式 HTTPS 的兩個遊戲 bundle 與本機、QA 產物 SHA256 相同，原生引擎亦相同；匿名遊戲資產回覆 401，登入頁保留 noindex。只建立並清除自有臨時入口驗證帳號，未修改正式玩家存檔、寄信或更動正式倍率。詳見 [production.json](evidence/progression/production.json) 與 [來源雜湊](evidence/progression/source-hashes.json)。玩家請用 Ctrl+F5 載入新版本，再開始新一局；舊分頁不會自動換成新程式。
+
+
+## R44 後台重複啟動修復（2026-12-03）
+修復 Manage-Access.bat 在本專案後台已執行時只回報8790占用的問題：現在驗證既有後台後重新開啟原管理頁面，仍須管理員登入。使用當前使用者LOCALAPPDATA/YaoRO的每專案啟動狀態；HTTP只走固定loopback，不轉向、不經proxy、不傳明文key。nonce配合request／response兩種HMAC證明listener持有授權，避免其他程式冒充管理頁面。正常離開先清除自身狀態再釋放port；遺失／過期／損毀狀態及外來listener不會自動終止任何程序。
+11項隔離真HTTP測試通過，包含原重複啟動重現、首次啟停、身分冒充200與轉向拒絕、登入／越權／撤銷／主要帳號保護。獨立審查P2「固定成功回覆可被冒充」已修復，複核無其他P1/P2。只更新已核對來源的本機後台；實際cmd執行Manage-Access.bat回傳0並開啟頁面，同一listener保持、未登入API仍401。遊戲未重啟，supervisor保持32724且健康，未碰玩家資料／倍率。原設計未更動。證據：[admin-launch.json](evidence/admin-launch.json)。

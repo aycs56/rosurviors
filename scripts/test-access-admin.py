@@ -1,5 +1,6 @@
 """Real loopback HTTP checks for the operator tool using disposable credentials."""
 import http.client
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import importlib.util
 import json
 import socket
@@ -8,6 +9,7 @@ import sys
 import tempfile
 import threading
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -44,6 +46,86 @@ class AdminHTTPTests(unittest.TestCase):
         result = response.status, dict(response.getheaders()), response.read()
         connection.close()
         return result
+
+    def test_repeat_launcher_reopens_existing_console_without_bypassing_login(self):
+        import access_admin
+        state = Path(self.temporary.name) / 'launch.json'
+        state.write_text(json.dumps({'key': self.server.key}), 'utf8')
+        server_class = access_admin.AdminServer
+        # Real occupied port; only external browser launch and CLI configuration are replaced.
+        with patch.object(access_admin, 'LAUNCH_STATE', state, create=True), \
+             patch.object(access_admin, 'ADMIN_PORT', self.server.server_port, create=True), \
+             patch.object(access_admin, 'AdminServer', side_effect=lambda **kw: server_class(
+                 port=self.server.server_port, config=Path(self.temporary.name) / 'auth.json')), \
+             patch.object(sys, 'argv', ['access_admin.py']), \
+             patch.object(access_admin.webbrowser, 'open', return_value=True) as opened:
+            self.assertEqual(access_admin.main(), 0)
+        url = opened.call_args.args[0]
+        self.assertEqual(url, self.origin + '/#' + self.server.key)
+        self.assertEqual(self.request('/api/list', {})[0], 401)
+        self.assertEqual(self.request('/')[0], 200)
+
+    def test_reopen_rejects_missing_corrupt_and_stale_keys(self):
+        import access_admin
+        state = Path(self.temporary.name) / 'launch.json'
+        with patch.object(access_admin, 'LAUNCH_STATE', state), \
+             patch.object(access_admin, 'ADMIN_PORT', self.server.server_port), \
+             patch.object(access_admin.webbrowser, 'open') as opened:
+            self.assertFalse(access_admin.reopen_console())
+            for content in ['invalid json', '[]', '{}', '{"key":null}', '{"key":"short"}', json.dumps({'key':'x'*43})]:
+                state.write_text(content, 'utf8')
+                self.assertFalse(access_admin.reopen_console())
+            access_admin.save_launch_key(self.server.key)
+            self.assertTrue(access_admin.reopen_console(no_browser=True))
+            opened.assert_not_called()
+        self.assertEqual(self.request('/api/list', {})[0], 401)
+        self.assertEqual(self.request('/api/launch', {}, **{'X-Admin-Key':'wrong'})[0], 403)
+        self.assertEqual(self.request('/api/launch', {}, Origin='http://evil.test')[0], 403)
+
+    def test_first_start_publishes_key_and_normal_exit_removes_it(self):
+        import access_admin
+        state = Path(self.temporary.name) / 'fresh.json'
+        fresh = access_admin.AdminServer(config=Path(self.temporary.name) / 'auth.json')
+        def exit_server():
+            self.assertEqual(json.loads(state.read_text('utf8'))['key'], fresh.key)
+            raise KeyboardInterrupt
+        with patch.object(access_admin, 'LAUNCH_STATE', state), \
+             patch.object(access_admin, 'AdminServer', return_value=fresh), \
+             patch.object(fresh, 'serve_forever', side_effect=exit_server), \
+             patch.object(sys, 'argv', ['access_admin.py', '--no-browser']), \
+             patch.object(access_admin.webbrowser, 'open') as opened:
+            self.assertEqual(access_admin.main(), 0)
+            self.assertFalse(state.exists())
+            opened.assert_not_called()
+
+    def test_unrelated_listener_cannot_redirect_or_impersonate_admin(self):
+        import access_admin
+        class RedirectHandler(BaseHTTPRequestHandler):
+            status = 302
+            def log_message(self, *args): pass
+            def do_POST(self):
+                self.send_response(self.status)
+                self.send_header('Location', 'https://example.invalid/')
+                self.end_headers()
+                self.wfile.write(b'{"ok":true,"app":"yao-ro-admin"}')
+        other = ThreadingHTTPServer(('127.0.0.1', 0), RedirectHandler)
+        thread = threading.Thread(target=other.serve_forever, daemon=True)
+        thread.start()
+        try:
+            with patch.object(access_admin, 'LAUNCH_STATE', Path(self.temporary.name) / 'other.json'), \
+                 patch.object(access_admin, 'ADMIN_PORT', other.server_port), \
+                 patch.object(access_admin.webbrowser, 'open') as opened:
+                access_admin.save_launch_key(self.server.key)
+                self.assertFalse(access_admin.reopen_console())
+                RedirectHandler.status = 200
+                self.assertFalse(access_admin.reopen_console())
+                opened.assert_not_called()
+            conn = http.client.HTTPConnection('127.0.0.1', other.server_port, timeout=2)
+            conn.request('POST', '/')
+            self.assertEqual(conn.getresponse().status, 200)
+            conn.close()
+        finally:
+            other.shutdown(); other.server_close(); thread.join()
 
     def test_management_api_requires_both_launch_authorization_and_admin_login(self):
         self.assertEqual(self.request('/api/list', {})[0], 401)
