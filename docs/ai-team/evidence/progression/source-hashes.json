@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-03",
+  "requirement": "R42-R43",
+  "sourceCommit": "ab35873",
+  "generatedArtifacts": "Deployed bytes equal staged QA bytes",
+  "sources": [
+    {
+      "path": "client/build/main-BhDiOjbR.js",
+      "sha256": "2271a4c5196b90ee65cf689146f56ade66e932c69511f9c5bc7c909937f2745f"
+    },
+    {
+      "path": "client/build/soul_linker-B1Cg7XXW.js",
+      "sha256": "542986a815eb86c69776507297659720691e6167553934db7bf6fd6b1cdf517c"
+    },
+    {
+      "path": "docs/ai-team/design/experience-preview.js",
+      "sha256": "48ec735d66ae13561d11b2cd223a9bbeff3d7241adcdd683c17907992a931098"
+    },
+    {
+      "path": "docs/ai-team/design/mail-admin.html",
+      "sha256": "a42e91e532cc329433c3c6a3e00d78c07f5441ca0795eb53a9150799579b4f30"
+    },
+    {
+      "path": "docs/ai-team/design/mail-admin.js",
+      "sha256": "0d5a7b4fb9352a67b44c327fdefa230de7156015d577ff83c3c6e36265aa80ef"
+    },
+    {
+      "path": "docs/ai-team/mail-admin-guide.md",
+      "sha256": "aacdd73cdb6c1035db8af1e50a4028d70904b10ea06bb382ee31bd70bc9d112a"
+    },
+    {
+      "path": "docs/ai-team/request-prompt.md",
+      "sha256": "4f80766f58a8236700cfba4ae91b747fb74f862384442c56297335d5aef1a9c4"
+    },
+    {
+      "path": "docs/ai-team/team-run.md",
+      "sha256": "31901bccda5be56e54704a6d164189574157371a0d2ab8cfeb1b52d11a6c05c2"
+    },
+    {
+      "path": "docs/ai-team/ui-ux-spec.md",
+      "sha256": "0e171ecbe512fd2cca0523c7e6d1f43fe0390c25bf90c1d74fdc996563ec7ee9"
+    },
+    {
+      "path": "experience-schema.sql",
+      "sha256": "7ab51e50a692eb86c00849e10c6bfef77b1d5d0f9c149b9e1451238fa6a6c5db"
+    },
+    {
+      "path": "experience_settings.py",
+      "sha256": "7a23d39f4d696857146bd73a2354a567e56b9e1a87f7ae61d61f4704fdc75d15"
+    },
+    {
+      "path": "native-engine.mjs",
+      "sha256": "cc61c1097b62b0b74cf73ead1cf28e392d9881714a7fd39dc433ca1b33dfcbdf"
+    },
+    {
+      "path": "probability_settings.py",
+      "sha256": "4e9fabecca48877fc6bc8a361db19d904b658df4a3e3424c806f87ae776848a9"
+    },
+    {
+      "path": "scripts/access-manage.py",
+      "sha256": "8b17f70e3af4da3b433a1a479172d43f04da5ef20f0be0cc974fce10e099b50a"
+    },
+    {
+      "path": "scripts/access_admin.py",
+      "sha256": "4f1eedb3382cd16c9c3e2b47805b5a28579bbbb1ee0fa4e82e5969659581c522"
+    },
+    {
+      "path": "scripts/prepare-client.py",
+      "sha256": "27813c5d989bc1163def190798c7f438baf47d6e211200d8200f26954c74308f"
+    },
+    {
+      "path": "scripts/prepare-progression-client.py",
+      "sha256": "b50e8b18b31aa8e378739f055ac85f5547c62639b7b0045f8d85e116198891a3"
+    },
+    {
+      "path": "scripts/probability-rules.js",
+      "sha256": "e400284aa98e13fb0a12dc35a108c3c97655cdbcc16b1568f17edd024d7400bb"
+    },
+    {
+      "path": "scripts/test-admin-integration.py",
+      "sha256": "c127a17fb2301488d06505cd881233fb95cb34772289e5c7c5995c2a10ca5a1f"
+    },
+    {
+      "path": "scripts/test-client-deployment.py",
+      "sha256": "923e041979c7b044c11aff209e36fae5e6ac948cc5b6a3f0faf611b68e955ce5"
+    },
+    {
+      "path": "scripts/test-experience-settings.py",
+      "sha256": "81fa13f1ac8fec5b19927e98ef872bbb7d168c9dc809d430ea4611ad69aa5db3"
+    },
+    {
+      "path": "scripts/test-game-boot.cjs",
+      "sha256": "f528c1c910a7611abacea6549fa3d6067aea890530ba43d01b55664fb512e859"
+    },
+    {
+      "path": "scripts/test-probability-settings.py",
+      "sha256": "689f3ac97bb3d17b49c11579d742c91b20d9e14219d4b32c57e9d0ed51fcb245"
+    },
+    {
+      "path": "scripts/test-probability-social.py",
+      "sha256": "124bfc84f17cfbc76d6f1d0e2249213af5c61fc12fed5b57acdd209a322d908f"
+    },
+    {
+      "path": "scripts/test-progression-rules.mjs",
+      "sha256": "cace56dea4fe12368b85826106526bdb202ac39fde3607bba8e6947bca2cb216"
+    },
+    {
+      "path": "scripts/test-progression-ui.cjs",
+      "sha256": "34709c08f1328459c87fa290fc89ccf053a8bd027385d1cc0c41592afc6fa311"
+    },
+    {
+      "path": "tools/access-admin/experience.js",
+      "sha256": "c3c987b250525bfb05cf7b48d6e8be6fcc1f044bb0e0c5d4784828f3586c0fed"
+    },
+    {
+      "path": "tools/access-admin/index.html",
+      "sha256": "cfc4b198ce63e975121935fafcf38335464cf32271b1d8b04e65eba0c007e55c"
+    },
+    {
+      "path": "tools/access-admin/mail.js",
+      "sha256": "b4d018accd4d1a4bfc0908c75441e6c67ac4597438e20353d36292af8b5c6429"
+    },
+    {
+      "path": "專案功能主檔.md",
+      "sha256": "f2f8452ffc51efcbeedfde9295d875bd895ae913f79ae0fbdc5401ee5ccc25e0"
+    },
+    {
+      "path": "工作規範.md",
+      "sha256": "1cef010b21899c695eaf9e376c632706206cb16458444ba427088c7faec709e7"
+    }
+  ]
+}

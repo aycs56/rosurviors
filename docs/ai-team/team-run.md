@@ -154,3 +154,5 @@ R42–R43：基準0f91d91，game/web，延伸既有授權樣式與後台。主�
 R43-QA戰鬥旅程停止並改案：三次嘗試的新建／準備角色皆在3秒死亡、0擊殺，沒有JS或API錯誤，不能以零經驗當作非零倍率成功證據。已停止重試此戰鬥策略。PM評估：本需求修改結算而非戰鬥，把驗收拆為原生qw真函式非零獨立倍率與保存＋真實瀏覽器的固定未完成關卡恢復／領取／後端讀回。使用自有隔離玩家、真HTTP建立run與遊戲產生的checkpoint，再於QA儲存建立已知100/200原始EXP fixture；不注入／更改產品戰鬥實作。原普通遊戲擊殺取得非零經驗未完成此輪端到端驗收，另列限制，不宣稱已解決3秒死亡原因。畫面與原失敗紀錄保留於var/qa-progression-build及本輪evidence；後續只驗固定資料的恢復結算，非重試相同戰鬥。
 
 R43最終玩家驗收：固定checkpoint在帳號doc而非localStorage，準備fixture需Origin，介面結果為繁中「經驗」而非EXP；三處test-only契約已逐項核對修正。原生非零倍率與真瀏覽器恢復顯示+200／+600、伺服器讀回exp=200/jobExp=600均通過。最後15項browser checks全部通過。
+
+R42–R43正式發布：來源ab35873，備份完成後正常停啟Windows服務及本機後台。正式Base／Job為1／1，原69機率版本1保持；HTTPS雙bundle和native-engine與QA SHA相同。匿名asset401、登入noindex、監測healthy/600秒/0重試。自有臨時入口帳號已刪除，無正式玩家或郵件測試。關閉本輪QA55432，不影響正式55433。證據登記progression-1；本輪未執行GitHub push。

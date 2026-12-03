@@ -14,7 +14,8 @@
     "mail-admin-design-4",
     "probability-mail-core-1",
     "probability-mail-admin-2",
-    "mail-kafra-3"
+    "mail-kafra-3",
+    "progression-1"
   ],
   "artifacts": [
     {
@@ -1200,6 +1201,60 @@
         "probability-mail-admin-2"
       ],
       "protected_reason": "Latest R41 Kafra attachment acceptance, exact source hashes and production verification; no production test mail."
+    },
+    {
+      "id": "progression-1",
+      "category": "test",
+      "purpose": "progression-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/progression/admin-confirm.png",
+          "sha256": "3d3727209a07282f8debab66d8e7876a129fe971aadba8cf6a90ad1f37704915"
+        },
+        {
+          "path": "docs/ai-team/evidence/progression/admin-desktop.png",
+          "sha256": "95c58c18fb7d57fee574f9e0f0705c2ffaecf2ac06063cb474da33bb5663dd82"
+        },
+        {
+          "path": "docs/ai-team/evidence/progression/admin-mobile.png",
+          "sha256": "d670afd1cf55820b3bad043838ca273c67ba0376a87de2eb7ce67fad47d699f6"
+        },
+        {
+          "path": "docs/ai-team/evidence/progression/checks.json",
+          "sha256": "8842b6a82a4c5363cb95d8658c53f0e1a1a7a291cee404f409d4888f3426e88f"
+        },
+        {
+          "path": "docs/ai-team/evidence/progression/design-desktop.png",
+          "sha256": "f4d8d92b42694b4d7a0ce8a9189b7389529227e9b14860470bd378ca3d430a25"
+        },
+        {
+          "path": "docs/ai-team/evidence/progression/player-lobby.png",
+          "sha256": "649fb580cfa55fe26e85f21eac8afe253d93291008196f477fb4b73528701dd2"
+        },
+        {
+          "path": "docs/ai-team/evidence/progression/player-ready.png",
+          "sha256": "a3fbf566550c9cdce132ec861b1772e335523e98c50ed8330a84bbdbb5f8778f"
+        },
+        {
+          "path": "docs/ai-team/evidence/progression/player-xp-settlement.png",
+          "sha256": "415a4b70bffc437d825d9d194e5f1cf9a4616998454492aaaf2e7a33f7dbb3c5"
+        },
+        {
+          "path": "docs/ai-team/evidence/progression/production.json",
+          "sha256": "bc85daa422cb82f993a8018bfea12871b46fe277135fcfea803e775333ad6adb"
+        },
+        {
+          "path": "docs/ai-team/evidence/progression/source-hashes.json",
+          "sha256": "9f4e60c560705b828d39d4ee627fc988d3401fc1c695a9f6ce0f7f18466df8bc"
+        },
+        {
+          "path": "docs/ai-team/evidence/progression/ui-checks.json",
+          "sha256": "77a80a7c949cd0949ab7682cdabb0be16da5d3d0ca7e72323d3fafddacf6b052"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "Current R42-R43 skill target caps and independent server EXP settings acceptance; legacy replay and production verification."
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-03",
+  "sourceCommit": "ab35873",
+  "backup": "var/backups/before-progression-20261203",
+  "databaseIdentityVerified": true,
+  "experience": {
+    "version": 0,
+    "values": {
+      "job": 1,
+      "base": 1
+    },
+    "defaults": {
+      "base": 1,
+      "job": 1
+    }
+  },
+  "probabilityVersion": 1,
+  "probabilityFieldCount": 69,
+  "publicAssets": {
+    "client/build/main-BhDiOjbR.js": {
+      "sha256": "2271a4c5196b90ee65cf689146f56ade66e932c69511f9c5bc7c909937f2745f",
+      "sameAsQaAndLocal": true
+    },
+    "client/build/soul_linker-B1Cg7XXW.js": {
+      "sha256": "542986a815eb86c69776507297659720691e6167553934db7bf6fd6b1cdf517c",
+      "sameAsQaAndLocal": true
+    }
+  },
+  "temporaryEntryCleaned": true,
+  "anonymousAssetStatus": 401,
+  "publicLoginNoindex": true,
+  "nativeEngineSha256": "cc61c1097b62b0b74cf73ead1cf28e392d9881714a7fd39dc433ca1b33dfcbdf",
+  "adminExperienceJsMatches": true,
+  "health": {
+    "healthy": true,
+    "windows_service_installed": true,
+    "monitor": {
+      "status": "healthy",
+      "pid": 32724,
+      "checked_at": "2026-12-03T05:21:51.714590+00:00",
+      "interval_seconds": 600,
+      "attempts": 0
+    }
+  }
+}
