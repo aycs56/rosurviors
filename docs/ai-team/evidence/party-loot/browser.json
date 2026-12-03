@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "checks": [
+    "two private accounts enter one party through real lobby and run sockets",
+    "original mobile settlement shows shared gear/card, Need/Greed/Pass and winning rewards",
+    "both clients return to town, save and reread without pending errors",
+    "both select incense: one consumed, shared rare guaranteed, each receives one festival ball and one shared gear is awarded"
+  ],
+  "errors": [],
+  "scope": "real two-browser party and settlement; controlled kills/drop checkpoint"
+}

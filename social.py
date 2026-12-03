@@ -495,7 +495,7 @@ class SocialHub:
             def prepare():
                 with self.connect() as con:
                     rates=snapshot(con)
-                    con.execute('INSERT INTO localro.probability_groups(id,stage,probabilities) VALUES(%s,%s,%s)',(room.key,room.stage,Jsonb(rates)))
+                    con.execute('INSERT INTO localro.probability_groups(id,stage,probabilities,loot_state) VALUES(%s,%s,%s,%s)',(room.key,room.stage,Jsonb(rates),Jsonb({'enabled':True})))
                     for mid,cid in room.characters.items():
                         con.execute('INSERT INTO localro.probability_group_members(group_id,account,character_id) VALUES(%s,%s,%s)',(room.key,mid,cid))
                     return rates
@@ -510,9 +510,7 @@ class SocialHub:
                 return
             self.rooms[room.key] = room
             party.room = room
-            # gk enables a separate server-loot API in this client. The room ID
-            # stays internal; the existing cooperative roll protocol is used.
-            trip = {**party.trip,'probabilities':room.probabilities,'probabilityGroup':room.key}
+            trip = {**party.trip,'probabilities':room.probabilities,'probabilityGroup':room.key,'gk':room.key}
             party.trip, party.ready, party.deadline = None, set(), 0
             await self.party_message(party, {'t': 'partyStart', 'trip': trip})
         else:

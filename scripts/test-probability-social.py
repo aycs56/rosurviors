@@ -99,7 +99,7 @@ class ProbabilitySocial(unittest.IsolatedAsyncioTestCase):
         await b.send_json({'t': 'partyReady', 'ok': True})
         first, second = await self.message(a, 'partyStart'), await self.message(b, 'partyStart')
         self.assertEqual(first['trip'], second['trip'])
-        self.assertNotIn('gk', first['trip'], 'gk switches to a different unsupported cooperative loot protocol')
+        self.assertEqual(first['trip']['gk'], first['trip']['probabilityGroup'])
         return a, b, first['trip']
 
     def run_body(self, user, trip=None, **changes):

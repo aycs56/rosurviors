@@ -13,6 +13,10 @@ export function nativeSecondJobCastleSettlement(doc,id,job) {
 }
 export function nativeTransaction(doc, b, run=null) {
   if(run?.probabilities){localSetProbabilities(run.probabilities,'current');localSetProbabilities(run.probabilities,'run');}
+  if(b.op==='groupPool') {
+    if(run?.group_pool!==true||!Array.isArray(run.group_runs))throw new Error('bad');
+    return nativeGroupPool(doc,run);
+  }
   if(b.op==='storyRewardSave') {
     // Only the save endpoint supplies an account-owned run. Never trust an
     // inventory addition merely because the client calls it a story reward.
@@ -219,9 +223,25 @@ export function nativeTransaction(doc, b, run=null) {
       if((a.materials[id]??0)<cost)fail('missing');a.materials[id]-=cost;if(!a.materials[id])delete a.materials[id];
       a.materials[bu]=(a.materials[bu]??0)+count;result={incense:a.materials[bu],frags:vi.map(id=>a.materials[id]??0)};break;
     }
-    case 'loot': {
-      if(!run)fail();const stage=St[run.stage],c=character(run.character_id);
-      const kills=b.kills??{},counts=b.dr??{},granted={gear:[],cards:[],eggs:[]};
+    case 'groupGrant': {
+      if(!run?.id||!Array.isArray(run.group_award))fail();
+      const c=run.reward_state?.profile?.character??character(run.character_id),granted={gear:[],cards:[],eggs:[]};
+      for(const drop of run.group_award){
+        if(drop.kind==='gear'){
+          const gear={...Eh(drop.ref,tg(drop.ref,drop.quality)),quality:drop.quality,
+            affixes:wh(drop.quality,drop.tier,drop.ref,c.job),ilvl:drop.ilvl,tier:drop.tier,isNew:true};
+          a.inventory.push(gear);granted.gear.push(gear);
+        }else if(drop.kind==='card'){
+          a.cards[drop.ref]=(a.cards[drop.ref]??0)+1;granted.cards.push(drop.ref);
+        }else if(drop.kind==='egg'&&!F_().some(id=>$n[id]?.egg===drop.ref))granted.eggs.push(drop.ref);
+      }
+      if(granted.eggs.length)D_(null,0,granted.eggs);
+      result={granted};break;
+    }
+    case 'lootCheck':case 'loot': {
+      if(!run)fail();const stage=St[run.stage],c=run.balls_only||b.op==='lootCheck'?null:character(run.character_id);
+      const check=b.op==='lootCheck',kills=b.kills??{},counts=b.dr??{},granted={gear:[],cards:[],eggs:[]};
+      if(!counts||typeof counts!=='object'||Array.isArray(counts)||!run.cap)fail();
       let normal=0,cards=0;
       const cap=run.cap;
       const discovery=b.disc??0,mask=integer(run.request.t3??0,0,15),tier3=xn(run.stage)>=Oi;
@@ -236,6 +256,9 @@ export function nativeTransaction(doc, b, run=null) {
         else normal+=n;
         cards+=ncard;
         const pool=(qi[mob]??[]).filter(x=>!Iu(x.id));
+        const card=og[mob];if(ncard&&(!card||localRunProbability(boss?'drop.bossCard':'drop.normalCard')<=0))fail();
+        if(n&&(!pool.length||pool.every(x=>sy(x.id,x.rate,boss)<=0)))fail();
+        if(check||run.balls_only)continue;
         for(let i=0;i<n;i++){
           if(!pool.length)fail();
           const weights=pool.map(x=>sy(x.id,x.rate,boss)),total=weights.reduce((p,v)=>p+v,0);if(total<=0)fail();
@@ -245,13 +268,13 @@ export function nativeTransaction(doc, b, run=null) {
           const tier=xn(run.stage),gear={...Eh(id,tg(id,quality)),quality,affixes:wh(quality,tier,id,c.job),ilvl:Mh(run.stage),tier,isNew:true};
           a.inventory.push(gear);granted.gear.push(gear);
         }
-        const card=og[mob];if(ncard&&(!card||localRunProbability(boss?'drop.bossCard':'drop.normalCard')<=0))fail();
         if(ncard){a.cards[card]=(a.cards[card]??0)+ncard;for(let i=0;i<ncard;i++)granted.cards.push(card);}
       }
       if(normal>cap.mob||cards>cap.card)fail();
+      if(check)return {ok:true};
       // Online play suppresses local eggs. Roll them here with the preserved
       // per-kill odds and persist ownership in the same transaction as loot.
-      if(!stage.story&&!stage.season){
+      if(!stage.story&&!stage.season&&!run.shared_pool){
         const owned=new Set(F_()),mult=(run.request.mult??1)/(run.request.speed??1);
         for(const [mob,k] of Object.entries(kills)){
           const pet=$n[mob];
@@ -261,7 +284,7 @@ export function nativeTransaction(doc, b, run=null) {
         }
         if(granted.eggs.length)D_(null,0,granted.eggs);
       }
-      if(stage.season){
+      if(stage.season&&!run.shared_pool){
         granted.balls=[];const groups=new Set;
         for(const [mob,n] of Object.entries(kills))if(n>0&&ZI[mob]!==undefined){
           const group=Xe[mob]?.group;if(group&&groups.has(group))continue;if(group)groups.add(group);
@@ -275,4 +298,44 @@ export function nativeTransaction(doc, b, run=null) {
   }
   Yo(a);
   return {doc:Wc(),...result};
+}
+
+function nativeGroupPool(doc,run){
+  const rows=run.group_runs,profiles=run.group_members??rows.map(r=>r.reward_state.profile),pool=[],kills={},trials={};
+  const budget={mob:0,card:0,boss:{}};
+  for(const row of rows){
+    const cp=row.reward_state.checkpoint,counts={};
+    for(const [mob,n] of Object.entries(cp.kills))kills[mob]=Math.max(kills[mob]??0,n);
+    for(const [mob,buckets] of Object.entries(cp.et??{})){
+      const total=trials[mob]??=[0,0,0];buckets.forEach((n,i)=>total[i]+=n);
+    }
+    for(const [mob,[gear,cards]] of Object.entries(cp.dr)){
+      const boss=Xe[mob].boss,group=Xe[mob].group??mob;
+      const n=Math.min(gear,Math.max(0,boss?(row.cap.boss[group]??0)-(budget.boss[group]??0):row.cap.mob-budget.mob));
+      const c=Math.min(cards,Math.max(0,row.cap.card-budget.card));
+      if(boss)budget.boss[group]=(budget.boss[group]??0)+n;else budget.mob+=n;budget.card+=c;
+      counts[mob]=[n,c];
+    }
+    const profile=row.reward_state.profile,base={...doc,'characters.v1':JSON.stringify([profile.character]),'pets.v1':JSON.stringify(profile.pets)};
+    const reward=nativeTransaction(base,{...cp,dr:counts,op:'loot'},{...row,shared_pool:true,probabilities:run.probabilities}).granted;
+    for(const gear of reward.gear)pool.push({kind:'gear',ref:gear.itemId,quality:gear.quality,tier:gear.tier,ilvl:gear.ilvl});
+    for(const ref of reward.cards)pool.push({kind:'card',ref,quality:Gn});
+  }
+  const first=rows[0],stage=St[first.stage],mult=(first.request.mult??1)/(first.request.speed??1);
+  if(!stage.story&&!stage.season)for(const [mob,n] of Object.entries(kills)){
+    const pet=$n[mob];if(!pet||pet.from||pet.secret||profiles.every(p=>p.pets?.pets?.[mob]))continue;
+    const buckets=trials[mob]??(Xe[mob]?.boss?[n,0,0]:rows.length===3?[0,0,n]:rows.length===2?[0,n,0]:[n,0,0]);
+    const p=Math.min(1,un(!!Xe[mob]?.boss)*mult),scales=[1,2,2.75];
+    const log=buckets.reduce((v,k,i)=>v+(k?Math.log1p(-p/scales[i])*k:0),0);
+    if(Math.random() < -Math.expm1(log))pool.push({kind:'egg',ref:pet.egg,quality:Gn,pet:mob});
+  }
+  pool.sort((a,b)=>{
+    const rank=d=>d.kind==='gear'&&d.quality>=ay?-10-d.quality:d.kind==='gear'?2:1;
+    return rank(a)-rank(b);
+  });
+  for(const drop of pool){
+    drop.eligible=profiles.flatMap((p,i)=>drop.kind==='egg'&&p.pets?.pets?.[drop.pet]?[]:[i]);
+    drop.need=drop.eligible.filter(i=>drop.kind!=='gear'||Ao(profiles[i].character,Ae[drop.ref]));
+  }
+  return {pool};
 }

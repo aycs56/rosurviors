@@ -1,0 +1,69 @@
+python.exe : test_departure_during_snapshot_preparation_discards_group (__main__.ProbabilitySocial.test_departure_durin
+g_snapshot_preparation_discards_group) ... ok
+位於 線路:2 字元:401
++ ... t -Last 10; & 'var/runtime/python/python.exe' scripts/test-probabilit ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_departure_...s_group) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+test_explicit_leave_cannot_rejoin_after_hub_rebuild (__main__.ProbabilitySocial.test_explicit_leave_cannot_rejoin_after
+_hub_rebuild) ... Executing <Task pending name='Task-32' coro=<ProbabilitySocial.asyncSetUp() running at D:\coffee-surv
+iors\scripts\test-probability-social.py:44> wait_for=<Future pending cb=[Task.task_wakeup()] created at D:\coffee-survi
+ors\var\runtime\python\Lib\asyncio\base_events.py:460> cb=[_run_until_complete_cb() at D:\coffee-surviors\var\runtime\p
+ython\Lib\asyncio\base_events.py:181] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:101> took
+ 0.165 seconds
+ok
+test_group_is_bound_to_account_character_stage_and_one_run (__main__.ProbabilitySocial.test_group_is_bound_to_account_c
+haracter_stage_and_one_run) ... Executing <Task pending name='Task-111' coro=<ProbabilitySocial.test_group_is_bound_to_
+account_character_stage_and_one_run() running at D:\coffee-surviors\scripts\test-probability-social.py:287> wait_for=<F
+uture pending cb=[Task.task_wakeup()] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\base_events.py:460>
+cb=[_run_until_complete_cb() at D:\coffee-surviors\var\runtime\python\Lib\asyncio\base_events.py:181] created at D:\cof
+fee-surviors\var\runtime\python\Lib\asyncio\runners.py:101> took 0.128 seconds
+ok
+test_group_recovers_lost_start_response_without_any_client_run_identity (__main__.ProbabilitySocial.test_group_recovers
+_lost_start_response_without_any_client_run_identity) ... Executing <Task finished name='Task-167' coro=<ProbabilitySoc
+ial.asyncSetUp() done, defined at D:\coffee-surviors\scripts\test-probability-social.py:38> result=None created at D:\c
+offee-surviors\var\runtime\python\Lib\asyncio\runners.py:101> took 0.156 seconds
+ok
+test_group_recovery_rejects_expired_unused_ticket_and_identifies_completed_run (__main__.ProbabilitySocial.test_group_r
+ecovery_rejects_expired_unused_ticket_and_identifies_completed_run) ... Executing <Task pending name='Task-224' coro=<P
+robabilitySocial.test_group_recovery_rejects_expired_unused_ticket_and_identifies_completed_run() running at D:\coffee-
+surviors\scripts\test-probability-social.py:235> wait_for=<Future pending cb=[Task.task_wakeup()] created at D:\coffee-
+surviors\var\runtime\python\Lib\asyncio\base_events.py:460> cb=[_run_until_complete_cb() at D:\coffee-surviors\var\runt
+ime\python\Lib\asyncio\base_events.py:181] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:101>
+ took 0.131 seconds
+ok
+test_kick_before_http_start_revokes_unused_group_ticket (__main__.ProbabilitySocial.test_kick_before_http_start_revokes
+_unused_group_ticket) ... Executing <Task finished name='Task-260' coro=<ProbabilitySocial.asyncSetUp() done, defined a
+t D:\coffee-surviors\scripts\test-probability-social.py:38> result=None created at D:\coffee-surviors\var\runtime\pytho
+n\Lib\asyncio\runners.py:101> took 0.151 seconds
+ok
+test_kicked_active_member_cannot_rejoin_after_hub_rebuild (__main__.ProbabilitySocial.test_kicked_active_member_cannot_
+rejoin_after_hub_rebuild) ... ok
+test_pending_snapshot_allows_only_one_launch_and_rejects_reproposal (__main__.ProbabilitySocial.test_pending_snapshot_a
+llows_only_one_launch_and_rejects_reproposal) ... ok
+test_shared_snapshot_survives_delayed_start_retry_and_app_restart (__main__.ProbabilitySocial.test_shared_snapshot_surv
+ives_delayed_start_retry_and_app_restart) ... Executing <Task pending name='Task-413' coro=<ProbabilitySocial.test_shar
+ed_snapshot_survives_delayed_start_retry_and_app_restart() running at D:\coffee-surviors\scripts\test-probability-socia
+l.py:244> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() at D:\coffee-surviors\var\runtime\py
+thon\Lib\asyncio\futures.py:384, Task.task_wakeup()] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\base_
+events.py:460> cb=[_run_until_complete_cb() at D:\coffee-surviors\var\runtime\python\Lib\asyncio\base_events.py:181] cr
+eated at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:101> took 0.128 seconds
+Executing <Task pending name='Task-413' coro=<ProbabilitySocial.test_shared_snapshot_survives_delayed_start_retry_and_a
+pp_restart() running at D:\coffee-surviors\scripts\test-probability-social.py:246> wait_for=<Future pending cb=[Task.ta
+sk_wakeup()] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\base_events.py:460> cb=[_run_until_complete_c
+b() at D:\coffee-surviors\var\runtime\python\Lib\asyncio\base_events.py:181] created at D:\coffee-surviors\var\runtime\
+python\Lib\asyncio\runners.py:101> took 0.195 seconds
+ok
+test_tower_http_resume_retains_snapshot_and_replays_after_rate_edit_and_restart (__main__.ProbabilitySocial.test_tower_
+http_resume_retains_snapshot_and_replays_after_rate_edit_and_restart) ... Executing <Task pending name='Task-476' coro=
+<ProbabilitySocial.test_tower_http_resume_retains_snapshot_and_replays_after_rate_edit_and_restart() running at D:\coff
+ee-surviors\scripts\test-probability-social.py:199> cb=[_run_until_complete_cb() at D:\coffee-surviors\var\runtime\pyth
+on\Lib\asyncio\base_events.py:181] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:101> took 0.
+185 seconds
+ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 30.944s
+
+OK

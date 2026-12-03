@@ -1,0 +1,17 @@
+python.exe : test_explicit_domain_works_and_unrelated_domain_is_rejected (__main__.ClientDeploymentTests.test_explicit_
+domain_works_and_unrelated_domain_is_rejected) ... ok
+位於 線路:2 字元:540
++ ... ct -Last 7; & 'var/runtime/python/python.exe' scripts/test-client-dep ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_explicit_d...ejected) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+test_invalid_public_origin_fails_before_writing_client (__main__.ClientDeploymentTests.test_invalid_public_origin_fails
+_before_writing_client) ... ok
+test_second_job_docs_and_simulator_keep_real_unlock_rules (__main__.ClientDeploymentTests.test_second_job_docs_and_simu
+lator_keep_real_unlock_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.808s
+
+OK

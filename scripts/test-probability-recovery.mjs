@@ -36,6 +36,7 @@ function harness(reply,{cache={},worldSnapshot}={}){
     localPendingProbabilityTrip:null,se:{id:1,token:'disposable-test-token'},ka:null,ff:false,Di:0,Gx:1,
     Tt:()=>false,Wt:()=>stored,Ua:(_id,value)=>{stored={...value};},Rb:{date:'test-build'},
     Ot:ApiError,P4:value=>value,vm(){},d6(){},Yc:()=>true,Nc:()=>null,VC:()=>'/api/',
+    localSaveBeforeRun:async()=>true,Qo(){},
     GR:()=>async(url,options)=>{
       const body=JSON.parse(options.body),request={url,body};requests.push(request);
       const response=await reply(request);
@@ -57,7 +58,7 @@ function harness(reply,{cache={},worldSnapshot}={}){
   Object.assign(context,{a:character,e:snapshot,t:difficulty,s:stage,n:party,m:{story:false},g:null});
   return {context,requests,stored:()=>stored,run:()=>vm.runInContext(`(async()=>(${startExpression}))()`,context)};
 }
-const restored={s:'open',run:'original-run',key:'original-key',stage:'prontera',sl:true,
+const restored={s:'open',run:'original-run',key:'original-key',stage:'prontera',sl:true,gk:'party-ticket',
   cap:{mob:4,card:4,boss:{}},probabilities:oldRates};
 let scenarios=0;
 for(const fixture of [
@@ -77,6 +78,7 @@ for(const fixture of [
   const result=await h.run();
   assert.equal(result.ok,true,fixture.name);assert.equal(result.sl,true);
   assert.equal(h.stored().run,'original-run');assert.equal(h.stored().runKey,'original-key');
+  assert.equal(h.stored().gk,'party-ticket','Recovery must preserve shared-loot routing');
   assert.deepEqual(plain(h.stored().rateSnapshot),oldRates);
   assert.deepEqual(shared.localProbabilitySnapshot(),oldRates);
   assert.equal(h.requests.length,2);scenarios++;
@@ -84,7 +86,7 @@ for(const fixture of [
 {
   const h=harness(({url,body})=>{
     if(url==='/api/op')return {status:200,body:{s:'new',run:null}};
-    assert.equal(url,'/api/run');assert.equal(body.probabilityGroup,'party-ticket');assert.equal(body.char,'qa-character');
+    assert.equal(url,'/api/run');assert.equal(body.probabilityGroup,'party-ticket');assert.equal(body.char,'qa-character');assert.equal(body.rewardProtocol,1);
     return {status:200,body:{run:'first-run',cap:restored.cap,probabilities:oldRates,inc:0}};
   });
   assert.equal((await h.run()).ok,true);

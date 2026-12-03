@@ -19,7 +19,8 @@
     "admin-launch-1",
     "mail-tooltip-1",
     "run-settlement-1",
-    "all-stage-settlement-1"
+    "all-stage-settlement-1",
+    "party-loot-1"
   ],
   "artifacts": [
     {
@@ -1489,6 +1490,102 @@
         "run-settlement-1"
       ],
       "protected_reason": "R48 final 13-entry single-player settlement, tower replay and production evidence; initial failures are explained in the canonical repair record."
+    },
+    {
+      "id": "party-loot-1",
+      "category": "test",
+      "purpose": "party-loot-incense-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/party-loot/acceptance.json",
+          "sha256": "0ebbfcdde84dc3b32600c326a97ed1f78e1f4ddde2e7a61b770199460fcfeca0"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/browser.json",
+          "sha256": "e628864e7c021817c4d55da3dd3719e8c00db293b0aa93bd99eecd03383a47ca"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/client-build.txt",
+          "sha256": "d5926a82d5f1da85e2280c87168e597ec727247a0ad57543369c66f400b9b102"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/failure-0.json",
+          "sha256": "13c97d0978b0f73e79a4030552052e79916f9b4f6f2ca590871c8090cf168017"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/failure-0.png",
+          "sha256": "2ac4bb43ea101c9ec25d535bf38255c62a0534f1e670f23fd5308ba6b0882544"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/failure-1.json",
+          "sha256": "0b3a27bbd08ffe33e52d4d120de52571cfee49289599867cd70ec95d9c6e99a4"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/failure-1.png",
+          "sha256": "42f8e0023aeddec55a13c148522eb752c91b4f8fc402dcd5645f7f2e820ab94d"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/festival-award-mobile.png",
+          "sha256": "3873887f5aa7e98ae04ac0a8efc14cf7271a266b478a7adac3639c3c4335f38d"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/party-tests.txt",
+          "sha256": "51df6725cd506cdfcb556180ae3ab7c32689b0988840fe9eeedc44ff7b6658c7"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/player-0/player-lobby.png",
+          "sha256": "fc7a54f2ccac22cec5524fd26badf3c42c5437d99e7528f69ffc35f0703c9182"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/player-0/player-ready.png",
+          "sha256": "d11e379c2e49ce2c45b952cc425d3486ada0e92c26b8377b3964c80597d3ecbf"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/player-1/player-boot-failure.png",
+          "sha256": "1af04eb1c7a8e05bae8910d16575348a60f37caaba6397e567899e9866fe01d9"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/player-1/player-failure.json",
+          "sha256": "82e390bd74111cc38c1106ecb0d0b01547fcd02c57df0c378f3853b0cb0af942"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/player-1/player-lobby.png",
+          "sha256": "0a349e591712f05768d3160d70d1ecce2da617b24d36db3e825134b0ed1d6b4a"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/player-1/player-ready.png",
+          "sha256": "86bed910193209921e4bf71e7143eebdf088f37b88d68cae886de6973be36e80"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/probability-social.txt",
+          "sha256": "113cb50b5ec6bfece8fcfbb6bd4482ccf8d68fb2d3986c14495a9898a3486cf4"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/production.json",
+          "sha256": "ce2d6eb6325a488d0bfa77e8d2dab75d4be33261c6af6ba60929e391044bcdd7"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/shared-award-mobile.png",
+          "sha256": "fb61088077452b68dcadc5b31fc148d6a4af69cd859b5eecca26e93314ddf1f3"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/shared-choices-mobile.png",
+          "sha256": "c2084db7d9cbbaec5d44233332a866143eb3fc691ad6861c35fdf594f25d3171"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/source-hashes.json",
+          "sha256": "f7ddc4131412b0401c671bb836eff794ac6d8be371917eea8d4417730e679aed"
+        },
+        {
+          "path": "docs/ai-team/evidence/party-loot/stages.txt",
+          "sha256": "7e6f2472fa12fed416e3f1cac1c1f7a1d3507ccf6e027bdf6fd5ea42b2375311"
+        }
+      ],
+      "depends_on": [
+        "all-stage-settlement-1"
+      ],
+      "protected_reason": "R49 accepted incense/shared-loot, browser and production evidence; historical fixture failures are explained in the canonical repair record."
     }
   ]
 }

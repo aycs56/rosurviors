@@ -28,3 +28,5 @@ CREATE TABLE IF NOT EXISTS localro.probability_group_members (
  PRIMARY KEY(group_id,account)
 );
 ALTER TABLE localro.probability_group_members ADD COLUMN IF NOT EXISTS revoked boolean NOT NULL DEFAULT false;
+ALTER TABLE localro.runs ADD COLUMN IF NOT EXISTS reward_state jsonb NOT NULL DEFAULT '{}';
+ALTER TABLE localro.probability_groups ADD COLUMN IF NOT EXISTS loot_state jsonb NOT NULL DEFAULT '{}';

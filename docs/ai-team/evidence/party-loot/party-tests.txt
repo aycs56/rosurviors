@@ -1,0 +1,89 @@
+python.exe : test_deleted_character_does_not_block_pending_account_rewards (__main__.PartyLoot.test_deleted_character_d
+oes_not_block_pending_account_rewards) ... Executing <Task pending name='Task-1' coro=<ProbabilitySocial.asyncSetUp() r
+unning at D:\coffee-surviors\scripts\test-probability-social.py:44> wait_for=<Future pending cb=[_chain_future.<locals>
+._call_check_cancel() at D:\coffee-surviors\var\runtime\python\Lib\asyncio\futures.py:384, Task.task_wakeup()] created
+at D:\coffee-surviors\var\runtime\python\Lib\asyncio\base_events.py:460> cb=[_run_until_complete_cb() at D:\coffee-surv
+iors\var\runtime\python\Lib\asyncio\base_events.py:181] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\ru
+nners.py:101> took 0.149 seconds
+位於 線路:2 字元:190
++ ... NG='utf-8'; & 'var/runtime/python/python.exe' scripts/test-party-loot ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_deleted_ch...k 0.149 seconds:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Executing <Task finished name='Task-1' coro=<ProbabilitySocial.asyncSetUp() done, defined at D:\coffee-surviors\scripts
+\test-probability-social.py:38> result=None created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:101
+> took 0.161 seconds
+Executing <Task finished name='Task-41' coro=<ProbabilitySocial.cleanup() done, defined at D:\coffee-surviors\scripts\t
+est-probability-social.py:54> result=None created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:101>
+took 0.162 seconds
+ok
+test_deleted_season_character_can_flush_final_and_receive_balls (__main__.PartyLoot.test_deleted_season_character_can_f
+lush_final_and_receive_balls) ... ok
+test_group_incense_one_consumer_and_shared_rare (__main__.PartyLoot.test_group_incense_one_consumer_and_shared_rare) ..
+. Executing <Task pending name='Task-112' coro=<PartyLoot.test_group_incense_one_consumer_and_shared_rare() running at
+D:\coffee-surviors\scripts\test-party-loot.py:158> wait_for=<Future pending cb=[Task.task_wakeup()] created at D:\coffe
+e-surviors\var\runtime\python\Lib\asyncio\base_events.py:460> cb=[_run_until_complete_cb() at D:\coffee-surviors\var\ru
+ntime\python\Lib\asyncio\base_events.py:181] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:10
+1> took 0.157 seconds
+ok
+test_host_handoff_checkpoints_and_offline_pending (__main__.PartyLoot.test_host_handoff_checkpoints_and_offline_pending
+) ... Executing <Task pending name='Task-152' coro=<ProbabilitySocial.asyncSetUp() running at D:\coffee-surviors\script
+s\test-probability-social.py:44> wait_for=<_OverlappedFuture pending cb=[Task.task_wakeup()] created at D:\coffee-survi
+ors\var\runtime\python\Lib\asyncio\windows_events.py:606> cb=[_run_until_complete_cb() at D:\coffee-surviors\var\runtim
+e\python\Lib\asyncio\base_events.py:181] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:101> t
+ook 0.160 seconds
+ok
+test_incense_consumed_once_and_guarantees_rare (__main__.PartyLoot.test_incense_consumed_once_and_guarantees_rare) ...
+ok
+test_late_loading_member_cannot_miss_frozen_pool (__main__.PartyLoot.test_late_loading_member_cannot_miss_frozen_pool)
+... Executing <Task finished name='Task-235' coro=<ProbabilitySocial.asyncSetUp() done, defined at D:\coffee-surviors\s
+cripts\test-probability-social.py:38> result=None created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.
+py:101> took 0.153 seconds
+ok
+test_legacy_rare_receipt_survives_upgrade (__main__.PartyLoot.test_legacy_rare_receipt_survives_upgrade) ... ok
+test_need_limit_immutable_picks_and_concurrent_claim (__main__.PartyLoot.test_need_limit_immutable_picks_and_concurrent
+_claim) ... ok
+test_new_run_keeps_personal_season_balls_when_group_is_relinquished (__main__.PartyLoot.test_new_run_keeps_personal_sea
+son_balls_when_group_is_relinquished) ... ok
+test_old_browser_must_reload_before_consuming_incense (__main__.PartyLoot.test_old_browser_must_reload_before_consuming
+_incense) ... Executing <Task pending name='Task-438' coro=<ProbabilitySocial.asyncSetUp() running at D:\coffee-survior
+s\scripts\test-probability-social.py:44> cb=[_run_until_complete_cb() at D:\coffee-surviors\var\runtime\python\Lib\asyn
+cio\base_events.py:181] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:101> took 0.146 seconds
+ok
+test_outsider_and_solo_loot_bypass_rejected (__main__.PartyLoot.test_outsider_and_solo_loot_bypass_rejected) ... Execut
+ing <Task pending name='Task-458' coro=<ProbabilitySocial.asyncSetUp() running at D:\coffee-surviors\scripts\test-proba
+bility-social.py:44> wait_for=<_OverlappedFuture pending cb=[Task.task_wakeup()] created at D:\coffee-surviors\var\runt
+ime\python\Lib\asyncio\windows_events.py:606> cb=[_run_until_complete_cb() at D:\coffee-surviors\var\runtime\python\Lib
+\asyncio\base_events.py:181] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:101> took 0.176 se
+conds
+ok
+test_owned_pet_is_automatic_pass_in_original_vote_view (__main__.PartyLoot.test_owned_pet_is_automatic_pass_in_original
+_vote_view) ... Executing <Task finished name='Task-549' coro=<ProbabilitySocial.cleanup() done, defined at D:\coffee-s
+urviors\scripts\test-probability-social.py:54> result=None created at D:\coffee-surviors\var\runtime\python\Lib\asyncio
+\runners.py:101> took 0.152 seconds
+ok
+test_predeployment_party_can_still_settle_legacy_solo_receipt (__main__.PartyLoot.test_predeployment_party_can_still_se
+ttle_legacy_solo_receipt) ... ok
+test_season_offline_balls_and_group_gear_do_not_duplicate (__main__.PartyLoot.test_season_offline_balls_and_group_gear_
+do_not_duplicate) ... Executing <Task pending name='Task-605' coro=<ProbabilitySocial.asyncSetUp() running at D:\coffee
+-surviors\scripts\test-probability-social.py:44> wait_for=<_OverlappedFuture pending cb=[Task.task_wakeup()] created at
+ D:\coffee-surviors\var\runtime\python\Lib\asyncio\windows_events.py:606> cb=[_run_until_complete_cb() at D:\coffee-sur
+viors\var\runtime\python\Lib\asyncio\base_events.py:181] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\r
+unners.py:101> took 0.170 seconds
+Executing <Task pending name='Task-605' coro=<ProbabilitySocial.asyncSetUp() running at D:\coffee-surviors\scripts\test
+-probability-social.py:44> wait_for=<Future pending cb=[Task.task_wakeup()] created at D:\coffee-surviors\var\runtime\p
+ython\Lib\asyncio\base_events.py:460> cb=[_run_until_complete_cb() at D:\coffee-surviors\var\runtime\python\Lib\asyncio
+\base_events.py:181] created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:101> took 0.162 seconds
+Executing <Task finished name='Task-605' coro=<ProbabilitySocial.asyncSetUp() done, defined at D:\coffee-surviors\scrip
+ts\test-probability-social.py:38> result=None created at D:\coffee-surviors\var\runtime\python\Lib\asyncio\runners.py:1
+01> took 0.158 seconds
+ok
+test_shared_pool_need_claim_and_retry (__main__.PartyLoot.test_shared_pool_need_claim_and_retry) ... ok
+test_starting_new_run_excludes_unfinished_party_allocation (__main__.PartyLoot.test_starting_new_run_excludes_unfinishe
+d_party_allocation) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 49.535s
+
+OK

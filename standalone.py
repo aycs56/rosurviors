@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import secrets
 import subprocess
+import sys
 import time
 
 from aiohttp import web, WSMsgType
@@ -17,6 +18,7 @@ import psycopg
 import tower
 import mail_rewards
 import probability_settings as probabilities
+import party_loot
 from access_web import AccessGate, AccessWebSocket, same_origin
 from social import SocialHub, SOCIAL_KEY
 from psycopg.rows import dict_row
@@ -150,12 +152,15 @@ def dispatch(method,action,b,token):
             a=upgrade_second_jobs(con,a)
             raw=secrets.token_urlsafe(32)
             con.execute('INSERT INTO localro.sessions(token,account) VALUES(%s,%s)',(hashlib.sha256(raw.encode()).hexdigest(),a['id']))
-            return save_reply(a)|{'token':raw,'probabilities':probabilities.snapshot(con)}
+            a,pending=party_loot.pending(con,a,sys.modules[__name__])
+            return save_reply(a)|{'token':raw,'pending':pending,'probabilities':probabilities.snapshot(con)}
         if action in ('visit','crash'): return {'ok':True}
         a=authenticate(con,token); aid=a['id']
         if action=='logout':
             con.execute('DELETE FROM localro.sessions WHERE token=%s',(hashlib.sha256(token.encode()).hexdigest(),));return {'ok':True}
-        if action=='save' and method=='GET': return save_reply(a)|{'probabilities':probabilities.snapshot(con)}
+        if action=='save' and method=='GET':
+            a,pending=party_loot.pending(con,a,sys.modules[__name__])
+            return save_reply(a)|{'pending':pending,'probabilities':probabilities.snapshot(con)}
         if action=='probabilities':
             if method!='GET':raise Reject('method',405)
             return {'probabilities':probabilities.snapshot(con)}
@@ -206,6 +211,7 @@ def dispatch(method,action,b,token):
                 # rk is used by an in-flight autosave; preserve the same receipt
                 # even if the final explicit run claim follows later.
                 con.execute("UPDATE localro.runs SET result=coalesce(result,'{}'::jsonb)||%s WHERE id=%s",(Jsonb({'storyReward':story['reward']}),proof['id']))
+            if isinstance(b.get('rk'),dict):party_loot.checkpoint(con,a,b['rk'],sys.modules[__name__])
             row=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(doc),aid)).fetchone()
             reply=client_reply({'rev':row['rev'],**({'doc':doc} if story_changed else {})})
             con.execute('INSERT INTO localro.writes VALUES(%s,%s,%s,%s)',(aid,wid,digest,Jsonb(reply)))
@@ -221,12 +227,18 @@ def dispatch(method,action,b,token):
             return {'ok':True}
         if action=='run':
             stage=b.get('stage');cid=b.get('char');key=b.get('key') or secrets.token_hex(10)
+            if not isinstance(stage,str):raise Reject('bad')
+            run_cap(stage,b)
             chars=json.loads(a['doc'].get('characters.v1','[]'))
             if not isinstance(stage,str) or not any(c['id']==cid for c in chars):raise Reject('bad')
             old=con.execute('SELECT * FROM localro.runs WHERE account=%s AND key=%s',(aid,key)).fetchone()
             if old:
                 if old['stage']!=stage or old['character_id']!=cid or old['request']!=b:raise Reject('intent',409)
-                return {'run':old['id'],'cap':run_cap(stage,b),'probabilities':old['probabilities'] or probabilities.original_snapshot()}
+                return party_loot.run_reply(a,old,sys.modules[__name__])
+            # Old tabs may finish/retry their existing run. Before a new run,
+            # use their existing 426 update prompt: they cannot apply the new
+            # authoritative incense document or persist group checkpoints.
+            if 'bv' in b and b.get('rewardProtocol')!=1:raise Reject('update',426)
             rid=secrets.token_urlsafe(24)
             rates=probabilities.snapshot(con)
             group=b.get('probabilityGroup')
@@ -236,23 +248,33 @@ def dispatch(method,action,b,token):
                 if not membership or membership['run_id'] is not None:raise Reject('party',403)
                 rates=membership['probabilities']
                 con.execute('UPDATE localro.probability_group_members SET run_id=%s WHERE group_id=%s AND account=%s',(rid,group,aid))
-            con.execute('INSERT INTO localro.runs(id,account,key,character_id,stage,request,probabilities,probability_group) VALUES(%s,%s,%s,%s,%s,%s,%s,%s)',(rid,aid,key,cid,stage,Jsonb(b),Jsonb(rates),group))
-            return {'run':rid,'inc':0,'cap':run_cap(stage,b),'probabilities':rates}
+            if b.get('party') is not None and b['party']!=group:raise Reject('party',403)
+            # Starting another run relinquishes an unfinished party's allocation;
+            # completed pools keep their immutable winners and receipts.
+            previous=con.execute("SELECT * FROM localro.runs WHERE account=%s AND probability_group IS NOT NULL AND probability_group IS DISTINCT FROM %s AND NOT reward_state ? 'claimed'",(aid,group)).fetchall()
+            for group_key in sorted({r['probability_group'] for r in previous}|({group} if group else set())):
+                locked_group=party_loot.locked(con,group_key,sys.modules[__name__])
+                if group_key==group and 'pool' in locked_group['loot_state']:raise Reject('partyClosed',409)
+            for prior in previous:
+                g=party_loot.locked(con,prior['probability_group'],sys.modules[__name__])
+                party_loot.advance(con,g,a,sys.modules[__name__])
+                if 'pool' not in g['loot_state']:
+                    doc,balls=party_loot.personal_reward(a['doc'],prior,sys.modules[__name__])
+                    if balls is not None:a=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(doc),aid)).fetchone()
+                    prior['reward_state']['excluded']=True;party_loot.put_run(con,prior)
+            run=con.execute('INSERT INTO localro.runs(id,account,key,character_id,stage,request,probabilities,probability_group) VALUES(%s,%s,%s,%s,%s,%s,%s,%s) RETURNING *',(rid,aid,key,cid,stage,Jsonb(b),Jsonb(rates),group)).fetchone()
+            a=party_loot.consume_incense(con,a,run,sys.modules[__name__])
+            return party_loot.run_reply(a,run,sys.modules[__name__])
         if action=='rare':
             run=con.execute('SELECT * FROM localro.runs WHERE id=%s AND account=%s',(b.get('run'),aid)).fetchone()
             if not run:raise Reject('run',403)
-            rare=RULES['stages'][run['stage']].get('rare')
-            if not rare:return {'rare':False}
-            key='rare:'+run['id']
-            old=con.execute('SELECT value FROM localro.services WHERE account=%s AND key=%s',(aid,key)).fetchone()
-            if old:return old['value']
-            if run['result'] and 'granted' in run['result']:raise Reject('run',409)
-            result={'rare':secrets.randbelow(1000000)<round(rare['chance']*1000000)}
-            con.execute('INSERT INTO localro.services VALUES(%s,%s,%s)',(aid,key,Jsonb(result)))
-            return result
+            return party_loot.rare(con,run,sys.modules[__name__])
         if action=='op':
             op=b.get('op')
-            if op=='tick':return {'ok':True}
+            if op=='tick':
+                if isinstance(b.get('rk'),dict):party_loot.checkpoint(con,a,b['rk'],sys.modules[__name__])
+                return {'ok':True}
+            if op in ('gloot','gview','gpick','gclaim'):return party_loot.operation(con,a,b,sys.modules[__name__])
             if op=='runstate':
                 if b.get('probabilityGroup') is not None:
                     group=b.get('probabilityGroup');cid=b.get('char');stage=b.get('stage')
@@ -262,23 +284,26 @@ def dispatch(method,action,b,token):
                     if joined['run_id'] is None:return {'s':'new','run':None}
                     r=con.execute('SELECT * FROM localro.runs WHERE id=%s AND account=%s AND character_id=%s AND probability_group=%s',(joined['run_id'],aid,cid,group)).fetchone()
                     if not r:raise Reject('party',403)
-                    return {'s':'done' if r['result'] else 'open','run':r['id'],'key':r['key'],'stage':r['stage'],'sl':bool(r['request'].get('sl')),'cap':run_cap(r['stage'],r['request']),'probabilities':r['probabilities']}
+                    return {'s':'done' if r['result'] or r['reward_state'].get('done') else 'open','run':r['id'],'key':r['key'],'stage':r['stage'],'gk':r['probability_group'] if r['reward_state'].get('shared') else None,'checkpoint':r['reward_state'].get('checkpoint'),'sl':bool(r['request'].get('sl')),'cap':run_cap(r['stage'],r['request']),'probabilities':r['probabilities']}
                 if b.get('probabilitySnapshot') is True:
-                    r=con.execute('SELECT result,probabilities FROM localro.runs WHERE account=%s AND id=%s',(aid,b.get('run'))).fetchone()
+                    r=con.execute('SELECT result,probabilities,probability_group,reward_state FROM localro.runs WHERE account=%s AND id=%s',(aid,b.get('run'))).fetchone()
                     if not r:raise Reject('run',403)
-                else:r=con.execute('SELECT result,probabilities FROM localro.runs WHERE account=%s AND key=%s',(aid,b.get('key'))).fetchone()
-                return {'s':'done' if r and r['result'] else 'open',**({'probabilities':r['probabilities'] or probabilities.original_snapshot()} if r else {})}
+                else:r=con.execute('SELECT result,probabilities,probability_group,reward_state FROM localro.runs WHERE account=%s AND key=%s',(aid,b.get('key'))).fetchone()
+                return {'s':'done' if r and (r['result'] or r['reward_state'].get('done')) else 'open',**({'probabilities':r['probabilities'] or probabilities.original_snapshot(),'gk':r['probability_group'] if r['reward_state'].get('shared') else None,'checkpoint':r['reward_state'].get('checkpoint')} if r else {})}
             if op=='loot':
                 r=con.execute('SELECT * FROM localro.runs WHERE account=%s AND key=%s FOR UPDATE',(aid,b.get('key'))).fetchone()
                 if not r:raise Reject('run',403)
+                if r['reward_state'].get('shared'):
+                    if not RULES['stages'][r['stage']].get('season'):raise Reject('party',403)
+                    r=party_loot.checkpoint(con,a,b,sys.modules[__name__],final=True)
+                    if 'ballsClaimed' in r['reward_state']:return save_reply(a)|{'granted':r['reward_state']['ballsClaimed'],'again':True}
                 intent=hashlib.sha256(json.dumps(b,sort_keys=True,separators=(',',':')).encode()).hexdigest()
                 if r['result'] and 'granted' in r['result']:
                     if r['result'].get('intent')!=intent:raise Reject('intent',409)
                     return save_reply(a)|{'granted':r['result']['granted'],'again':True}
-                rare=con.execute('SELECT value FROM localro.services WHERE account=%s AND key=%s',(aid,'rare:'+r['id'])).fetchone()
-                r=r|{'rare':bool(rare and rare['value'].get('rare'))}
+                r=party_loot.rare_proof(con,r)
                 validate_run(r,b)
-                result=native(a['doc'],b,r|{'cap':run_cap(r['stage'],r['request'])})
+                result=native(a['doc'],b,r|{'cap':run_cap(r['stage'],r['request']),'balls_only':bool(r['reward_state'].get('shared'))})
                 a=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(result['doc']),aid)).fetchone()
                 receipt=(r['result'] or {})|{'granted':result['granted'],'intent':intent}
                 con.execute('UPDATE localro.runs SET result=%s WHERE id=%s',(Jsonb(receipt),r['id']))

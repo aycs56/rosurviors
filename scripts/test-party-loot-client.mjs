@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+let meta={},fail=false,requests=0,saved=true;
+const ctx={se:{id:1},Wt:()=>meta,Ua:(_id,v)=>meta=v,X:null,$n:{poring:{egg:1}},Xe:{poring:{}},structuredClone,
+ et:async()=>{requests++;if(fail)throw Error('offline');},Ys:async()=>{},K4:()=>saved};
+vm.createContext(ctx);vm.runInContext(readFileSync('scripts/party-loot-client.js','utf8'),ctx);
+const game={localEggTrials:{},coop:{partyScale:()=>({count:2.75})}};
+ctx.localRecordEggTrial(game,{def:{id:'t3_totem',t3:true}});
+assert.deepEqual(game.localEggTrials,{},'T3 enemies do not enter killsBy and must not poison every checkpoint');
+ctx.localRecordEggTrial(game,{def:{id:'poring'}});
+ctx.localRecordEggTrial(game,{def:{id:'poring'},elite:true});
+assert.deepEqual(JSON.parse(JSON.stringify(game.localEggTrials.poring)),[1,0,1]);
+const caps={mobLoot:1,mysteryCards:1,bossDrops:new Map([['boss',1]]),dropsBy:new Map([['poring',[1,0]]])};
+ctx.localMergeGroupCaps(caps,{mob:3,cards:2,boss:{boss:2}});
+ctx.localMergeGroupCaps(caps,{mob:0,cards:0,boss:{boss:0}});
+assert.equal(caps.mobLoot,3);assert.equal(caps.mysteryCards,2);assert.equal(caps.bossDrops.get('boss'),2);
+assert.equal(caps.dropsBy.get('poring')[0],1,'shared cap sync must not copy another host contribution');
+fail=true;ctx.localQueueGroupCheckpoint({key:'one',kills:{poring:1},dr:{poring:[1,0]}});
+await new Promise(r=>setImmediate(r));assert.equal(meta.groupPending.length,1);
+fail=false;await ctx.localFlushGroupCheckpoints();assert.equal(meta.groupPending.length,0);assert.equal(requests,2);
+saved=false;assert.equal(await ctx.localSaveBeforeRun(),false,'swallowed save failures still block canonical doc replacement');
+saved=true;assert.equal(await ctx.localSaveBeforeRun(),true);
+console.log(JSON.stringify({ok:true,checks:['T3 exclusion','elite/three-player egg buckets','monotonic shared caps without duplicated contributions','durable outbox retry','save barrier']}));

@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "session": "returning",
+      "visit": 1,
+      "status": 200,
+      "sha256": "dec94ee629260e975cc44281214f00c11c7b02efb347eca22fb8f8739a1c2297",
+      "cacheControl": "no-store"
+    },
+    {
+      "session": "returning",
+      "visit": 2,
+      "status": 200,
+      "sha256": "dec94ee629260e975cc44281214f00c11c7b02efb347eca22fb8f8739a1c2297",
+      "cacheControl": "no-store"
+    },
+    {
+      "session": "fresh",
+      "visit": 1,
+      "status": 200,
+      "sha256": "dec94ee629260e975cc44281214f00c11c7b02efb347eca22fb8f8739a1c2297",
+      "cacheControl": "no-store"
+    }
+  ],
+  "productionPlayerWrites": false,
+  "backup": "var/backups/before-party-loot-20261203",
+  "nativeSha256": "fd05af61933d8a520f01cc09f8c908ab8c6b8d7179807af7fe1ec5a4a5275c05",
+  "anonymousAssetStatus": 401,
+  "healthy": true,
+  "rewardSchemaVerified": true,
+  "entryCleanup": true
+}

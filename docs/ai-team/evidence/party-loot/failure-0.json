@@ -1,0 +1,245 @@
+{
+  "error": "locator.waitFor: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#hud') to be visible\u001b[22m\n\u001b[2m    68 × locator resolved to hidden <div id=\"hud\" class=\"hidden\">…</div>\u001b[22m\n",
+  "errors": [],
+  "requests": [
+    {
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    },
+    {
+      "path": "/api/save",
+      "status": 403
+    }
+  ],
+  "text": "QA隊員0\n礦石商人\n武器商人\n鐵匠忽克連\n珠寶商\n遠征隊長\n事蹟記錄者\n寵物管理員\n節慶主持人\n預設組合卡普拉\n造型師\n圖書館員\n郵差\n塔之守護者\nQA隊員1\n普隆德拉\n噴泉廣場\n阿斯嘉特 · 頻道 1 · 2 名玩家\n好友\n角色 C\n切換角色 X\n⚙ Esc\n隊伍\n2/3\nQA隊員0\n隊長\n魔法師 · Lv 99\nGS 0\n頻道 1\nQA隊員1\n魔法師 · Lv 99\nGS 0\n頻道 1\n離開隊伍\n頻道\n隊伍\n一般\n交易\n已連線到阿斯嘉特，頻道 1。\n你在隊伍中。在「隊伍」頻道發言即可與隊友交談。\n等待隊伍準備就緒…\n已連線到阿斯嘉特，頻道 1。\n你在隊伍中。在「隊伍」頻道發言即可與隊友交談。\n隊伍\n−\n+\n與隊長交談 空格\n離線\n\n沒有連線到伺服器就無法開始關卡。請檢查你的網路連線後再試一次。\n\nOK",
+  "party": [
+    {
+      "mid": 677,
+      "id": 677,
+      "name": "QA隊員0",
+      "job": "mage",
+      "promotion": null,
+      "gender": "m",
+      "level": 99,
+      "jobLevel": 50,
+      "gs": 0,
+      "online": true,
+      "channel": 1,
+      "inRun": false
+    },
+    {
+      "mid": 678,
+      "id": 678,
+      "name": "QA隊員1",
+      "job": "mage",
+      "promotion": null,
+      "gender": "m",
+      "level": 99,
+      "jobLevel": 50,
+      "gs": 0,
+      "online": true,
+      "channel": 1,
+      "inRun": false
+    }
+  ]
+}

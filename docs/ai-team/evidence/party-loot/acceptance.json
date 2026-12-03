@@ -1,0 +1,69 @@
+{
+  "base": "f2de901",
+  "date": "2026-12-03",
+  "qaDatabase": "coffee_access_qa:55432",
+  "python": [
+    {
+      "command": "scripts/test-party-loot.py -v",
+      "methods": 16,
+      "seconds": 49.535,
+      "result": "passed",
+      "log": "party-tests.txt"
+    },
+    {
+      "command": "scripts/test-all-stage-settlement.py AllStageTests -v",
+      "methods": 13,
+      "seconds": 28.343,
+      "result": "passed",
+      "log": "stages.txt"
+    },
+    {
+      "command": "scripts/test-probability-social.py -v",
+      "methods": 10,
+      "seconds": 30.944,
+      "result": "passed",
+      "log": "probability-social.txt"
+    },
+    {
+      "command": "scripts/test-client-deployment.py -v",
+      "methods": 3,
+      "seconds": 1.808,
+      "result": "passed",
+      "log": "client-build.txt"
+    }
+  ],
+  "javascript": {
+    "sharedPoolStages": [
+      "prontera",
+      "sewer",
+      "sunken",
+      "byalan",
+      "payon",
+      "payon_cave",
+      "louyang",
+      "geffen",
+      "goblin_camp",
+      "goblin_throne"
+    ],
+    "partyNative": "passed: exact egg odds/ownership, class Need, internal op authorization",
+    "partyClient": "passed: T3, three buckets, monotonic cap, outbox, save barrier",
+    "generatedRecoveryScenarios": 7,
+    "legacyLootRecovery": "passed"
+  },
+  "browser": "browser.json",
+  "review": {
+    "mode": "independent read-only static",
+    "blockingFindingsRemaining": 0,
+    "fixed": [
+      "deleted character",
+      "T3 counters",
+      "slow entrant reservation",
+      "legacy rare receipts",
+      "excluded host contributions",
+      "excluded personal balls",
+      "old browser protocol"
+    ]
+  },
+  "scope": "Real HTTP/WS/PostgreSQL and two-browser original UI, controlled settlement checkpoints; not full-duration combat or balance testing.",
+  "logNormalization": "Line endings and trailing whitespace only"
+}

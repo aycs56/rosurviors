@@ -19,7 +19,7 @@ module.exports=async function playerMailbox({browser,origin,player,title,evidenc
   await page.goto(origin+'/');
   await page.locator('#player-name').fill(player.name);await page.locator('#player-password').fill(player.password);await page.locator('#player-form button[type=submit]').click();
   await page.locator('[data-sp-tab="login"]').click();await page.locator('#sp-login [name=username]').fill(player.name);await page.locator('#sp-login [name=password]').fill(player.password);await page.locator('#sp-login button[type=submit]').click();
-  await page.waitForFunction(()=>{const b=document.getElementById('sp-play');return b&&!b.disabled&&!b.textContent.includes('載入')},{},{timeout:45000});
+  await page.waitForFunction(()=>{const b=document.getElementById('sp-play');return b&&!b.disabled&&!b.textContent.includes('載入')},{},{timeout:Number(process.env.QA_BOOT_TIMEOUT)||45000});
   await page.screenshot({path:path.join(evidence,'player-ready.png')});
   await page.locator('#sp-play').click();
   await page.locator('#charselect').waitFor({state:'visible'});
