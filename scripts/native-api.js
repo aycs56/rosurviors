@@ -12,6 +12,7 @@ export function nativeSecondJobCastleSettlement(doc,id,job) {
   return {doc:Wc(),result};
 }
 export function nativeTransaction(doc, b, run=null) {
+  if(run?.probabilities){localSetProbabilities(run.probabilities,'current');localSetProbabilities(run.probabilities,'run');}
   if(b.op==='secondJobsMigrate') {
     const next=structuredClone(doc),chars=JSON.parse(next['characters.v1']??'[]'),changed=[];
     for(const c of chars)if(localActivateSecond(c))changed.push(c.id);
@@ -171,9 +172,9 @@ export function nativeTransaction(doc, b, run=null) {
       if(!a.materials[currency])delete a.materials[currency];
       const got=[],owned=Wv(),pool=ox(ball);
       for(let i=0;i<count;i++){
-        if(Math.random()<.001){const card=tR[ball][Math.floor(Math.random()*tR[ball].length)];a.cards[card]=(a.cards[card]??0)+1;got.push({kind:'card',id:card});}
+        if(Math.random()<localCurrentProbability('gacha.'+ball)/100){const card=tR[ball][Math.floor(Math.random()*tR[ball].length)];a.cards[card]=(a.cards[card]??0)+1;got.push({kind:'card',id:card});}
         else{
-          const id=pool[Math.floor(Math.random()*pool.length)],dup=owned.has(id);
+          const id=localWeightedCosmetic(ball,pool),dup=owned.has(id);
           if(dup)a.materials[vi[ball]]=(a.materials[vi[ball]]??0)+1;
           else owned.add(id);
           got.push({kind:'cosmetic',id,dup});
@@ -203,13 +204,14 @@ export function nativeTransaction(doc, b, run=null) {
         const pool=(qi[mob]??[]).filter(x=>!Iu(x.id));
         for(let i=0;i<n;i++){
           if(!pool.length)fail();
-          const weights=pool.map(x=>sy(x.id,x.rate,boss));let roll=Math.random()*weights.reduce((p,v)=>p+v,0),index=0;
-          while(index<weights.length-1&&(roll-=weights[index])>=0)index++;
+          const weights=pool.map(x=>sy(x.id,x.rate,boss)),total=weights.reduce((p,v)=>p+v,0);if(total<=0)fail();
+          let roll=Math.random()*total,index=0;
+          while(index<weights.length-1&&(!weights[index]||(roll-=weights[index])>=0))index++;
           const id=pool[index].id,quality=PE(Xe[mob].boss==='mvp'?Or:Xe[mob].boss==='mini'?ay:0,!!run.request.easy,run.request.t3??0,false);
           const tier=xn(run.stage),gear={...Eh(id,tg(id,quality)),quality,affixes:wh(quality,tier,id,c.job),ilvl:Mh(run.stage),tier,isNew:true};
           a.inventory.push(gear);granted.gear.push(gear);
         }
-        const card=og[mob];if(ncard&&!card)fail();
+        const card=og[mob];if(ncard&&(!card||localRunProbability(boss?'drop.bossCard':'drop.normalCard')<=0))fail();
         if(ncard){a.cards[card]=(a.cards[card]??0)+ncard;for(let i=0;i<ncard;i++)granted.cards.push(card);}
       }
       if(normal>cap.mob||cards>cap.card)fail();

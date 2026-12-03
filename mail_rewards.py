@@ -60,7 +60,7 @@ class MailStore:
             raise AccessError('請填寫 1–80 字標題與 1–4,000 字內容。')
         if mode not in ('selected','everyone'): raise AccessError('請選擇發送對象。')
         try: compiled=native_mail({}, {'action':'compile','entries':entries})
-        except MailError: raise AccessError('附件不存在或數量超過限制。') from None
+        except MailError: raise AccessError('附件不存在，或數量、品質、精煉與詞條選擇不符合遊戲規則。') from None
         wanted=body.get('recipients')
         if not isinstance(wanted,list) or len(wanted)>10000: raise AccessError('玩家名單不正確。')
         wanted=set(identifier(x) for x in wanted)
@@ -138,7 +138,14 @@ def claim(con,account,mid):
     row=con.execute('SELECT d.*,b.entries,b.attach FROM localro.mail_deliveries d JOIN localro.mail_batches b ON b.id=d.batch WHERE d.id=%s AND d.account=%s AND d.deleted_at IS NULL FOR UPDATE OF d',(mid,account['id'])).fetchone()
     if not row or not row['attach']: raise MailError('missing')
     if row['claimed_at']: return account
-    result=native_mail(account['doc'],{'action':'grant','entries':row['entries']})
+    # Old entries-only batches retain their original grant behavior. Versioned
+    # batches use the exact preview snapshot, including each rolled affix.
+    command={'action':'grant'}
+    if isinstance(row['attach'],dict) and 'schema' in row['attach']:
+        command['attach']=row['attach']
+    else:
+        command['entries']=row['entries']
+    result=native_mail(account['doc'],command)
     updated=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(result['doc']),account['id'])).fetchone()
     con.execute('UPDATE localro.mail_deliveries SET claimed_at=now(),read_at=coalesce(read_at,now()) WHERE id=%s',(mid,))
     return updated

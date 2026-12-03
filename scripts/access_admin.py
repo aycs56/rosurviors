@@ -148,6 +148,8 @@ class Handler(BaseHTTPRequestHandler):
                  '/style.css': ('style.css', 'text/css; charset=utf-8'),
                  '/mail.css': ('mail.css', 'text/css; charset=utf-8'),
                  '/mail.js': ('mail.js', 'text/javascript; charset=utf-8'),
+                 '/rates.js': ('rates.js', 'text/javascript; charset=utf-8'),
+                 '/rates.css': ('rates.css', 'text/css; charset=utf-8'),
                  '/remember.js': ('../access-login/remember.js', 'text/javascript; charset=utf-8'),
                  '/app.js': ('app.js', 'text/javascript; charset=utf-8')}
         if self.path not in names: return self.send(404, {'error': '找不到頁面。'})
@@ -187,6 +189,7 @@ class Handler(BaseHTTPRequestHandler):
             actions.update({'/api/players':'mail-players','/api/catalog':'mail-catalog',
                             '/api/mail/preview':'mail-preview','/api/mail/send':'mail-send',
                             '/api/mail/history':'mail-history','/api/mail/detail':'mail-detail'})
+            actions.update({'/api/rates/get':'rates-get','/api/rates/save':'rates-save'})
             if self.path not in actions: return self.send(404, {'error': '找不到操作。'})
             return self.send(200, self.server.executor({**body, 'action': actions[self.path], 'actor':actor}))
         except AccessError as error: return self.send(error.status, {'error': str(error)})

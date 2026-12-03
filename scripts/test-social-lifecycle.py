@@ -17,9 +17,20 @@ class Socket:
         self.closed = True
 
 
+class DepartureConnection:
+    """Only the persistence boundary is replaced in this cancellation test."""
+    def __enter__(self):
+        return self
+    def __exit__(self, *args):
+        pass
+    def execute(self, sql, params):
+        if not sql.startswith('UPDATE localro.probability_group_members SET revoked=true'):
+            raise AssertionError('Unexpected database operation in lifecycle fixture')
+
+
 class Lifecycle(unittest.IsolatedAsyncioTestCase):
     async def test_cancelled_departure_finishes_host_election_and_party_handoff(self):
-        hub = SocialHub(None, None, ValueError, lambda v: None, {})
+        hub = SocialHub(DepartureConnection, None, ValueError, lambda v: None, {})
         group = Party('group', 1, [1, 2, 3])
         room = Room('room', {1, 2, 3})
         group.room = room

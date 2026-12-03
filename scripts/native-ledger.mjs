@@ -17,7 +17,8 @@ Object.defineProperty(globalThis,'navigator',{value:{userAgent:'node',platform:'
 try {
   const chunks=[];for await(const c of process.stdin)chunks.push(c);
   const {doc,body,run,mail}=JSON.parse(Buffer.concat(chunks).toString('utf8'));
-  const m=await import('../native-engine.mjs');
+  const {pathToFileURL}=await import('node:url');
+  const m=await import(process.env.COFFEE_ENGINE_PATH?pathToFileURL(process.env.COFFEE_ENGINE_PATH).href:'../native-engine.mjs');
   let result;
   if(mail){
     const {readFileSync}=await import('node:fs');

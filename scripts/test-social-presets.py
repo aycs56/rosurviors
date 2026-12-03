@@ -73,6 +73,13 @@ class SocialPresets(unittest.IsolatedAsyncioTestCase):
             await self.client.close()
         if hasattr(self, 'backend'):
             with self.backend.connect() as con:
+                identity = con.execute('SELECT current_database() AS db,inet_server_port() AS port').fetchone()
+                if identity != {'db': 'coffee_access_qa', 'port': 55432}:
+                    raise RuntimeError('Refusing cleanup outside isolated QA database')
+                groups = [row['group_id'] for row in con.execute(
+                    'SELECT DISTINCT group_id FROM localro.probability_group_members WHERE account=ANY(%s)', (self.ids,)).fetchall()]
+                con.execute('DELETE FROM localro.probability_group_members WHERE account=ANY(%s)', (self.ids,))
+                con.execute('DELETE FROM localro.probability_groups WHERE id=ANY(%s)', (groups,))
                 for table in ('sessions', 'runs', 'writes', 'migrations', 'services', 'names', 'tower_runs'):
                     con.execute(f'DELETE FROM localro.{table} WHERE account = ANY(%s)', (self.ids,))
                 con.execute('DELETE FROM localro.accounts WHERE id = ANY(%s)', (self.ids,))

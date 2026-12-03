@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "scope": "V1.4.1 authorized affix-type extension: canonical and isolated admin component",
+  "source_status": "Final canonical/component sources. Component 24 checks and actual-catalog canonical smoke passed; production behavior is recorded separately in admin-v14-integration.",
+  "sources": [
+    {
+      "path": "docs/ai-team/design/mail-admin.html",
+      "sha256": "8ba1cc8aa94eb3b024cc768e4a6ab6f4346ef53fdd4a4b8aedcf822d1a504a8b"
+    },
+    {
+      "path": "docs/ai-team/design/mail-admin.css",
+      "sha256": "ad27fe2ec581421627998d859bd5275b47b47fc472a735a7261691ce46b1551c"
+    },
+    {
+      "path": "docs/ai-team/design/mail-admin.js",
+      "sha256": "e76e6a3e936a498b9844eb17291c39e35ff2b3c2fa0f9997f8fbb1969216a7a6"
+    },
+    {
+      "path": "docs/ai-team/design/mail-rates.css",
+      "sha256": "f4442deb01467993bb0e7c45e0129c16c2b26d689f8b8c8e12068bb4c3ae7a26"
+    },
+    {
+      "path": "docs/ai-team/design/mail-rates.js",
+      "sha256": "40090245b280c1961e2b2743b71f7f1bc401cde03747e45c7e150fdd94233e4c"
+    },
+    {
+      "path": "tools/access-admin/index.html",
+      "sha256": "eb1e87fc3e5b21d70b355494767a1654922f00feaef3d18ae21f0a722704d16e"
+    },
+    {
+      "path": "tools/access-admin/mail.js",
+      "sha256": "9466c88f1a3764dcbd4c2fc9f7a00268766fc5df353663ab491d7e20a4733ea0"
+    },
+    {
+      "path": "tools/access-admin/mail.css",
+      "sha256": "ad27fe2ec581421627998d859bd5275b47b47fc472a735a7261691ce46b1551c"
+    },
+    {
+      "path": "tools/access-admin/rates.js",
+      "sha256": "dd0bdc8cea834420cc65b4ff81f0db6833bd5647aa83d786c983d0f4e4fa2721"
+    },
+    {
+      "path": "tools/access-admin/rates.css",
+      "sha256": "f4442deb01467993bb0e7c45e0129c16c2b26d689f8b8c8e12068bb4c3ae7a26"
+    }
+  ],
+  "final_refresh_required_for_changed_sources": true
+}

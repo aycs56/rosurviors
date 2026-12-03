@@ -1,7 +1,8 @@
 import './native-host.mjs';
 import fs from 'node:fs/promises';
 import readline from 'node:readline';
-const engine=await import('../native-engine.mjs');
+const {pathToFileURL}=await import('node:url');
+const engine=await import(process.env.COFFEE_ENGINE_PATH?pathToFileURL(process.env.COFFEE_ENGINE_PATH).href:'../native-engine.mjs');
 const root=new URL('../client/assets/',import.meta.url);
 const manifest=JSON.parse(await fs.readFile(new URL('manifest.json',root),'utf8'));
 const sheets={};
@@ -16,6 +17,7 @@ for await(const line of lines){
   try {
     const b=JSON.parse(line);let reply;
     if(b.op==='start'){
+      if(b.probabilities)engine.localSetProbabilities(b.probabilities,'run');
       info=engine.nativeTowerInfo(b.doc,b.char);if(!info.eligible||!finiteInt(b.wave,1,info.max))throw Error('locked');
       game=engine.nativeTower(b.doc,b.char,b.seed,map,b.wave,sheets);reply={info};
     }else if(b.op==='in'){
@@ -33,11 +35,15 @@ for await(const line of lines){
       while(game.moveTicks<target){const before=game.moveTicks;game.tick(1/60);if(before===game.moveTicks)throw Error('stalled');}
       for(let i=0;i<clientChecks.length;i++)if(game.checks[i]!==clientChecks[i])throw Error('desync');
       reply={ticks:game.moveTicks,checks:game.checks.length,claim:engine.nativeTowerClaim(game),state:game.state};
+    }else if(b.op==='restore'){
+      const runs=[];
+      for(let i=0;i<moves.length;i+=2){const x=moves[i],y=moves[i+1],last=runs.length-3;if(last>=0&&runs[last]===x&&runs[last+1]===y)runs[last+2]++;else runs.push(x,y,1);}
+      reply={runs,picks:[...picks]};
     }else if(b.op==='finish'){
       const claim=engine.nativeTowerClaim(game);
       if(Object.keys(claim).some(k=>claim[k]!==b.claim?.[k]))throw Error('claim');
       reply=engine.nativeTowerFinish(game,b.doc,b.char);
-    }else if(b.op==='state')reply={ticks:game.moveTicks,checks:game.checks.length,claim:engine.nativeTowerClaim(game)};
+    }else if(b.op==='state')reply={ticks:game.moveTicks,checks:game.checks.length,claim:engine.nativeTowerClaim(game),probabilities:game.probabilities};
     else throw Error('bad');
     process.stdout.write(JSON.stringify({ok:true,...reply})+'\n');
   }catch(e){process.stdout.write(JSON.stringify({ok:false,error:e.message?.slice(0,120)??'native'})+'\n');}

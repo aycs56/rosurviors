@@ -11,7 +11,9 @@
     "performance-review-1",
     "login-domain-acceptance-1",
     "mail-admin-design-2",
-    "mail-admin-design-4"
+    "mail-admin-design-4",
+    "probability-mail-core-1",
+    "probability-mail-admin-2"
   ],
   "artifacts": [
     {
@@ -375,110 +377,6 @@
       "sequence": 1,
       "files": [
         {
-          "path": "admin_accounts.py",
-          "sha256": "a5cb2de717b4b637076874b37d764e5e242e0032d9c3757dbaa6c4f1cd4217b5"
-        },
-        {
-          "path": "mail_rewards.py",
-          "sha256": "a8d8497b665f4f8a012d89e49c6b13cb99235d327c53afecd41b0bb4bbe71f71"
-        },
-        {
-          "path": "mail-schema.sql",
-          "sha256": "df7913dc8079795418eaf6fd51271ee615a4957d6f862bab3989842550a75a0a"
-        },
-        {
-          "path": "standalone.py",
-          "sha256": "16296c482d236d6172c2a339b5f45aa27bdfed90ccafb65b4835d32d3a918277"
-        },
-        {
-          "path": "scripts/access_admin.py",
-          "sha256": "b26247b4a08d262d5f3e793838166531ec45be896df7a066400f5e78c0341762"
-        },
-        {
-          "path": "scripts/access-manage.py",
-          "sha256": "ff03a0734226068580f875ab12d893808b202d89f4020c40b32b12f53bee117d"
-        },
-        {
-          "path": "scripts/setup-admin.py",
-          "sha256": "f7fff3e9f2a1d881daa2dd42919540b9702f127e581c108c54f4650fd8420dbc"
-        },
-        {
-          "path": "scripts/mail-rules.js",
-          "sha256": "0ca889659d3f7ef516fd25eca818f2101515e24135feee8a6738178be467dd45"
-        },
-        {
-          "path": "scripts/native-ledger.mjs",
-          "sha256": "bae8aa309a1441d7fe0e96888c0fe6f2381ba69fcd07cef0a4e90872d474bf4f"
-        },
-        {
-          "path": "scripts/prepare-client.py",
-          "sha256": "55426971accb6fcf659a74f25554255901909d34b8c33ad14d7abfc36f2f4a22"
-        },
-        {
-          "path": "scripts/test-admin-accounts.py",
-          "sha256": "74716f5a4f1b5a06d610c4b9b7b68704007539eef1f6e87147f8c8a3e9d4e568"
-        },
-        {
-          "path": "scripts/test-access-admin.py",
-          "sha256": "23694454e5986255b4a96dcd9bc96226afc066ae0907e1269145d4a755e816a8"
-        },
-        {
-          "path": "scripts/test-mail-service.py",
-          "sha256": "16fe178a575b40b4ca48f250b5e66c8d9a5ccd1b530111c38bcc846bc059e6cb"
-        },
-        {
-          "path": "scripts/test-mail-rules.mjs",
-          "sha256": "95765e9bc9b72dd84b537115be70287d28994d4b76dfe60fff498133dc55f0c9"
-        },
-        {
-          "path": "scripts/test-client-deployment.py",
-          "sha256": "5449cc605a00ee9c601d3a801376633939bfd4b710cf3324554e37397321e9a2"
-        },
-        {
-          "path": "tools/access-admin/index.html",
-          "sha256": "64a95f4b3061d97466f0bcb44029ae98e754c3a642f5de42a3acb7732f407f6c"
-        },
-        {
-          "path": "tools/access-admin/mail.js",
-          "sha256": "a4d86499c08674901bfcbf52eef8504a02347747ddea00db7b8aadf828891ed9"
-        },
-        {
-          "path": "tools/access-admin/mail.css",
-          "sha256": "82028602f19b42ff0b1471a5c7aa6af87d5448b1c944fb0a74f1074da3e664f4"
-        },
-        {
-          "path": "client/index.html",
-          "sha256": "20bba3472ad986c8a0dd2e6f2b246767a2eed0acb3e506808939677e0e37316a"
-        },
-        {
-          "path": "client/build/main-BhDiOjbR.js",
-          "sha256": "0998c6718c9a12439ae1c3d467ca5e31ee2af1be59b773c1bc52e9e9c3f96358"
-        },
-        {
-          "path": "Dockerfile",
-          "sha256": "448d956a1624b333d7349df7ae9f08e9759669df751f0389e2b17f183d8d9d5c"
-        },
-        {
-          "path": "docs/ai-team/mail-admin-guide.md",
-          "sha256": "1e6e93149d94de398037a7e98df1139020dc81b941433d7798afa03f674c75a1"
-        },
-        {
-          "path": "docs/ai-team/mail-ui-review.md",
-          "sha256": "ea44c425b16e5c01cba411f145d24bfbec51f47f20673502a13ba8344dc07d0f"
-        },
-        {
-          "path": "docs/ai-team/design/mail-admin.html",
-          "sha256": "34859ebef6813ff290323d19127cb3f882acb93bba838809f44734c928adf698"
-        },
-        {
-          "path": "docs/ai-team/design/mail-admin.css",
-          "sha256": "82028602f19b42ff0b1471a5c7aa6af87d5448b1c944fb0a74f1074da3e664f4"
-        },
-        {
-          "path": "docs/ai-team/design/mail-admin.js",
-          "sha256": "3d316144c83661927c92eacf7bcf7a42520c9dde25e96ce8f907cee0fd8940df"
-        },
-        {
           "path": "docs/ai-team/evidence/mail-admin/admins-mobile.png",
           "sha256": "caece997813e88163b62d5e68e0792a3c6aa6c6d4868aae05b7bb468819ba75d"
         },
@@ -562,7 +460,294 @@
       "depends_on": [
         "mail-admin-design-1"
       ],
-      "protected_reason": "MAIL01/R32 source, browser/DB verification, review fixes and native deployment; no formal player test mail"
+      "protected_reason": "Historical V1.3 mail/admin production acceptance, with exact recorded source hashes preserved separately. Does not certify v12.2 or current working-tree changes.",
+      "historical_source_hashes": [
+        {
+          "path": "admin_accounts.py",
+          "sha256": "a5cb2de717b4b637076874b37d764e5e242e0032d9c3757dbaa6c4f1cd4217b5",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "admin_accounts.py",
+            "git_blob_sha256": "a5cb2de717b4b637076874b37d764e5e242e0032d9c3757dbaa6c4f1cd4217b5",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "mail_rewards.py",
+          "sha256": "a8d8497b665f4f8a012d89e49c6b13cb99235d327c53afecd41b0bb4bbe71f71",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "mail_rewards.py",
+            "git_blob_sha256": "a8d8497b665f4f8a012d89e49c6b13cb99235d327c53afecd41b0bb4bbe71f71",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "mail-schema.sql",
+          "sha256": "df7913dc8079795418eaf6fd51271ee615a4957d6f862bab3989842550a75a0a",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "mail-schema.sql",
+            "git_blob_sha256": "df7913dc8079795418eaf6fd51271ee615a4957d6f862bab3989842550a75a0a",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "standalone.py",
+          "sha256": "16296c482d236d6172c2a339b5f45aa27bdfed90ccafb65b4835d32d3a918277",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "standalone.py",
+            "git_blob_sha256": "e02b2ba616bde61a0c6f6792c1365219c9b2c26ac1f5134f93de428e01e52924",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/access_admin.py",
+          "sha256": "b26247b4a08d262d5f3e793838166531ec45be896df7a066400f5e78c0341762",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/access_admin.py",
+            "git_blob_sha256": "b26247b4a08d262d5f3e793838166531ec45be896df7a066400f5e78c0341762",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/access-manage.py",
+          "sha256": "ff03a0734226068580f875ab12d893808b202d89f4020c40b32b12f53bee117d",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/access-manage.py",
+            "git_blob_sha256": "ff03a0734226068580f875ab12d893808b202d89f4020c40b32b12f53bee117d",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/setup-admin.py",
+          "sha256": "f7fff3e9f2a1d881daa2dd42919540b9702f127e581c108c54f4650fd8420dbc",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/setup-admin.py",
+            "git_blob_sha256": "f7fff3e9f2a1d881daa2dd42919540b9702f127e581c108c54f4650fd8420dbc",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/mail-rules.js",
+          "sha256": "0ca889659d3f7ef516fd25eca818f2101515e24135feee8a6738178be467dd45",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/mail-rules.js",
+            "git_blob_sha256": "0ca889659d3f7ef516fd25eca818f2101515e24135feee8a6738178be467dd45",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/native-ledger.mjs",
+          "sha256": "bae8aa309a1441d7fe0e96888c0fe6f2381ba69fcd07cef0a4e90872d474bf4f",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/native-ledger.mjs",
+            "git_blob_sha256": "5747c282446ed21d3ef4804de85781ab5907bc3edca2cf19972276b80e03abd3",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/prepare-client.py",
+          "sha256": "55426971accb6fcf659a74f25554255901909d34b8c33ad14d7abfc36f2f4a22",
+          "provenance": {
+            "git_commit": "9b8207ceae4c40953554780ee6494b998dba35a8",
+            "git_path": "scripts/prepare-client.py",
+            "git_blob_sha256": "678176486f50160ebbbc45608e4c771ad6c87b7d7b5ffa817d21bce6bdbdf326",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/test-admin-accounts.py",
+          "sha256": "74716f5a4f1b5a06d610c4b9b7b68704007539eef1f6e87147f8c8a3e9d4e568",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/test-admin-accounts.py",
+            "git_blob_sha256": "ed042de9654b0950bc360a3ce12f5fc6f52dad7b4e25677b0f11c435840a7918",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/test-access-admin.py",
+          "sha256": "23694454e5986255b4a96dcd9bc96226afc066ae0907e1269145d4a755e816a8",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/test-access-admin.py",
+            "git_blob_sha256": "23694454e5986255b4a96dcd9bc96226afc066ae0907e1269145d4a755e816a8",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/test-mail-service.py",
+          "sha256": "16fe178a575b40b4ca48f250b5e66c8d9a5ccd1b530111c38bcc846bc059e6cb",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/test-mail-service.py",
+            "git_blob_sha256": "16fe178a575b40b4ca48f250b5e66c8d9a5ccd1b530111c38bcc846bc059e6cb",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/test-mail-rules.mjs",
+          "sha256": "95765e9bc9b72dd84b537115be70287d28994d4b76dfe60fff498133dc55f0c9",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/test-mail-rules.mjs",
+            "git_blob_sha256": "c7dd899a0e856c17c9f1f74ebc8344f12225c18108cee48dae6f4a66b4356760",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "scripts/test-client-deployment.py",
+          "sha256": "5449cc605a00ee9c601d3a801376633939bfd4b710cf3324554e37397321e9a2",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/test-client-deployment.py",
+            "git_blob_sha256": "b9d49e4ea0daab9dd8b8acbf0e3cb4275af407d156ebe40dca62c136c66f1ad8",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "tools/access-admin/index.html",
+          "sha256": "64a95f4b3061d97466f0bcb44029ae98e754c3a642f5de42a3acb7732f407f6c",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "tools/access-admin/index.html",
+            "git_blob_sha256": "b5fe8ab724cf15234c290ab30b88515c565cf9387b79281bae8653689ebb06f4",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "tools/access-admin/mail.js",
+          "sha256": "a4d86499c08674901bfcbf52eef8504a02347747ddea00db7b8aadf828891ed9",
+          "provenance": {
+            "baseline_reference": "5c7177d",
+            "hash_match_verified": false,
+            "note": "Original recorded hash preserved; exact historical working-tree bytes were not matched to this path in Git. Do not recertify current contents with this record."
+          }
+        },
+        {
+          "path": "tools/access-admin/mail.css",
+          "sha256": "82028602f19b42ff0b1471a5c7aa6af87d5448b1c944fb0a74f1074da3e664f4",
+          "provenance": {
+            "git_commit": "9b8207ceae4c40953554780ee6494b998dba35a8",
+            "git_path": "tools/access-admin/mail.css",
+            "git_blob_sha256": "f78ab3c80ff07bbf12d7c94d16966713c40229e344495ce3fc12dac0f4c42fb8",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "client/index.html",
+          "sha256": "20bba3472ad986c8a0dd2e6f2b246767a2eed0acb3e506808939677e0e37316a",
+          "provenance": {
+            "git_commit": "9b8207ceae4c40953554780ee6494b998dba35a8",
+            "git_path": "client/index.html",
+            "git_blob_sha256": "20bba3472ad986c8a0dd2e6f2b246767a2eed0acb3e506808939677e0e37316a",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "client/build/main-BhDiOjbR.js",
+          "sha256": "0998c6718c9a12439ae1c3d467ca5e31ee2af1be59b773c1bc52e9e9c3f96358",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "client/build/main-BhDiOjbR.js",
+            "git_blob_sha256": "0998c6718c9a12439ae1c3d467ca5e31ee2af1be59b773c1bc52e9e9c3f96358",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "Dockerfile",
+          "sha256": "448d956a1624b333d7349df7ae9f08e9759669df751f0389e2b17f183d8d9d5c",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "Dockerfile",
+            "git_blob_sha256": "6b2314cd0d25bcc9e5d358c018bd522125886426fe9dfb7eb2b1bbd7d8fa4e09",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/mail-admin-guide.md",
+          "sha256": "1e6e93149d94de398037a7e98df1139020dc81b941433d7798afa03f674c75a1",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "docs/ai-team/mail-admin-guide.md",
+            "git_blob_sha256": "1e6e93149d94de398037a7e98df1139020dc81b941433d7798afa03f674c75a1",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/mail-ui-review.md",
+          "sha256": "ea44c425b16e5c01cba411f145d24bfbec51f47f20673502a13ba8344dc07d0f",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "docs/ai-team/mail-ui-review.md",
+            "git_blob_sha256": "c437d276c17279a92aea5a0b1d1390ee03737895b86d5152aa6188049feb589a",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/design/mail-admin.html",
+          "sha256": "34859ebef6813ff290323d19127cb3f882acb93bba838809f44734c928adf698",
+          "provenance": {
+            "git_commit": "9b8207ceae4c40953554780ee6494b998dba35a8",
+            "git_path": "docs/ai-team/design/mail-admin.html",
+            "git_blob_sha256": "37c26c846bee778b0e23b5ea72cbbc3a0a2aaba0cae3da957863344867aea9c0",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/design/mail-admin.css",
+          "sha256": "82028602f19b42ff0b1471a5c7aa6af87d5448b1c944fb0a74f1074da3e664f4",
+          "provenance": {
+            "git_commit": "9b8207ceae4c40953554780ee6494b998dba35a8",
+            "git_path": "docs/ai-team/design/mail-admin.css",
+            "git_blob_sha256": "f78ab3c80ff07bbf12d7c94d16966713c40229e344495ce3fc12dac0f4c42fb8",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/design/mail-admin.js",
+          "sha256": "3d316144c83661927c92eacf7bcf7a42520c9dde25e96ce8f907cee0fd8940df",
+          "provenance": {
+            "git_commit": "9b8207ceae4c40953554780ee6494b998dba35a8",
+            "git_path": "docs/ai-team/design/mail-admin.js",
+            "git_blob_sha256": "63d2d31e2a0f90805542002b6e3fc0bfc2220202c1d63ba2336521b37b05db84",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        }
+      ],
+      "source_lineage_note": "Historical evidence remains unchanged. Mutable source/doc paths are provenance, not retireable evidence files and not validation of current working-tree code."
     },
     {
       "id": "performance-review-1",
@@ -585,14 +770,6 @@
       "sequence": 1,
       "files": [
         {
-          "path": "scripts/prepare-client.py",
-          "sha256": "292d08e949d67de45b6a4b686498ed53f54e1b79690d83cfa2ff2ec1153a4944"
-        },
-        {
-          "path": "client/index.html",
-          "sha256": "5e49a7c3bf34e28d39105418376d2261401a1b586e437d43e20522814bb7185f"
-        },
-        {
           "path": "docs/ai-team/evidence/login-domain/desktop-badge.png",
           "sha256": "00e36fe1e52ff0e65cfc6b54bc819bae7f161019a0d8a3e199cc50ef6423acf9"
         },
@@ -606,7 +783,32 @@
         }
       ],
       "depends_on": [],
-      "protected_reason": "R33 user-requested domain label; live HTTPS desktop/mobile evidence and reproducible generator"
+      "protected_reason": "R33 user-requested domain label; live HTTPS desktop/mobile evidence and reproducible generator",
+      "historical_source_hashes": [
+        {
+          "path": "scripts/prepare-client.py",
+          "sha256": "292d08e949d67de45b6a4b686498ed53f54e1b79690d83cfa2ff2ec1153a4944",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "scripts/prepare-client.py",
+            "git_blob_sha256": "72a09b79f4f4a29dc2064a39e46074fbcfe3bf1a9372aaf1a2a3fee64008974f",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "client/index.html",
+          "sha256": "5e49a7c3bf34e28d39105418376d2261401a1b586e437d43e20522814bb7185f",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "client/index.html",
+            "git_blob_sha256": "5e49a7c3bf34e28d39105418376d2261401a1b586e437d43e20522814bb7185f",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        }
+      ],
+      "source_lineage_note": "Historical evidence remains unchanged. Mutable source/doc paths are provenance, not retireable evidence files and not validation of current working-tree code."
     },
     {
       "id": "mail-admin-design-2",
@@ -638,10 +840,6 @@
       "purpose": "mail-rewards-and-multiple-administrators",
       "sequence": 4,
       "files": [
-        {
-          "path": "docs/ai-team/design/Preview-Rates-Mail.bat",
-          "sha256": "ed0332fad3cf0178b18da7d582e59a0bfb65caea2df5d970b73af942a300903d"
-        },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4.1/attachment-checks.json",
           "sha256": "51200ab37a85e86da21cce5482680f72d37be333dce67d913ff9fe273631af23"
@@ -751,38 +949,208 @@
           "sha256": "fb406f0c4998acf8116d6073a0a865281830dafcbedb873496693007cc98afa1"
         },
         {
-          "path": "docs/ai-team/design/mail-admin.css",
-          "sha256": "ad27fe2ec581421627998d859bd5275b47b47fc472a735a7261691ce46b1551c"
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/admin-component-checks.json",
+          "sha256": "ad505d5d47ce3685abffe43d2a1ec7b0261837a4e3531e61e7e8176a4aa9ae75"
         },
         {
-          "path": "docs/ai-team/design/mail-admin.html",
-          "sha256": "33acf148cc0ea7820883354e617cc42ff8c57e3ff705511ef6157c00f2f5d919"
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/affix-canonical-desktop.png",
+          "sha256": "92090abd35e16267cd5d95cdba61940afdbd14cf93163c6d1c1f19de2fef54e9"
         },
         {
-          "path": "docs/ai-team/design/mail-admin.js",
-          "sha256": "fbdb5cb89ec824bcef47105f66f1d37073c328fa3ab0917a29ad75d40d189661"
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/affix-canonical-skill.png",
+          "sha256": "bde7a39e347d9c544f842f2261825682ac9a28cb8edbe5b6d4f8e1115f4586a7"
         },
         {
-          "path": "docs/ai-team/design/mail-rates.css",
-          "sha256": "11dcb7b4ed0c966dc73cb0405a83bb29d70102220e33306f0a6231bebde4bfd6"
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/affix-component-desktop.png",
+          "sha256": "3c55e75f32704d66ab0ab0716bb91cba8023a672178c98821c272f0fc8ba5133"
         },
         {
-          "path": "docs/ai-team/design/mail-rates.js",
-          "sha256": "40090245b280c1961e2b2743b71f7f1bc401cde03747e45c7e150fdd94233e4c"
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/affix-component-mobile.png",
+          "sha256": "61fd3f4b8261ad2519c12ef5bbca42eafa5c09e3982b475d14f5e9f0ec17987b"
         },
         {
-          "path": "docs/ai-team/mail-v1.4-review.md",
-          "sha256": "b057499323b6974d27ad5daac3168016a1bf8d74e62f8f2f8403f61559c89992"
-        },
-        {
-          "path": "docs/ai-team/probability-mail-v12.md",
-          "sha256": "a71f67df9b60e453e13958458bcb852bdd8e737b1dbce464edba70e3c9ba3934"
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/affix-source-hashes.json",
+          "sha256": "cad1fea57349f51d5535bab32a0d876b56368f921ff621aa3451dc22ce1fc05e"
         }
       ],
       "depends_on": [
         "mail-admin-design-2"
       ],
-      "protected_reason": "V1.4.1: direct drop percentages and 49 individual cosmetic weights; PM and independent review passed; user confirmation pending. Prior unconfirmed V1.4 recoverable at Git 4f0382d; unchanged neighboring evidence reused as historical baseline."
+      "protected_reason": "User-approved V1.4.1 with centered headers; later authorized affix-type selection uses the same style. Historical percentage/weight evidence retains its original source hashes; new affix component evidence is scoped separately.",
+      "historical_source_hashes": [
+        {
+          "path": "docs/ai-team/design/Preview-Rates-Mail.bat",
+          "sha256": "ed0332fad3cf0178b18da7d582e59a0bfb65caea2df5d970b73af942a300903d",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "docs/ai-team/design/Preview-Rates-Mail.bat",
+            "git_blob_sha256": "ed0332fad3cf0178b18da7d582e59a0bfb65caea2df5d970b73af942a300903d",
+            "recorded_bytes": "git_blob",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/design/mail-admin.css",
+          "sha256": "ad27fe2ec581421627998d859bd5275b47b47fc472a735a7261691ce46b1551c",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "docs/ai-team/design/mail-admin.css",
+            "git_blob_sha256": "9ae47358c17a81695483c7e04c40550e8e6f7dfa2799c6cc0303d3e3815aca76",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/design/mail-admin.html",
+          "sha256": "33acf148cc0ea7820883354e617cc42ff8c57e3ff705511ef6157c00f2f5d919",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "docs/ai-team/design/mail-admin.html",
+            "git_blob_sha256": "bc53c1e8d5a269a454cc8f2509d6a2ad27e97400e4520b01114615934335ab1b",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/design/mail-admin.js",
+          "sha256": "fbdb5cb89ec824bcef47105f66f1d37073c328fa3ab0917a29ad75d40d189661",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "docs/ai-team/design/mail-admin.js",
+            "git_blob_sha256": "b2028f5dc7c3a0b668877ddd96841f527e37c38256676fdb6dcab3ad71f4487a",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/design/mail-rates.css",
+          "sha256": "11dcb7b4ed0c966dc73cb0405a83bb29d70102220e33306f0a6231bebde4bfd6",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "docs/ai-team/design/mail-rates.css",
+            "git_blob_sha256": "eee404c61487d06ce152f8fbb8f0a003939409fb130f268072e75f5076b019dd",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/design/mail-rates.js",
+          "sha256": "40090245b280c1961e2b2743b71f7f1bc401cde03747e45c7e150fdd94233e4c",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "docs/ai-team/design/mail-rates.js",
+            "git_blob_sha256": "74170e1a848e65d0d75353c6a2e6151e13e60fef2284652cb25c4aa9bab06cda",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/mail-v1.4-review.md",
+          "sha256": "b057499323b6974d27ad5daac3168016a1bf8d74e62f8f2f8403f61559c89992",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "docs/ai-team/mail-v1.4-review.md",
+            "git_blob_sha256": "8c152f998fb8d16621e9521d868f8beae4232f6d76788c4f9dd6dcafad7e4805",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        },
+        {
+          "path": "docs/ai-team/probability-mail-v12.md",
+          "sha256": "a71f67df9b60e453e13958458bcb852bdd8e737b1dbce464edba70e3c9ba3934",
+          "provenance": {
+            "git_commit": "5c7177d842086fa50398e65c6962ece852b8649c",
+            "git_path": "docs/ai-team/probability-mail-v12.md",
+            "git_blob_sha256": "580288ad46ee73ee8df306ee8660288b5201853cbebefb69c3672264f4a47061",
+            "recorded_bytes": "CRLF_worktree",
+            "hash_match_verified": true
+          }
+        }
+      ],
+      "source_lineage_note": "Historical evidence remains unchanged. Mutable source/doc paths are provenance, not retireable evidence files and not validation of current working-tree code.",
+      "evidence_scopes": {
+        "historical_design": "Existing checks/screenshots and source-hashes.json retain the original V1.4.1 pre-affix meaning.",
+        "affix_component": "admin-component-checks.json and affix images cover the authorized extension; API calls were fixtures, not production or real sends.",
+        "current_source_capture": "docs/ai-team/design/evidence/mail-v1.4.1/affix-source-hashes.json"
+      }
+    },
+    {
+      "id": "probability-mail-core-1",
+      "category": "test",
+      "purpose": "probability-mail-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/probability-mail-core.json",
+          "sha256": "c400c01d0a9fe831ec1745e70d545149c89b6054fd614eb86b0451033fb8fe6e"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "Active v12.2 integration; core evidence is partial and production deployment remains pending."
+    },
+    {
+      "id": "probability-mail-admin-2",
+      "category": "test",
+      "purpose": "probability-mail-acceptance",
+      "sequence": 2,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/checks-admin-only.json",
+          "sha256": "8083dc2a2e6921722da8b01db3e352e831694fb515a0ae22fc35fd80136df61b"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/checks.json",
+          "sha256": "59a3e606d238e2b3dae91432ff9456ee11b10c21de3438825e4276d3c25b8b74"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/mail-real-history.png",
+          "sha256": "988eec3487c40517ce0225480f3be42c42fcd2a5601400eabf2073f489cf98fd"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/mail-real-preview.png",
+          "sha256": "1beaa3d26d7c01029b927374dc629759a24b3268230fabfbea8c99971efd1beb"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/player-lobby.png",
+          "sha256": "0b9cbe1249c72e0c5043d74a73f570b9fcc12ccc6c8b666654f610d6eee67ad8"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/player-mail-before-claim.png",
+          "sha256": "bc3758fc6eab21da3dacfe34ae56d824acb2bba388b0eb2eda6900eb041021c9"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/player-mail-claimed.png",
+          "sha256": "738534bac2d6363c160b0843e01e5511b4503c5245ff6033db4f076efb733b8e"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/player-postman.png",
+          "sha256": "c01dd0587d0200afd0774a524ddfe9cb45b4df08c504648fc4c2a6ec79a6599b"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/player-ready.png",
+          "sha256": "c2cc0e0df551801c899cbd734b007415eb8f0b7eb6b974b960c91bf9f8ac11e7"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/production-checks.json",
+          "sha256": "12298debe436d1b6562165e7798acd2f5007036a887450f849fd1e52d3ad710d"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/rates-real-save.png",
+          "sha256": "f22d9200631cfcc5f3d49d2d630dc1c150ed363a6f09039cf0f28ba46b9d73a1"
+        },
+        {
+          "path": "docs/ai-team/evidence/admin-v14-integration/source-hashes.json",
+          "sha256": "9ad8b72ca7717f00c70fe56535d52137a499c5937785bc2e3e184d790c25baf6"
+        }
+      ],
+      "depends_on": [
+        "probability-mail-core-1",
+        "mail-admin-design-4"
+      ],
+      "protected_reason": "v12.2 latest delivered admin/player/probability acceptance and deployment evidence; historical source hashes remain separate.",
+      "tested_stage_sha256": "39130367ae177d6b69f2a12ed4478e9a21f9330521577d7dd1c1fe3f771486b6",
+      "current_source_capture": "docs/ai-team/evidence/admin-v14-integration/source-hashes.json",
+      "source_hash_refresh_owner": "root; compare changed source files with actual final tests before refreshing capture"
     }
   ]
 }

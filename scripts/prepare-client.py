@@ -4,6 +4,7 @@ from html import escape
 import json
 import os
 import re
+import runpy
 from urllib.parse import urlsplit
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -17,7 +18,8 @@ parsed=urlsplit(public_origin)
 if parsed.scheme!='https' or not parsed.hostname or parsed.username or parsed.path not in ('','/') or parsed.query or parsed.fragment:
     raise ValueError('COFFEE_PUBLIC_ORIGIN must be a complete HTTPS origin')
 local_hosts=json.dumps(['127.0.0.1','localhost','[::1]',parsed.hostname.lower()],separators=(',',':'))
-client=ROOT/'client'
+TARGET=Path(os.environ.get('COFFEE_BUILD_ROOT',str(ROOT))).resolve()
+client=TARGET/'client'
 main=client/'build/main-BhDiOjbR.js'
 source=(ROOT/'reference/main.js').read_text('utf8')
 old='function Yc(){return ly===null&&(ly=o_.includes(i_(location.hostname))),ly}'
@@ -98,6 +100,12 @@ for old,new,count in (
     load=load.replace(old,new)
 shared=shared[:load_start]+load+shared[load_end:]
 shared+='\n'+(ROOT/'scripts/asset-loading.js').read_text('utf8')
+probability_patches=runpy.run_path(str(ROOT/'scripts/prepare-probability-client.py'))
+shared=probability_patches['patch_shared'](shared)
+source=probability_patches['patch_main'](source)
+mail_patches=runpy.run_path(str(ROOT/'scripts/prepare-mail-client.py'))
+shared=mail_patches['patch_shared'](shared)
+source=mail_patches['patch_main'](source)
 main.parent.mkdir(exist_ok=True)
 (client/'build/soul_linker-B1Cg7XXW.js').write_text(shared,'utf8',newline='\n')
 main.write_text(source,'utf8')
@@ -110,7 +118,7 @@ native=native.replace('this.ambient=new LT(this.map),this.mapEffects=new hN(this
 native=native.replace('this.player=new Hu(t,s)','this.player=new NativeAvatar(t,s)')
 native+='\n'+(ROOT/'scripts/native-simulation-api.js').read_text('utf8')
 native+='\n'+(ROOT/'scripts/mail-rules.js').read_text('utf8')
-(ROOT/'native-engine.mjs').write_text(native,'utf8')
+(TARGET/'native-engine.mjs').write_text(native,'utf8')
 html=(ROOT/'reference/index.html').read_text('utf8')
 domain_badge='<span class="sp-tag light">ro-survivors.com</span>'
 assert html.count(domain_badge)==1, 'Login domain badge changed'

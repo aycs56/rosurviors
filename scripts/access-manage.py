@@ -9,6 +9,7 @@ import psycopg
 from psycopg.rows import dict_row
 from access_control import AccessError, AccessStore
 from mail_rewards import MailStore
+from probability_settings import ProbabilityStore
 
 
 def manage(store, body):
@@ -28,7 +29,12 @@ if __name__ == '__main__':
         if len(raw) > 65536: raise AccessError('資料超過大小限制。', 413)
         body = json.loads(raw)
         connect=lambda: psycopg.connect(os.environ['DATABASE_URL'], row_factory=dict_row,connect_timeout=3)
-        if isinstance(body,dict) and str(body.get('action','')).startswith('mail-'):
+        if isinstance(body,dict) and str(body.get('action','')).startswith('rates-'):
+            store=ProbabilityStore(connect)
+            if body['action']=='rates-get': result=store.get()
+            elif body['action']=='rates-save': result=store.save(body['actor'],body)
+            else: raise AccessError('不支援的操作。')
+        elif isinstance(body,dict) and str(body.get('action','')).startswith('mail-'):
             store=MailStore(connect)
             action=body['action']; actor=body['actor']
             if action=='mail-players': result={'ok':True,'players':store.players()}

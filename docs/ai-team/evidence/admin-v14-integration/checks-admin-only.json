@@ -1,0 +1,34 @@
+{
+  "scope": "Real isolated loopback AdminServer, QA PostgreSQL coffee_access_qa:55432, staged native engine; only disposable recipients. Player claims use real backend dispatch, not player DOM.",
+  "stageSha256": "39130367ae177d6b69f2a12ed4478e9a21f9330521577d7dd1c1fe3f771486b6",
+  "checks": [
+    "isolated loopback admin port",
+    "real API returns 69 fields",
+    "real API renders all 49 cosmetic weights",
+    "actual competing admin save returns 409",
+    "actual 409 preserves typed draft",
+    "reload reads competing admin saved value",
+    "actual save sends full 69-field document",
+    "100 percent persists in PG",
+    "reset changes draft without saving PG",
+    "reset saved as game default",
+    "real preview contains frozen per-piece rewards",
+    "review shows actual legendary refine and affix labels",
+    "one selected QA player receives mail",
+    "persisted history retains real affix labels",
+    "unselected QA account receives no mail",
+    "selected account has one pending reward",
+    "claim preserves both frozen gear pieces",
+    "claim unlocks cosmetic in cosmetic collection",
+    "repeat claim cannot duplicate gear",
+    "separate PG read preserves claimed rewards",
+    "no browser runtime errors"
+  ],
+  "errors": [],
+  "cleanup": {
+    "helperExited": true,
+    "temporaryAdminsRemoved": true,
+    "ownedPlayersRemoved": true,
+    "rateBaselineRestored": true
+  }
+}

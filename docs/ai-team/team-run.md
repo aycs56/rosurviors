@@ -124,3 +124,15 @@ Profile game／web-admin，risk high，depth deep；變更 UI、API、持久資�
 使用者指示物品及數量／品質／精煉同列，標題統一固定第一列。canonical W2改語義表格與sticky表頭，手機局部橫捲；16項實際瀏覽器檢查通過。初次手機繼承樣式隱藏欄位造成逾時，已定位access.css全域規則並scoped修正，桌面／手機重跑通過。詞條問題已查原BJ/Zb，現行正式郵件無詞條；新稿依品質自動生成，沒有擅自加入手動編輯。正式不變，整合稿待視覺確認。
 
 W2-border：依使用者截圖重現表頭左右4／19px白帶，取消容器padding及多餘gutter後為0／0px。6項實際瀏覽器檢查通過並更新桌面／手機圖。正式服務與玩法不變；沒有重新發出同一整合稿確認問題，沿用尚待回覆的V1.4.1確認。
+
+## V1.4.1 正式實作接續（基準5c7177d）
+使用者已授權採用整合設計，另要求表頭水平／垂直置中。PM沿用v12.1／R34–R40、CEO既有v12補充；game＋web／high（資料與正式部署）／deep。UI同一位置共享Taste調整3：本次明示置中，之後維持已確認樣式。
+角色：PM／技術主導／後端／前端／QA與Release／文件。沿既有Skill路由，工程採ponytail、subagent-driven-development、dispatching-parallel-agents（獨立檔案責任）、requesting-code-review；真實browser用playwright-interactive。沒有跨廠商runner、模型呼叫預算變更、Skill修改或新風格研究。
+Task A（主代理）：機率schema、PG版本／稽核、管理API、一般／塔副本快照、原生與前台抽樣一致；整合生成／QA／部署。
+Task B（郵件代理）：mail-rules.js／mail_rewards.py及對應測試、新player郵件顯示patch helper；品質精煉固定快照、49外觀解鎖與舊信相容。不改prepare-client或主機率檔。
+Task C（前端代理）：tools/access-admin內HTML／JS／CSS與必要新rates.js/css。從已確認canonical直接移植功能；不修改後端、生成器或正式資料。
+契約：POST /api/rates/get回傳ok/version/values/defaults/updatedBy/updatedAt/pools；POST /api/rates/save帶version、完整values，回傳同格式，版本衝突409。values使用設計69個flat keys；pools使用gachaPreviewPools shape。mail entries裝備可帶quality/refine，非裝備key/count；catalog加refinable及外觀。主代理整合static routes／actions。
+驗收：各lane必要規則與負向測試→獨立review→隔離HTTP／PG與真實browser管理save-refresh、寄信領取、重複與舊信→生成與正式預設/資產版本驗證。保留原服務、資料、唯一origin。只有主代理整合commit與生成，避免代理互覆；不開額外子代理。
+
+
+2026-12-03 最終交付：實作／QA／獨立審查完成：frontend與mail lane交叉核對，review lane找出持久撤銷及無world snapshot恢復兩個問題並已修復、回歸通過。主代理完成正式備份、SCM正常停啟、HTTPS產物SHA及健康監測驗證；沒有正式測試寄信、沒有外部付費模型呼叫、沒有重新提權或更改其他網站。

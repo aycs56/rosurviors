@@ -1,0 +1,36 @@
+{
+  "httpsLogin": 200,
+  "unauthenticatedAsset": 401,
+  "rateVersion": 0,
+  "rateCount": 69,
+  "defaultsUnchanged": true,
+  "catalogCount": 1253,
+  "cosmetics": 49,
+  "assets": {
+    "index.html": "5e49a7c3bf34e28d39105418376d2261401a1b586e437d43e20522814bb7185f",
+    "build/main-BhDiOjbR.js": "454f4c4c984c40373cbe5ac096fce73d980803317bfaf61d1f1c564cc6ba6544",
+    "build/soul_linker-B1Cg7XXW.js": "3be4a870acb84f30560d01f3db854f8d8a58ea918ac113c931490413da074c55",
+    "build/talents-DiDeCrXP.js": "b19d27258107e4a5ae7742d49cd5dac29ecad8cb53ade9b62936e2181ca5e1b9"
+  },
+  "temporaryEntranceRemoved": true,
+  "noProductionTestMail": true,
+  "date": "2026-12-03T02:50:58.856792+00:00",
+  "backup": "var/backups/before-probability-affixes-20261203-104523",
+  "nativeEngineSha256": "90c870d30fad58a884c94e6bb768e13ff341200f16d2be51e2b0f9348885c30c",
+  "service": {
+    "healthy": true,
+    "start": "Automatic",
+    "identity": "LocalService",
+    "monitorIntervalSeconds": 600,
+    "maxRecoveryAttempts": 3,
+    "lastProbe": "healthy",
+    "lastRecoveryAttempts": 0
+  },
+  "review": {
+    "blockingIssues": 0,
+    "resolved": [
+      "persistent party revocation",
+      "restore group before first world snapshot"
+    ]
+  }
+}

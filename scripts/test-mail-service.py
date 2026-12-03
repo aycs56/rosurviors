@@ -49,6 +49,7 @@ class MailTests(unittest.TestCase):
             con.execute('DELETE FROM localro.mail_batches WHERE actor_id=%s',(self.actor['id'],))
             for table in ('sessions','writes','migrations','services'):
                 con.execute(f'DELETE FROM localro.{table} WHERE account=ANY(%s)',(self.ids,))
+            con.execute('DELETE FROM localro.probability_group_members WHERE account=ANY(%s)',(self.ids,))
             con.execute('DELETE FROM localro.accounts WHERE id=ANY(%s)',(self.ids,))
 
     def draft(self,mode='selected',entries=None):
@@ -87,6 +88,38 @@ class MailTests(unittest.TestCase):
             replies=list(pool.map(lambda n:self.api('op',{'op':'mail','id':mid,'wid':f'parallel_mail_{n}'}),range(2)))
         account=json.loads(replies[-1]['doc']['account.v1'])
         self.assertEqual(len(account['inventory']),2);self.assertEqual(account['materials']['985'],5)
+
+    def test_versioned_snapshot_and_selected_affixes_survive_two_claims_and_reload(self):
+        entries=[{'key':'gear:1104','count':2,'quality':5,'refine':10,
+                  'affixes':['str','agi','crit','hp','skill:bash']},
+                 {'key':'cosmetic:2270','count':1}]
+        preview,receipt=self.send(self.draft(entries=entries))
+        self.assertEqual(preview['attach']['schema'],'mail.v2')
+        self.assertEqual(self.store.detail(receipt['id'])['attachments'],preview['selected'])
+        uids=[]
+        for user in range(2):
+            mail=self.api('mail',user=user)['mail'][0]
+            self.assertEqual(mail['attach'],preview['attach'])
+            self.api('op',{'op':'mail','id':mail['id'],'wid':f'v2_mail_claim_{user}'},user=user)
+            doc=self.api('save',user=user)['doc']
+            inventory=json.loads(doc['account.v1'])['inventory']
+            for actual,expected in zip(inventory,preview['attach']['gear']):
+                uids.append(actual.pop('uid'));actual.pop('isNew',None)
+                self.assertEqual(actual,expected)
+            self.assertIn(2270,json.loads(doc['cosmetics.v1'])['owned'])
+        self.assertEqual(len(set(uids)),4)
+
+    def test_legacy_unversioned_mail_remains_claimable(self):
+        from psycopg.types.json import Jsonb
+        preview,receipt=self.send(self.draft())
+        old_attach={k:v for k,v in preview['attach'].items() if k not in ('schema','cosmetics')}
+        with self.connect() as con:
+            con.execute('UPDATE localro.mail_batches SET attach=%s WHERE id=%s',(Jsonb(old_attach),receipt['id']))
+        mid=self.api('mail')['mail'][0]['id']
+        self.api('op',{'op':'mail','id':mid,'wid':'old_mail_claim_1'})
+        actual=json.loads(self.api('save')['doc']['account.v1'])
+        self.assertEqual(len(actual['inventory']),2)
+        self.assertEqual(actual['materials']['985'],5)
 
     def test_all_snapshot_and_preview_actor_binding(self):
         preview=self.store.preview(self.actor,self.draft('everyone',[]))

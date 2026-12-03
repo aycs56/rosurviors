@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "scope": "R35-R40 core rules and isolated mail persistence",
+  "requirement": "v12.2",
+  "approved_design": "V1.4.1 with centered attachment headers",
+  "status": "partial_validation_passed",
+  "integration_complete": false,
+  "production_deployed": false,
+  "production_data_used": false,
+  "environment": {
+    "database": "coffee_access_qa",
+    "database_port": 55432,
+    "database_identity_guard": true,
+    "python": "project installed runtime",
+    "native_engine": "task staging selected through COFFEE_ENGINE_PATH"
+  },
+  "suites": [
+    {
+      "script": "scripts/test-probability-settings.py",
+      "passed": true,
+      "unittest_methods": 12,
+      "validation_methods": 6,
+      "postgresql_methods": 6,
+      "coverage": ["69 defaults", "all field numeric validation", "percentage endpoints", "legal pool weights", "CAS concurrent winner and 409 loser", "atomic audit", "no-op unchanged", "cold store read", "audit constraint rollback", "missing settings fallback"]
+    },
+    {
+      "script": "scripts/test-probability-rules.mjs",
+      "passed": true,
+      "settings": 69,
+      "invalid_numeric_cases": 483,
+      "weighted_boundary_cases": 12,
+      "native_gacha_cases": 6,
+      "native_refine_cases": 6,
+      "coverage": ["default drop interpolation", "0 and 100 percent", "zero weight exclusion", "three actual pools", "duplicate cosmetic fragments", "refine material use and failure loss", "independent current and run snapshots"]
+    },
+    {
+      "script": "scripts/test-mail-rules.mjs",
+      "arguments": ["--source"],
+      "passed": true,
+      "catalog_items": 1253,
+      "cosmetics": 49,
+      "duplicate_fragments_by_pool": [31, 9, 9],
+      "frozen_equipment_with_distinct_uids": 4,
+      "coverage": ["chosen types and original values", "illegal and incompatible affix rejection", "unchanged snapshot across recipients", "worn cosmetics preserved", "legacy entries", "reload", "mailbox render functions"],
+      "warning": "Source-only isolated shared copy emitted Multiple instances of Three.js being imported; assertions passed."
+    },
+    {
+      "script": "scripts/test-mail-service.py",
+      "passed": true,
+      "unittest_methods": 8,
+      "coverage": ["recipient snapshot", "actor binding", "foreign and repeated claim protection", "concurrent claims", "failed grant rollback", "send and save locks", "stale previews", "two recipient frozen affixes and reload", "legacy unversioned mail"]
+    }
+  ],
+  "cleanup": {
+    "own_settings_and_audit_restored": true,
+    "own_mail_batches_previews_and_accounts_removed": true,
+    "qa_postgresql_left_running_for_team": true
+  },
+  "earlier_failed_attempts": [
+    "System Python lacked psycopg; rerun with the already installed project Python passed without dependency installation.",
+    "First native gacha test fixture omitted required job/look; corrected full character fixture passed."
+  ],
+  "limitations": [
+    "Counts have different units and must not be added into one test total.",
+    "Cold store and saved-document reload do not establish Windows service restart acceptance.",
+    "Latest complete browser, normal/tower/multiplayer/replay integration and production deployment remain owned by the root workflow.",
+    "Existing second-job P1 findings and full gameplay balance are outside this evidence."
+  ]
+}

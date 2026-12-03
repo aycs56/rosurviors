@@ -16,6 +16,7 @@ from aiohttp import web, WSMsgType
 import psycopg
 import tower
 import mail_rewards
+import probability_settings as probabilities
 from access_web import AccessGate, AccessWebSocket, same_origin
 from social import SocialHub, SOCIAL_KEY
 from psycopg.rows import dict_row
@@ -142,12 +143,15 @@ def dispatch(method,action,b,token):
             a=upgrade_second_jobs(con,a)
             raw=secrets.token_urlsafe(32)
             con.execute('INSERT INTO localro.sessions(token,account) VALUES(%s,%s)',(hashlib.sha256(raw.encode()).hexdigest(),a['id']))
-            return save_reply(a)|{'token':raw}
+            return save_reply(a)|{'token':raw,'probabilities':probabilities.snapshot(con)}
         if action in ('visit','crash'): return {'ok':True}
         a=authenticate(con,token); aid=a['id']
         if action=='logout':
             con.execute('DELETE FROM localro.sessions WHERE token=%s',(hashlib.sha256(token.encode()).hexdigest(),));return {'ok':True}
-        if action=='save' and method=='GET': return save_reply(a)
+        if action=='save' and method=='GET': return save_reply(a)|{'probabilities':probabilities.snapshot(con)}
+        if action=='probabilities':
+            if method!='GET':raise Reject('method',405)
+            return {'probabilities':probabilities.snapshot(con)}
         if action=='save' and method=='PUT':
             wid=b.get('wid');digest=hashlib.sha256(json.dumps(b,sort_keys=True,separators=(',',':')).encode()).hexdigest()
             if not isinstance(wid,str) or not re.fullmatch('[a-zA-Z0-9_-]{8,80}',wid): raise Reject('bad')
@@ -203,17 +207,37 @@ def dispatch(method,action,b,token):
             old=con.execute('SELECT * FROM localro.runs WHERE account=%s AND key=%s',(aid,key)).fetchone()
             if old:
                 if old['stage']!=stage or old['character_id']!=cid or old['request']!=b:raise Reject('intent',409)
-                return {'run':old['id'],'cap':run_cap(stage,b)}
+                return {'run':old['id'],'cap':run_cap(stage,b),'probabilities':old['probabilities'] or probabilities.original_snapshot()}
             rid=secrets.token_urlsafe(24)
-            con.execute('INSERT INTO localro.runs(id,account,key,character_id,stage,request) VALUES(%s,%s,%s,%s,%s,%s)',(rid,aid,key,cid,stage,Jsonb(b)))
-            return {'run':rid,'inc':0,'cap':run_cap(stage,b)}
+            rates=probabilities.snapshot(con)
+            group=b.get('probabilityGroup')
+            if group is not None:
+                if not isinstance(group,str) or len(group)>80:raise Reject('bad')
+                membership=con.execute('SELECT g.probabilities,m.run_id FROM localro.probability_groups g JOIN localro.probability_group_members m ON m.group_id=g.id WHERE g.id=%s AND m.account=%s AND m.character_id=%s AND NOT m.revoked AND g.stage=%s AND g.expires>now() FOR UPDATE OF m',(group,aid,cid,stage)).fetchone()
+                if not membership or membership['run_id'] is not None:raise Reject('party',403)
+                rates=membership['probabilities']
+                con.execute('UPDATE localro.probability_group_members SET run_id=%s WHERE group_id=%s AND account=%s',(rid,group,aid))
+            con.execute('INSERT INTO localro.runs(id,account,key,character_id,stage,request,probabilities,probability_group) VALUES(%s,%s,%s,%s,%s,%s,%s,%s)',(rid,aid,key,cid,stage,Jsonb(b),Jsonb(rates),group))
+            return {'run':rid,'inc':0,'cap':run_cap(stage,b),'probabilities':rates}
         if action=='rare':return {'rare':False}
         if action=='op':
             op=b.get('op')
             if op=='tick':return {'ok':True}
             if op=='runstate':
-                r=con.execute('SELECT result FROM localro.runs WHERE account=%s AND key=%s',(aid,b.get('key'))).fetchone()
-                return {'s':'done' if r and r['result'] else 'open'}
+                if b.get('probabilityGroup') is not None:
+                    group=b.get('probabilityGroup');cid=b.get('char');stage=b.get('stage')
+                    if not isinstance(group,str) or not isinstance(cid,str) or not isinstance(stage,str):raise Reject('bad')
+                    joined=con.execute('SELECT m.run_id FROM localro.probability_group_members m JOIN localro.probability_groups g ON g.id=m.group_id WHERE m.group_id=%s AND m.account=%s AND m.character_id=%s AND g.stage=%s AND NOT m.revoked AND (m.run_id IS NOT NULL OR g.expires>now())',(group,aid,cid,stage)).fetchone()
+                    if not joined:raise Reject('party',403)
+                    if joined['run_id'] is None:return {'s':'new','run':None}
+                    r=con.execute('SELECT * FROM localro.runs WHERE id=%s AND account=%s AND character_id=%s AND probability_group=%s',(joined['run_id'],aid,cid,group)).fetchone()
+                    if not r:raise Reject('party',403)
+                    return {'s':'done' if r['result'] else 'open','run':r['id'],'key':r['key'],'stage':r['stage'],'sl':bool(r['request'].get('sl')),'cap':run_cap(r['stage'],r['request']),'probabilities':r['probabilities']}
+                if b.get('probabilitySnapshot') is True:
+                    r=con.execute('SELECT result,probabilities FROM localro.runs WHERE account=%s AND id=%s',(aid,b.get('run'))).fetchone()
+                    if not r:raise Reject('run',403)
+                else:r=con.execute('SELECT result,probabilities FROM localro.runs WHERE account=%s AND key=%s',(aid,b.get('key'))).fetchone()
+                return {'s':'done' if r and r['result'] else 'open',**({'probabilities':r['probabilities'] or probabilities.original_snapshot()} if r else {})}
             if op=='loot':
                 r=con.execute('SELECT * FROM localro.runs WHERE account=%s AND key=%s FOR UPDATE',(aid,b.get('key'))).fetchone()
                 if not r:raise Reject('run',403)
@@ -240,9 +264,10 @@ def dispatch(method,action,b,token):
                 reply=save_reply(a)
                 con.execute('INSERT INTO localro.writes VALUES(%s,%s,%s,%s)',(aid,wid,digest,Jsonb(reply)))
                 return reply
-            result=native(a['doc'],b)
+            rates=probabilities.snapshot(con)
+            result=native(a['doc'],b,{'probabilities':rates})
             a=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(result.pop('doc')),aid)).fetchone()
-            reply=save_reply(a)|result
+            reply=save_reply(a)|result|{'probabilities':rates}
             con.execute('INSERT INTO localro.writes VALUES(%s,%s,%s,%s)',(aid,wid,digest,Jsonb(reply)))
             return reply
         if action=='mail' or action.startswith('mail/'):
@@ -337,11 +362,12 @@ async def socket(request):
     if request.query.get('endless')=='1':return await tower.websocket(request,connect,authenticate,Reject)
     return await request.app[SOCIAL_KEY].socket(request)
 
-async def index(request):return web.FileResponse(ROOT/'client/index.html')
+async def index(request):return web.FileResponse(Path(os.environ.get('COFFEE_CLIENT_ROOT',str(ROOT/'client')))/'index.html')
 
 def create_app():
     with connect() as con:con.execute((ROOT/'standalone-schema.sql').read_text('utf8'))
     mail_rewards.MailStore(connect).initialize()
+    probabilities.ProbabilityStore(connect).initialize()
     app=web.Application(client_max_size=8*1024*1024)
     hub=SocialHub(connect,authenticate,Reject,bounded,RULES['stages'])
     app[SOCIAL_KEY]=hub
@@ -352,7 +378,9 @@ def create_app():
     app.router.add_get('/ws',socket)
     app.router.add_get('/ws-run',socket)
     app.router.add_get('/',index)
-    app.router.add_static('/',ROOT/'client',show_index=False)
+    client_root=Path(os.environ.get('COFFEE_CLIENT_ROOT',str(ROOT/'client')))
+    if client_root.resolve()!=(ROOT/'client').resolve():app.router.add_static('/assets/',ROOT/'client/assets',show_index=False)
+    app.router.add_static('/',client_root,show_index=False)
     return app
 
 def main():

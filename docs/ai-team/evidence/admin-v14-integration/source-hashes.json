@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "scope": "v12.2 delivered: isolated admin and visible player UI, probability rules/recovery, production HTTPS verification.",
+  "source_status": "Final working-tree sources after successful scoped checks. Historical checks-admin-only retains its original stage SHA; checks.json identifies the final stage, identical to deployed native engine.",
+  "sources": [
+    {
+      "path": "client/build/main-BhDiOjbR.js",
+      "sha256": "454f4c4c984c40373cbe5ac096fce73d980803317bfaf61d1f1c564cc6ba6544"
+    },
+    {
+      "path": "client/build/soul_linker-B1Cg7XXW.js",
+      "sha256": "3be4a870acb84f30560d01f3db854f8d8a58ea918ac113c931490413da074c55"
+    },
+    {
+      "path": "mail_rewards.py",
+      "sha256": "6be75ad59fe52c961425f03d1c728d3e1cff38a4b6afec6263229154ec959208"
+    },
+    {
+      "path": "probability-defaults.json",
+      "sha256": "9020d74d1755d46db394e39e4c429988a1692238a0f18f1d90c35da3f72c932c"
+    },
+    {
+      "path": "probability-schema.sql",
+      "sha256": "792a8498626e92d433988a91df3ca1d0557b7c3c9095f4e11b86eea3729c88ec"
+    },
+    {
+      "path": "probability_settings.py",
+      "sha256": "fce28a2e930d1ac36929207133cbf7f740f0fd1c1df853a1db8a5b26d38a6a36"
+    },
+    {
+      "path": "scripts/access-manage.py",
+      "sha256": "ace5df921bd92c7351f0e69e68773f69a233a8f70ad5fe6b33ed94d6ae237795"
+    },
+    {
+      "path": "scripts/access_admin.py",
+      "sha256": "44a7cba0620649eb07a766f4457ff60ab0f46300b1401550931716b228f669a4"
+    },
+    {
+      "path": "scripts/mail-affixes.js",
+      "sha256": "f3565a0ff55a571cf3265cf051070c79430a194cbf277ccfbf24f5eb8dba7b68"
+    },
+    {
+      "path": "scripts/mail-rules.js",
+      "sha256": "93ce0fdb30f7ffa591dc9093c32964a73d12028bd4aa77907017156ccb374460"
+    },
+    {
+      "path": "scripts/native-api.js",
+      "sha256": "72266d4d23f49520ce9137f8e566c2c63ee54d9847c69616d4aca87feedfbc42"
+    },
+    {
+      "path": "scripts/native-ledger.mjs",
+      "sha256": "b3a603343ffb3234ea50fa402a6cf0c9afc317f609c7132021d0de6f7e2c4c99"
+    },
+    {
+      "path": "scripts/native-tower.mjs",
+      "sha256": "ea78d6792312c881b76683f74678cceb31cf1c558d4134cca21a52cc70b415a7"
+    },
+    {
+      "path": "scripts/prepare-client.py",
+      "sha256": "a38307598d1c4f58bfb8a605d05a4d596fc6e286245ed06546aef27f67787c25"
+    },
+    {
+      "path": "scripts/prepare-mail-client.py",
+      "sha256": "673be26eccf11d908aac376ee88be1510567ad03d9263cebd3ce4378e2831a75"
+    },
+    {
+      "path": "scripts/prepare-probability-client.py",
+      "sha256": "a4203842ad424b0c475dff23e20ba034b95c4410a2ae4835a055f46bfa911289"
+    },
+    {
+      "path": "scripts/probability-rules.js",
+      "sha256": "9241e899d12ceea70b1cf9e317b295a11a977012d8418351d09100a194aee84c"
+    },
+    {
+      "path": "scripts/test-admin-integration.cjs",
+      "sha256": "7d798e5cb8b4b816e0efa01ef22a6c469723837ff4cb0b8cc15eeb4ce1c506df"
+    },
+    {
+      "path": "scripts/test-admin-integration.py",
+      "sha256": "3320927d856858dd98131f36c2e4a6e208ed0f2f43ad3387af5e9a052800610a"
+    },
+    {
+      "path": "scripts/test-client-deployment.py",
+      "sha256": "7af55822694ce0e5e294d77a0b4e3ce9a252da56bd7d2633ed251f536ed6150b"
+    },
+    {
+      "path": "scripts/test-game-boot.cjs",
+      "sha256": "2b35d61855ed37888004a98148ee085eb096fa6a70cec39d9aaf466c014e7c15"
+    },
+    {
+      "path": "scripts/test-mail-rules.mjs",
+      "sha256": "5bb5c2613088e5c6e1b4d3c28ecf1c5d53c353efbb6afad4dbcfef4ba2919f1e"
+    },
+    {
+      "path": "scripts/test-mail-service.py",
+      "sha256": "6d7c05c76f78793ab34584ce3ad8c4ba76a543d130202b6ea5db2cdb5fdd5434"
+    },
+    {
+      "path": "scripts/test-probability-recovery.mjs",
+      "sha256": "2f763ce64e09d4176777c094ff2f1f907463916166e385cf931ffa96908a31af"
+    },
+    {
+      "path": "scripts/test-probability-rules.mjs",
+      "sha256": "57b062fb9963176fd703c9f1c8c268a56fa2dd3411a35bab7e56e9c0ddb7cbc7"
+    },
+    {
+      "path": "scripts/test-probability-settings.py",
+      "sha256": "05d8cbf080ea62ccd813737a043fa6df4e88a39f96407932fa4c56bd761a73fe"
+    },
+    {
+      "path": "scripts/test-probability-social.py",
+      "sha256": "05a0f96b84d4700df13a245af68c398357f520c50e5dda608fcd0257f695ff0f"
+    },
+    {
+      "path": "scripts/test-tower-probabilities.py",
+      "sha256": "5b35d450bcde701ac2c6f621635fd9bc966a8aa614fdce44ba5dd0f7a5040ac0"
+    },
+    {
+      "path": "social.py",
+      "sha256": "c31ce75f3da374fc422b915cf987cb0022ec78069f5059f4f56ed30e3a1bd780"
+    },
+    {
+      "path": "standalone.py",
+      "sha256": "a7702bd8ff7dc5b32ea7653833642ee29d7b34b93829459a3deffc726622ef97"
+    },
+    {
+      "path": "tools/access-admin/index.html",
+      "sha256": "eb1e87fc3e5b21d70b355494767a1654922f00feaef3d18ae21f0a722704d16e"
+    },
+    {
+      "path": "tools/access-admin/mail.css",
+      "sha256": "ad27fe2ec581421627998d859bd5275b47b47fc472a735a7261691ce46b1551c"
+    },
+    {
+      "path": "tools/access-admin/mail.js",
+      "sha256": "9466c88f1a3764dcbd4c2fc9f7a00268766fc5df353663ab491d7e20a4733ea0"
+    },
+    {
+      "path": "tools/access-admin/rates.css",
+      "sha256": "f4442deb01467993bb0e7c45e0129c16c2b26d689f8b8c8e12068bb4c3ae7a26"
+    },
+    {
+      "path": "tools/access-admin/rates.js",
+      "sha256": "dd0bdc8cea834420cc65b4ff81f0db6833bd5647aa83d786c983d0f4e4fa2721"
+    },
+    {
+      "path": "tower.py",
+      "sha256": "ea58a03b4b0c91288a58f332ee0da6c55b3380d29a88f87620bb0a45e8157d96"
+    }
+  ],
+  "final_refresh_required_for_changed_sources": true,
+  "testResults": {
+    "componentAssertions": 24,
+    "adminRealApiAssertions": 21,
+    "playerVisibleUiAssertions": 23,
+    "probabilityPythonMethods": 12,
+    "mailPostgresMethods": 8,
+    "probabilitySocialMethods": 10,
+    "recoveryVmScenarios": 7,
+    "towerWorkerMethods": 1,
+    "legacySocialMethods": 14,
+    "socialLifecycleMethods": 1,
+    "adminHttpMethods": 7,
+    "adminAccountMethods": 5,
+    "clientPreparationMethods": 3,
+    "nativeRuleCases": {
+      "invalidNumbers": 483,
+      "weightedBoundaries": 12,
+      "gachaZeroAndHundred": 6,
+      "refineZeroAndHundred": 6
+    }
+  },
+  "limitations": [
+    "No physical Windows reboot test",
+    "No other browser engine or long multiplayer load test",
+    "Tower HTTP replay proof uses 30+1 ticks, not a long run",
+    "Tower suspend/cut UI not covered",
+    "Earlier second-job P1/balance work unchanged"
+  ]
+}

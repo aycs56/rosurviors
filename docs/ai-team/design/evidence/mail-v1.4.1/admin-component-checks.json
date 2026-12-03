@@ -1,0 +1,51 @@
+{
+  "scope": "Isolated browser component checks; all API calls intercepted with fixtures. No real admin data or mail sends.",
+  "checks": [
+    "all 69 settings rendered",
+    "initial values come from API",
+    "min/max validation",
+    "confirmation shows changed value",
+    "409 preserves draft",
+    "reload failure preserves draft",
+    "save complete 69 key draft",
+    "field reset stays draft",
+    "all-zero pool rejected",
+    "same actor session renewal retains draft",
+    "five type selectors at legendary quality",
+    "duplicate attribute selection rejected",
+    "non-refinable gear fixed zero",
+    "nongear uses dash cells",
+    "header centered sticky",
+    "mobile page has no horizontal overflow",
+    "attachment table has local horizontal scroll",
+    "mobile all item cells remain table cells",
+    "gear request retains quality refine affix selections",
+    "nongear request only key and count",
+    "review uses actual frozen affix labels",
+    "quality change resets incompatible choices",
+    "no runtime errors",
+    "no mail sent"
+  ],
+  "errors": [],
+  "canonical": {
+    "affixSlots": 5,
+    "skillOptions": [
+      "隨機（原規則）",
+      "+5% 普通攻擊傷害",
+      "火箭術 +10–20%",
+      "冰箭術 +10–20%",
+      "雷擊術 +10–20%",
+      "聖靈召喚 +10–20%",
+      "心靈爆破 +10–20%",
+      "火焰之壁 +10–20%",
+      "火狩 +10–20%",
+      "雷爆術 +10–20%",
+      "治癒術 +10–20%",
+      "神聖之光 +10–20%",
+      "光獵 +10–20%",
+      "天使之光 +10–20%",
+      "天使之淚 +10–20%"
+    ],
+    "errors": []
+  }
+}

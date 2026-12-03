@@ -13,6 +13,8 @@ import time
 
 from aiohttp import web, WSMsgType
 from access_web import AccessWebSocket
+from psycopg.types.json import Jsonb
+from probability_settings import snapshot
 
 PARTY_MAX = 3
 CHANNEL_CAPACITY = 25
@@ -32,6 +34,7 @@ class Peer:
     f: int = 0
     room: object = None
     session: str = ''
+    run_id: str = ''
     budget: float = 240
     budget_at: float = field(default_factory=time.monotonic)
 
@@ -60,6 +63,7 @@ class Party:
     ready: set = field(default_factory=set)
     deadline: float = 0
     room: object = None
+    launching: bool = False
 
 
 @dataclass
@@ -71,6 +75,7 @@ class Room:
     peers: dict = field(default_factory=dict)
     host: int = 0
     seen: float = field(default_factory=time.monotonic)
+    probabilities: object = None
 
 
 class ProtocolError(Exception):
@@ -207,6 +212,9 @@ class SocialHub:
                 self.members[mid] = member
             mode = 'run' if hello.get('run') is True or request.path == '/ws-run' else 'away' if hello.get('away') else 'lobby'
             peer = Peer(ws, member, mode)
+            if mode=='run':
+                if hello.get('runId') is not None and (not isinstance(hello['runId'],str) or len(hello['runId'])>80):raise ProtocolError('runId')
+                peer.run_id=hello.get('runId','')
             peer.session = hashlib.sha256(hello['token'].encode()).hexdigest()
             async with member.registration:
                 if member.char['id'] != char['id']:
@@ -443,6 +451,9 @@ class SocialHub:
             party.leader = party.members[0]
         if party.room is not None:
             party.room.allowed.discard(member.mid)
+            def revoke():
+                with self.connect() as con:con.execute('UPDATE localro.probability_group_members SET revoked=true WHERE group_id=%s AND account=%s',(party.room.key,member.mid))
+            await asyncio.to_thread(revoke)
             run_peer = party.room.peers.get(member.mid)
             if run_peer is not None:
                 await self.detach(run_peer)
@@ -460,6 +471,9 @@ class SocialHub:
         if party is None or party.leader != member.mid:
             await self.error(member, 'notLeader')
             return
+        if party.launching:
+            await self.error(member,'busy')
+            return
         if not isinstance(trip, dict) or trip.get('stage') not in self.stages or not isinstance(trip.get('diff'), dict):
             raise ProtocolError('trip')
         if any(self.members[mid].lobby is None or self.members[mid].run is not None for mid in party.members):
@@ -471,14 +485,34 @@ class SocialHub:
         await self.ready(party)
 
     async def ready(self, party):
+        if party.launching:return
         if set(party.members) <= party.ready:
+            party.launching=True
+            trip=party.trip
+            members=list(party.members)
             room = Room(secrets.token_urlsafe(24), set(party.members),
                         {mid: self.members[mid].char['id'] for mid in party.members}, party.trip['stage'])
+            def prepare():
+                with self.connect() as con:
+                    rates=snapshot(con)
+                    con.execute('INSERT INTO localro.probability_groups(id,stage,probabilities) VALUES(%s,%s,%s)',(room.key,room.stage,Jsonb(rates)))
+                    for mid,cid in room.characters.items():
+                        con.execute('INSERT INTO localro.probability_group_members(group_id,account,character_id) VALUES(%s,%s,%s)',(room.key,mid,cid))
+                    return rates
+            try:room.probabilities=await asyncio.to_thread(prepare)
+            finally:party.launching=False
+            if self.parties.get(party.key) is not party or party.trip is not trip or party.members!=members:
+                def discard():
+                    with self.connect() as con:
+                        con.execute('DELETE FROM localro.probability_group_members WHERE group_id=%s',(room.key,))
+                        con.execute('DELETE FROM localro.probability_groups WHERE id=%s',(room.key,))
+                await asyncio.to_thread(discard)
+                return
             self.rooms[room.key] = room
             party.room = room
             # gk enables a separate server-loot API in this client. The room ID
             # stays internal; the existing cooperative roll protocol is used.
-            trip = party.trip
+            trip = {**party.trip,'probabilities':room.probabilities,'probabilityGroup':room.key}
             party.trip, party.ready, party.deadline = None, set(), 0
             await self.party_message(party, {'t': 'partyStart', 'trip': trip})
         else:
@@ -488,6 +522,24 @@ class SocialHub:
         member = peer.member
         party = self.party(member)
         room = party.room if party is not None else None
+        if peer.run_id:
+            def saved_room():
+                with self.connect() as con:
+                    run=con.execute('SELECT * FROM localro.runs WHERE id=%s AND account=%s AND character_id=%s',(peer.run_id,member.mid,member.char['id'])).fetchone()
+                    if not run:raise ProtocolError('runId')
+                    group=run.get('probability_group')
+                    if not group:return None
+                    member_row=con.execute('SELECT run_id FROM localro.probability_group_members WHERE group_id=%s AND account=%s AND character_id=%s AND NOT revoked',(group,member.mid,member.char['id'])).fetchone()
+                    if not member_row or member_row['run_id']!=peer.run_id:raise ProtocolError('room')
+                    rows=con.execute('SELECT account,character_id FROM localro.probability_group_members WHERE group_id=%s AND NOT revoked',(group,)).fetchall()
+                    return group,run['stage'],run['probabilities'],{r['account']:r['character_id'] for r in rows}
+            saved=await asyncio.to_thread(saved_room)
+            if saved:
+                key,stage,rates,characters=saved
+                room=self.rooms.get(key)
+                if room is None:
+                    room=Room(key,set(characters),characters,stage,probabilities=rates)
+                    self.rooms[key]=room
         if room is None:
             room = next((r for r in self.rooms.values() if r.allowed == {member.mid} and not r.peers and time.monotonic() - r.seen < RECONNECT_SECONDS), None)
         if room is None:
@@ -500,7 +552,7 @@ class SocialHub:
         room.seen = time.monotonic()
         if room.host not in room.peers:
             room.host = member.mid
-        await self.send(peer, {'t': 'runWelcome', 'me': member.mid, 'host': room.host, 'mates': [self.mate(p) for p in room.peers.values() if p is not peer]})
+        await self.send(peer, {'t': 'runWelcome', 'me': member.mid, 'host': room.host, 'mates': [self.mate(p) for p in room.peers.values() if p is not peer], 'probabilities':room.probabilities})
         await self.broadcast(room.peers.values(), {'t': 'runJoin', 'm': self.mate(peer)}, peer)
         await self.party_state(party)
 
