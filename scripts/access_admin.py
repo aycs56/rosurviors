@@ -193,6 +193,8 @@ class Handler(BaseHTTPRequestHandler):
                  '/style.css': ('style.css', 'text/css; charset=utf-8'),
                  '/mail.css': ('mail.css', 'text/css; charset=utf-8'),
                  '/mail.js': ('mail.js', 'text/javascript; charset=utf-8'),
+                 '/item-tooltip.js': ('item-tooltip.js', 'text/javascript; charset=utf-8'),
+                 '/item-tooltip.css': ('item-tooltip.css', 'text/css; charset=utf-8'),
                  '/rates.js': ('rates.js', 'text/javascript; charset=utf-8'),
                  '/experience.js': ('experience.js', 'text/javascript; charset=utf-8'),
                  '/rates.css': ('rates.css', 'text/css; charset=utf-8'),
@@ -240,6 +242,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(200,{'ok':True,'administrator':value})
             actions = {'/api/list': 'list', '/api/create': 'create', '/api/toggle': 'toggle', '/api/delete': 'delete'}
             actions.update({'/api/players':'mail-players','/api/catalog':'mail-catalog',
+                            '/api/mail/item-info':'mail-item-info',
                             '/api/mail/preview':'mail-preview','/api/mail/send':'mail-send',
                             '/api/mail/history':'mail-history','/api/mail/detail':'mail-detail'})
             actions.update({'/api/rates/get':'rates-get','/api/rates/save':'rates-save'})

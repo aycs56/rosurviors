@@ -27,8 +27,9 @@ export function nativeMail(doc, request, manifest) {
   }
   for(const key of gems){const gem=na(key);if(gem)add('jewel:'+key,Yn(gem),key,'寶石','icons/'+_s[gem.color].icon+'.png',9999,Ue[gem.quality].name);}
   if(request.action==='catalog')return {items:catalog};
-  if(!['compile','grant'].includes(request.action))throw new Error('bad');
+  if(!['compile','grant','inspect'].includes(request.action))throw new Error('bad');
   const byKey=new Map(catalog.map(i=>[i.key,i]));
+  if(request.action==='inspect')return {detail:localMailItemInfo(request.entry,byKey)};
   let attach,selected=[];
   if(request.action==='grant'&&request.attach!==undefined){
     // The stored preview is authoritative. Never regenerate its randomized attributes.
@@ -100,4 +101,65 @@ export function nativeMail(doc, request, manifest) {
   if(attach.cosmetics.length)result['cosmetics.v1']=saved['cosmetics.v1'];
   if(Object.values(result).some(s=>s.length>4000000))throw new Error('mailFull');
   return {doc:result};
+}
+
+// Read-only values from the same functions used by the game's equipment tooltips.
+// Never roll affixes here: hovering must not create a mail preview or consume RNG.
+function localMailItemInfo(entry,catalog) {
+  if(!entry||typeof entry!=='object'||Array.isArray(entry)||Object.keys(entry).some(k=>!['key','quality','refine','affixes'].includes(k)))throw new Error('bad');
+  const item=catalog.get(entry.key);if(!item)throw new Error('bad');
+  const plain=value=>String(value).replace(/<[^>]*>/g,'').replace(/&(?:amp|lt|gt|quot|#39);/g,x=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"})[x]);
+  const detail={name:item.name,category:item.category,subtitle:item.category,description:[],stats:[],notes:[]};
+  const [kind,...parts]=item.key.split(':'),id=parts.join(':');
+  if(kind!=='gear'&&Object.keys(entry).some(k=>k!=='key'))throw new Error('bad');
+  if(kind==='gear') {
+    const def=Ae[Number(id)],quality=entry.quality===undefined?0:entry.quality,refine=entry.refine===undefined?0:entry.refine;
+    if(!Number.isInteger(quality)||quality<0||quality>5||!Number.isInteger(refine)||refine<0||refine>10||refine&&!Zd(def))throw new Error('bad');
+    const gear={itemId:Number(id),quality,refine,tier:1,ilvl:1,cards:[],affixes:[]};
+    const slots=localMailAffixSlots(Number(id),quality),choices=entry.affixes===undefined?slots.map(()=>null):entry.affixes;
+    if(!Array.isArray(choices)||choices.length!==slots.length)throw new Error('bad');
+    const used=new Set,chosen=[];let random=0;
+    choices.forEach((choice,n)=>{
+      if(choice===null){random++;return;}
+      const option=slots[n].options.find(o=>o.id===choice);if(!option)throw new Error('bad');
+      if(slots[n].kind==='attribute'){if(used.has(choice))throw new Error('bad');used.add(choice);}
+      const texts=value=>wn(Gv([choice.startsWith('skill:')?{stat:'skill',skill:choice.slice(6),value}:{stat:choice,value}]).map(b=>gL(b,Jc(refine)))).map(plain).join('、');
+      chosen.push(option.min===undefined?texts(option.value):texts(option.min)+' ～ '+texts(option.max));
+    });
+    detail.subtitle=`${d(Ue[quality].name)} · 精煉 +${refine} · Tier 1`;
+    detail.description.push('裝備部位：'+(ua.find(s=>s.gear===def.slot)?.name??def.slot));
+    detail.description.push(def.jobs?'適用職業：'+def.jobs.map(j=>Ie(j).name).join('、'):'適用職業：所有職業');
+    if(Vo(def))detail.description.push('雙手武器，無法同時裝備盾牌。');
+    detail.base=kn(gear);
+    for(const [key,label] of [['atk','ATK'],['matk','MATK'],['def','DEF']])if(detail.base[key])detail.stats.push(label+' +'+detail.base[key]);
+    detail.stats.push(...wn(Ri(gear)).map(plain));
+    detail.cardSlots=tg(Number(id),quality);detail.description.push('卡片插槽：'+detail.cardSlots);
+    if(refine)detail.description.push('精煉倍率：×'+Qe(Jc(refine),2)+'（能力數值已計入）');
+    detail.stats.push(...chosen.map(s=>'詞條：'+s));
+    if(random)detail.notes.push(random+' 個詞條尚未抽定，確認信件時產生並固定。');
+    if(chosen.some(s=>s.includes(' ～ ')))detail.notes.push('所選技能詞條顯示可能範圍，確認信件時固定數值。');
+    if(def.starter)detail.notes.push('初始裝備，不提供額外裝備面板數值。');
+    if(!Zd(def))detail.notes.push('此裝備無法精煉。');
+  } else if(kind==='card') {
+    const card=Zt[Number(id)];
+    if(card){detail.description.push('可鑲嵌部位：'+d(D7[card.compound]??card.compound));detail.stats.push(...wn(card.bonuses).map(plain));}
+    else detail.notes.push('此卡片尚無可顯示的遊戲效果資料。');
+  } else if(kind==='jewel') {
+    const gem=na(id);detail.subtitle='寶石 · '+d(Ue[gem.quality].name);
+    detail.description.push('鑲嵌於裝備的寶石插槽。');detail.stats.push(plain(yi(gem)));
+    detail.notes.push('顯示一般鑲嵌效果；雙手武器依遊戲規則加成。');
+  } else if(kind==='pet') {
+    detail.description.push('領取後解鎖帳號寵物；已擁有時不重複解鎖。');
+    detail.stats.push(...gu(id,1).map(plain));detail.notes.push('顯示基礎陪伴效果；實際加成受親密度與寵物配件影響。');
+  } else if(kind==='cosmetic') {
+    detail.description.push('領取後解鎖帳號外觀。','來源獎池：'+wt(Dc[item.pool]));
+    detail.notes.push('已擁有時轉為 1 枚'+wt(vi[item.pool])+'。');
+  } else if(kind==='ore') {
+    const ball=Dc.indexOf(Number(id)),fragment=vi.indexOf(Number(id));
+    detail.description.push(ball>=0?'用於扭蛋機，可抽取該池卡片或外觀。':fragment>=0?'此扭蛋池的重複外觀碎片，可於扭蛋機兌換。':Number(id)===bu?'用於寶石製作。':'用於鐵匠精煉裝備。');
+  } else if(kind==='currency') {
+    detail.description.push('領取後加入帳號卡普拉點數，可用於遊戲內商店與強化等功能。');
+    detail.notes.push('每位收件人可贈送 1–999,999,999 點；同一封信僅可領取一次。');
+  }
+  return detail;
 }

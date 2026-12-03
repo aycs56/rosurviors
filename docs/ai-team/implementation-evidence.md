@@ -143,3 +143,13 @@ R41最終驗收：隔離PostgreSQL10項、實際瀏覽器28項及獨立邊界29�
 ## R44 後台重複啟動修復（2026-12-03）
 修復 Manage-Access.bat 在本專案後台已執行時只回報8790占用的問題：現在驗證既有後台後重新開啟原管理頁面，仍須管理員登入。使用當前使用者LOCALAPPDATA/YaoRO的每專案啟動狀態；HTTP只走固定loopback，不轉向、不經proxy、不傳明文key。nonce配合request／response兩種HMAC證明listener持有授權，避免其他程式冒充管理頁面。正常離開先清除自身狀態再釋放port；遺失／過期／損毀狀態及外來listener不會自動終止任何程序。
 11項隔離真HTTP測試通過，包含原重複啟動重現、首次啟停、身分冒充200與轉向拒絕、登入／越權／撤銷／主要帳號保護。獨立審查P2「固定成功回覆可被冒充」已修復，複核無其他P1/P2。只更新已核對來源的本機後台；實際cmd執行Manage-Access.bat回傳0並開啟頁面，同一listener保持、未登入API仍401。遊戲未重啟，supervisor保持32724且健康，未碰玩家資料／倍率。原設計未更動。證據：[admin-launch.json](evidence/admin-launch.json)。
+
+
+## R45 郵件物品圖片說明（2026-12-03）
+已實作並部署。W2候選與已選附件圖片支援Hover、鍵盤聚焦與觸控；顯示名稱、用途／部位／職業／插槽、實際能力與未定事項。候選裝備是普通+0／Tier1；已選裝備依品質、精煉和指定詞條，技能詞條呈現實際可能範圍，未選詞條明標尚未抽定。卡片、寶石、寵物、素材、外觀及KP皆有相應說明。數值直接使用原生kn、Ri、wn、yi、gu與本遊戲卡片定義，未使用manifest原RO攻擊力／卡片敘述；例如波利卡片為+3%迴避、+2%爆擊。
+
+資料驗證：1,254項逐一查詢、11種無效輸入拒絕、禁用Math.random仍可查詢；品質精煉與指定詞條測試通過。既有mail規則回歸含49外觀／固定附件／舊信及玩家renderer通過。管理HTTP11項回歸通過。真實瀏覽器21項檢查通過，含管理員登入、懸停、焦點、Esc、手機點按與第二次點按關閉、彈出層不被modal裁切、品質精煉更新、隨機詞條說明、錯誤重試、過期非同步回覆、關閉撰信、canonical比對及零JS錯誤。QA使用真AdminServer、MailStore與staged原生引擎，測試帳密隔離且不接資料庫；未寄送郵件。
+
+驗證修正：測試先展開既有詞條details才能選詞條；手機左右空間不足時初版提示會遮住圖片，已改在上／下可用空間定位並重驗第二次點按；只做1次有證據的定位修整。UI/UX依impeccable／Taste及speak-human-tw檢查清晰度、焦點、文字與既有Glassmorphism；canonical圖片對齊實際素材、詞條範例直接保存原生計算結果。獨立審查指出QA靜態host的編碼路徑穿越，已改為解碼後resolve＋允許目錄包含判定，複核無P1/P2；另比對65種canonical指定詞條配置一致。
+
+正式只原子替換native-engine並重新啟動本機管理後台，遊戲browser bundles完全不變，遊戲服務／監測未重啟且健康。備份var/backups/before-mail-tooltip-20261203/native-engine.mjs。正式新JS/CSS雜湊匹配、匿名查詢401、原生卡片數值讀回通過；未改玩家存檔、遊戲機率或經驗倍率。證據：[browser checks](evidence/mail-tooltip/checks.json)、[production](evidence/mail-tooltip/production.json)、[source hashes](evidence/mail-tooltip/source-hashes.json)。範圍限制：只驗現有Chromium桌面／觸控模擬，未驗其他瀏覽器；本輪未重跑寄信／領取流程，既有獎勵編譯規則回歸已通過。

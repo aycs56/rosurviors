@@ -53,6 +53,10 @@ class MailStore:
 
     def catalog(self): return native_mail({}, {'action':'catalog'})['items']
 
+    def item_info(self, body):
+        try: return {'ok': True, **native_mail({}, {'action':'inspect', 'entry':body.get('entry')})}
+        except MailError: raise AccessError('無法查詢此物品，請確認品質、精煉與詞條選擇。') from None
+
     def preview(self, actor, body):
         identifier(actor['id'])
         title=body.get('title'); content=body.get('body'); mode=body.get('mode'); entries=body.get('entries')

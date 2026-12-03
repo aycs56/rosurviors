@@ -16,7 +16,8 @@
     "probability-mail-admin-2",
     "mail-kafra-3",
     "progression-1",
-    "admin-launch-1"
+    "admin-launch-1",
+    "mail-tooltip-1"
   ],
   "artifacts": [
     {
@@ -1270,6 +1271,48 @@
       ],
       "depends_on": [],
       "protected_reason": "Current R44 launch/reopen behavior and authentication acceptance."
+    },
+    {
+      "id": "mail-tooltip-1",
+      "category": "test",
+      "purpose": "admin-reward-tooltip-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/mail-tooltip/checks.json",
+          "sha256": "c965ca984b2c72fbfada56f790bde34d5624a6f86be98553f27f27402b7de025"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-tooltip/design-card.png",
+          "sha256": "ed1f7beef653488e572b31904b85e05bf3563dcc81d3b4ab01119f61896228b8"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-tooltip/desktop-card.png",
+          "sha256": "58ace833e5c190c6069758cebc74ad4aa5db9a9713a67c34d0916bd80ac23686"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-tooltip/desktop-selected.png",
+          "sha256": "c1bafba7cc3e1b4e45ae066f327782282ac569fb54e5a1b22668411d1bc2e6a0"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-tooltip/error-state.png",
+          "sha256": "692c0627b4d2fd8d5a12f1bd60bdcb70c027471e77416164504527c4f1d21bfc"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-tooltip/mobile-card.png",
+          "sha256": "0261279daf7c5a500db94124c340da641217512921377c74461ace4b672d849d"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-tooltip/production.json",
+          "sha256": "9c349c82fcb55190035f6fefdc2df699fe3175b33145715f34492a00ad9714f9"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-tooltip/source-hashes.json",
+          "sha256": "78a0fe07af02ea5954d3f6a76158adb37d26cd3e91d23dde0bd2f67fff8ee7b9"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": "Current R45 read-only item explanations and native values, paired design/product browser checks and deployment."
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "checks": [
+    "item inspection requires administrator login",
+    "preview rejects encoded traversal",
+    "native card effects instead of original RO manifest stats",
+    "popover visible above modal and within viewport",
+    "pointer can enter tooltip to read it",
+    "escape closes tooltip but keeps mail draft",
+    "keyboard focus exposes tooltip",
+    "image click does not select reward",
+    "selected gear reflects current quality and refine",
+    "random affixes are disclosed rather than invented",
+    "catalog remains ordinary unrefined baseline",
+    "failed lookup shown in tooltip",
+    "failed lookup can retry",
+    "stale response cannot overwrite newer tooltip",
+    "closing composer removes popover",
+    "hover issued no reward writes",
+    "touch opens tooltip without selecting",
+    "mobile tooltip fits viewport",
+    "second touch dismisses tooltip",
+    "canonical preview uses same native card facts",
+    "no browser JavaScript errors"
+  ],
+  "errors": [],
+  "noDatabaseAccess": true,
+  "noMailSent": true
+}

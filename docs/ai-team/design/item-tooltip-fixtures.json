@@ -1,0 +1,4699 @@
+{
+  "{\"key\":\"currency:kafra\",\"quality\":0,\"refine\":0}": {
+    "name": "卡普拉點數",
+    "category": "點數",
+    "subtitle": "點數",
+    "description": [
+      "領取後加入帳號卡普拉點數，可用於遊戲內商店與強化等功能。"
+    ],
+    "stats": [],
+    "notes": [
+      "每位收件人可贈送 1–999,999,999 點；同一封信僅可領取一次。"
+    ]
+  },
+  "{\"key\":\"gear:1101\",\"quality\":0,\"refine\":0}": {
+    "name": "長劍",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：劍士",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1201\",\"quality\":0,\"refine\":0}": {
+    "name": "短劍",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：盜賊、忍者",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":0}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0"
+    ],
+    "stats": [
+      "ATK +12",
+      "MATK +31",
+      "★ +1 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 12,
+      "matk": 31,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"cosmetic:2206\",\"quality\":0,\"refine\":0}": {
+    "name": "婚禮頭紗",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：銀龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚神聖岩石碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:2270\",\"quality\":0,\"refine\":0}": {
+    "name": "草葉",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5062\",\"quality\":0,\"refine\":0}": {
+    "name": "遮陽帽",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5064\",\"quality\":0,\"refine\":0}": {
+    "name": "變身樹葉",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5092\",\"quality\":0,\"refine\":0}": {
+    "name": "修女的帽子",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：銀龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚神聖岩石碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5126\",\"quality\":0,\"refine\":0}": {
+    "name": "摩菲斯的頭巾",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5149\",\"quality\":0,\"refine\":0}": {
+    "name": "銀色提阿拉",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：銀龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚神聖岩石碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5177\",\"quality\":0,\"refine\":0}": {
+    "name": "獅子假面",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5213\",\"quality\":0,\"refine\":0}": {
+    "name": "兔女郎髮圈",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5285\",\"quality\":0,\"refine\":0}": {
+    "name": "風車頭飾",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：銀龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚神聖岩石碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5312\",\"quality\":0,\"refine\":0}": {
+    "name": "哎喲泰雅霸王帽",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：綠龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚綠色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5360\",\"quality\":0,\"refine\":0}": {
+    "name": "修咖巴殷的黑貓耳朵",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5364\",\"quality\":0,\"refine\":0}": {
+    "name": "墨蛇君帽子",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：綠龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚綠色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5366\",\"quality\":0,\"refine\":0}": {
+    "name": "國王帽子",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：綠龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚綠色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5370\",\"quality\":0,\"refine\":0}": {
+    "name": "蘭花頭飾",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5411\",\"quality\":0,\"refine\":0}": {
+    "name": "白蛇帽子",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：綠龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚綠色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5451\",\"quality\":0,\"refine\":0}": {
+    "name": "黃金龍頭盔",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5452\",\"quality\":0,\"refine\":0}": {
+    "name": "白銀龍頭盔",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5453\",\"quality\":0,\"refine\":0}": {
+    "name": "青銅龍頭盔",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5464\",\"quality\":0,\"refine\":0}": {
+    "name": "素貞娃娃頭飾",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：銀龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚神聖岩石碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5504\",\"quality\":0,\"refine\":0}": {
+    "name": "RO 五週年紀念頭紗",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：銀龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚神聖岩石碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5531\",\"quality\":0,\"refine\":0}": {
+    "name": "寶寶龍帽子",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5867\",\"quality\":0,\"refine\":0}": {
+    "name": "睡貓",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5870\",\"quality\":0,\"refine\":0}": {
+    "name": "兔耳蛋殼帽",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:5911\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)皇家羽飾",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：綠龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚綠色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:18691\",\"quality\":0,\"refine\":0}": {
+    "name": "昇天黑龍",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:18703\",\"quality\":0,\"refine\":0}": {
+    "name": "草梗",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:18707\",\"quality\":0,\"refine\":0}": {
+    "name": "食人花頭飾",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:18718\",\"quality\":0,\"refine\":0}": {
+    "name": "玫瑰花髮圈",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:19040\",\"quality\":0,\"refine\":0}": {
+    "name": "竹葉帽子",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:19103\",\"quality\":0,\"refine\":0}": {
+    "name": "古王的王冠",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：綠龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚綠色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:19465\",\"quality\":0,\"refine\":0}": {
+    "name": "黃色櫻花帽",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:19998\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)龍龜帽",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:20033\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)道士冠",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:20081\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)金屬龍頭盔",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:20110\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)盤蜷蛇帽",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：綠龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚綠色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:20450\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)魅力牡丹頭飾",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:20490\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)浮華浪漫髮簪(藍)",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：銀龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚神聖岩石碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:31766\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)大牡丹花髮飾",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:31798\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)貓熊寶貝",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:31799\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)北極熊髮箍",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:31865\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)日系公主波浪雙髮辮(紫)",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：銀龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚神聖岩石碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:400374\",\"quality\":0,\"refine\":0}": {
+    "name": "善惡冠冕(盧恩龍爵)",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：綠龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚綠色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:400633\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)牡丹帽",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:400745\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)神龍大俠帽",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:400919\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)花瓣兜帽",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:400965\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)神聖面紗",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：銀龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚神聖岩石碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:410212\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)深淵湖水龍寶寶",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：赤龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚紅色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"cosmetic:410229\",\"quality\":0,\"refine\":0}": {
+    "name": "(服飾)蛇神的水晶",
+    "category": "扭蛋外觀",
+    "subtitle": "扭蛋外觀",
+    "description": [
+      "領取後解鎖帳號外觀。",
+      "來源獎池：綠龍魔珠"
+    ],
+    "stats": [],
+    "notes": [
+      "已擁有時轉為 1 枚綠色水晶碎片。"
+    ]
+  },
+  "{\"key\":\"ore:984\",\"quality\":0,\"refine\":0}": {
+    "name": "神之金屬",
+    "category": "素材",
+    "subtitle": "素材",
+    "description": [
+      "用於鐵匠精煉裝備。"
+    ],
+    "stats": [],
+    "notes": []
+  },
+  "{\"key\":\"ore:985\",\"quality\":0,\"refine\":0}": {
+    "name": "鋁",
+    "category": "素材",
+    "subtitle": "素材",
+    "description": [
+      "用於鐵匠精煉裝備。"
+    ],
+    "stats": [],
+    "notes": []
+  },
+  "{\"key\":\"ore:1010\",\"quality\":0,\"refine\":0}": {
+    "name": "強化武器金屬-級數一",
+    "category": "素材",
+    "subtitle": "素材",
+    "description": [
+      "用於鐵匠精煉裝備。"
+    ],
+    "stats": [],
+    "notes": []
+  },
+  "{\"key\":\"ore:25761\",\"quality\":0,\"refine\":0}": {
+    "name": "赤龍魔珠",
+    "category": "素材",
+    "subtitle": "素材",
+    "description": [
+      "用於扭蛋機，可抽取該池卡片或外觀。"
+    ],
+    "stats": [],
+    "notes": []
+  },
+  "{\"key\":\"ore:25764\",\"quality\":0,\"refine\":0}": {
+    "name": "銀龍魔珠",
+    "category": "素材",
+    "subtitle": "素材",
+    "description": [
+      "用於扭蛋機，可抽取該池卡片或外觀。"
+    ],
+    "stats": [],
+    "notes": []
+  },
+  "{\"key\":\"ore:25759\",\"quality\":0,\"refine\":0}": {
+    "name": "綠龍魔珠",
+    "category": "素材",
+    "subtitle": "素材",
+    "description": [
+      "用於扭蛋機，可抽取該池卡片或外觀。"
+    ],
+    "stats": [],
+    "notes": []
+  },
+  "{\"key\":\"ore:7555\",\"quality\":0,\"refine\":0}": {
+    "name": "Green Incense",
+    "category": "素材",
+    "subtitle": "素材",
+    "description": [
+      "用於寶石製作。"
+    ],
+    "stats": [],
+    "notes": []
+  },
+  "{\"key\":\"ore:22682\",\"quality\":0,\"refine\":0}": {
+    "name": "紅色水晶碎片",
+    "category": "素材",
+    "subtitle": "素材",
+    "description": [
+      "此扭蛋池的重複外觀碎片，可於扭蛋機兌換。"
+    ],
+    "stats": [],
+    "notes": []
+  },
+  "{\"key\":\"ore:6481\",\"quality\":0,\"refine\":0}": {
+    "name": "神聖岩石碎片",
+    "category": "素材",
+    "subtitle": "素材",
+    "description": [
+      "此扭蛋池的重複外觀碎片，可於扭蛋機兌換。"
+    ],
+    "stats": [],
+    "notes": []
+  },
+  "{\"key\":\"ore:11723\",\"quality\":0,\"refine\":0}": {
+    "name": "綠色水晶碎片",
+    "category": "素材",
+    "subtitle": "素材",
+    "description": [
+      "此扭蛋池的重複外觀碎片，可於扭蛋機兌換。"
+    ],
+    "stats": [],
+    "notes": []
+  },
+  "{\"key\":\"card:4001\",\"quality\":0,\"refine\":0}": {
+    "name": "波利卡片",
+    "category": "卡片",
+    "subtitle": "卡片",
+    "description": [
+      "可鑲嵌部位：護甲"
+    ],
+    "stats": [
+      "+3% 迴避",
+      "+2% 爆擊"
+    ],
+    "notes": []
+  },
+  "{\"key\":\"card:4210\",\"quality\":0,\"refine\":0}": {
+    "name": "邪骸浪人卡片",
+    "category": "卡片",
+    "subtitle": "卡片",
+    "description": [
+      "可鑲嵌部位：鞋子"
+    ],
+    "stats": [
+      "+6% 迴避",
+      "+4% 移動速度"
+    ],
+    "notes": []
+  },
+  "{\"key\":\"card:4217\",\"quality\":0,\"refine\":0}": {
+    "name": "猴桃木卡片",
+    "category": "卡片",
+    "subtitle": "卡片",
+    "description": [
+      "可鑲嵌部位：頭飾"
+    ],
+    "stats": [
+      "+1.2 HP/秒"
+    ],
+    "notes": []
+  },
+  "{\"key\":\"card:4227\",\"quality\":0,\"refine\":0}": {
+    "name": "彈簧兔卡片",
+    "category": "卡片",
+    "subtitle": "卡片",
+    "description": [
+      "可鑲嵌部位：飾品"
+    ],
+    "stats": [
+      "+50% 肉的治療量"
+    ],
+    "notes": []
+  },
+  "{\"key\":\"card:4259\",\"quality\":0,\"refine\":0}": {
+    "name": "機木人卡片",
+    "category": "卡片",
+    "subtitle": "卡片",
+    "description": [
+      "可鑲嵌部位：護甲"
+    ],
+    "stats": [
+      "+2 護甲",
+      "+1 HP/秒"
+    ],
+    "notes": []
+  },
+  "{\"key\":\"card:4330\",\"quality\":0,\"refine\":0}": {
+    "name": "墨蛇君卡片",
+    "category": "卡片",
+    "subtitle": "卡片",
+    "description": [
+      "可鑲嵌部位：頭飾"
+    ],
+    "stats": [
+      "+3 INT",
+      "+6 冷卻縮減"
+    ],
+    "notes": []
+  },
+  "{\"key\":\"card:4372\",\"quality\":0,\"refine\":0}": {
+    "name": "白素貞卡片",
+    "category": "卡片",
+    "subtitle": "卡片",
+    "description": [
+      "可鑲嵌部位：頭飾"
+    ],
+    "stats": [
+      "最大 HP +8%",
+      "+1 HP/秒"
+    ],
+    "notes": []
+  },
+  "{\"key\":\"pet:poring\",\"quality\":0,\"refine\":0}": {
+    "name": "波利寵物蛋",
+    "category": "寵物蛋",
+    "subtitle": "寵物蛋",
+    "description": [
+      "領取後解鎖帳號寵物；已擁有時不重複解鎖。"
+    ],
+    "stats": [
+      "+3 LUK",
+      "+1% 爆擊"
+    ],
+    "notes": [
+      "顯示基礎陪伴效果；實際加成受親密度與寵物配件影響。"
+    ]
+  },
+  "{\"key\":\"jewel:g.str.0\",\"quality\":0,\"refine\":0}": {
+    "name": "STR祖母綠",
+    "category": "寶石",
+    "subtitle": "寶石 · 普通",
+    "description": [
+      "鑲嵌於裝備的寶石插槽。"
+    ],
+    "stats": [
+      "+1 STR"
+    ],
+    "notes": [
+      "顯示一般鑲嵌效果；雙手武器依遊戲規則加成。"
+    ]
+  },
+  "{\"key\":\"gear:1101\",\"quality\":1,\"refine\":0}": {
+    "name": "長劍",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：劍士",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。",
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1101\",\"quality\":2,\"refine\":0}": {
+    "name": "長劍",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：劍士",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。",
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1101\",\"quality\":3,\"refine\":0}": {
+    "name": "長劍",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：劍士",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。",
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍"
+      },
+      {
+        "hp": "詞條：+5 最大 HP",
+        "armor": "詞條：+0.4 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1101\",\"quality\":4,\"refine\":0}": {
+    "name": "長劍",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：劍士",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。",
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍"
+      },
+      {
+        "hp": "詞條：+5 最大 HP",
+        "armor": "詞條：+0.4 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5% 普通攻擊傷害",
+        "skill:bash": "詞條：+10% 狂擊傷害 ～ +20% 狂擊傷害",
+        "skill:magnum": "詞條：+10% 怒爆傷害 ～ +20% 怒爆傷害",
+        "skill:sword_dance": "詞條：+10% 劍舞傷害 ～ +20% 劍舞傷害",
+        "skill:shield_bash": "詞條：+10% 盾牌衝擊傷害 ～ +20% 盾牌衝擊傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1101\",\"quality\":5,\"refine\":0}": {
+    "name": "長劍",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：劍士",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。",
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍"
+      },
+      {
+        "hp": "詞條：+5 最大 HP",
+        "armor": "詞條：+0.4 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5% 普通攻擊傷害",
+        "skill:bash": "詞條：+10% 狂擊傷害 ～ +20% 狂擊傷害",
+        "skill:magnum": "詞條：+10% 怒爆傷害 ～ +20% 怒爆傷害",
+        "skill:sword_dance": "詞條：+10% 劍舞傷害 ～ +20% 劍舞傷害",
+        "skill:shield_bash": "詞條：+10% 盾牌衝擊傷害 ～ +20% 盾牌衝擊傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1201\",\"quality\":1,\"refine\":0}": {
+    "name": "短劍",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：盜賊、忍者",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。",
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1201\",\"quality\":2,\"refine\":0}": {
+    "name": "短劍",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：盜賊、忍者",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。",
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1201\",\"quality\":3,\"refine\":0}": {
+    "name": "短劍",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：盜賊、忍者",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。",
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍"
+      },
+      {
+        "hp": "詞條：+5 最大 HP",
+        "armor": "詞條：+0.4 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1201\",\"quality\":4,\"refine\":0}": {
+    "name": "短劍",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：盜賊、忍者",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。",
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍"
+      },
+      {
+        "hp": "詞條：+5 最大 HP",
+        "armor": "詞條：+0.4 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5% 普通攻擊傷害",
+        "skill:envenom": "詞條：+10% 施毒傷害 ～ +20% 施毒傷害",
+        "skill:sand_attack": "詞條：+10% 噴砂傷害 ～ +20% 噴砂傷害",
+        "skill:throw_stone": "詞條：+10% 投擲石頭傷害 ～ +20% 投擲石頭傷害",
+        "skill:poison_bomb": "詞條：+10% 毒藥瓶傷害 ～ +20% 毒藥瓶傷害",
+        "skill:fan_of_knives": "詞條：+10% 飛刀扇傷害 ～ +20% 飛刀扇傷害",
+        "skill:caltrops": "詞條：+10% 撒菱傷害 ～ +20% 撒菱傷害",
+        "skill:shuriken": "詞條：+10% 投擲飛鏢傷害 ～ +20% 投擲飛鏢傷害",
+        "skill:kunai": "詞條：+10% 投擲飛刀傷害 ～ +20% 投擲飛刀傷害",
+        "skill:huuma": "詞條：+10% 投擲風魔飛鏢傷害 ～ +20% 投擲風魔飛鏢傷害",
+        "skill:flaming_petals": "詞條：+10% 火炎花傷害 ～ +20% 火炎花傷害",
+        "skill:lightning_strike": "詞條：+10% 雷擊碎傷害 ～ +20% 雷擊碎傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1201\",\"quality\":5,\"refine\":0}": {
+    "name": "短劍",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：盜賊、忍者",
+      "卡片插槽：0"
+    ],
+    "stats": [],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。",
+      "初始裝備，不提供額外裝備面板數值。",
+      "此裝備無法精煉。"
+    ],
+    "base": {
+      "atk": 0,
+      "matk": 0,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍"
+      },
+      {
+        "hp": "詞條：+5 最大 HP",
+        "armor": "詞條：+0.4 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5% 普通攻擊傷害",
+        "skill:envenom": "詞條：+10% 施毒傷害 ～ +20% 施毒傷害",
+        "skill:sand_attack": "詞條：+10% 噴砂傷害 ～ +20% 噴砂傷害",
+        "skill:throw_stone": "詞條：+10% 投擲石頭傷害 ～ +20% 投擲石頭傷害",
+        "skill:poison_bomb": "詞條：+10% 毒藥瓶傷害 ～ +20% 毒藥瓶傷害",
+        "skill:fan_of_knives": "詞條：+10% 飛刀扇傷害 ～ +20% 飛刀扇傷害",
+        "skill:caltrops": "詞條：+10% 撒菱傷害 ～ +20% 撒菱傷害",
+        "skill:shuriken": "詞條：+10% 投擲飛鏢傷害 ～ +20% 投擲飛鏢傷害",
+        "skill:kunai": "詞條：+10% 投擲飛刀傷害 ～ +20% 投擲飛刀傷害",
+        "skill:huuma": "詞條：+10% 投擲風魔飛鏢傷害 ～ +20% 投擲風魔飛鏢傷害",
+        "skill:flaming_petals": "詞條：+10% 火炎花傷害 ～ +20% 火炎花傷害",
+        "skill:lightning_strike": "詞條：+10% 雷擊碎傷害 ～ +20% 雷擊碎傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":1}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +1 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0",
+      "精煉倍率：×1.04（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +13",
+      "MATK +32",
+      "★ +1 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 13,
+      "matk": 32,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":2}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +2 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0",
+      "精煉倍率：×1.08（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +13",
+      "MATK +33",
+      "★ +1 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 13,
+      "matk": 33,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":3}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +3 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0",
+      "精煉倍率：×1.12（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +14",
+      "MATK +35",
+      "★ +1 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 14,
+      "matk": 35,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":4}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +4 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0",
+      "精煉倍率：×1.16（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +14",
+      "MATK +36",
+      "★ +1 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 14,
+      "matk": 36,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":5}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +5 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0",
+      "精煉倍率：×1.22（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +38",
+      "★ +1 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 15,
+      "matk": 38,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":6}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +6 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0",
+      "精煉倍率：×1.28（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +16",
+      "MATK +40",
+      "★ +1 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 16,
+      "matk": 40,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":7}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +7 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0",
+      "精煉倍率：×1.34（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +42",
+      "★ +1 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 17,
+      "matk": 42,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":8}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +8 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0",
+      "精煉倍率：×1.46（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +18",
+      "MATK +45",
+      "★ +1 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 18,
+      "matk": 45,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":9}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +9 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0",
+      "精煉倍率：×1.58（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +20",
+      "MATK +49",
+      "★ +2 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 20,
+      "matk": 49,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":0,\"refine\":10}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "普通 · 精煉 +10 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：0",
+      "精煉倍率：×1.7（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +21",
+      "MATK +53",
+      "★ +2 INT"
+    ],
+    "notes": [],
+    "base": {
+      "atk": 21,
+      "matk": 53,
+      "def": 0
+    },
+    "cardSlots": 0,
+    "affixEffects": []
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":0}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1"
+    ],
+    "stats": [
+      "ATK +13",
+      "MATK +33",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 13,
+      "matk": 33,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":1}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +1 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1",
+      "精煉倍率：×1.04（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +14",
+      "MATK +34",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 14,
+      "matk": 34,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":2}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +2 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1",
+      "精煉倍率：×1.08（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +14",
+      "MATK +35",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 14,
+      "matk": 35,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":3}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +3 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1",
+      "精煉倍率：×1.12（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +36",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 15,
+      "matk": 36,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":4}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +4 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1",
+      "精煉倍率：×1.16（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +38",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 15,
+      "matk": 38,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":5}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +5 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1",
+      "精煉倍率：×1.22（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +16",
+      "MATK +40",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 16,
+      "matk": 40,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":6}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +6 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1",
+      "精煉倍率：×1.28（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +42",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 17,
+      "matk": 42,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":7}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +7 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1",
+      "精煉倍率：×1.34（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +44",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 17,
+      "matk": 44,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":8}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +8 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1",
+      "精煉倍率：×1.46（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +19",
+      "MATK +48",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 19,
+      "matk": 48,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":9}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +9 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1",
+      "精煉倍率：×1.58（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +21",
+      "MATK +51",
+      "★ +2 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 21,
+      "matk": 51,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":1,\"refine\":10}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "優良 · 精煉 +10 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：1",
+      "精煉倍率：×1.7（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +22",
+      "MATK +55",
+      "★ +2 INT"
+    ],
+    "notes": [
+      "1 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 22,
+      "matk": 55,
+      "def": 0
+    },
+    "cardSlots": 1,
+    "affixEffects": [
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":0}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2"
+    ],
+    "stats": [
+      "ATK +14",
+      "MATK +34",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 14,
+      "matk": 34,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍",
+        "pierce": "詞條：+1% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":1}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +1 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2",
+      "精煉倍率：×1.04（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +14",
+      "MATK +35",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 14,
+      "matk": 35,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍",
+        "pierce": "詞條：+1% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":2}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +2 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2",
+      "精煉倍率：×1.08（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +37",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 15,
+      "matk": 37,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.1% 爆擊",
+        "cd": "詞條：+1.1 冷卻縮減",
+        "area": "詞條：+1.1% 範圍",
+        "pierce": "詞條：+1.1% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":3}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +3 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2",
+      "精煉倍率：×1.12（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +38",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 15,
+      "matk": 38,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.1% 爆擊",
+        "cd": "詞條：+1.1 冷卻縮減",
+        "area": "詞條：+1.1% 範圍",
+        "pierce": "詞條：+1.1% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":4}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +4 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2",
+      "精煉倍率：×1.16（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +16",
+      "MATK +40",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 16,
+      "matk": 40,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.2% 爆擊",
+        "cd": "詞條：+1.2 冷卻縮減",
+        "area": "詞條：+1.2% 範圍",
+        "pierce": "詞條：+1.2% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":5}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +5 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2",
+      "精煉倍率：×1.22（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +42",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 17,
+      "matk": 42,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.2% 爆擊",
+        "cd": "詞條：+1.2 冷卻縮減",
+        "area": "詞條：+1.2% 範圍",
+        "pierce": "詞條：+1.2% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":6}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +6 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2",
+      "精煉倍率：×1.28（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +44",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 17,
+      "matk": 44,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.3% 爆擊",
+        "cd": "詞條：+1.3 冷卻縮減",
+        "area": "詞條：+1.3% 範圍",
+        "pierce": "詞條：+1.3% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":7}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +7 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2",
+      "精煉倍率：×1.34（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +18",
+      "MATK +46",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 18,
+      "matk": 46,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.3% 爆擊",
+        "cd": "詞條：+1.3 冷卻縮減",
+        "area": "詞條：+1.3% 範圍",
+        "pierce": "詞條：+1.3% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":8}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +8 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2",
+      "精煉倍率：×1.46（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +20",
+      "MATK +50",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 20,
+      "matk": 50,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.5% 爆擊",
+        "cd": "詞條：+1.5 冷卻縮減",
+        "area": "詞條：+1.5% 範圍",
+        "pierce": "詞條：+1.5% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":9}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +9 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2",
+      "精煉倍率：×1.58（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +22",
+      "MATK +54",
+      "★ +2 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 22,
+      "matk": 54,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "crit": "詞條：+1.6% 爆擊",
+        "cd": "詞條：+1.6 冷卻縮減",
+        "area": "詞條：+1.6% 範圍",
+        "pierce": "詞條：+1.6% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":2,\"refine\":10}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "稀有 · 精煉 +10 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：2",
+      "精煉倍率：×1.7（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +23",
+      "MATK +58",
+      "★ +2 INT"
+    ],
+    "notes": [
+      "2 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 23,
+      "matk": 58,
+      "def": 0
+    },
+    "cardSlots": 2,
+    "affixEffects": [
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "crit": "詞條：+1.7% 爆擊",
+        "cd": "詞條：+1.7 冷卻縮減",
+        "area": "詞條：+1.7% 範圍",
+        "pierce": "詞條：+1.7% 貫穿機率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":0}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3"
+    ],
+    "stats": [
+      "ATK +14",
+      "MATK +36",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 14,
+      "matk": 36,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍",
+        "pierce": "詞條：+1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5 最大 HP",
+        "armor": "詞條：+0.4 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":1}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +1 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3",
+      "精煉倍率：×1.04（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +37",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 15,
+      "matk": 37,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍",
+        "pierce": "詞條：+1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.2 最大 HP",
+        "armor": "詞條：+0.42 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3.1% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":2}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +2 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3",
+      "精煉倍率：×1.08（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +39",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 15,
+      "matk": 39,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.1% 爆擊",
+        "cd": "詞條：+1.1 冷卻縮減",
+        "area": "詞條：+1.1% 範圍",
+        "pierce": "詞條：+1.1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.4 最大 HP",
+        "armor": "詞條：+0.43 護甲",
+        "spd": "詞條：+1.1% 移動速度",
+        "flee": "詞條：+1.1% 迴避",
+        "discovery": "詞條：+3.2% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":3}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +3 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3",
+      "精煉倍率：×1.12（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +16",
+      "MATK +40",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 16,
+      "matk": 40,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.1% 爆擊",
+        "cd": "詞條：+1.1 冷卻縮減",
+        "area": "詞條：+1.1% 範圍",
+        "pierce": "詞條：+1.1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.6 最大 HP",
+        "armor": "詞條：+0.45 護甲",
+        "spd": "詞條：+1.1% 移動速度",
+        "flee": "詞條：+1.1% 迴避",
+        "discovery": "詞條：+3.4% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":4}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +4 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3",
+      "精煉倍率：×1.16（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +41",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 17,
+      "matk": 41,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.2% 爆擊",
+        "cd": "詞條：+1.2 冷卻縮減",
+        "area": "詞條：+1.2% 範圍",
+        "pierce": "詞條：+1.2% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.8 最大 HP",
+        "armor": "詞條：+0.46 護甲",
+        "spd": "詞條：+1.2% 移動速度",
+        "flee": "詞條：+1.2% 迴避",
+        "discovery": "詞條：+3.5% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":5}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +5 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3",
+      "精煉倍率：×1.22（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +43",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 17,
+      "matk": 43,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.2% 爆擊",
+        "cd": "詞條：+1.2 冷卻縮減",
+        "area": "詞條：+1.2% 範圍",
+        "pierce": "詞條：+1.2% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+6.1 最大 HP",
+        "armor": "詞條：+0.49 護甲",
+        "spd": "詞條：+1.2% 移動速度",
+        "flee": "詞條：+1.2% 迴避",
+        "discovery": "詞條：+3.7% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":6}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +6 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3",
+      "精煉倍率：×1.28（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +18",
+      "MATK +46",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 18,
+      "matk": 46,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.3% 爆擊",
+        "cd": "詞條：+1.3 冷卻縮減",
+        "area": "詞條：+1.3% 範圍",
+        "pierce": "詞條：+1.3% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+6.4 最大 HP",
+        "armor": "詞條：+0.51 護甲",
+        "spd": "詞條：+1.3% 移動速度",
+        "flee": "詞條：+1.3% 迴避",
+        "discovery": "詞條：+3.8% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":7}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +7 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3",
+      "精煉倍率：×1.34（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +19",
+      "MATK +48",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 19,
+      "matk": 48,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.3% 爆擊",
+        "cd": "詞條：+1.3 冷卻縮減",
+        "area": "詞條：+1.3% 範圍",
+        "pierce": "詞條：+1.3% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+6.7 最大 HP",
+        "armor": "詞條：+0.54 護甲",
+        "spd": "詞條：+1.3% 移動速度",
+        "flee": "詞條：+1.3% 迴避",
+        "discovery": "詞條：+4% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":8}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +8 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3",
+      "精煉倍率：×1.46（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +21",
+      "MATK +52",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 21,
+      "matk": 52,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.5% 爆擊",
+        "cd": "詞條：+1.5 冷卻縮減",
+        "area": "詞條：+1.5% 範圍",
+        "pierce": "詞條：+1.5% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+7.3 最大 HP",
+        "armor": "詞條：+0.58 護甲",
+        "spd": "詞條：+1.5% 移動速度",
+        "flee": "詞條：+1.5% 迴避",
+        "discovery": "詞條：+4.4% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":9}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +9 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3",
+      "精煉倍率：×1.58（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +23",
+      "MATK +56",
+      "★ +2 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 23,
+      "matk": 56,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "crit": "詞條：+1.6% 爆擊",
+        "cd": "詞條：+1.6 冷卻縮減",
+        "area": "詞條：+1.6% 範圍",
+        "pierce": "詞條：+1.6% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+7.9 最大 HP",
+        "armor": "詞條：+0.63 護甲",
+        "spd": "詞條：+1.6% 移動速度",
+        "flee": "詞條：+1.6% 迴避",
+        "discovery": "詞條：+4.7% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":3,\"refine\":10}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "史詩 · 精煉 +10 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：3",
+      "精煉倍率：×1.7（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +24",
+      "MATK +61",
+      "★ +2 INT"
+    ],
+    "notes": [
+      "4 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 24,
+      "matk": 61,
+      "def": 0
+    },
+    "cardSlots": 3,
+    "affixEffects": [
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "crit": "詞條：+1.7% 爆擊",
+        "cd": "詞條：+1.7 冷卻縮減",
+        "area": "詞條：+1.7% 範圍",
+        "pierce": "詞條：+1.7% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+8.5 最大 HP",
+        "armor": "詞條：+0.68 護甲",
+        "spd": "詞條：+1.7% 移動速度",
+        "flee": "詞條：+1.7% 迴避",
+        "discovery": "詞條：+5.1% 尋寶率"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":0}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +37",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 15,
+      "matk": 37,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍",
+        "pierce": "詞條：+1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5 最大 HP",
+        "armor": "詞條：+0.4 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+10% 火箭術傷害 ～ +20% 火箭術傷害",
+        "skill:coldbolt": "詞條：+10% 冰箭術傷害 ～ +20% 冰箭術傷害",
+        "skill:lightning": "詞條：+10% 雷擊術傷害 ～ +20% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+10% 聖靈召喚傷害 ～ +20% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+10% 心靈爆破傷害 ～ +20% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+10% 火焰之壁傷害 ～ +20% 火焰之壁傷害",
+        "skill:sight": "詞條：+10% 火狩傷害 ～ +20% 火狩傷害",
+        "skill:thunderstorm": "詞條：+10% 雷爆術傷害 ～ +20% 雷爆術傷害",
+        "skill:heal": "詞條：+10% 治癒術傷害 ～ +20% 治癒術傷害",
+        "skill:holy_light": "詞條：+10% 神聖之光傷害 ～ +20% 神聖之光傷害",
+        "skill:ruwach": "詞條：+10% 光獵傷害 ～ +20% 光獵傷害",
+        "skill:signum_crucis": "詞條：+10% 天使之光傷害 ～ +20% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+10% 天使之淚傷害 ～ +20% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":1}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +1 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.04（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +39",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 15,
+      "matk": 39,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍",
+        "pierce": "詞條：+1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.2 最大 HP",
+        "armor": "詞條：+0.42 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3.1% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5.2% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+10.4% 火箭術傷害 ～ +20.8% 火箭術傷害",
+        "skill:coldbolt": "詞條：+10.4% 冰箭術傷害 ～ +20.8% 冰箭術傷害",
+        "skill:lightning": "詞條：+10.4% 雷擊術傷害 ～ +20.8% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+10.4% 聖靈召喚傷害 ～ +20.8% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+10.4% 心靈爆破傷害 ～ +20.8% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+10.4% 火焰之壁傷害 ～ +20.8% 火焰之壁傷害",
+        "skill:sight": "詞條：+10.4% 火狩傷害 ～ +20.8% 火狩傷害",
+        "skill:thunderstorm": "詞條：+10.4% 雷爆術傷害 ～ +20.8% 雷爆術傷害",
+        "skill:heal": "詞條：+10.4% 治癒術傷害 ～ +20.8% 治癒術傷害",
+        "skill:holy_light": "詞條：+10.4% 神聖之光傷害 ～ +20.8% 神聖之光傷害",
+        "skill:ruwach": "詞條：+10.4% 光獵傷害 ～ +20.8% 光獵傷害",
+        "skill:signum_crucis": "詞條：+10.4% 天使之光傷害 ～ +20.8% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+10.4% 天使之淚傷害 ～ +20.8% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":2}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +2 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.08（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +16",
+      "MATK +40",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 16,
+      "matk": 40,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.1% 爆擊",
+        "cd": "詞條：+1.1 冷卻縮減",
+        "area": "詞條：+1.1% 範圍",
+        "pierce": "詞條：+1.1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.4 最大 HP",
+        "armor": "詞條：+0.43 護甲",
+        "spd": "詞條：+1.1% 移動速度",
+        "flee": "詞條：+1.1% 迴避",
+        "discovery": "詞條：+3.2% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5.4% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+10.8% 火箭術傷害 ～ +21.6% 火箭術傷害",
+        "skill:coldbolt": "詞條：+10.8% 冰箭術傷害 ～ +21.6% 冰箭術傷害",
+        "skill:lightning": "詞條：+10.8% 雷擊術傷害 ～ +21.6% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+10.8% 聖靈召喚傷害 ～ +21.6% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+10.8% 心靈爆破傷害 ～ +21.6% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+10.8% 火焰之壁傷害 ～ +21.6% 火焰之壁傷害",
+        "skill:sight": "詞條：+10.8% 火狩傷害 ～ +21.6% 火狩傷害",
+        "skill:thunderstorm": "詞條：+10.8% 雷爆術傷害 ～ +21.6% 雷爆術傷害",
+        "skill:heal": "詞條：+10.8% 治癒術傷害 ～ +21.6% 治癒術傷害",
+        "skill:holy_light": "詞條：+10.8% 神聖之光傷害 ～ +21.6% 神聖之光傷害",
+        "skill:ruwach": "詞條：+10.8% 光獵傷害 ～ +21.6% 光獵傷害",
+        "skill:signum_crucis": "詞條：+10.8% 天使之光傷害 ～ +21.6% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+10.8% 天使之淚傷害 ～ +21.6% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":3}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +3 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.12（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +42",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 17,
+      "matk": 42,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.1% 爆擊",
+        "cd": "詞條：+1.1 冷卻縮減",
+        "area": "詞條：+1.1% 範圍",
+        "pierce": "詞條：+1.1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.6 最大 HP",
+        "armor": "詞條：+0.45 護甲",
+        "spd": "詞條：+1.1% 移動速度",
+        "flee": "詞條：+1.1% 迴避",
+        "discovery": "詞條：+3.4% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5.6% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+11.2% 火箭術傷害 ～ +22.4% 火箭術傷害",
+        "skill:coldbolt": "詞條：+11.2% 冰箭術傷害 ～ +22.4% 冰箭術傷害",
+        "skill:lightning": "詞條：+11.2% 雷擊術傷害 ～ +22.4% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+11.2% 聖靈召喚傷害 ～ +22.4% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+11.2% 心靈爆破傷害 ～ +22.4% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+11.2% 火焰之壁傷害 ～ +22.4% 火焰之壁傷害",
+        "skill:sight": "詞條：+11.2% 火狩傷害 ～ +22.4% 火狩傷害",
+        "skill:thunderstorm": "詞條：+11.2% 雷爆術傷害 ～ +22.4% 雷爆術傷害",
+        "skill:heal": "詞條：+11.2% 治癒術傷害 ～ +22.4% 治癒術傷害",
+        "skill:holy_light": "詞條：+11.2% 神聖之光傷害 ～ +22.4% 神聖之光傷害",
+        "skill:ruwach": "詞條：+11.2% 光獵傷害 ～ +22.4% 光獵傷害",
+        "skill:signum_crucis": "詞條：+11.2% 天使之光傷害 ～ +22.4% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+11.2% 天使之淚傷害 ～ +22.4% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":4}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +4 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.16（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +43",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 17,
+      "matk": 43,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.2% 爆擊",
+        "cd": "詞條：+1.2 冷卻縮減",
+        "area": "詞條：+1.2% 範圍",
+        "pierce": "詞條：+1.2% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.8 最大 HP",
+        "armor": "詞條：+0.46 護甲",
+        "spd": "詞條：+1.2% 移動速度",
+        "flee": "詞條：+1.2% 迴避",
+        "discovery": "詞條：+3.5% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5.8% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+11.6% 火箭術傷害 ～ +23.2% 火箭術傷害",
+        "skill:coldbolt": "詞條：+11.6% 冰箭術傷害 ～ +23.2% 冰箭術傷害",
+        "skill:lightning": "詞條：+11.6% 雷擊術傷害 ～ +23.2% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+11.6% 聖靈召喚傷害 ～ +23.2% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+11.6% 心靈爆破傷害 ～ +23.2% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+11.6% 火焰之壁傷害 ～ +23.2% 火焰之壁傷害",
+        "skill:sight": "詞條：+11.6% 火狩傷害 ～ +23.2% 火狩傷害",
+        "skill:thunderstorm": "詞條：+11.6% 雷爆術傷害 ～ +23.2% 雷爆術傷害",
+        "skill:heal": "詞條：+11.6% 治癒術傷害 ～ +23.2% 治癒術傷害",
+        "skill:holy_light": "詞條：+11.6% 神聖之光傷害 ～ +23.2% 神聖之光傷害",
+        "skill:ruwach": "詞條：+11.6% 光獵傷害 ～ +23.2% 光獵傷害",
+        "skill:signum_crucis": "詞條：+11.6% 天使之光傷害 ～ +23.2% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+11.6% 天使之淚傷害 ～ +23.2% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":5}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +5 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.22（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +18",
+      "MATK +45",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 18,
+      "matk": 45,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.2% 爆擊",
+        "cd": "詞條：+1.2 冷卻縮減",
+        "area": "詞條：+1.2% 範圍",
+        "pierce": "詞條：+1.2% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+6.1 最大 HP",
+        "armor": "詞條：+0.49 護甲",
+        "spd": "詞條：+1.2% 移動速度",
+        "flee": "詞條：+1.2% 迴避",
+        "discovery": "詞條：+3.7% 尋寶率"
+      },
+      {
+        "basic": "詞條：+6.1% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+12.2% 火箭術傷害 ～ +24.4% 火箭術傷害",
+        "skill:coldbolt": "詞條：+12.2% 冰箭術傷害 ～ +24.4% 冰箭術傷害",
+        "skill:lightning": "詞條：+12.2% 雷擊術傷害 ～ +24.4% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+12.2% 聖靈召喚傷害 ～ +24.4% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+12.2% 心靈爆破傷害 ～ +24.4% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+12.2% 火焰之壁傷害 ～ +24.4% 火焰之壁傷害",
+        "skill:sight": "詞條：+12.2% 火狩傷害 ～ +24.4% 火狩傷害",
+        "skill:thunderstorm": "詞條：+12.2% 雷爆術傷害 ～ +24.4% 雷爆術傷害",
+        "skill:heal": "詞條：+12.2% 治癒術傷害 ～ +24.4% 治癒術傷害",
+        "skill:holy_light": "詞條：+12.2% 神聖之光傷害 ～ +24.4% 神聖之光傷害",
+        "skill:ruwach": "詞條：+12.2% 光獵傷害 ～ +24.4% 光獵傷害",
+        "skill:signum_crucis": "詞條：+12.2% 天使之光傷害 ～ +24.4% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+12.2% 天使之淚傷害 ～ +24.4% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":6}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +6 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.28（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +19",
+      "MATK +48",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 19,
+      "matk": 48,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.3% 爆擊",
+        "cd": "詞條：+1.3 冷卻縮減",
+        "area": "詞條：+1.3% 範圍",
+        "pierce": "詞條：+1.3% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+6.4 最大 HP",
+        "armor": "詞條：+0.51 護甲",
+        "spd": "詞條：+1.3% 移動速度",
+        "flee": "詞條：+1.3% 迴避",
+        "discovery": "詞條：+3.8% 尋寶率"
+      },
+      {
+        "basic": "詞條：+6.4% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+12.8% 火箭術傷害 ～ +25.6% 火箭術傷害",
+        "skill:coldbolt": "詞條：+12.8% 冰箭術傷害 ～ +25.6% 冰箭術傷害",
+        "skill:lightning": "詞條：+12.8% 雷擊術傷害 ～ +25.6% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+12.8% 聖靈召喚傷害 ～ +25.6% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+12.8% 心靈爆破傷害 ～ +25.6% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+12.8% 火焰之壁傷害 ～ +25.6% 火焰之壁傷害",
+        "skill:sight": "詞條：+12.8% 火狩傷害 ～ +25.6% 火狩傷害",
+        "skill:thunderstorm": "詞條：+12.8% 雷爆術傷害 ～ +25.6% 雷爆術傷害",
+        "skill:heal": "詞條：+12.8% 治癒術傷害 ～ +25.6% 治癒術傷害",
+        "skill:holy_light": "詞條：+12.8% 神聖之光傷害 ～ +25.6% 神聖之光傷害",
+        "skill:ruwach": "詞條：+12.8% 光獵傷害 ～ +25.6% 光獵傷害",
+        "skill:signum_crucis": "詞條：+12.8% 天使之光傷害 ～ +25.6% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+12.8% 天使之淚傷害 ～ +25.6% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":7}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +7 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.34（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +20",
+      "MATK +50",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 20,
+      "matk": 50,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.3% 爆擊",
+        "cd": "詞條：+1.3 冷卻縮減",
+        "area": "詞條：+1.3% 範圍",
+        "pierce": "詞條：+1.3% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+6.7 最大 HP",
+        "armor": "詞條：+0.54 護甲",
+        "spd": "詞條：+1.3% 移動速度",
+        "flee": "詞條：+1.3% 迴避",
+        "discovery": "詞條：+4% 尋寶率"
+      },
+      {
+        "basic": "詞條：+6.7% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+13.4% 火箭術傷害 ～ +26.8% 火箭術傷害",
+        "skill:coldbolt": "詞條：+13.4% 冰箭術傷害 ～ +26.8% 冰箭術傷害",
+        "skill:lightning": "詞條：+13.4% 雷擊術傷害 ～ +26.8% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+13.4% 聖靈召喚傷害 ～ +26.8% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+13.4% 心靈爆破傷害 ～ +26.8% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+13.4% 火焰之壁傷害 ～ +26.8% 火焰之壁傷害",
+        "skill:sight": "詞條：+13.4% 火狩傷害 ～ +26.8% 火狩傷害",
+        "skill:thunderstorm": "詞條：+13.4% 雷爆術傷害 ～ +26.8% 雷爆術傷害",
+        "skill:heal": "詞條：+13.4% 治癒術傷害 ～ +26.8% 治癒術傷害",
+        "skill:holy_light": "詞條：+13.4% 神聖之光傷害 ～ +26.8% 神聖之光傷害",
+        "skill:ruwach": "詞條：+13.4% 光獵傷害 ～ +26.8% 光獵傷害",
+        "skill:signum_crucis": "詞條：+13.4% 天使之光傷害 ～ +26.8% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+13.4% 天使之淚傷害 ～ +26.8% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":8}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +8 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.46（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +22",
+      "MATK +54",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 22,
+      "matk": 54,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.5% 爆擊",
+        "cd": "詞條：+1.5 冷卻縮減",
+        "area": "詞條：+1.5% 範圍",
+        "pierce": "詞條：+1.5% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+7.3 最大 HP",
+        "armor": "詞條：+0.58 護甲",
+        "spd": "詞條：+1.5% 移動速度",
+        "flee": "詞條：+1.5% 迴避",
+        "discovery": "詞條：+4.4% 尋寶率"
+      },
+      {
+        "basic": "詞條：+7.3% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+14.6% 火箭術傷害 ～ +29.2% 火箭術傷害",
+        "skill:coldbolt": "詞條：+14.6% 冰箭術傷害 ～ +29.2% 冰箭術傷害",
+        "skill:lightning": "詞條：+14.6% 雷擊術傷害 ～ +29.2% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+14.6% 聖靈召喚傷害 ～ +29.2% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+14.6% 心靈爆破傷害 ～ +29.2% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+14.6% 火焰之壁傷害 ～ +29.2% 火焰之壁傷害",
+        "skill:sight": "詞條：+14.6% 火狩傷害 ～ +29.2% 火狩傷害",
+        "skill:thunderstorm": "詞條：+14.6% 雷爆術傷害 ～ +29.2% 雷爆術傷害",
+        "skill:heal": "詞條：+14.6% 治癒術傷害 ～ +29.2% 治癒術傷害",
+        "skill:holy_light": "詞條：+14.6% 神聖之光傷害 ～ +29.2% 神聖之光傷害",
+        "skill:ruwach": "詞條：+14.6% 光獵傷害 ～ +29.2% 光獵傷害",
+        "skill:signum_crucis": "詞條：+14.6% 天使之光傷害 ～ +29.2% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+14.6% 天使之淚傷害 ～ +29.2% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":9}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +9 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.58（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +24",
+      "MATK +59",
+      "★ +2 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 24,
+      "matk": 59,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "crit": "詞條：+1.6% 爆擊",
+        "cd": "詞條：+1.6 冷卻縮減",
+        "area": "詞條：+1.6% 範圍",
+        "pierce": "詞條：+1.6% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+7.9 最大 HP",
+        "armor": "詞條：+0.63 護甲",
+        "spd": "詞條：+1.6% 移動速度",
+        "flee": "詞條：+1.6% 迴避",
+        "discovery": "詞條：+4.7% 尋寶率"
+      },
+      {
+        "basic": "詞條：+7.9% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+15.8% 火箭術傷害 ～ +31.6% 火箭術傷害",
+        "skill:coldbolt": "詞條：+15.8% 冰箭術傷害 ～ +31.6% 冰箭術傷害",
+        "skill:lightning": "詞條：+15.8% 雷擊術傷害 ～ +31.6% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+15.8% 聖靈召喚傷害 ～ +31.6% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+15.8% 心靈爆破傷害 ～ +31.6% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+15.8% 火焰之壁傷害 ～ +31.6% 火焰之壁傷害",
+        "skill:sight": "詞條：+15.8% 火狩傷害 ～ +31.6% 火狩傷害",
+        "skill:thunderstorm": "詞條：+15.8% 雷爆術傷害 ～ +31.6% 雷爆術傷害",
+        "skill:heal": "詞條：+15.8% 治癒術傷害 ～ +31.6% 治癒術傷害",
+        "skill:holy_light": "詞條：+15.8% 神聖之光傷害 ～ +31.6% 神聖之光傷害",
+        "skill:ruwach": "詞條：+15.8% 光獵傷害 ～ +31.6% 光獵傷害",
+        "skill:signum_crucis": "詞條：+15.8% 天使之光傷害 ～ +31.6% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+15.8% 天使之淚傷害 ～ +31.6% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":4,\"refine\":10}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "傳說 · 精煉 +10 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.7（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +25",
+      "MATK +63",
+      "★ +2 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 25,
+      "matk": 63,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "crit": "詞條：+1.7% 爆擊",
+        "cd": "詞條：+1.7 冷卻縮減",
+        "area": "詞條：+1.7% 範圍",
+        "pierce": "詞條：+1.7% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+8.5 最大 HP",
+        "armor": "詞條：+0.68 護甲",
+        "spd": "詞條：+1.7% 移動速度",
+        "flee": "詞條：+1.7% 迴避",
+        "discovery": "詞條：+5.1% 尋寶率"
+      },
+      {
+        "basic": "詞條：+8.5% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+17% 火箭術傷害 ～ +34% 火箭術傷害",
+        "skill:coldbolt": "詞條：+17% 冰箭術傷害 ～ +34% 冰箭術傷害",
+        "skill:lightning": "詞條：+17% 雷擊術傷害 ～ +34% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+17% 聖靈召喚傷害 ～ +34% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+17% 心靈爆破傷害 ～ +34% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+17% 火焰之壁傷害 ～ +34% 火焰之壁傷害",
+        "skill:sight": "詞條：+17% 火狩傷害 ～ +34% 火狩傷害",
+        "skill:thunderstorm": "詞條：+17% 雷爆術傷害 ～ +34% 雷爆術傷害",
+        "skill:heal": "詞條：+17% 治癒術傷害 ～ +34% 治癒術傷害",
+        "skill:holy_light": "詞條：+17% 神聖之光傷害 ～ +34% 神聖之光傷害",
+        "skill:ruwach": "詞條：+17% 光獵傷害 ～ +34% 光獵傷害",
+        "skill:signum_crucis": "詞條：+17% 天使之光傷害 ～ +34% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+17% 天使之淚傷害 ～ +34% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":0}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +0 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +37",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 15,
+      "matk": 37,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍",
+        "pierce": "詞條：+1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5 最大 HP",
+        "armor": "詞條：+0.4 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+10% 火箭術傷害 ～ +20% 火箭術傷害",
+        "skill:coldbolt": "詞條：+10% 冰箭術傷害 ～ +20% 冰箭術傷害",
+        "skill:lightning": "詞條：+10% 雷擊術傷害 ～ +20% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+10% 聖靈召喚傷害 ～ +20% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+10% 心靈爆破傷害 ～ +20% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+10% 火焰之壁傷害 ～ +20% 火焰之壁傷害",
+        "skill:sight": "詞條：+10% 火狩傷害 ～ +20% 火狩傷害",
+        "skill:thunderstorm": "詞條：+10% 雷爆術傷害 ～ +20% 雷爆術傷害",
+        "skill:heal": "詞條：+10% 治癒術傷害 ～ +20% 治癒術傷害",
+        "skill:holy_light": "詞條：+10% 神聖之光傷害 ～ +20% 神聖之光傷害",
+        "skill:ruwach": "詞條：+10% 光獵傷害 ～ +20% 光獵傷害",
+        "skill:signum_crucis": "詞條：+10% 天使之光傷害 ～ +20% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+10% 天使之淚傷害 ～ +20% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":1}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +1 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.04（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +15",
+      "MATK +39",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 15,
+      "matk": 39,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1% 爆擊",
+        "cd": "詞條：+1 冷卻縮減",
+        "area": "詞條：+1% 範圍",
+        "pierce": "詞條：+1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.2 最大 HP",
+        "armor": "詞條：+0.42 護甲",
+        "spd": "詞條：+1% 移動速度",
+        "flee": "詞條：+1% 迴避",
+        "discovery": "詞條：+3.1% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5.2% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+10.4% 火箭術傷害 ～ +20.8% 火箭術傷害",
+        "skill:coldbolt": "詞條：+10.4% 冰箭術傷害 ～ +20.8% 冰箭術傷害",
+        "skill:lightning": "詞條：+10.4% 雷擊術傷害 ～ +20.8% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+10.4% 聖靈召喚傷害 ～ +20.8% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+10.4% 心靈爆破傷害 ～ +20.8% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+10.4% 火焰之壁傷害 ～ +20.8% 火焰之壁傷害",
+        "skill:sight": "詞條：+10.4% 火狩傷害 ～ +20.8% 火狩傷害",
+        "skill:thunderstorm": "詞條：+10.4% 雷爆術傷害 ～ +20.8% 雷爆術傷害",
+        "skill:heal": "詞條：+10.4% 治癒術傷害 ～ +20.8% 治癒術傷害",
+        "skill:holy_light": "詞條：+10.4% 神聖之光傷害 ～ +20.8% 神聖之光傷害",
+        "skill:ruwach": "詞條：+10.4% 光獵傷害 ～ +20.8% 光獵傷害",
+        "skill:signum_crucis": "詞條：+10.4% 天使之光傷害 ～ +20.8% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+10.4% 天使之淚傷害 ～ +20.8% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":2}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +2 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.08（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +16",
+      "MATK +40",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 16,
+      "matk": 40,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.1% 爆擊",
+        "cd": "詞條：+1.1 冷卻縮減",
+        "area": "詞條：+1.1% 範圍",
+        "pierce": "詞條：+1.1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.4 最大 HP",
+        "armor": "詞條：+0.43 護甲",
+        "spd": "詞條：+1.1% 移動速度",
+        "flee": "詞條：+1.1% 迴避",
+        "discovery": "詞條：+3.2% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5.4% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+10.8% 火箭術傷害 ～ +21.6% 火箭術傷害",
+        "skill:coldbolt": "詞條：+10.8% 冰箭術傷害 ～ +21.6% 冰箭術傷害",
+        "skill:lightning": "詞條：+10.8% 雷擊術傷害 ～ +21.6% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+10.8% 聖靈召喚傷害 ～ +21.6% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+10.8% 心靈爆破傷害 ～ +21.6% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+10.8% 火焰之壁傷害 ～ +21.6% 火焰之壁傷害",
+        "skill:sight": "詞條：+10.8% 火狩傷害 ～ +21.6% 火狩傷害",
+        "skill:thunderstorm": "詞條：+10.8% 雷爆術傷害 ～ +21.6% 雷爆術傷害",
+        "skill:heal": "詞條：+10.8% 治癒術傷害 ～ +21.6% 治癒術傷害",
+        "skill:holy_light": "詞條：+10.8% 神聖之光傷害 ～ +21.6% 神聖之光傷害",
+        "skill:ruwach": "詞條：+10.8% 光獵傷害 ～ +21.6% 光獵傷害",
+        "skill:signum_crucis": "詞條：+10.8% 天使之光傷害 ～ +21.6% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+10.8% 天使之淚傷害 ～ +21.6% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":3}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +3 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.12（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +42",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 17,
+      "matk": 42,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.1% 爆擊",
+        "cd": "詞條：+1.1 冷卻縮減",
+        "area": "詞條：+1.1% 範圍",
+        "pierce": "詞條：+1.1% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.6 最大 HP",
+        "armor": "詞條：+0.45 護甲",
+        "spd": "詞條：+1.1% 移動速度",
+        "flee": "詞條：+1.1% 迴避",
+        "discovery": "詞條：+3.4% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5.6% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+11.2% 火箭術傷害 ～ +22.4% 火箭術傷害",
+        "skill:coldbolt": "詞條：+11.2% 冰箭術傷害 ～ +22.4% 冰箭術傷害",
+        "skill:lightning": "詞條：+11.2% 雷擊術傷害 ～ +22.4% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+11.2% 聖靈召喚傷害 ～ +22.4% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+11.2% 心靈爆破傷害 ～ +22.4% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+11.2% 火焰之壁傷害 ～ +22.4% 火焰之壁傷害",
+        "skill:sight": "詞條：+11.2% 火狩傷害 ～ +22.4% 火狩傷害",
+        "skill:thunderstorm": "詞條：+11.2% 雷爆術傷害 ～ +22.4% 雷爆術傷害",
+        "skill:heal": "詞條：+11.2% 治癒術傷害 ～ +22.4% 治癒術傷害",
+        "skill:holy_light": "詞條：+11.2% 神聖之光傷害 ～ +22.4% 神聖之光傷害",
+        "skill:ruwach": "詞條：+11.2% 光獵傷害 ～ +22.4% 光獵傷害",
+        "skill:signum_crucis": "詞條：+11.2% 天使之光傷害 ～ +22.4% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+11.2% 天使之淚傷害 ～ +22.4% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":4}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +4 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.16（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +17",
+      "MATK +43",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 17,
+      "matk": 43,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.2% 爆擊",
+        "cd": "詞條：+1.2 冷卻縮減",
+        "area": "詞條：+1.2% 範圍",
+        "pierce": "詞條：+1.2% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+5.8 最大 HP",
+        "armor": "詞條：+0.46 護甲",
+        "spd": "詞條：+1.2% 移動速度",
+        "flee": "詞條：+1.2% 迴避",
+        "discovery": "詞條：+3.5% 尋寶率"
+      },
+      {
+        "basic": "詞條：+5.8% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+11.6% 火箭術傷害 ～ +23.2% 火箭術傷害",
+        "skill:coldbolt": "詞條：+11.6% 冰箭術傷害 ～ +23.2% 冰箭術傷害",
+        "skill:lightning": "詞條：+11.6% 雷擊術傷害 ～ +23.2% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+11.6% 聖靈召喚傷害 ～ +23.2% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+11.6% 心靈爆破傷害 ～ +23.2% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+11.6% 火焰之壁傷害 ～ +23.2% 火焰之壁傷害",
+        "skill:sight": "詞條：+11.6% 火狩傷害 ～ +23.2% 火狩傷害",
+        "skill:thunderstorm": "詞條：+11.6% 雷爆術傷害 ～ +23.2% 雷爆術傷害",
+        "skill:heal": "詞條：+11.6% 治癒術傷害 ～ +23.2% 治癒術傷害",
+        "skill:holy_light": "詞條：+11.6% 神聖之光傷害 ～ +23.2% 神聖之光傷害",
+        "skill:ruwach": "詞條：+11.6% 光獵傷害 ～ +23.2% 光獵傷害",
+        "skill:signum_crucis": "詞條：+11.6% 天使之光傷害 ～ +23.2% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+11.6% 天使之淚傷害 ～ +23.2% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":5}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +5 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.22（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +18",
+      "MATK +45",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 18,
+      "matk": 45,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.2% 爆擊",
+        "cd": "詞條：+1.2 冷卻縮減",
+        "area": "詞條：+1.2% 範圍",
+        "pierce": "詞條：+1.2% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+6.1 最大 HP",
+        "armor": "詞條：+0.49 護甲",
+        "spd": "詞條：+1.2% 移動速度",
+        "flee": "詞條：+1.2% 迴避",
+        "discovery": "詞條：+3.7% 尋寶率"
+      },
+      {
+        "basic": "詞條：+6.1% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+12.2% 火箭術傷害 ～ +24.4% 火箭術傷害",
+        "skill:coldbolt": "詞條：+12.2% 冰箭術傷害 ～ +24.4% 冰箭術傷害",
+        "skill:lightning": "詞條：+12.2% 雷擊術傷害 ～ +24.4% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+12.2% 聖靈召喚傷害 ～ +24.4% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+12.2% 心靈爆破傷害 ～ +24.4% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+12.2% 火焰之壁傷害 ～ +24.4% 火焰之壁傷害",
+        "skill:sight": "詞條：+12.2% 火狩傷害 ～ +24.4% 火狩傷害",
+        "skill:thunderstorm": "詞條：+12.2% 雷爆術傷害 ～ +24.4% 雷爆術傷害",
+        "skill:heal": "詞條：+12.2% 治癒術傷害 ～ +24.4% 治癒術傷害",
+        "skill:holy_light": "詞條：+12.2% 神聖之光傷害 ～ +24.4% 神聖之光傷害",
+        "skill:ruwach": "詞條：+12.2% 光獵傷害 ～ +24.4% 光獵傷害",
+        "skill:signum_crucis": "詞條：+12.2% 天使之光傷害 ～ +24.4% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+12.2% 天使之淚傷害 ～ +24.4% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":6}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +6 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.28（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +19",
+      "MATK +48",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 19,
+      "matk": 48,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.3% 爆擊",
+        "cd": "詞條：+1.3 冷卻縮減",
+        "area": "詞條：+1.3% 範圍",
+        "pierce": "詞條：+1.3% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+6.4 最大 HP",
+        "armor": "詞條：+0.51 護甲",
+        "spd": "詞條：+1.3% 移動速度",
+        "flee": "詞條：+1.3% 迴避",
+        "discovery": "詞條：+3.8% 尋寶率"
+      },
+      {
+        "basic": "詞條：+6.4% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+12.8% 火箭術傷害 ～ +25.6% 火箭術傷害",
+        "skill:coldbolt": "詞條：+12.8% 冰箭術傷害 ～ +25.6% 冰箭術傷害",
+        "skill:lightning": "詞條：+12.8% 雷擊術傷害 ～ +25.6% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+12.8% 聖靈召喚傷害 ～ +25.6% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+12.8% 心靈爆破傷害 ～ +25.6% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+12.8% 火焰之壁傷害 ～ +25.6% 火焰之壁傷害",
+        "skill:sight": "詞條：+12.8% 火狩傷害 ～ +25.6% 火狩傷害",
+        "skill:thunderstorm": "詞條：+12.8% 雷爆術傷害 ～ +25.6% 雷爆術傷害",
+        "skill:heal": "詞條：+12.8% 治癒術傷害 ～ +25.6% 治癒術傷害",
+        "skill:holy_light": "詞條：+12.8% 神聖之光傷害 ～ +25.6% 神聖之光傷害",
+        "skill:ruwach": "詞條：+12.8% 光獵傷害 ～ +25.6% 光獵傷害",
+        "skill:signum_crucis": "詞條：+12.8% 天使之光傷害 ～ +25.6% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+12.8% 天使之淚傷害 ～ +25.6% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":7}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +7 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.34（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +20",
+      "MATK +50",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 20,
+      "matk": 50,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.3% 爆擊",
+        "cd": "詞條：+1.3 冷卻縮減",
+        "area": "詞條：+1.3% 範圍",
+        "pierce": "詞條：+1.3% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+6.7 最大 HP",
+        "armor": "詞條：+0.54 護甲",
+        "spd": "詞條：+1.3% 移動速度",
+        "flee": "詞條：+1.3% 迴避",
+        "discovery": "詞條：+4% 尋寶率"
+      },
+      {
+        "basic": "詞條：+6.7% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+13.4% 火箭術傷害 ～ +26.8% 火箭術傷害",
+        "skill:coldbolt": "詞條：+13.4% 冰箭術傷害 ～ +26.8% 冰箭術傷害",
+        "skill:lightning": "詞條：+13.4% 雷擊術傷害 ～ +26.8% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+13.4% 聖靈召喚傷害 ～ +26.8% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+13.4% 心靈爆破傷害 ～ +26.8% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+13.4% 火焰之壁傷害 ～ +26.8% 火焰之壁傷害",
+        "skill:sight": "詞條：+13.4% 火狩傷害 ～ +26.8% 火狩傷害",
+        "skill:thunderstorm": "詞條：+13.4% 雷爆術傷害 ～ +26.8% 雷爆術傷害",
+        "skill:heal": "詞條：+13.4% 治癒術傷害 ～ +26.8% 治癒術傷害",
+        "skill:holy_light": "詞條：+13.4% 神聖之光傷害 ～ +26.8% 神聖之光傷害",
+        "skill:ruwach": "詞條：+13.4% 光獵傷害 ～ +26.8% 光獵傷害",
+        "skill:signum_crucis": "詞條：+13.4% 天使之光傷害 ～ +26.8% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+13.4% 天使之淚傷害 ～ +26.8% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":8}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +8 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.46（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +22",
+      "MATK +54",
+      "★ +1 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 22,
+      "matk": 54,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "str": "詞條：+1 STR",
+        "agi": "詞條：+1 AGI",
+        "vit": "詞條：+1 VIT",
+        "int": "詞條：+1 INT",
+        "dex": "詞條：+1 DEX",
+        "luk": "詞條：+1 LUK"
+      },
+      {
+        "crit": "詞條：+1.5% 爆擊",
+        "cd": "詞條：+1.5 冷卻縮減",
+        "area": "詞條：+1.5% 範圍",
+        "pierce": "詞條：+1.5% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+7.3 最大 HP",
+        "armor": "詞條：+0.58 護甲",
+        "spd": "詞條：+1.5% 移動速度",
+        "flee": "詞條：+1.5% 迴避",
+        "discovery": "詞條：+4.4% 尋寶率"
+      },
+      {
+        "basic": "詞條：+7.3% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+14.6% 火箭術傷害 ～ +29.2% 火箭術傷害",
+        "skill:coldbolt": "詞條：+14.6% 冰箭術傷害 ～ +29.2% 冰箭術傷害",
+        "skill:lightning": "詞條：+14.6% 雷擊術傷害 ～ +29.2% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+14.6% 聖靈召喚傷害 ～ +29.2% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+14.6% 心靈爆破傷害 ～ +29.2% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+14.6% 火焰之壁傷害 ～ +29.2% 火焰之壁傷害",
+        "skill:sight": "詞條：+14.6% 火狩傷害 ～ +29.2% 火狩傷害",
+        "skill:thunderstorm": "詞條：+14.6% 雷爆術傷害 ～ +29.2% 雷爆術傷害",
+        "skill:heal": "詞條：+14.6% 治癒術傷害 ～ +29.2% 治癒術傷害",
+        "skill:holy_light": "詞條：+14.6% 神聖之光傷害 ～ +29.2% 神聖之光傷害",
+        "skill:ruwach": "詞條：+14.6% 光獵傷害 ～ +29.2% 光獵傷害",
+        "skill:signum_crucis": "詞條：+14.6% 天使之光傷害 ～ +29.2% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+14.6% 天使之淚傷害 ～ +29.2% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":9}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +9 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.58（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +24",
+      "MATK +59",
+      "★ +2 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 24,
+      "matk": 59,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "crit": "詞條：+1.6% 爆擊",
+        "cd": "詞條：+1.6 冷卻縮減",
+        "area": "詞條：+1.6% 範圍",
+        "pierce": "詞條：+1.6% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+7.9 最大 HP",
+        "armor": "詞條：+0.63 護甲",
+        "spd": "詞條：+1.6% 移動速度",
+        "flee": "詞條：+1.6% 迴避",
+        "discovery": "詞條：+4.7% 尋寶率"
+      },
+      {
+        "basic": "詞條：+7.9% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+15.8% 火箭術傷害 ～ +31.6% 火箭術傷害",
+        "skill:coldbolt": "詞條：+15.8% 冰箭術傷害 ～ +31.6% 冰箭術傷害",
+        "skill:lightning": "詞條：+15.8% 雷擊術傷害 ～ +31.6% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+15.8% 聖靈召喚傷害 ～ +31.6% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+15.8% 心靈爆破傷害 ～ +31.6% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+15.8% 火焰之壁傷害 ～ +31.6% 火焰之壁傷害",
+        "skill:sight": "詞條：+15.8% 火狩傷害 ～ +31.6% 火狩傷害",
+        "skill:thunderstorm": "詞條：+15.8% 雷爆術傷害 ～ +31.6% 雷爆術傷害",
+        "skill:heal": "詞條：+15.8% 治癒術傷害 ～ +31.6% 治癒術傷害",
+        "skill:holy_light": "詞條：+15.8% 神聖之光傷害 ～ +31.6% 神聖之光傷害",
+        "skill:ruwach": "詞條：+15.8% 光獵傷害 ～ +31.6% 光獵傷害",
+        "skill:signum_crucis": "詞條：+15.8% 天使之光傷害 ～ +31.6% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+15.8% 天使之淚傷害 ～ +31.6% 天使之淚傷害"
+      }
+    ]
+  },
+  "{\"key\":\"gear:1604\",\"quality\":5,\"refine\":10}": {
+    "name": "橡木魔杖",
+    "category": "裝備",
+    "subtitle": "聖物 · 精煉 +10 · Tier 1",
+    "description": [
+      "裝備部位：武器",
+      "適用職業：魔法師、服事",
+      "卡片插槽：4",
+      "精煉倍率：×1.7（能力數值已計入）"
+    ],
+    "stats": [
+      "ATK +25",
+      "MATK +63",
+      "★ +2 INT"
+    ],
+    "notes": [
+      "5 個詞條尚未抽定，確認信件時產生並固定。"
+    ],
+    "base": {
+      "atk": 25,
+      "matk": 63,
+      "def": 0
+    },
+    "cardSlots": 4,
+    "affixEffects": [
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "str": "詞條：+2 STR",
+        "agi": "詞條：+2 AGI",
+        "vit": "詞條：+2 VIT",
+        "int": "詞條：+2 INT",
+        "dex": "詞條：+2 DEX",
+        "luk": "詞條：+2 LUK"
+      },
+      {
+        "crit": "詞條：+1.7% 爆擊",
+        "cd": "詞條：+1.7 冷卻縮減",
+        "area": "詞條：+1.7% 範圍",
+        "pierce": "詞條：+1.7% 貫穿機率"
+      },
+      {
+        "hp": "詞條：+8.5 最大 HP",
+        "armor": "詞條：+0.68 護甲",
+        "spd": "詞條：+1.7% 移動速度",
+        "flee": "詞條：+1.7% 迴避",
+        "discovery": "詞條：+5.1% 尋寶率"
+      },
+      {
+        "basic": "詞條：+8.5% 普通攻擊傷害",
+        "skill:firebolt": "詞條：+17% 火箭術傷害 ～ +34% 火箭術傷害",
+        "skill:coldbolt": "詞條：+17% 冰箭術傷害 ～ +34% 冰箭術傷害",
+        "skill:lightning": "詞條：+17% 雷擊術傷害 ～ +34% 雷擊術傷害",
+        "skill:soul_strike": "詞條：+17% 聖靈召喚傷害 ～ +34% 聖靈召喚傷害",
+        "skill:napalm": "詞條：+17% 心靈爆破傷害 ～ +34% 心靈爆破傷害",
+        "skill:fire_wall": "詞條：+17% 火焰之壁傷害 ～ +34% 火焰之壁傷害",
+        "skill:sight": "詞條：+17% 火狩傷害 ～ +34% 火狩傷害",
+        "skill:thunderstorm": "詞條：+17% 雷爆術傷害 ～ +34% 雷爆術傷害",
+        "skill:heal": "詞條：+17% 治癒術傷害 ～ +34% 治癒術傷害",
+        "skill:holy_light": "詞條：+17% 神聖之光傷害 ～ +34% 神聖之光傷害",
+        "skill:ruwach": "詞條：+17% 光獵傷害 ～ +34% 光獵傷害",
+        "skill:signum_crucis": "詞條：+17% 天使之光傷害 ～ +34% 天使之光傷害",
+        "skill:aqua_benedicta": "詞條：+17% 天使之淚傷害 ～ +34% 天使之淚傷害"
+      }
+    ]
+  }
+}

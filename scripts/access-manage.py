@@ -45,6 +45,7 @@ if __name__ == '__main__':
             action=body['action']; actor=body['actor']
             if action=='mail-players': result={'ok':True,'players':store.players()}
             elif action=='mail-catalog': result={'ok':True,'items':store.catalog()}
+            elif action=='mail-item-info': result=store.item_info(body)
             elif action=='mail-preview': result=store.preview(actor,body)
             elif action=='mail-send': result=store.send(actor,body)
             elif action=='mail-history': result={'ok':True,'history':store.history()}

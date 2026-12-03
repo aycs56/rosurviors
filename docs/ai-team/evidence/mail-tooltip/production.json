@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "nativeEngineSha256": "abfb4bc03b205963522b496aa78e706075ebcaa11290978890d8d1419fcadc15",
+  "sameAsQA": true,
+  "adminAssets": {
+    "item-tooltip.js": "77c37b4a6a2f08775fd19bc317b99fde7747d0757bec09eed5ab002b711a297a",
+    "item-tooltip.css": "3657143406a05de7f21963dc69499e09deff337d2e971f6e8f8265b562601869",
+    "mail.js": "4773f49d87621a888bcb0bdd40665482e06142831f8ed33a818ecf823e2fd9f2"
+  },
+  "adminPid": 34376,
+  "anonymousItemInfoStatus": 401,
+  "nativeCardEffects": [
+    "+3% 迴避",
+    "+2% 爆擊"
+  ],
+  "gameHealthy": true,
+  "gameMonitorPid": 32724,
+  "gameRestarted": false,
+  "gameBrowserBundlesUnchanged": true,
+  "noDatabaseWrites": true,
+  "noMailSent": true,
+  "backup": "var/backups/before-mail-tooltip-20261203/native-engine.mjs"
+}

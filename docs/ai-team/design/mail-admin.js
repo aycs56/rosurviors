@@ -12,10 +12,10 @@ const items = [
  {key:'gear:1604',name:'橡木魔杖',id:1604,category:'裝備',info:'可設定品質與精煉',refinable:true,max:10,image:'items/1604.png'},
  {key:'ore:985',name:'鋁',id:985,category:'素材',info:'裝備精煉素材',max:9999,image:'items/985.png'},
  {key:'ore:984',name:'神之金屬',id:984,category:'素材',info:'武器精煉素材',max:9999,image:'items/984.png'},
- {key:'card:4001',name:'波利卡片',id:4001,category:'卡片',info:'可保存至帳號',max:9999,image:'cards/4001.png'},
+ {key:'card:4001',name:'波利卡片',id:4001,category:'卡片',info:'可保存至帳號',max:9999,image:'icons/card.png'},
  {key:'ore:1010',name:'強化武器金屬',id:1010,category:'素材',info:'裝備精煉素材',max:9999,image:'items/1010.png'},
  {key:'pet:poring',name:'波利蛋',id:9001,category:'寵物蛋',info:'已擁有時不重複解鎖',max:1,image:'items/9001.png'},
- {key:'jewel:demo',name:'紅色寶石',id:'—',category:'寶石',info:'普通品質',max:9999,image:'icons/jewel_r.png'}
+ {key:'jewel:g.str.0',name:'力量綠寶石',id:'g.str.0',category:'寶石',info:'普通品質',max:9999,image:'icons/jewel_r.png'}
 ];
 items.push({key:'currency:kafra',name:'卡普拉點數',id:'KP',category:'點數',info:'領取後加入帳號卡普拉點數；每位收件人 1–999,999,999 點',max:999999999,image:'icons/gd_kafracontract.png'});
 for(const pool of gachaPreviewPools)for(const x of pool.cosmetics)items.push({key:'cosmetic:'+x.id,name:x.name,id:x.id,category:'扭蛋外觀',info:pool.name+'獎池 · 永久解鎖',max:1,image:x.image});
@@ -46,12 +46,12 @@ $('close-wizard').onclick=$('cancel-wizard').onclick=()=>{if(!busy)$('wizard').c
 $('wizard').addEventListener('cancel',e=>{if(busy)e.preventDefault();});
 function counts(){$('title-count').textContent=`${$('mail-title').value.length} / 80 字`;$('body-count').textContent=`${$('mail-body').value.length.toLocaleString()} / 4,000 字 · 保留換行，使用純文字`;}
 $('mail-title').oninput=$('mail-body').oninput=counts;
-function renderStep(){for(let n=1;n<=4;n++){$(`step-${n}`).hidden=n!==step;const li=document.querySelectorAll('.steps li')[n-1];li.className=n===step?'active':n<step?'done':'';if(n===step)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current');}$('wizard-back').hidden=step===1;$('wizard-next').innerHTML=step===4?`確認發送給 ${chosenPlayers().length} 位玩家`:`下一步${icon('arrow')}`;$('wizard-next').disabled=step===4&&!$('send-consent').checked;if(step===4)renderReview();$('wizard').scrollTop=0;}
+function renderStep(){window.mailItemTooltip?.hide();for(let n=1;n<=4;n++){$(`step-${n}`).hidden=n!==step;const li=document.querySelectorAll('.steps li')[n-1];li.className=n===step?'active':n<step?'done':'';if(n===step)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current');}$('wizard-back').hidden=step===1;$('wizard-next').innerHTML=step===4?`確認發送給 ${chosenPlayers().length} 位玩家`:`下一步${icon('arrow')}`;$('wizard-next').disabled=step===4&&!$('send-consent').checked;if(step===4)renderReview();$('wizard').scrollTop=0;}
 function selectedItem(key){return items.find(i=>i.key===key);}
-function renderCatalog(){const query=$('item-search').value.trim().toLowerCase(),filter=$('item-filter').value;const found=items.filter(i=>(filter==='all'||filter===i.category)&&`${i.name} ${i.id}`.toLowerCase().includes(query));$('catalog').innerHTML=found.map(i=>`<label class="item-pick"><input type="checkbox" data-item="${i.key}" ${attachments.has(i.key)?'checked':''}><img src="${assets+i.image}" alt=""><span><b>${esc(i.name)}</b><small>${i.category} · #${i.id}<br>${i.info}</small></span></label>`).join('')||'<p class="empty-cell">沒有符合的附件，請換個名稱或類別搜尋。</p>';$('catalog').querySelectorAll('[data-item]').forEach(e=>e.onchange=()=>{if(e.checked){if(attachments.size>=20){e.checked=false;return notice('wizard-error','最多選擇 20 項附件。',true);}attachments.set(e.dataset.item,{count:1,quality:0,refine:0});}else attachments.delete(e.dataset.item);renderSelected();});}
-function renderSelected(){
+function renderCatalog(){window.mailItemTooltip?.hide();const query=$('item-search').value.trim().toLowerCase(),filter=$('item-filter').value;const found=items.filter(i=>(filter==='all'||filter===i.category)&&`${i.name} ${i.id}`.toLowerCase().includes(query));$('catalog').innerHTML=found.map((i,index)=>`<div class="item-pick"><input type="checkbox" id="mail-pick-${index}" aria-label="選擇${esc(i.name)}" data-item="${i.key}" ${attachments.has(i.key)?'checked':''}>${itemImage(i)}<label class="item-pick-label" for="mail-pick-${index}"><b>${esc(i.name)}</b><small>${i.category} · #${i.id}<br>${esc(i.info)}</small></label></div>`).join('')||'<p class="empty-cell">沒有符合的附件，請換個名稱或類別搜尋。</p>';$('catalog').querySelectorAll('[data-item]').forEach(e=>e.onchange=()=>{if(e.checked){if(attachments.size>=20){e.checked=false;return notice('wizard-error','最多選擇 20 項附件。',true);}attachments.set(e.dataset.item,{count:1,quality:0,refine:0});}else attachments.delete(e.dataset.item);renderSelected();});}
+function renderSelected(){window.mailItemTooltip?.hide();
  $('attachment-count').textContent=`已選 ${attachments.size} 項`;
- const rows=[...attachments].map(([key,value])=>{const i=selectedItem(key),gear=i.category==='裝備';return `<tr class="picked-row"><td><div class="picked-identity"><img src="${assets+i.image}" alt=""><span class="picked-label">${esc(i.name)}${gear&&!i.refinable?'<small>無法精煉</small>':''}</span></div></td><td><input type="number" min="1" max="${i.max}" step="1" value="${value.count}" data-count="${key}" aria-label="${esc(i.name)}數量"></td><td>${gear?`<select data-quality="${key}" aria-label="${esc(i.name)}品質">${qualities.map((q,n)=>`<option value="${n}" ${value.quality===n?'selected':''}>${q}</option>`).join('')}</select>`:'<span class="picked-na" aria-label="品質不適用">—</span>'}</td><td>${gear?`<select data-refine="${key}" aria-label="${esc(i.name)}精煉" ${i.refinable?'':'disabled'}>${Array.from({length:11},(_,n)=>`<option value="${n}" ${value.refine===n?'selected':''}>+${n}</option>`).join('')}</select>`:'<span class="picked-na" aria-label="精煉不適用">—</span>'}</td><td><button class="quiet" data-remove="${key}" aria-label="移除${esc(i.name)}">移除</button></td></tr>${gear?affixEditor(key,i,value):''}`;}).join('');
+ const rows=[...attachments].map(([key,value])=>{const i=selectedItem(key),gear=i.category==='裝備';return `<tr class="picked-row"><td><div class="picked-identity">${itemImage(i,true)}<span class="picked-label">${esc(i.name)}${gear&&!i.refinable?'<small>無法精煉</small>':''}</span></div></td><td><input type="number" min="1" max="${i.max}" step="1" value="${value.count}" data-count="${key}" aria-label="${esc(i.name)}數量"></td><td>${gear?`<select data-quality="${key}" aria-label="${esc(i.name)}品質">${qualities.map((q,n)=>`<option value="${n}" ${value.quality===n?'selected':''}>${q}</option>`).join('')}</select>`:'<span class="picked-na" aria-label="品質不適用">—</span>'}</td><td>${gear?`<select data-refine="${key}" aria-label="${esc(i.name)}精煉" ${i.refinable?'':'disabled'}>${Array.from({length:11},(_,n)=>`<option value="${n}" ${value.refine===n?'selected':''}>+${n}</option>`).join('')}</select>`:'<span class="picked-na" aria-label="精煉不適用">—</span>'}</td><td><button class="quiet" data-remove="${key}" aria-label="移除${esc(i.name)}">移除</button></td></tr>${gear?affixEditor(key,i,value):''}`;}).join('');
  $('picked-summary').innerHTML=rows?`<p class="picked-scroll-hint">可左右捲動查看品質與精煉欄位。</p><div class="picked-table-scroll" role="region" aria-label="已選附件，可捲動" tabindex="0"><table class="picked-table"><caption class="sr-only">已選附件</caption><colgroup><col class="picked-name-col"><col class="picked-count-col"><col class="picked-quality-col"><col class="picked-refine-col"><col class="picked-action-col"></colgroup><thead><tr><th scope="col">物品</th><th scope="col">數量</th><th scope="col">品質</th><th scope="col">精煉</th><th scope="col"><span class="sr-only">操作</span></th></tr></thead><tbody>${rows}</tbody></table></div>${[...attachments.keys()].some(key=>selectedItem(key).category==='裝備')?'<p class="picked-help">每列裝備共用品質、精煉與詞條種類；未指定的詞條依原規則隨機產生，卡槽依品質決定，基礎階級維持 Tier 1。無法精煉的裝備固定為 +0。</p>':''}${[...attachments.keys()].some(key=>selectedItem(key).category==='扭蛋外觀')?'<p class="picked-help">外觀每個帳號解鎖一次；已擁有時轉為該獎池 1 枚碎片。</p>':''}`:'<p class="muted">尚未選擇附件，將以通知信寄出。</p>';
  for(const field of ['count','quality','refine'])$('picked-summary').querySelectorAll(`[data-${field}]`).forEach(e=>e.oninput=()=>{const value=attachments.get(e.dataset[field]);value[field]=e.value===''?NaN:Number(e.value);if(field==='quality'){delete value.affixes;renderSelected();const select=[...$('picked-summary').querySelectorAll('[data-quality]')].find(el=>el.dataset.quality===e.dataset.quality);select.focus();}});
  bindAffixFields();
@@ -115,3 +115,25 @@ renderEntrance();
 new MutationObserver(labelTables).observe($('admin-rows'),{childList:true});
 new MutationObserver(labelTables).observe($('history-rows'),{childList:true});
 showView();renderHistory();renderAdmins();labelTables();
+
+function itemImage(item,selected=false){return `<button type="button" class="item-info-trigger" data-item-info="${esc(item.key)}" data-selected="${selected}" aria-label="檢視${esc(item.name)}說明"><img loading="lazy" src="${assets+esc(item.image)}" alt=""></button>`;}
+function itemInfoRequest(trigger){
+ const item=selectedItem(trigger.dataset.itemInfo);if(!item)return null;
+ const entry={key:item.key},value=trigger.dataset.selected==='true'?attachments.get(item.key):null;
+ if(value&&item.category==='裝備'){entry.quality=value.quality;entry.refine=value.refine;if(value.affixes)entry.affixes=value.affixes;}
+ return {entry,name:item.name};
+}
+let tooltipFixtureData;
+window.mailItemTooltip=createItemTooltip({root:$('wizard'),requestFor:itemInfoRequest,load:async entry=>{
+ const data=await (tooltipFixtureData??=fetch('item-tooltip-fixtures.json').then(r=>r.json()));
+ const detail=structuredClone(data[JSON.stringify({key:entry.key,quality:entry.quality||0,refine:entry.refine||0})]);
+ if(!detail)return {name:selectedItem(entry.key).name,description:[selectedItem(entry.key).info],notes:['此預覽物品尚無範例數值。']};
+ if(entry.affixes){
+  detail.notes=detail.notes.filter(s=>!s.includes('尚未抽定'));
+  for(let n=0;n<entry.affixes.length;n++)if(entry.affixes[n])detail.stats.push(detail.affixEffects?.[n]?.[entry.affixes[n]]||'所選詞條的範例尚未提供。');
+  const random=entry.affixes.filter(x=>!x).length;
+  if(random)detail.notes.push(random+' 個詞條尚未抽定，確認信件時產生並固定。');
+  if(detail.stats.some(s=>s.includes(' ～ ')))detail.notes.push('所選技能詞條顯示可能範圍，確認信件時固定數值。');
+ }
+ return detail;
+}});

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "0d3b6a5",
+  "requirement": "R45",
+  "sources": [
+    {
+      "path": "scripts/mail-rules.js",
+      "sha256": "a32332e841635cb532f3c5efef2507b33d6aca900d881f1b1b100282bd0eb9d2"
+    },
+    {
+      "path": "mail_rewards.py",
+      "sha256": "d67436ee9e9ea09f803431feabe253aa69403cbdb94c19d4324fce55792f1d28"
+    },
+    {
+      "path": "scripts/access-manage.py",
+      "sha256": "fdf5c4df9c9583eb6ca74bf92f8eb458ba883cd820b5fb4e0ed55bb89af494d3"
+    },
+    {
+      "path": "scripts/access_admin.py",
+      "sha256": "7357a5d1b384ccd66fcf54086dab2383c221c416cbf2d93772b4137e8de264e6"
+    },
+    {
+      "path": "tools/access-admin/index.html",
+      "sha256": "9514a7880cf86d491d705f8f5ced4fac6f88c2a6c020ed4bfcc5d1847f800156"
+    },
+    {
+      "path": "tools/access-admin/mail.js",
+      "sha256": "4773f49d87621a888bcb0bdd40665482e06142831f8ed33a818ecf823e2fd9f2"
+    },
+    {
+      "path": "tools/access-admin/item-tooltip.js",
+      "sha256": "77c37b4a6a2f08775fd19bc317b99fde7747d0757bec09eed5ab002b711a297a"
+    },
+    {
+      "path": "tools/access-admin/item-tooltip.css",
+      "sha256": "3657143406a05de7f21963dc69499e09deff337d2e971f6e8f8265b562601869"
+    },
+    {
+      "path": "docs/ai-team/design/mail-admin.html",
+      "sha256": "5e774617fbad0899ef1b5e106ef855a7f3dd49d567bd2ca0fc6a8b406ac16b2a"
+    },
+    {
+      "path": "docs/ai-team/design/mail-admin.js",
+      "sha256": "969bc4ab2ba1df12b4b373e1a1fe5819db6389bf9444da218f2c224c632a7b3a"
+    },
+    {
+      "path": "docs/ai-team/design/item-tooltip-fixtures.json",
+      "sha256": "94bb7357ecf21abe3bb3539523b389b01b11b875e27b5819635daf38d6192f89"
+    },
+    {
+      "path": "scripts/test-mail-tooltips.mjs",
+      "sha256": "dd949c537b9eb56ac6485150394df7dae760cbf3cfb231bf2e58adee4c7374d9"
+    },
+    {
+      "path": "scripts/test-mail-tooltip-ui.cjs",
+      "sha256": "e47badd6b621170b2779a04b9a1f3089906e5151d61d36ae9af52f67b43b3b95"
+    },
+    {
+      "path": "scripts/test-mail-tooltip-http.py",
+      "sha256": "49a32b98ab51d2cae9f2101e0d7da161e1a5d8b75ab9123ed8d69604cc30f9b3"
+    },
+    {
+      "path": "native-engine.mjs",
+      "sha256": "abfb4bc03b205963522b496aa78e706075ebcaa11290978890d8d1419fcadc15"
+    }
+  ]
+}

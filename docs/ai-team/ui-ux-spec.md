@@ -216,3 +216,10 @@ W2-border補正：使用者指出表頭左右白帶。picked-table-scroll paddin
 
 ## V1.5 / E、E1：基礎經驗值
 沿用使用者已核准Glassmorphism與直接採用設計的授權；E新增於既有功能選單，列／倍率欄／還原／footer及E1差異確認皆復用R系列的元件責任與狀態，不新增風格選擇。canonical mail-admin.html與正式index.html使用相同E/E1片段，並共用正式experience.js（canonical僅memory api樣本）。已逐句檢查繁中說明、0倍語意、當局快照與塔不適用範圍；未把設計工具列搬入產品。PM覆蓋R43：讀取／載入失敗→編輯／錯誤→確認→保存／409保留→單項還原／捨棄→登出清草稿。設計與產品1440×1000、390×844實圖比對，同列欄位及手機堆疊清楚，無水平溢出。來源見evidence/progression/design-desktop.png、admin-desktop.png、admin-mobile.png；不需美術素材。
+
+## R45 W2 圖片提示（沿用現有 Glassmorphism／直接實作授權）
+設計錨點：mail-admin.html W2；圖片44×44保留，作為可聚焦按鈕；提示卡寬340px、螢幕內距12px、最大高min(480px,viewport-24px)，使用既有文字／邊框／淡藍底tokens。內容順序為名稱→類別／品質／精煉→用途→數值→未定事項。使用popover頂層避免被清單／modal裁切。Hover延遲180ms、移出可移入提示卡閱讀；Esc優先關提示，不關撰信。手機點圖顯示，再點圖／外部關閉，不誤勾附件。載入／失敗／無戰鬥數值皆有清楚文字。canonical與產品共用tooltip資源，預覽僅示意資料。PM檢查：W2候選、已選與品質/精煉/詞條更新、錯誤/越界/鍵盤/觸控均有對應；沒有更換風格，沿既有使用者直接製作授權。
+
+R45 W2T修訂1（手機定位）：左右空間不足時改用圖片上／下方，選較充足空間並限制可捲動高度；提示不得蓋住觸發圖片。QA須實際第二次點圖關閉，不使用force點擊。保留桌面樣式，Taste同一位置第1次修整。
+
+R45設計／產品驗收：21項真browser通過，桌面卡片與已選裝備、手機及canonical均已看圖核對；tooltip同一份JS/CSS。正式卡片使用遊戲現有卡片icon，canonical已對齊。詞條範例使用native查詢建立effects表，支援選定品質／精煉／詞條；文字已依speak-human-tw校對。沒有新視覺方向或再次風格選單。

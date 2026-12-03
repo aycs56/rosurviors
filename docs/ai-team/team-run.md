@@ -160,3 +160,9 @@ R42–R43正式發布：來源ab35873，備份完成後正常停啟Windows服務
 R44 intake：畫面顯示8790被占用。核對2892為本專案Python scripts/access_admin.py，由上輪部署背景啟動；main原邏輯在bind失敗後直接exit1，且launch key僅在記憶體，造成bat無法重開。採最小修復：每checkout／使用者launch state、直接loopback驗證後開browser；保留帳密和排他綁定。新增真HTTP回歸先觀察main exit1失敗，再修正至exit0；10項HTTP回歸通過。獨立review_admin_reopen唯讀審查。
 
 R44 release：review發現固定成功回覆可由外來listener冒充，PM採nonce＋方向分離HMAC，以RED/GREEN冒充200測試驗證修復；複核無P1/P2。最終11項HTTP通過。正常退出的狀態清除先於port釋放，以避免新舊程序競態。正式只更新本專案管理程序；實際bat exit0、HMAC重開成功、API未登入401。遊戲supervisor未換、健康。來源與驗證在evidence/admin-launch.json；無GitHub push、無新Skill變更。
+
+R45：沿ai-dev-team-orchestrator、brainstorming、ponytail及writing-plans的局部設計維護流程；既有直接製作授權有效，不重啟風格選單。主代理負責資料來源、W2 tooltip設計／實作與真browser QA，完成後唯讀code review。計畫：1)原生kn/Ri/wn/yi與卡片/寵物規則提供純讀取inspect，禁止直接採manifest原RO數值；2)管理auth API接線；3)共用popover及canonical預覽，候選與已選資料分流；4)真數值／負向與互動驗收；5)只部署原生mail adapter與後台，備份、保持遊戲服務和玩家資料。
+
+R45-QA1：UI測試漏開既有詞條details，selectOption不可見；補真實展開操作後通過桌面。R45-QA2：手機第二次點圖被tooltip覆蓋，實際重現為左右皆不足時clamp到螢幕左邊且保持圖片同高。PM/UI修訂W2T窄螢幕改在圖片上／下方，視可用高度限制內容捲動，保留圖片可再次點按；一次有根據的定位修正，不更換風格。
+
+R45完成：staging首次缺client父目錄與未變動依賴，建立隔離目錄／補齊原bundle後通過；不把環境前置失敗當產品規則失敗。1,254查詢、11invalid、無RNG，21browser、11HTTP、mail規則回歸通過。Review QA路徑穿越P2已修、65種canonical指定詞條比對通過；複核無P1/P2。備份後部署native＋管理程式34376，遊戲supervisor保持32724且健康。無DB測試／正式資料變更，QA child與瀏覽器已清除。只本地commit，未GitHub push。
