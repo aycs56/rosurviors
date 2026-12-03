@@ -33,8 +33,16 @@ V1.3原稿、V1.3交付版、V1.4.1現役共三版。前V1.4未確認稿完整�
 - `docs/ai-team/design/mail-admin.html`：`33acf148cc0ea7820883354e617cc42ff8c57e3ff705511ef6157c00f2f5d919`
 - `docs/ai-team/design/mail-admin.css`：`ad27fe2ec581421627998d859bd5275b47b47fc472a735a7261691ce46b1551c`
 - `docs/ai-team/design/mail-admin.js`：`fbdb5cb89ec824bcef47105f66f1d37073c328fa3ab0917a29ad75d40d189661`
-- `docs/ai-team/design/mail-rates.css`：`48e10c21ac19d9654ea05dc5ea4781a05cafec7aca45ff62ea529e88dc308884`
+- `docs/ai-team/design/mail-rates.css`：`11dcb7b4ed0c966dc73cb0405a83bb29d70102220e33306f0a6231bebde4bfd6`
 - `docs/ai-team/design/mail-rates.js`：`40090245b280c1961e2b2743b71f7f1bc401cde03747e45c7e150fdd94233e4c`
 - `docs/ai-team/design/Preview-Rates-Mail.bat`：`ed0332fad3cf0178b18da7d582e59a0bfb65caea2df5d970b73af942a300903d`
 
 使用者視覺確認及正式API／設定持久化／原子交易／版本快照／權重抽樣與獎勵領取驗收仍未完成。新設計的儲存提示僅為記憶體模擬。
+
+## W2附件表格外框對齊（2026-12-03）
+
+R36／W2-border，基準3176af0，使用者截圖指出表頭與左右外框間有突兀白帶。Chromium151／1440×1000／DPR1重現：無垂直溢出時，thead左側距內框4px、右側19px；來源為容器padding 4px及scrollbar-gutter:stable額外15px。預期表頭背景貼齊外框、內部文字保留欄位內距。
+
+PM／UI修正範圍：僅picked-table-scroll取消外側padding及無需捲動時的gutter保留；不改物品、欄寬、內容內距、固定表頭或手機局部橫捲。QA檢查無溢出左右零間隙、多列真實捲軸／sticky、手機及焦點邊框。此為第1次此缺陷修復。
+
+共享Taste位置W2/picked-summary：保留先前使用者指定同列改版為調整1，本次邊框對齊預留調整2（最多3，跨角色／手機共用）。本次已通過6項瀏覽器檢查，左右間隙由4／19px降為0／0px；多列僅保留實際捲軸，sticky、390px橫捲與欄位操作保持，pageerror為0。桌面實圖目視確認無白帶、欄位焦點未裁切；使用同一版canonical與附件截圖更新。證據：design/evidence/mail-v1.4.1/border-checks.json。此輪僅設計CSS及文件，正式未改。

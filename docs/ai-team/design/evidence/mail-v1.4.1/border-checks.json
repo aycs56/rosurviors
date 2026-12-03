@@ -1,0 +1,57 @@
+{
+  "revision": "V1.4.1 W2 border correction",
+  "browser": "151.0.7922.34",
+  "before": {
+    "left": 4,
+    "right": 19,
+    "padding": "0px 4px 4px",
+    "gutter": "stable",
+    "overflow": false
+  },
+  "after": {
+    "left": 0,
+    "right": 0,
+    "padding": "0px",
+    "gutter": "auto",
+    "overflow": false
+  },
+  "checks": [
+    {
+      "name": "無垂直捲動時表頭左右貼齊內框",
+      "pass": true,
+      "data": {
+        "left": 0,
+        "right": 0,
+        "padding": "0px",
+        "gutter": "auto",
+        "overflow": false
+      }
+    },
+    {
+      "name": "多列捲動表頭仍固定",
+      "pass": true
+    },
+    {
+      "name": "多列僅保留實際捲軸寬度",
+      "pass": true,
+      "data": {
+        "scroll": true,
+        "client": 896,
+        "table": 896
+      }
+    },
+    {
+      "name": "手機不造成整頁溢出",
+      "pass": true
+    },
+    {
+      "name": "手機橫捲後品質精煉可操作",
+      "pass": true
+    },
+    {
+      "name": "零頁面錯誤",
+      "pass": true,
+      "data": []
+    }
+  ]
+}

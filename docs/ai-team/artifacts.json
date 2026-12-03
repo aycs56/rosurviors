@@ -648,19 +648,23 @@
         },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4.1/attachments-header-scroll.png",
-          "sha256": "aa47e3f0dbdbd22bc7a5ea039976953d087afe9a99ab0a7247c53e4f720005b2"
+          "sha256": "2c8019d9058440183b45f952977481a6ae278d9838977bf216d5c78ff8a85505"
         },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4.1/attachments-row-desktop.png",
-          "sha256": "89c0ea3193d7c75167d7b4482d87a79d9fdc4fbb2e886ff9d859e166b413a11d"
+          "sha256": "2bcf5d84caa3bb5f6b75d0175b3bc06cc35f1419495175bf4ebe1ed5bc883ce8"
         },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4.1/attachments-row-mobile-left.png",
-          "sha256": "0c2e0d222a6ac9d58d794716c3b792bd55e6f6fe174952061e45917ce20fead3"
+          "sha256": "7b4cf918c602f34c62a05ad5e468bed4dea525ee920fffcdc894c7ce37f04bda"
         },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4.1/attachments-row-mobile.png",
-          "sha256": "da8812c0b8f23c352cb2501c2a0e7b02a2b24516c93e5b664d6bf603f848c99b"
+          "sha256": "1ee0994e1ab30d4f3601d073d5dde38f8d60340ed38c9317a3283b325c674402"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.4.1/border-checks.json",
+          "sha256": "38d3d95bc01a0793ed2df23ed9d3c522122d2a32444a89424fc1049025390fa1"
         },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4.1/checks.json",
@@ -688,7 +692,7 @@
         },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4.1/source-hashes.json",
-          "sha256": "ad2a4cbd6acdae344faad0ce4ffc838a0c5e48cd951ed5654e3a4dc083b2f0bc"
+          "sha256": "d6f1552faf2e8fca6298464bfc953b18c194d35fcd5c3a964e0b2d131a7fa95b"
         },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.4.1/weight-save-confirm.png",
@@ -760,7 +764,7 @@
         },
         {
           "path": "docs/ai-team/design/mail-rates.css",
-          "sha256": "48e10c21ac19d9654ea05dc5ea4781a05cafec7aca45ff62ea529e88dc308884"
+          "sha256": "11dcb7b4ed0c966dc73cb0405a83bb29d70102220e33306f0a6231bebde4bfd6"
         },
         {
           "path": "docs/ai-team/design/mail-rates.js",
@@ -768,7 +772,7 @@
         },
         {
           "path": "docs/ai-team/mail-v1.4-review.md",
-          "sha256": "e654f5c16bf42ba772e5a9942754dad7da8f99ddaa277403ad0b730bb3d1ca1e"
+          "sha256": "b057499323b6974d27ad5daac3168016a1bf8d74e62f8f2f8403f61559c89992"
         },
         {
           "path": "docs/ai-team/probability-mail-v12.md",
