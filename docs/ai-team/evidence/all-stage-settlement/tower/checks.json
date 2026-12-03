@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "real tower save-exit acknowledged and listed",
+    "real tower resume recreates run",
+    "resumed tower settles and returns to character",
+    "reload without page errors"
+  ],
+  "errors": [],
+  "scope": "Real private browser; controlled settlement checkpoints, not full-duration combat"
+}

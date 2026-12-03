@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "prontera: overtime checkpoint, reward shown, saved, next stage allowed",
+    "sewer: overtime checkpoint, reward shown, saved, next stage allowed",
+    "sunken: overtime checkpoint, reward shown, saved, next stage allowed",
+    "sunken_story: overtime checkpoint, reward shown, saved, next stage allowed",
+    "byalan: overtime checkpoint, reward shown, saved, next stage allowed",
+    "payon: overtime checkpoint, reward shown, saved, next stage allowed",
+    "payon_cave: overtime checkpoint, reward shown, saved, next stage allowed",
+    "louyang: overtime checkpoint, reward shown, saved, next stage allowed",
+    "geffen: overtime checkpoint, reward shown, saved, next stage allowed",
+    "goblin_camp: overtime checkpoint, reward shown, saved, next stage allowed",
+    "goblin_throne: overtime checkpoint, reward shown, saved, next stage allowed",
+    "prt_castle: overtime checkpoint, reward shown, saved, next stage allowed",
+    "reload without page errors"
+  ],
+  "errors": [],
+  "scope": "Real private browser; controlled settlement checkpoints, not full-duration combat"
+}

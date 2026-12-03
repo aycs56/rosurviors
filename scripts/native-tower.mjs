@@ -35,15 +35,25 @@ for await(const line of lines){
       while(game.moveTicks<target){const before=game.moveTicks;game.tick(1/60);if(before===game.moveTicks)throw Error('stalled');}
       for(let i=0;i<clientChecks.length;i++)if(game.checks[i]!==clientChecks[i])throw Error('desync');
       reply={ticks:game.moveTicks,checks:game.checks.length,claim:engine.nativeTowerClaim(game),state:game.state};
+    }else if(b.op==='suspend'){
+      const claim=engine.nativeTowerClaim(game),cut=game.endless.resumeTick();
+      if(Object.keys(claim).some(k=>claim[k]!==b.claim?.[k]))throw Error('claim');
+      if(!finiteInt(b.cut,0,moves.length/2)||b.cut!==cut)throw Error('cut');
+      // Keep only inputs at the authoritative floor boundary. Restoring the
+      // initial character/seed rolls back partial-floor score and rewards too.
+      const runs=[];
+      for(let i=0;i<cut*2;i+=2){const x=moves[i],y=moves[i+1],last=runs.length-3;if(last>=0&&runs[last]===x&&runs[last+1]===y)runs[last+2]++;else runs.push(x,y,1);}
+      const kept=[];for(let i=0;i<picks.length;i+=2)if(picks[i]<=cut)kept.push(picks[i],picks[i+1]);
+      reply={cut,packet:{op:'in',at:0,runs,from:0,checks:[],picks:kept}};
     }else if(b.op==='restore'){
       const runs=[];
       for(let i=0;i<moves.length;i+=2){const x=moves[i],y=moves[i+1],last=runs.length-3;if(last>=0&&runs[last]===x&&runs[last+1]===y)runs[last+2]++;else runs.push(x,y,1);}
-      reply={runs,picks:[...picks]};
+      reply={runs,picks:[...picks],checks:[...game.checks]};
     }else if(b.op==='finish'){
       const claim=engine.nativeTowerClaim(game);
       if(Object.keys(claim).some(k=>claim[k]!==b.claim?.[k]))throw Error('claim');
       reply=engine.nativeTowerFinish(game,b.doc,b.char);
-    }else if(b.op==='state')reply={ticks:game.moveTicks,checks:game.checks.length,claim:engine.nativeTowerClaim(game),probabilities:game.probabilities};
+    }else if(b.op==='state')reply={ticks:game.moveTicks,checks:game.checks.length,claim:engine.nativeTowerClaim(game),cut:game.endless.resumeTick(),probabilities:game.probabilities};
     else throw Error('bad');
     process.stdout.write(JSON.stringify({ok:true,...reply})+'\n');
   }catch(e){process.stdout.write(JSON.stringify({ok:false,error:e.message?.slice(0,120)??'native'})+'\n');}

@@ -224,6 +224,9 @@ export function nativeTransaction(doc, b, run=null) {
       const kills=b.kills??{},counts=b.dr??{},granted={gear:[],cards:[],eggs:[]};
       let normal=0,cards=0;
       const cap=run.cap;
+      const discovery=b.disc??0,mask=integer(run.request.t3??0,0,15),tier3=xn(run.stage)>=Oi;
+      if(typeof discovery!=='number'||!Number.isFinite(discovery)||discovery<0)fail();
+      const t3Count=tier3?[1,2,4,8].filter(bit=>mask&bit).length:0;
       for(const [mob,values] of Object.entries(counts)){
         if(!Xe[mob]||!Array.isArray(values)||values.length!==2)fail();
         const n=integer(values[0],0,100),ncard=integer(values[1],0,100),k=integer(kills[mob]??0,0,100000);
@@ -238,7 +241,7 @@ export function nativeTransaction(doc, b, run=null) {
           const weights=pool.map(x=>sy(x.id,x.rate,boss)),total=weights.reduce((p,v)=>p+v,0);if(total<=0)fail();
           let roll=Math.random()*total,index=0;
           while(index<weights.length-1&&(!weights[index]||(roll-=weights[index])>=0))index++;
-          const id=pool[index].id,quality=PE(Xe[mob].boss==='mvp'?Or:Xe[mob].boss==='mini'?ay:0,!!run.request.easy,run.request.t3??0,false);
+          const id=pool[index].id,quality=Ek(Math.random(),NS,Xe[mob].boss==='mvp'?Or:Xe[mob].boss==='mini'?ay:0,discovery,!!run.request.easy,t3Count,tier3);
           const tier=xn(run.stage),gear={...Eh(id,tg(id,quality)),quality,affixes:wh(quality,tier,id,c.job),ilvl:Mh(run.stage),tier,isNew:true};
           a.inventory.push(gear);granted.gear.push(gear);
         }
@@ -246,6 +249,18 @@ export function nativeTransaction(doc, b, run=null) {
         if(ncard){a.cards[card]=(a.cards[card]??0)+ncard;for(let i=0;i<ncard;i++)granted.cards.push(card);}
       }
       if(normal>cap.mob||cards>cap.card)fail();
+      // Online play suppresses local eggs. Roll them here with the preserved
+      // per-kill odds and persist ownership in the same transaction as loot.
+      if(!stage.story&&!stage.season){
+        const owned=new Set(F_()),mult=(run.request.mult??1)/(run.request.speed??1);
+        for(const [mob,k] of Object.entries(kills)){
+          const pet=$n[mob];
+          if(!pet||pet.from||pet.secret||owned.has(mob)||k<=0)continue;
+          const chance=Math.min(1,un(!!Xe[mob]?.boss)*mult);
+          if(Math.random() < -Math.expm1(k*Math.log1p(-chance))){granted.eggs.push(pet.egg);owned.add(mob);}
+        }
+        if(granted.eggs.length)D_(null,0,granted.eggs);
+      }
       if(stage.season){
         granted.balls=[];const groups=new Set;
         for(const [mob,n] of Object.entries(kills))if(n>0&&ZI[mob]!==undefined){

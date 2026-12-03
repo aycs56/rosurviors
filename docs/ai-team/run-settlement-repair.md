@@ -1,5 +1,27 @@
 # R46–R47 拾取結算與第三關劇情保存
 
+## R48 全關卡追加檢查（2026-12-03）
+
+基準 `aef1479`；使用者追加「其他關卡也要檢查」。範圍為單人13入口，沿用原畫面與玩法；多人分配、完整長局／所有樓層與薰香不列為已驗。
+
+- `runLength` 到期只是隕石階段；吉芬540秒才出MVP，王座540秒才進最後階段，原 `runLength+60` 已會拒絕合法王戰。移除錯誤固定截止，仍要求有限非負秒數、真實經過時間×速度＋10秒、關卡怪物與擊殺上限。
+- 洛陽隱藏王原來固定 `rare:false`。改用帳號所屬run、原20%規則固定一次抽選，重試讀同一結果；只有獲准run才接受隱藏王與兩種召喚怪，並補其裝備上限與節慶球結算。薰香原有 `run.inc=0` 簡化行為仍未實作，未消耗或宣稱保證召喚。
+- 線上模式抑制本地蛋，後端卻未發蛋。改按原普通／頭目機率及難度／速度倍率，使用既有寵物所有權與蛋映射寫入；故事與節慶沿原規則不掉蛋，重送使用原收據。多人普通怪分攤倍率仍待獨立實作／驗收。
+- 裝備品質改用原純函式 `Ek`，傳入探索平均值、T3旗標的開啟數及關卡層級；每次使用伺服器隨機值，避免每請求新Node重複固定PRNG首值。品質仍在原收據內固定，不因重試重抽。
+- 塔原先把正常 `suspend` 當錯誤，也未提供繼續入口。現在驗證claim與原引擎cut，保存截短輸入，以初始角色／種子回到當層起點。7日內可明確續玩一次，普通短線重連不消耗再次續玩；再次離開、結束、過期後讀取或開新局均用同一收據結算。新局先驗解鎖資格再結算舊局。epoch使舊連線無法覆寫新連線，錯誤訊息不抹除最後有效資料。表格只新增可空checkpoint與預設0的epoch，不改既有玩家doc。
+
+隔離驗證：12個非塔入口各自跑合法怪／召喚、boss多roll與群組、卡片、超時、收據重試與保存；兩個劇情×9職業共18個原生獎勵fixture。`test-all-stage-settlement.py AllStageTests` 13個方法通過。蛋所有權／例外關卡／機率邊界與54組品質對照通過；既有前端恢復與3項生成回歸通過。
+
+塔有真入口、WebSocket、PG與原生worker的6項旅程及1項長封包邊界測試：空局保存／續玩／結算重送、斷線後新局、舊socket失效、到期、二次保存及非空進度。後者以受控生存fixture模擬5,000 ticks，清一層得1點；cut3,842回捲score 9,630→8,960，實際PG earned只增加1且重送rev不增加。這是保存契約測試，並非角色配點或完整長局平衡驗收。
+
+390×844瀏覽器以真登入與QA專用接點走12關結算：顯示物品、返回保存、下一關與重讀均通過；普通關在時限後121秒、劇情走原q3/Ac/qw/save鏈。未逐場遊玩完整時間。初期harness漏關王座「待續」視窗、塔選牌與非同步收據等待，另一次並行負載令QA child連線逾時；保留失敗證據並改循序執行。
+
+實際手機塔續玩又捕捉到cut後packet漏存checks：伺服器回報checks=1，下一包from=1卻因clientChecks為空而拒絕。已把cut重播所得核對值一起保存，並在塔PG旅程加上續玩後再送移動／核對→ping→結束。長局資料依原單包上限拆分，含同方向連續移動最多50,000 ticks、30,000個runs欄位、10,000個checks；先重播移動再驗checks，未放寬客戶端限制。7項塔測試全部通過；拆包後手機save→restore→input→end→reload最後複驗通過，無pageerror。手機截圖已檢視，選牌使用遊戲原有鍵盤選項完成，未宣稱手機觸控選牌的全面驗收。
+
+獨立審查確認epoch、非零原生回捲、品質參數及長包拆分；最新複審無發布阻擋。正式已備份至 `var/backups/before-all-stage-settlement-20261203`，dump198,981 bytes、TOC可讀，另備份舊main/native與HEAD的Python／schema／worker。沿正常服務入口stop/start、原子換入已驗native/main；正式HTTPS普通session兩次及新session一次main雜湊一致、no-store、匿名401、noindex、tower新增欄位與健康確認。正式僅短期入口探針並已刪除，未建立遊戲角色或改寫玩家doc。monitor recovered/attempts1是啟動時健康恢復狀態，不是新故障注入驗收。
+
+本輪證據：[12關手機流程](evidence/all-stage-settlement/stages/checks.json)、[塔手機流程](evidence/all-stage-settlement/tower/checks.json)、[塔通訊](evidence/all-stage-settlement/tower/protocol.json)、[正式驗證](evidence/all-stage-settlement/production.json)。早期failure檔保留為上述已解決測試／產品問題的歷史，不代表最終結果。
+
 2026-12-03（Asia/Taipei）。來源基準 `54cd6b2`；沿用原版畫面，未修改 Skill。正式部署完成。
 
 ## 原因與修復

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-03",
+  "base": "aef1479",
+  "scope": "single-player settlement checkpoints for all 13 stage entries",
+  "pgMethods": 13,
+  "storyCases": 18,
+  "storyJobs": 9,
+  "towerTests": 7,
+  "towerPositive": {
+    "ticks": 5000,
+    "cut": 3842,
+    "scoreBefore": 9630,
+    "scoreRestored": 8960,
+    "earnedOnce": 1
+  },
+  "qualityCases": 54,
+  "clientGenerationTests": 3,
+  "browserStages": 12,
+  "browserTower": [
+    "save",
+    "resume",
+    "input",
+    "end",
+    "reload"
+  ],
+  "independentReview": "no remaining release blocker",
+  "limits": [
+    "not full-duration combat for every stage",
+    "not all tower floors",
+    "multiplayer reward sharing unverified",
+    "incense remains existing disabled implementation"
+  ],
+  "backup": "var/backups/before-all-stage-settlement-20261203"
+}

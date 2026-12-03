@@ -1,0 +1,17 @@
+{
+  "standalone.py": "1e410bc94a96f059f1322776c9b0998c7b8d62cdb3309eaf149dc1b883434115",
+  "standalone-schema.sql": "c2c049aaad35ebc372df83c04ed0865e3fd6a39c16a490c64540c19e38c7058c",
+  "tower.py": "38aa99f1a775c0e5a8f08501524934ffebc574f4734b9d9172184608f5edba3d",
+  "scripts/native-api.js": "2f0474330be5457be0568d7cde24fc4ce513830c14ab21e7cbc86b45b3f0c519",
+  "scripts/native-simulation-api.js": "975406f4382a1b3d975d5a4e12fa084a24869bf707895a8ded39b2ff46a340ee",
+  "scripts/native-tower.mjs": "7b195507e8de1ad2d43937acb46c22a7169fdd2ac28bc5179ba18bdb6f549c96",
+  "scripts/test-run-settlement.mjs": "d39c64f67e0d495e0fa8f5fedf039647d9d30301cb99abec3e4566687d473b78",
+  "scripts/test-all-stage-settlement.py": "46f37a5efa046d5d6a35a9c90bb8b5ffb068983cffb8274da2345dfd75ad9dbd",
+  "scripts/test-stage-rewards.mjs": "dc64668216f43eb9b3cbaf942054bf148b3ce4921405b8e224ff363ee00629f2",
+  "scripts/test-tower-checkpoint.mjs": "332c9882aaa0e4ed9976f808e617c456d7fd2de6d50cd5c4900bc4d01a4cc196",
+  "scripts/test-tower-settlement.py": "b05309a71176818e3e3d6961f9ae067beb9c5a5cf1063658757312f70a2757aa",
+  "scripts/test-all-stage-settlement-ui.cjs": "1133c9067d42e29eb896647927f0cf98aed88f767c7b9c9a3274869c8494cdc9",
+  "scripts/test-run-settlement-ui.py": "98a14f5d2d6ce24cdfd9e517fef92f3e0c9ce1bf1bf6e232072b6faa79be3dd8",
+  "native-engine.mjs": "f71774b146913c390cd369e2f744dbcc013fb23b041924cd208e71f3165c824a",
+  "client/build/main-BhDiOjbR.js": "3e2b48bdf3559967c7c62c00118e8dbb773bb3afca83ffd841cecc9153d7705b"
+}

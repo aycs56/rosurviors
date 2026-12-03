@@ -18,7 +18,8 @@
     "progression-1",
     "admin-launch-1",
     "mail-tooltip-1",
-    "run-settlement-1"
+    "run-settlement-1",
+    "all-stage-settlement-1"
   ],
   "artifacts": [
     {
@@ -1364,6 +1365,130 @@
       ],
       "depends_on": [],
       "protected_reason": "R46/R47 final browser, production and source evidence; earlier harness failure recorded as resolved in the repair note."
+    },
+    {
+      "id": "all-stage-settlement-1",
+      "category": "test",
+      "purpose": "all-stage-settlement-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/acceptance.json",
+          "sha256": "51bb4f139ab0bc9fbf78be664af2022b94386b0441cad57fe03b70f5e5197346"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/production.json",
+          "sha256": "85556b076fc2638fa494e8ff68e452de568d05e5f3d9c2c23b5ffe000cb3f297"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/source-hashes.json",
+          "sha256": "0e85dcbad620553cf0dac81e0f6fe69886063fcfb4389f2a71ddd670e222886c"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/byalan.png",
+          "sha256": "641ddd68b01ff1a8102fbfabf37ac5fc2db39fef31e3921ddf568022ae9080b9"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/checks.json",
+          "sha256": "1f19fa2eadc8482acadfc9594a1d8e0f86de398ce3b22dc6b1a2ef28e8a0bb9c"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/geffen.png",
+          "sha256": "922b31ee6a967bd7ceb1da7b674b172502400c83e0c0a34dd3962626b828e319"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/goblin_camp.png",
+          "sha256": "25d8206ae1cf3643a1ec5c04cac330932c0051cdae888013915a49f87411e80a"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/goblin_throne.png",
+          "sha256": "07db9448548acba9a41d113d93790f6ba89bd0e703dbf70bdd650a0903b2e264"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/louyang.png",
+          "sha256": "837ff466b993470f7febf3890cff1bea1c1e8f8d7af16c5a2ad38b2e0cfa88ac"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/payon.png",
+          "sha256": "2de0dd36c8d10b837ea0e3e3779c5c55b0d134c4230eea918966de49e9fcb9c8"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/payon_cave.png",
+          "sha256": "b4a2d45201b90d8f04f8993f63084724db20019ccf1dacdc552a5caf88aaa167"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/player-boot-failure.png",
+          "sha256": "575661f88f2d7c355623b0287763d4d3066b8758e4d4e15653e2419a8deb366f"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/player-failure.json",
+          "sha256": "a9b0b423dc70ced0bbc0735bf192a5cfaf901ef75873ae8a6f1850b533ad74c2"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/player-lobby.png",
+          "sha256": "825422eabe5916e3f84a366f40963c5201c10dee2c9c5f90d421572763554ea1"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/player-ready.png",
+          "sha256": "49febfce374f05ad70c38838f22022205c17cac6d030ec82726f699884c10dc6"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/prontera.png",
+          "sha256": "8044fea7cda8bb6d008a5caa9d2650fa7230a502b1de4ea529d873354cc5b231"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/prt_castle.png",
+          "sha256": "2d21b2e01daecf67738120895d7d44b6ca086b550ef53a85d15f2928af23661c"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/sewer.png",
+          "sha256": "1a14b053ac40f4e85faf55e44be0d0f409a972d0128e7c34dc9709fbb906ac80"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/sunken.png",
+          "sha256": "7546e5be13394d3e868024d727ad83703f5f2bbde615887abc76eb7a50a6e1eb"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/stages/sunken_story.png",
+          "sha256": "30d9c3a2079edc3502fd5d25e83ca6a4ea16b2636d72973e9ed8a72e317ec096"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/tower/checks.json",
+          "sha256": "dd20fab30e9aa62a8e9d9a294df82f6784438b2efda628400a887646e62e1ee8"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/tower/player-boot-failure.png",
+          "sha256": "cbf5297acd8698d86ff62a1d5b917055ef787704d4abfbfe09951d862f4d8a0f"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/tower/player-failure.json",
+          "sha256": "a2d203cd6ffac095798fa8b62a313a907e23169a1ea685411abad7d98e6f2f7d"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/tower/player-lobby.png",
+          "sha256": "d4500e62e6d316f3bb3dda7b0defd4efdd5bc80d29221dcf3f71ae0f1644c800"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/tower/player-ready.png",
+          "sha256": "e86ae72570e3952cdff29306bc5527e1a9897f5d3cdffbf02648a94fa16161d8"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/tower/protocol.json",
+          "sha256": "8f739c577e929db76f3da41eae45b691a2606742d7cf8d9db134f3a5fd4d0c1f"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/tower/restored-mobile.png",
+          "sha256": "0bb0caf60912c1ed954e380218bf1ec254e3c432f28620d875b529c30b878452"
+        },
+        {
+          "path": "docs/ai-team/evidence/all-stage-settlement/tower/saved-mobile.png",
+          "sha256": "374a9638e563fb0f25eb8c776de57e880a542308eab078f6112bd63e478187df"
+        }
+      ],
+      "depends_on": [
+        "run-settlement-1"
+      ],
+      "protected_reason": "R48 final 13-entry single-player settlement, tower replay and production evidence; initial failures are explained in the canonical repair record."
     }
   ]
 }

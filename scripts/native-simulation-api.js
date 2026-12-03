@@ -48,6 +48,7 @@ export function nativeTower(doc,cid,seed,map,wave=1,sheets={}){
   return game;
 }
 export function nativeTowerClaim(game){return Og(game.endless);}
+export function nativeTowerCut(game){return game.endless.resumeTick();}
 export function nativeTowerInfo(doc,cid){
   ng(1);Fu(doc);const char=it(cid);if(!char)throw new Error('missing');
   return {char,progress:Xn(char),max:Uc(char),eligible:Au(char),verified:{level:char.level,jobLevel:char.jobLevel,mvps:char.mvpsDefeated??[],promotion:char.promotion??null}};

@@ -238,7 +238,18 @@ def dispatch(method,action,b,token):
                 con.execute('UPDATE localro.probability_group_members SET run_id=%s WHERE group_id=%s AND account=%s',(rid,group,aid))
             con.execute('INSERT INTO localro.runs(id,account,key,character_id,stage,request,probabilities,probability_group) VALUES(%s,%s,%s,%s,%s,%s,%s,%s)',(rid,aid,key,cid,stage,Jsonb(b),Jsonb(rates),group))
             return {'run':rid,'inc':0,'cap':run_cap(stage,b),'probabilities':rates}
-        if action=='rare':return {'rare':False}
+        if action=='rare':
+            run=con.execute('SELECT * FROM localro.runs WHERE id=%s AND account=%s',(b.get('run'),aid)).fetchone()
+            if not run:raise Reject('run',403)
+            rare=RULES['stages'][run['stage']].get('rare')
+            if not rare:return {'rare':False}
+            key='rare:'+run['id']
+            old=con.execute('SELECT value FROM localro.services WHERE account=%s AND key=%s',(aid,key)).fetchone()
+            if old:return old['value']
+            if run['result'] and 'granted' in run['result']:raise Reject('run',409)
+            result={'rare':secrets.randbelow(1000000)<round(rare['chance']*1000000)}
+            con.execute('INSERT INTO localro.services VALUES(%s,%s,%s)',(aid,key,Jsonb(result)))
+            return result
         if action=='op':
             op=b.get('op')
             if op=='tick':return {'ok':True}
@@ -264,6 +275,8 @@ def dispatch(method,action,b,token):
                 if r['result'] and 'granted' in r['result']:
                     if r['result'].get('intent')!=intent:raise Reject('intent',409)
                     return save_reply(a)|{'granted':r['result']['granted'],'again':True}
+                rare=con.execute('SELECT value FROM localro.services WHERE account=%s AND key=%s',(aid,'rare:'+r['id'])).fetchone()
+                r=r|{'rare':bool(rare and rare['value'].get('rare'))}
                 validate_run(r,b)
                 result=native(a['doc'],b,r|{'cap':run_cap(r['stage'],r['request'])})
                 a=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(result['doc']),aid)).fetchone()
@@ -315,7 +328,12 @@ def dispatch(method,action,b,token):
                 else:raise Reject('bad')
             con.execute('INSERT INTO localro.services VALUES(%s,%s,%s) ON CONFLICT(account,key) DO UPDATE SET value=EXCLUDED.value',(aid,key,Jsonb(slots)))
             return {'ok':True,'name':b.get('name')}
-        if action=='endless':return {k:v for k,v in native(a['doc'],{'op':'towerInfo','char':b.get('char')}).items() if k!='doc'}
+        if action=='endless':
+            result={k:v for k,v in native(a['doc'],{'op':'towerInfo','char':b.get('char')}).items() if k!='doc'}
+            saved=con.execute("SELECT id,checkpoint FROM localro.tower_runs WHERE account=%s AND character_id=%s AND status IS NULL AND checkpoint->>'suspended'='true'",(aid,b.get('char'))).fetchone()
+            if saved and time.time()*1000-saved['checkpoint']['saved']<=7*86400000:
+                result['suspended']={k:saved['checkpoint'][k] for k in ('wave','score','saved')}|{'run':saved['id']}
+            return result
         if action.startswith('endless/'):
             operation={'endless/upgrade':'towerUpgrade','endless/skills':'towerSkills','endless/floors/reset':'towerReset'}.get(action)
             if not operation:raise Reject('bad')
@@ -339,7 +357,8 @@ def run_cap(stage,request):
     definition=RULES['stages'][stage]
     mult=request.get('mult',1)
     if type(mult) not in (int,float) or not math.isfinite(mult) or not 1<=mult<=20:raise Reject('bad')
-    return {'mob':max(4,math.ceil(4*mult)),'card':4,'boss':{RULES['monsters'][b['id']].get('group',b['id']):max(1,RULES['monsters'][b['id']].get('lootRolls',1)) for b in definition.get('bosses',[])}}
+    bosses=definition.get('bosses',[])+([definition['rare']] if definition.get('rare') else [])
+    return {'mob':max(4,math.ceil(4*mult)),'card':4,'boss':{RULES['monsters'][b['id']].get('group',b['id']):max(1,RULES['monsters'][b['id']].get('lootRolls',1)) for b in bosses}}
 
 # Preserved Sc/WF boss skills create these enemies outside waves.pool. Keep
 # this stage-scoped: a valid kill of a summon must not reject the whole reward.
@@ -348,16 +367,20 @@ RUN_SUMMONS={
     'byalan':{'kraken_leg'},  # Sc.kraken and WF.kraken / Kt
     'geffen':{'argiope_egg','argiope_spawn','kobold_banner','kobold_runner'},  # wF/rF/lF
 }
+RUN_RARE_SUMMONS={'louyang':{'ink_snake','ink_serpent'}}
 
 def validate_run(run,body):
     stage=RULES['stages'].get(run['stage'])
     if not stage:raise Reject('stage')
     seconds=body.get('secs');kills=body.get('kills')
-    if type(seconds) not in (int,float) or not math.isfinite(seconds) or not 0<=seconds<=stage.get('runLength',3600)+60 or not isinstance(kills,dict):raise Reject('bad')
+    # runLength starts the meteor phase; it is not a forced end. Late MVP
+    # phases also extend play. Bound submitted time by the actual run clock.
+    if type(seconds) not in (int,float) or not math.isfinite(seconds) or seconds<0 or not isinstance(kills,dict):raise Reject('bad')
     elapsed=time.time()-run['started'].timestamp()
     speed=run['request'].get('speed',1)
     if type(speed) is not int or speed not in (1,2,3) or seconds>elapsed*speed+10:raise Reject('clock')
     pool={m for w in stage.get('waves',[]) for m in w['pool']}|{b['id'] for b in stage.get('bosses',[])}|RUN_SUMMONS.get(run['stage'],set())
+    if run.get('rare') and stage.get('rare'):pool|={stage['rare']['id']}|RUN_RARE_SUMMONS.get(run['stage'],set())
     if any(m not in pool or type(n) is not int or n<0 for m,n in kills.items()):raise Reject('kills')
     if sum(kills.values())>max(100,seconds*100):raise Reject('kills')
 
