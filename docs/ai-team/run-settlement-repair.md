@@ -22,6 +22,8 @@
 
 本輪證據：[12關手機流程](evidence/all-stage-settlement/stages/checks.json)、[塔手機流程](evidence/all-stage-settlement/tower/checks.json)、[塔通訊](evidence/all-stage-settlement/tower/protocol.json)、[正式驗證](evidence/all-stage-settlement/production.json)。早期failure檔保留為上述已解決測試／產品問題的歷史，不代表最終結果。
 
+本地交付提交 `a5d8948`，未推送遠端。清理前已確認任務目錄位於工作區且無reparse；自動安全檢查仍以 `blocked by policy` 拒絕刪除命令，未改用其他工具繞過。`var/qa-stage-settlement-build`（21檔／7,574,071 bytes）與 `var/run-settlement-test`（4檔／1,887,558 bytes）保留，不宣稱清理完成。本輪啟動的QA55432已正常關閉，正式服務健康，回復備份保留。證據產物清單無超額項目。
+
 2026-12-03（Asia/Taipei）。來源基準 `54cd6b2`；沿用原版畫面，未修改 Skill。正式部署完成。
 
 ## 原因與修復
