@@ -21,7 +21,8 @@
     "run-settlement-1",
     "all-stage-settlement-1",
     "party-loot-1",
-    "extended-jobs-1"
+    "extended-jobs-1",
+    "extended-gear-1"
   ],
   "artifacts": [
     {
@@ -1723,6 +1724,99 @@
         "party-loot-1"
       ],
       "protected_reason": "R50 accepted three-job creation, skill runtime, old replay and production evidence; historical fixture failures explained in the canonical release record."
+    },
+    {
+      "id": "extended-gear-1",
+      "category": "test",
+      "purpose": "extended-gear-drop-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/extended-gear-release.md",
+          "sha256": "f54e35040cca152f80f0f7dfa2cea87923af378f6c35c65ce5595453a0044997"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/browser.json",
+          "sha256": "9e831ec63e584d460ca6172559bb0e8810d4088621bf6badb1de5364ffefcfb1"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/checks.json",
+          "sha256": "e32adc18959266e191b8db6723d64cf18e94e6fe2d3393524bb0788f18caff5c"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/gunslinger/found-mobile.png",
+          "sha256": "ae3de6f27c1339fb8b572e7ca142b909e70b854131abd85b6994784d05947c30"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/gunslinger/player-boot-failure.png",
+          "sha256": "85c5c128ac84f09fcf192dfa61e68e014e95a5a29743b83026024a79e1793c49"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/gunslinger/player-failure.json",
+          "sha256": "a87ec673b087a106a8f895fcb5c0a6822c93818508147a760978c3a85829d979"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/gunslinger/player-lobby.png",
+          "sha256": "29f5c153fdae6e1626611d6360139babfcd63752ec5ae49d258e85e63873f28e"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/gunslinger/player-ready.png",
+          "sha256": "4ba8af2b7a2fa83b753ab7cff8a1a0a3ba2d09c3e07093b639b20c3ea22557a1"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/gunslinger/settlement-mobile.png",
+          "sha256": "18558af00c974d0732613d2f24633fe3dfb6643de393cf7bcde90efca27186ed"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/native.json",
+          "sha256": "f86780ad84c4847e5a55d7771163898e6c373f1b1bc64c428c74609a76da6570"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/ninja/found-mobile.png",
+          "sha256": "8ab84dd8d40db457f51b6d578892224f2fe192d8de9dd1cc9b7e44dc00b247a4"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/ninja/player-lobby.png",
+          "sha256": "1925cc5b8420a3a948b15db54cf469da20923cd26d698cb84ddbb4ce398e16de"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/ninja/player-ready.png",
+          "sha256": "c0feb08a5f5baf5dc444c62bcadce7df6dabed1152d09f7f401cf61227433f82"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/ninja/settlement-mobile.png",
+          "sha256": "aaeb38f74d7dc721b05ad5a9a4c4c718be2afd3c0ae43d4d2492fded5abbbfb0"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/production.json",
+          "sha256": "4367c615f7bb19ce900d8844624ef9d85bd62a8808ae5c11e87b2209f4185d90"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/source-hashes.json",
+          "sha256": "6c3de556d0014494956681a20c3860d67ea4d4b3d63f278c4a76703ccbae108b"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/taekwon/found-mobile.png",
+          "sha256": "eaf6834e974649a97d50ab4314ff18a98c3cfca4c5f0cc94ae38e7ff15ab94cd"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/taekwon/player-lobby.png",
+          "sha256": "ce6611a137a7ab15732ac3b988b944766bc2cd4a079cc9c15225bd45f86ecb9b"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/taekwon/player-ready.png",
+          "sha256": "4fde520d17fefd58e40aa03377fe52984f9f20fc237b4aa02f9f32ebccf34b32"
+        },
+        {
+          "path": "docs/ai-team/evidence/extended-gear/taekwon/settlement-mobile.png",
+          "sha256": "dd25f03b1e03ecfe7984bac51b0d216145dd99130911371433d77044f94176c5"
+        }
+      ],
+      "depends_on": [
+        "extended-jobs-1",
+        "party-loot-1"
+      ],
+      "protected_reason": "R51 approved seven missing sources, original runtime/PG/browser acceptance and production evidence; initial QA failure is historical and explained in canonical release notes."
     }
   ]
 }

@@ -1,0 +1,162 @@
+{
+  "ok": true,
+  "report": [
+    {
+      "job": "gunslinger",
+      "stage": "goblin_camp",
+      "mob": "goblin_steam",
+      "id": 13156,
+      "pickup": {
+        "messages": [
+          "找到物品！"
+        ],
+        "drops": {
+          "goblin_steam": [
+            1,
+            0
+          ]
+        },
+        "dead": true,
+        "seconds": 13
+      },
+      "settledItem": 13156,
+      "equippedReloaded": true,
+      "errors": [],
+      "sceneAborts": [
+        {
+          "path": "/assets/sounds/phen_attack.wav",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/sounds/marine_sphere_damage.wav",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/maps/prontera_plaza/models/t26.png",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "reloadAborts": [
+        "/assets/sounds/phen_attack.wav",
+        "/assets/sounds/marine_sphere_damage.wav",
+        "/assets/maps/prontera_plaza/models/t26.png"
+      ],
+      "assetErrors": []
+    },
+    {
+      "job": "taekwon",
+      "stage": "prontera",
+      "mob": "rocker",
+      "id": 1801,
+      "pickup": {
+        "messages": [
+          "找到物品！"
+        ],
+        "drops": {
+          "rocker": [
+            1,
+            0
+          ]
+        },
+        "dead": true,
+        "seconds": 13
+      },
+      "settledItem": 1801,
+      "equippedReloaded": true,
+      "errors": [],
+      "sceneAborts": [
+        {
+          "path": "/assets/maps/prontera_plaza/models/t15.png",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/maps/prontera_plaza/models/t13.png",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/maps/prontera_plaza/models/t16.png",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/maps/prontera_plaza/models/t14.png",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/sounds/merman_move.wav",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/sounds/marine_sphere_die1.wav",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "reloadAborts": [
+        "/assets/maps/prontera_plaza/models/t15.png",
+        "/assets/maps/prontera_plaza/models/t13.png",
+        "/assets/maps/prontera_plaza/models/t16.png",
+        "/assets/maps/prontera_plaza/models/t14.png",
+        "/assets/sounds/merman_move.wav",
+        "/assets/sounds/marine_sphere_die1.wav"
+      ],
+      "assetErrors": []
+    },
+    {
+      "job": "ninja",
+      "stage": "payon",
+      "mob": "greatest_general",
+      "id": 13301,
+      "pickup": {
+        "messages": [
+          "找到物品！"
+        ],
+        "drops": {
+          "greatest_general": [
+            1,
+            0
+          ]
+        },
+        "dead": true,
+        "seconds": 13
+      },
+      "settledItem": 13301,
+      "equippedReloaded": true,
+      "errors": [],
+      "sceneAborts": [
+        {
+          "path": "/assets/maps/prontera_plaza/models/t36.png",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/sounds/dancing_dragon_stand.wav",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/maps/prontera_plaza/models/t34.png",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/maps/prontera_plaza/models/t33.png",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/sounds/scorpion_die.wav",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/assets/maps/prontera_plaza/models/t35.png",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "reloadAborts": [
+        "/assets/maps/prontera_plaza/models/t36.png",
+        "/assets/sounds/dancing_dragon_stand.wav",
+        "/assets/maps/prontera_plaza/models/t34.png",
+        "/assets/maps/prontera_plaza/models/t33.png",
+        "/assets/sounds/scorpion_die.wav",
+        "/assets/maps/prontera_plaza/models/t35.png"
+      ],
+      "assetErrors": []
+    }
+  ],
+  "scope": "three ordinary creations; controlled successful mystery pickup and server pool roll in QA only; real HTTP settlement, equip save and page reload"
+}

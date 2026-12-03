@@ -1,5 +1,9 @@
 # 私人入口與原生服務驗證紀錄
 
+## R51 三職業限定裝備交付（2026-12-03）
+
+已補7件專屬武器、9個常駐關卡來源及6件武器外觀來源索引。34實際來源／102單人原生案例、9次原引擎擊殺掉落、多人Need／領取／穿戴保存、34來源PG結算與3劇情獎勵、三職業真browser拾取提示→結算→裝備→重讀通過。RNG與拾取成功使用明示QA控制，不冒稱自然掉率統計或全長通關。原數值／既有池及特殊來源保留；完整重建冪等、獨立複審無阻擋。正式dump231,449 bytes可讀，正常stop/start及四產物原子同步（本輪shared/rules內容改變）後，HTTPS、no-store、匿名401及健康確認；臨時入口清除、未寫正式玩家doc。QA55432已停止，本地提交不推送遠端。[來源矩陣與限制](extended-gear-release.md)、[正式證據](evidence/extended-gear/production.json)。
+
 ## R50 三個擴充職業交付（2026-12-03）
 
 槍手、跆拳道、忍者創角與圖書館已開放；落踵改為有效距離天賦，風魔原無效穿透天賦改每點 +8% 傷害並保留全穿透／返回。38 原生戰鬥案例、九分支配點／保存格式、48 舊塔重播 checks、三職 16 技能真 browser 及創角→結算→重載通過。正式 dump 226,741 bytes 可讀，正常 stop/start 後原子同步 main/shared/native；HTTPS 三次 main SHA 一致、shared 一致、no-store／匿名 401／健康通過。新局 extendedTalentRules=1、舊局保留原規則；臨時入口已清，未寫正式玩家 doc。supervisor recovered／1 次恢復、600 秒監測。QA55432 已停止，程式與驗收紀錄在本地 master 整合。[完整驗證界線](extended-jobs-release.md)。

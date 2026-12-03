@@ -1,0 +1,13 @@
+{
+  "extended-gear-drops.json": "aaa4aa4a0c74995f61c794c48fbbc401854f08ba68b820fe90afd0cb1462deb9",
+  "scripts/prepare-client.py": "299f88e22abcc3b53865ab768237cb96bdc8ced3e75df16474ee57dab14acac8",
+  "scripts/prepare-extended-jobs.py": "489c933b2935aec90c995a86c4f89108c3120c57e2e5424c7b2d1a764723c6f4",
+  "scripts/test-extended-gear.mjs": "74f4d7ead4df11a8425c037425295e33cdf18134e2e27dc4da7c17425d5e1648",
+  "scripts/test-extended-gear.py": "8b769090ffae08613025fbb4147e60f67f464f0d12891acaf51dacf7cee033dd",
+  "scripts/test-extended-gear-ui.cjs": "19c7d8f97ddf9c6a98c089b0c24967cbfbe55ebf32913f9fb3cf2e7ebcd138f3",
+  "scripts/test-client-deployment.py": "5e3e6996eb288edfaab0f5670edf31bb12ab3281db0874e88b8c543ce7617faf",
+  "client/build/main-BhDiOjbR.js": "942fd8a14d883629f60e8a2d2a565f6f203412372d22c701606b184b7a4a174a",
+  "client/build/soul_linker-B1Cg7XXW.js": "b5d676e42a0c55a490146fd8289c99a16e076f998da8f733b09e259561a82e76",
+  "native-engine.mjs": "570b5775278e615ffcbb2d193925c514a994a68ef446dbb2afd775776c4fea93",
+  "client/rules.json": "413766446060faf9b15c90fe4b3d3326b312ed347d0fbaad5b2fe66fa5c58356"
+}

@@ -1,0 +1,1428 @@
+{
+  "ok": true,
+  "items": [
+    {
+      "id": 1201,
+      "jobs": [
+        "thief",
+        "ninja"
+      ],
+      "exclusive": false,
+      "sources": [],
+      "story": [],
+      "starter": true,
+      "season": null
+    },
+    {
+      "id": 1202,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "prontera",
+          "mob": "poring",
+          "rate": 100
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1207,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "goblin_throne",
+          "mob": "goblin_king_t",
+          "rate": 4
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1208,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "prontera",
+          "mob": "hornet",
+          "rate": 15
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1209,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [],
+      "story": [],
+      "starter": false,
+      "season": "faroles"
+    },
+    {
+      "id": 1213,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [],
+      "story": [],
+      "starter": false,
+      "season": "faroles"
+    },
+    {
+      "id": 1214,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "payon_cave",
+          "mob": "skel_soldier",
+          "rate": 12
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1216,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "payon_cave",
+          "mob": "skel_soldier",
+          "rate": 50
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1217,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1218,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "louyang",
+          "mob": "leaf_cat",
+          "rate": 80
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": "faroles"
+    },
+    {
+      "id": 1219,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "payon_cave",
+          "mob": "skeleton_general",
+          "rate": 80
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1220,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "payon_cave",
+          "mob": "skeleton_general",
+          "rate": 35
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1221,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "louyang",
+          "mob": "chung_e",
+          "rate": 50
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": "faroles"
+    },
+    {
+      "id": 1222,
+      "jobs": [
+        "thief",
+        "ninja"
+      ],
+      "exclusive": false,
+      "sources": [],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1228,
+      "jobs": [
+        "thief",
+        "ninja"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "goblin_throne",
+          "mob": "goblin_king_t",
+          "rate": 4
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1234,
+      "jobs": [
+        "thief",
+        "ninja"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "payon_cave",
+          "mob": "cat_o_nine_tail",
+          "rate": 150
+        },
+        {
+          "stage": "payon_cave",
+          "mob": "moonlight",
+          "rate": 100
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1801,
+      "jobs": [
+        "taekwon"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "prontera",
+          "mob": "rocker",
+          "rate": 80
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 1806,
+      "jobs": [
+        "taekwon"
+      ],
+      "exclusive": true,
+      "sources": [],
+      "story": [
+        "taekwon"
+      ],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 2336,
+      "jobs": [
+        "thief",
+        "ninja"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "sunken",
+          "mob": "ghostring",
+          "rate": 50
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 2337,
+      "jobs": [
+        "thief",
+        "ninja"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "payon_cave",
+          "mob": "munak",
+          "rate": 1
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 2359,
+      "jobs": [
+        "thief",
+        "ninja"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "louyang",
+          "mob": "iron_fist",
+          "rate": 30
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": "faroles"
+    },
+    {
+      "id": 2406,
+      "jobs": [
+        "swordsman",
+        "archer",
+        "thief",
+        "merchant",
+        "taekwon",
+        "gunslinger"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "sunken",
+          "mob": "penomena",
+          "rate": 100
+        },
+        {
+          "stage": "payon_cave",
+          "mob": "hyegun",
+          "rate": 1
+        },
+        {
+          "stage": "geffen",
+          "mob": "argos",
+          "rate": 5
+        },
+        {
+          "stage": "goblin_throne",
+          "mob": "argos",
+          "rate": 5
+        },
+        {
+          "stage": "goblin_throne",
+          "mob": "argiope",
+          "rate": 5
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13001,
+      "jobs": [
+        "ninja"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "geffen",
+          "mob": "petite",
+          "rate": 5
+        },
+        {
+          "stage": "goblin_throne",
+          "mob": "petite",
+          "rate": 5
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13006,
+      "jobs": [
+        "ninja"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "geffen",
+          "mob": "kobold_leader",
+          "rate": 2
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13007,
+      "jobs": [
+        "ninja"
+      ],
+      "exclusive": true,
+      "sources": [],
+      "story": [
+        "ninja"
+      ],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13011,
+      "jobs": [
+        "ninja"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "prontera",
+          "mob": "baby_desert_wolf",
+          "rate": 5
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13030,
+      "jobs": [
+        "archer",
+        "mage",
+        "merchant",
+        "ninja",
+        "swordsman",
+        "thief"
+      ],
+      "exclusive": false,
+      "sources": [
+        {
+          "stage": "louyang",
+          "mob": "dancing_dragon",
+          "rate": 50
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": "faroles"
+    },
+    {
+      "id": 13101,
+      "jobs": [
+        "gunslinger"
+      ],
+      "exclusive": true,
+      "sources": [],
+      "story": [],
+      "starter": true,
+      "season": null
+    },
+    {
+      "id": 13104,
+      "jobs": [
+        "gunslinger"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "sunken",
+          "mob": "hydra",
+          "rate": 30
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13150,
+      "jobs": [
+        "gunslinger"
+      ],
+      "exclusive": true,
+      "sources": [],
+      "story": [
+        "gunslinger"
+      ],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13151,
+      "jobs": [
+        "gunslinger"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "payon_cave",
+          "mob": "horong",
+          "rate": 30
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13152,
+      "jobs": [
+        "gunslinger"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "louyang",
+          "mob": "iron_fist",
+          "rate": 40
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": "faroles"
+    },
+    {
+      "id": 13156,
+      "jobs": [
+        "gunslinger"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "goblin_camp",
+          "mob": "goblin_steam",
+          "rate": 5
+        },
+        {
+          "stage": "goblin_throne",
+          "mob": "goblin_steam",
+          "rate": 5
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13160,
+      "jobs": [
+        "gunslinger"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "goblin_throne",
+          "mob": "goblin_king_t",
+          "rate": 2
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13301,
+      "jobs": [
+        "ninja"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "payon",
+          "mob": "greatest_general",
+          "rate": 30
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    },
+    {
+      "id": 13303,
+      "jobs": [
+        "ninja"
+      ],
+      "exclusive": true,
+      "sources": [
+        {
+          "stage": "payon_cave",
+          "mob": "horong",
+          "rate": 5
+        }
+      ],
+      "story": [],
+      "starter": false,
+      "season": null
+    }
+  ],
+  "stages": [
+    {
+      "stage": "prontera",
+      "mode": "normal",
+      "mobs": [
+        "poring",
+        "lunatic",
+        "fabre",
+        "drops",
+        "picky",
+        "roda_frog",
+        "condor",
+        "savage_babe",
+        "creamy",
+        "hornet",
+        "mandragora",
+        "baby_desert_wolf",
+        "rocker",
+        "eclipse",
+        "toad",
+        "dragon_fly",
+        "vocal",
+        "mastering"
+      ]
+    },
+    {
+      "stage": "sewer",
+      "mode": "normal",
+      "mobs": [
+        "thief_bug",
+        "familiar",
+        "tarou",
+        "thief_bug_egg",
+        "plankton",
+        "drainliar",
+        "thief_bug_female",
+        "cramp",
+        "tarou_bite",
+        "tarou_plague",
+        "tarou_burrow",
+        "golden_thief_bug"
+      ]
+    },
+    {
+      "stage": "sunken",
+      "mode": "normal",
+      "mobs": [
+        "kukre",
+        "marina",
+        "hydra",
+        "whisper",
+        "sword_fish",
+        "pirate_skel",
+        "ghostring",
+        "penomena",
+        "drake"
+      ]
+    },
+    {
+      "stage": "sunken_story",
+      "mode": "story",
+      "mobs": [
+        "kukre",
+        "marina",
+        "hydra",
+        "whisper",
+        "sword_fish",
+        "pirate_skel",
+        "ghostring",
+        "drake"
+      ]
+    },
+    {
+      "stage": "byalan",
+      "mode": "normal",
+      "mobs": [
+        "vadon",
+        "cornutus",
+        "marse",
+        "obeaune",
+        "marine_sphere",
+        "phen",
+        "merman",
+        "deviace",
+        "strouf",
+        "king_dramoh",
+        "kraken"
+      ]
+    },
+    {
+      "stage": "payon",
+      "mode": "normal",
+      "mobs": [
+        "spore",
+        "willow",
+        "poporing",
+        "snake",
+        "worm_tail",
+        "poison_spore",
+        "smokie",
+        "wolf",
+        "elder_willow",
+        "dragon_tail",
+        "bigfoot",
+        "greatest_general",
+        "dokebi",
+        "nine_tail",
+        "angeling",
+        "deviling",
+        "vagabond_wolf",
+        "eddga"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mode": "normal",
+      "mobs": [
+        "zombie",
+        "skeleton",
+        "poporing",
+        "skel_archer",
+        "skel_soldier",
+        "munak",
+        "bon_gun",
+        "sohee",
+        "horong",
+        "nine_tail",
+        "skeleton_general",
+        "cat_o_nine_tail",
+        "hyegun",
+        "moonlight"
+      ]
+    },
+    {
+      "stage": "louyang",
+      "mode": "season",
+      "mobs": [
+        "leaf_cat",
+        "the_paper",
+        "kapha",
+        "chung_e",
+        "stone_shooter",
+        "iron_fist",
+        "dancing_dragon",
+        "live_peach_tree",
+        "wanderer",
+        "wooden_golem",
+        "rice_cake_boy",
+        "spring_rabbit",
+        "bacsojin",
+        "dark_snake_lord"
+      ]
+    },
+    {
+      "stage": "geffen",
+      "mode": "normal",
+      "mobs": [
+        "coco",
+        "petite",
+        "flora",
+        "petite_sky",
+        "argos",
+        "kobold",
+        "kobold_2",
+        "kobold_archer",
+        "kobold_3",
+        "gef_argiope",
+        "kobold_axe",
+        "kobold_hammer",
+        "kobold_mace",
+        "kobold_leader"
+      ]
+    },
+    {
+      "stage": "goblin_camp",
+      "mode": "normal",
+      "mobs": [
+        "goblin_1",
+        "goblin_2",
+        "goblin_3",
+        "goblin_4",
+        "goblin_archer",
+        "goblin_5",
+        "goblin_steam",
+        "goblin_leader",
+        "goblin_king"
+      ]
+    },
+    {
+      "stage": "goblin_throne",
+      "mode": "normal",
+      "mobs": [
+        "coco",
+        "petite",
+        "goblin_1_t",
+        "goblin_2_t",
+        "kobold",
+        "petite_sky",
+        "flora",
+        "argos",
+        "kobold_2",
+        "goblin_3_t",
+        "goblin_archer_t",
+        "kobold_3",
+        "kobold_archer",
+        "argiope",
+        "goblin_4_t",
+        "goblin_5_t",
+        "goblin_steam",
+        "goblin_king_t"
+      ]
+    },
+    {
+      "stage": "prt_castle",
+      "mode": "story",
+      "mobs": [
+        "orc_warrior",
+        "orc_lady",
+        "high_orc"
+      ]
+    },
+    {
+      "stage": "endless",
+      "mode": "tower",
+      "mobs": [
+        "poring"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "stage": "prontera",
+      "mob": "poring",
+      "rate": 100,
+      "id": 1202,
+      "weight": 0.00023494850021680094,
+      "conditionalChance": 0.6103374869222227,
+      "roll": 0.30516874346111134,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "goblin_throne",
+      "mob": "goblin_king_t",
+      "rate": 4,
+      "id": 1207,
+      "weight": 0.05,
+      "conditionalChance": 0.06002128206644844,
+      "roll": 0.3456855965953452,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "prontera",
+      "mob": "hornet",
+      "rate": 15,
+      "id": 1208,
+      "weight": 0.00019375306316958497,
+      "conditionalChance": 1,
+      "roll": 0.5,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "skel_soldier",
+      "rate": 12,
+      "id": 1214,
+      "weight": 0.00018890756251918215,
+      "conditionalChance": 0.46209749019117613,
+      "roll": 0.768951254904412,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "skel_soldier",
+      "rate": 50,
+      "id": 1216,
+      "weight": 0.00021989700043360187,
+      "conditionalChance": 0.5379025098088239,
+      "roll": 0.26895125490441196,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "louyang",
+      "mob": "leaf_cat",
+      "rate": 80,
+      "id": 1218,
+      "weight": 0.00023010299956639812,
+      "conditionalChance": 0.3114097232702563,
+      "roll": 0.8442951383648719,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "skeleton_general",
+      "rate": 80,
+      "id": 1219,
+      "weight": 0.05,
+      "conditionalChance": 0.25,
+      "roll": 0.125,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "skeleton_general",
+      "rate": 35,
+      "id": 1220,
+      "weight": 0.05,
+      "conditionalChance": 0.25,
+      "roll": 0.37500000000000006,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "louyang",
+      "mob": "chung_e",
+      "rate": 50,
+      "id": 1221,
+      "weight": 0.00021989700043360187,
+      "conditionalChance": 0.4742736337070793,
+      "roll": 0.7628631831464604,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "goblin_throne",
+      "mob": "goblin_king_t",
+      "rate": 4,
+      "id": 1228,
+      "weight": 0.10501716659439969,
+      "conditionalChance": 0.1260652995596334,
+      "roll": 0.5647941869680195,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "cat_o_nine_tail",
+      "rate": 150,
+      "id": 1234,
+      "weight": 0.05,
+      "conditionalChance": 0.1796517988367562,
+      "roll": 0.0898258994183781,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "moonlight",
+      "rate": 100,
+      "id": 1234,
+      "weight": 0.05,
+      "conditionalChance": 0.25,
+      "roll": 0.37500000000000006,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "prontera",
+      "mob": "rocker",
+      "rate": 80,
+      "id": 1801,
+      "weight": 0.00023010299956639812,
+      "conditionalChance": 0.36801317851497367,
+      "roll": 0.8159934107425131,
+      "need": [
+        "taekwon"
+      ]
+    },
+    {
+      "stage": "sunken",
+      "mob": "ghostring",
+      "rate": 50,
+      "id": 2336,
+      "weight": 0.12329900014453396,
+      "conditionalChance": 0.49003007915511837,
+      "roll": 0.7549849604224408,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "munak",
+      "rate": 1,
+      "id": 2337,
+      "weight": 0.00015,
+      "conditionalChance": 0.20584558554111976,
+      "roll": 0.8970772072294402,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "louyang",
+      "mob": "iron_fist",
+      "rate": 30,
+      "id": 2359,
+      "weight": 0.00020880456295278404,
+      "conditionalChance": 0.3346999018283974,
+      "roll": 0.5120632792420011,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "sunken",
+      "mob": "penomena",
+      "rate": 100,
+      "id": 2406,
+      "weight": 0.12831616673893365,
+      "conditionalChance": 0.32832699150803696,
+      "roll": 0.8358365042459815,
+      "need": [
+        "gunslinger",
+        "taekwon"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "hyegun",
+      "rate": 1,
+      "id": 2406,
+      "weight": 0.1,
+      "conditionalChance": 1,
+      "roll": 0.5,
+      "need": [
+        "gunslinger",
+        "taekwon"
+      ]
+    },
+    {
+      "stage": "geffen",
+      "mob": "argos",
+      "rate": 5,
+      "id": 2406,
+      "weight": 0.00016989700043360187,
+      "conditionalChance": 0.3184292668544931,
+      "roll": 0.5223560997182605,
+      "need": [
+        "gunslinger",
+        "taekwon"
+      ]
+    },
+    {
+      "stage": "goblin_throne",
+      "mob": "argos",
+      "rate": 5,
+      "id": 2406,
+      "weight": 0.00016989700043360187,
+      "conditionalChance": 0.3184292668544931,
+      "roll": 0.5223560997182605,
+      "need": [
+        "gunslinger",
+        "taekwon"
+      ]
+    },
+    {
+      "stage": "goblin_throne",
+      "mob": "argiope",
+      "rate": 5,
+      "id": 2406,
+      "weight": 0.00016989700043360187,
+      "conditionalChance": 0.5,
+      "roll": 0.25,
+      "need": [
+        "gunslinger",
+        "taekwon"
+      ]
+    },
+    {
+      "stage": "geffen",
+      "mob": "petite",
+      "rate": 5,
+      "id": 13001,
+      "weight": 0.00016989700043360187,
+      "conditionalChance": 0.2768630046838303,
+      "roll": 0.861568497658085,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "goblin_throne",
+      "mob": "petite",
+      "rate": 5,
+      "id": 13001,
+      "weight": 0.00016989700043360187,
+      "conditionalChance": 0.2768630046838303,
+      "roll": 0.861568497658085,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "geffen",
+      "mob": "kobold_leader",
+      "rate": 2,
+      "id": 13006,
+      "weight": 0.05,
+      "conditionalChance": 0.3333333333333333,
+      "roll": 0.8333333333333333,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "prontera",
+      "mob": "baby_desert_wolf",
+      "rate": 5,
+      "id": 13011,
+      "weight": 0.00016989700043360187,
+      "conditionalChance": 0.42474250108400474,
+      "roll": 0.7876287494579977,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "louyang",
+      "mob": "dancing_dragon",
+      "rate": 50,
+      "id": 13030,
+      "weight": 0.05,
+      "conditionalChance": 0.1352808285713985,
+      "roll": 0.7970787571429024,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "sunken",
+      "mob": "hydra",
+      "rate": 30,
+      "id": 13104,
+      "weight": 0.00020880456295278404,
+      "conditionalChance": 0.32753342175992606,
+      "roll": 0.508699867360111,
+      "need": [
+        "gunslinger"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "horong",
+      "rate": 30,
+      "id": 13151,
+      "weight": 0.00020880456295278404,
+      "conditionalChance": 0.2630598515349264,
+      "roll": 0.40245990356743977,
+      "need": [
+        "gunslinger"
+      ]
+    },
+    {
+      "stage": "louyang",
+      "mob": "iron_fist",
+      "rate": 40,
+      "id": 13152,
+      "weight": 0.00021505149978319905,
+      "conditionalChance": 0.34471332832780244,
+      "roll": 0.17235666416390122,
+      "need": [
+        "gunslinger"
+      ]
+    },
+    {
+      "stage": "goblin_camp",
+      "mob": "goblin_steam",
+      "rate": 5,
+      "id": 13156,
+      "weight": 0.00016989700043360187,
+      "conditionalChance": 0.24855201546803513,
+      "roll": 0.8757239922659825,
+      "need": [
+        "gunslinger"
+      ]
+    },
+    {
+      "stage": "goblin_throne",
+      "mob": "goblin_steam",
+      "rate": 5,
+      "id": 13156,
+      "weight": 0.00016989700043360187,
+      "conditionalChance": 0.24855201546803513,
+      "roll": 0.8757239922659825,
+      "need": [
+        "gunslinger"
+      ]
+    },
+    {
+      "stage": "goblin_throne",
+      "mob": "goblin_king_t",
+      "rate": 2,
+      "id": 13160,
+      "weight": 0.1,
+      "conditionalChance": 0.12004256413289688,
+      "roll": 0.9399787179335517,
+      "need": [
+        "gunslinger"
+      ]
+    },
+    {
+      "stage": "payon",
+      "mob": "greatest_general",
+      "rate": 30,
+      "id": 13301,
+      "weight": 0.00020880456295278404,
+      "conditionalChance": 0.5819451158436387,
+      "roll": 0.7090274420781808,
+      "need": [
+        "ninja"
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "horong",
+      "rate": 5,
+      "id": 13303,
+      "weight": 0.00016989700043360187,
+      "conditionalChance": 0.21404263909883453,
+      "roll": 0.8929786804505828,
+      "need": [
+        "ninja"
+      ]
+    }
+  ],
+  "additions": [
+    [
+      "rocker",
+      1801,
+      80
+    ],
+    [
+      "greatest_general",
+      13301,
+      30
+    ],
+    [
+      "horong",
+      13303,
+      5
+    ],
+    [
+      "petite",
+      13001,
+      5
+    ],
+    [
+      "kobold_leader",
+      13006,
+      2
+    ],
+    [
+      "goblin_steam",
+      13156,
+      5
+    ],
+    [
+      "goblin_king_t",
+      13160,
+      2
+    ]
+  ],
+  "runtime": [
+    {
+      "stage": "prontera",
+      "mob": "rocker",
+      "id": 1801,
+      "seed": 2625,
+      "chance": 0.0006251286025742431
+    },
+    {
+      "stage": "geffen",
+      "mob": "petite",
+      "id": 13001,
+      "seed": 2484,
+      "chance": 0.0006135259289586914
+    },
+    {
+      "stage": "goblin_throne",
+      "mob": "petite",
+      "id": 13001,
+      "seed": 2484,
+      "chance": 0.0006135259289586914
+    },
+    {
+      "stage": "geffen",
+      "mob": "kobold_leader",
+      "id": 13006,
+      "seed": 24,
+      "chance": 0.1426250000000001
+    },
+    {
+      "stage": "goblin_camp",
+      "mob": "goblin_steam",
+      "id": 13156,
+      "seed": 922,
+      "chance": 0.000683372043053132
+    },
+    {
+      "stage": "goblin_throne",
+      "mob": "goblin_steam",
+      "id": 13156,
+      "seed": 922,
+      "chance": 0.000683372043053132
+    },
+    {
+      "stage": "goblin_throne",
+      "mob": "goblin_king_t",
+      "id": 13160,
+      "seed": 3,
+      "chance": 0.583944315739954
+    },
+    {
+      "stage": "payon",
+      "mob": "greatest_general",
+      "id": 13301,
+      "seed": 12356,
+      "chance": 0.00035877324226829543
+    },
+    {
+      "stage": "payon_cave",
+      "mob": "horong",
+      "id": 13303,
+      "seed": 8536,
+      "chance": 0.0007935174279594115
+    }
+  ],
+  "scope": "controlled RNG selects each real pool entry; three solo jobs plus shared Need and grant; successful deterministic seeds exercise actual kill/pickup; not natural frequency measurement"
+}

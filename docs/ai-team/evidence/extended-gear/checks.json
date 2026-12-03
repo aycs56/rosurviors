@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "baseline": "1c738d9",
+  "date": "2026-12-03",
+  "red": "missing source: 1801 <- rocker (unmodified engine)",
+  "native": {
+    "relatedItems": 36,
+    "exclusiveItems": 15,
+    "naturalSources": 34,
+    "soloCases": 102,
+    "newKillPickupCases": 9,
+    "storyRewards": 3,
+    "groupNeedGrantEquipReload": true
+  },
+  "postgres": {
+    "database": "coffee_access_qa",
+    "port": 55432,
+    "methods": 2,
+    "sourceScenarios": 34,
+    "storyScenarios": 3,
+    "finalSeconds": 28.434,
+    "retryDeduplicates": true,
+    "savedReloadAndNextRun": true,
+    "onlyOwnedAccounts": true,
+    "interruptedAccountCleanup": true,
+    "stopped": true
+  },
+  "regressions": {
+    "partyStages": 10,
+    "settings": 69,
+    "invalidNumericCases": 483,
+    "weightedCases": 12,
+    "gachaCases": 6,
+    "refineCases": 6,
+    "buildMethods": 3
+  },
+  "review": {
+    "independentReadOnly": true,
+    "blockingIssues": 0,
+    "fixed": [
+      "appearance drop source derivation",
+      "rare field in QA matrix"
+    ]
+  },
+  "fullBuildIdempotent": true,
+  "formalNativeRerun": true,
+  "scope": "controlled RNG and short checkpoints; not natural-frequency measurement, full-stage clears, Safari or gear balance"
+}

@@ -1,0 +1,9 @@
+{
+  "rocker": [{"id": 1801, "rate": 80}],
+  "greatest_general": [{"id": 13301, "rate": 30}],
+  "horong": [{"id": 13303, "rate": 5}],
+  "petite": [{"id": 13001, "rate": 5}],
+  "kobold_leader": [{"id": 13006, "rate": 2}],
+  "goblin_steam": [{"id": 13156, "rate": 5}],
+  "goblin_king_t": [{"id": 13160, "rate": 2}]
+}

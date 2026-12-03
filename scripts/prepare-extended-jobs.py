@@ -1,4 +1,26 @@
-"""Open the three preserved first jobs; keep account unlocks and other gates intact."""
+"""Open the three preserved first jobs and their previously unassigned gear."""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def gear_drops():
+    return json.loads((ROOT / 'extended-gear-drops.json').read_text('utf8'))
+
+
+def write_rules(target):
+    # Rebuild from the existing rules metadata without accumulating additions.
+    rules = json.loads((ROOT / 'client/rules.json').read_text('utf8'))
+    additions = gear_drops()
+    ids = {entry['id'] for pool in additions.values() for entry in pool}
+    for mob, pool in rules['drops'].items():
+        rules['drops'][mob] = [entry for entry in pool if entry['id'] not in ids]
+    for mob, pool in additions.items():
+        assert mob in rules['monsters'] and mob in rules['drops']
+        assert all(entry['id'] in {int(key) for key in rules['items']} for entry in pool)
+        rules['drops'][mob].extend(pool)
+    (target / 'rules.json').write_text(json.dumps(rules, ensure_ascii=False, separators=(',', ':')), 'utf8')
 
 def replace_once(source, old, new):
     assert source.count(old) == 1, old
@@ -15,6 +37,13 @@ def patch_main(source):
 
 
 def patch_shared(source):
+    # Df is the preserved shared drop table used by the live client, Wiki and
+    # authoritative native ledger. Existing entries/rates remain untouched.
+    registration = 'for(const{id:t}of Object.values(Df).flat())if(im.has(t))'
+    additions = 'for(const [mob,pool] of Object.entries(' + json.dumps(gear_drops(), separators=(',', ':')) + ')){if(!Df[mob]||pool.some(entry=>!Lo[entry.id]||Df[mob].some(old=>old.id===entry.id)))throw Error("extended gear source drift");Df[mob].push(...pool);}'
+    # Register before the preserved source validation and cosmetic derivation,
+    # so weapon appearance metadata sees the same newly reachable weapons.
+    source = replace_once(source, registration, additions + registration)
     # Heel Drop is a single melee strike: its targeting reads reach, not area.
     source = replace_once(source, 'Zt("Hacha de talón","heel_drop",.1,2)',
                           'wo("Hacha de talón","tk_downkick","heel_drop",{reach:.1},t=>Zu("reach",.1*Math.max(1,t),Ei("heel_drop")),2)')
