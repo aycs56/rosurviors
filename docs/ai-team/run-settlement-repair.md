@@ -33,3 +33,5 @@
 舊版已刪除late或未送到伺服器的掉落無法由截圖可靠補發，本輪沒有猜測補償。仍停在第三關儲存提示可先按重試，保存後回角色正常重載取得新前端。既有二轉P1、經驗信任界線、塔／全職業長局驗收不在本輪完成範圍。
 
 證據：[瀏覽器](evidence/run-settlement/checks.json)、[拾取結算](evidence/run-settlement/loot-mobile.png)、[故事獎勵](evidence/run-settlement/story-mobile.png)、[正式驗證](evidence/run-settlement/production.json)、[來源雜湊](evidence/run-settlement/source-hashes.json)。
+
+收尾：實作／驗收本地提交 `ffe8fc4`，未推送；接受產物已整合本地master及正式服務。核對無連結、內容均為本任務生成物後，移除 `var/qa-loot-build` 與 `var/run-settlement-test`，保留正式備份／證據／原素材。瀏覽器與QA服務已停止；本任務啟動的55432 PostgreSQL亦停止，正式55433／8787維持健康。產物保留檢查無超額。
