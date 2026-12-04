@@ -1,0 +1,74 @@
+{
+  "https": {
+    "checks": [
+      {
+        "path": "/build/main-BhDiOjbR.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "7104f3c61a6d47d8a44d7cfc049bd9af0f829612476b6527f3253f9018b9411a",
+        "testHooks": false,
+        "newTower": true,
+        "session": "returning-after-deploy"
+      },
+      {
+        "path": "/build/soul_linker-B1Cg7XXW.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "38be80eae2208f0dd0b73a8383cc52c82b682c53f7cc3de0dde36e1a2ab44738",
+        "testHooks": false,
+        "newTower": false,
+        "session": "returning-after-deploy"
+      },
+      {
+        "path": "/build/main-BhDiOjbR.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "7104f3c61a6d47d8a44d7cfc049bd9af0f829612476b6527f3253f9018b9411a",
+        "testHooks": false,
+        "newTower": true,
+        "session": "returning-normal-reload"
+      },
+      {
+        "path": "/build/soul_linker-B1Cg7XXW.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "38be80eae2208f0dd0b73a8383cc52c82b682c53f7cc3de0dde36e1a2ab44738",
+        "testHooks": false,
+        "newTower": false,
+        "session": "returning-normal-reload"
+      },
+      {
+        "path": "/build/main-BhDiOjbR.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "7104f3c61a6d47d8a44d7cfc049bd9af0f829612476b6527f3253f9018b9411a",
+        "testHooks": false,
+        "newTower": true,
+        "session": "fresh"
+      },
+      {
+        "path": "/build/soul_linker-B1Cg7XXW.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "38be80eae2208f0dd0b73a8383cc52c82b682c53f7cc3de0dde36e1a2ab44738",
+        "testHooks": false,
+        "newTower": false,
+        "session": "fresh"
+      }
+    ],
+    "anonymousStatus": 401,
+    "cache": "Normal fetch and reload plus fresh context; no cache busting, cache disabling, storage purge or CDN bypass",
+    "normalEntryRendered": true,
+    "pageErrors": []
+  },
+  "playerWrites": false,
+  "backup": "var/backups/before-tower-guardian-20261204",
+  "healthy": true,
+  "schemaConfig": true,
+  "probabilitySettingsUnchanged": true,
+  "experienceSettingsUnchanged": true,
+  "entryCleanup": true,
+  "postRestartHealthy": true,
+  "postRestartMonitorPid": 8888,
+  "postRestartArtifactsMatch": true
+}

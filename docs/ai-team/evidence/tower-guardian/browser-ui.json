@@ -1,0 +1,108 @@
+{
+  "jobs": 14,
+  "relogin": {
+    "characters": 14,
+    "sageSkills": [
+      "earth_spike",
+      "heavens_drive",
+      "firebolt",
+      "coldbolt",
+      "lightning"
+    ]
+  },
+  "floors": {
+    "firstCleared": 1,
+    "points": 1,
+    "resumedWave": 2,
+    "resumedCards": 1,
+    "resumedDeity": "earth_spike",
+    "reset": {
+      "unchangedDoc": true,
+      "text": "逐層模式\n目前在第 1 層"
+    }
+  },
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "horizontalOverflow": false,
+    "secondSkillToggle": true,
+    "townContext": true
+  },
+  "errorDialogRegression": {
+    "before": "503 caused missing action list in original dialog helper",
+    "fixed": true,
+    "after": {
+      "text": "技能\n無法連線到伺服器。\n關閉",
+      "selected": true,
+      "pageErrors": []
+    }
+  },
+  "upgrade": {
+    "before": 1000000,
+    "after": 1000001,
+    "boss": 1
+  },
+  "paidReset": {
+    "kafra": 9500,
+    "earned": 100000001,
+    "spent": 0,
+    "ups": {},
+    "skills": [
+      "heavens_drive",
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "earth_spike"
+    ]
+  },
+  "ladder": {
+    "filters": [
+      "all",
+      "knight",
+      "crusader",
+      "wizard",
+      "sage",
+      "hunter",
+      "bard",
+      "dancer",
+      "priest",
+      "monk",
+      "assassin",
+      "rogue",
+      "blacksmith",
+      "alchemist",
+      "star_gladiator",
+      "soul_linker"
+    ],
+    "actualRow": [
+      "★★★1Tower QA巫師12,170第 1 層"
+    ]
+  },
+  "wizard": {
+    "time": 66.51666666666418,
+    "receipt": {
+      "wave": 1,
+      "score": 12170,
+      "points": 1,
+      "status": "verified",
+      "cleared": 1,
+      "bestWave": 1
+    }
+  },
+  "browserProcessExit": {
+    "during": "After verified wizard settlement; second production game context also loaded",
+    "pageErrors": [],
+    "systemFreeGB": 34.5,
+    "cause": "Not established; previous browser used SwiftShader. Rechecking with fresh default renderer.",
+    "defaultRendererRetest": {
+      "connected": true,
+      "rowsDisplayed": true,
+      "townDialog": true,
+      "combatSecondsObserved": 35,
+      "settlementAndReturn": true,
+      "errors": []
+    }
+  }
+}

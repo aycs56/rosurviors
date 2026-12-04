@@ -71,7 +71,11 @@ export function nativeTransaction(doc, b, run=null) {
           if(!t||!ao(c.job).includes(t.job))fail();
         }
       }
-      if(!old){if(definition.rank>=2||c.promotion||c.localSecondJob)fail();continue;}
+      if(!old){
+        const initialTower={reached:1,best:0,earned:0,spent:0,ups:{},skills:[]};
+        if(definition.rank>=2||c.promotion||c.localSecondJob||!same({...initialTower,...c.endless},initialTower))fail();
+        continue;
+      }
       if(c.job!==old.job) {
         const expected=structuredClone(old);
         if(!expected.promotion){
@@ -128,7 +132,7 @@ export function nativeTransaction(doc, b, run=null) {
         const definition=jf.find(x=>x.id===b.id);if(!definition)fail();const level=p.ups[b.id]??0,cost=tS(definition,level);
         if(level>=mv(b.id)||Ep(p)<cost)fail('missing');p.ups[b.id]=level+1;p.spent+=cost;
       }else if(b.op==='towerSkills'){
-        const loadout=hg(c),pool=zE(Bc(c).id,loadout.learned).map(x=>x.id),fixed=[...new Set(loadout.starts.map(x=>x.skill))];
+        const loadout=hg(c),pool=zE(Bc(c).id,loadout.learned).filter(({id})=>{const skill=we[id];return (!skill.needsShield||loadout.shield)&&(!skill.weapons||skill.weapons.includes(loadout.weapon?.wtype??''));}).map(x=>x.id),fixed=[...new Set(loadout.starts.map(x=>x.skill))].filter(id=>we[id]?.create);
         if(!Array.isArray(b.skills)||new Set(b.skills).size!==b.skills.length||b.skills.length+fixed.length>NE(Bc(c).rank)||b.skills.some(x=>!pool.includes(x)||fixed.includes(x)))fail();p.skills=b.skills;
       }else{pay(Cl);p.ups={};p.spent=0;}
       c.endless=p;io(c);result={progress:p};break;

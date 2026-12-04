@@ -19,7 +19,7 @@ for await(const line of lines){
     if(b.op==='start'){
       if(b.probabilities)engine.localSetProbabilities(b.probabilities,'run');
       info=engine.nativeTowerInfo(b.doc,b.char);if(!info.eligible||!finiteInt(b.wave,1,info.max))throw Error('locked');
-      game=engine.nativeTower(b.doc,b.char,b.seed,map,b.wave,sheets);reply={info};
+      game=engine.nativeTower(b.doc,b.char,b.seed,map,b.wave,sheets,b.preset??null);reply={info};
     }else if(b.op==='in'){
       if(!game||!finiteInt(b.at,0,moves.length/2)||!Array.isArray(b.runs)||b.runs.length%3||b.runs.length>30000)throw Error('input');
       let offset=b.at*2;

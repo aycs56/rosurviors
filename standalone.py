@@ -16,6 +16,7 @@ import time
 from aiohttp import web, WSMsgType
 import psycopg
 import tower
+import tower_records
 import mail_rewards
 import probability_settings as probabilities
 import party_loot
@@ -93,6 +94,10 @@ def validate_projection(old_doc,new_doc):
     for previous in json.loads(old_doc.get('characters.v1','[]')):
         character=chars.get(previous['id'])
         if not character:continue
+        def progress(c):
+            p=c.get('endless') or {}
+            return {k:p.get(k,v) for k,v in {'reached':1,'best':0,'earned':0,'spent':0,'ups':{},'skills':[]}.items()}
+        if progress(previous)!=progress(character):raise Reject('authority',403)
         if previous.get('storyWeapon') and not character.get('storyWeapon'):raise Reject('authority',403)
         if previous.get('storyWeaponIds') and previous['storyWeaponIds']!=character.get('storyWeaponIds'):raise Reject('authority',403)
         completed={stage for stage in previous.get('stagesCleared',[]) if RULES['stages'].get(stage,{}).get('story')}
@@ -358,9 +363,9 @@ def dispatch(method,action,b,token):
             saved=con.execute("SELECT id,checkpoint FROM localro.tower_runs WHERE account=%s AND character_id=%s AND status IS NULL AND checkpoint->>'suspended'='true'",(aid,b.get('char'))).fetchone()
             if saved and time.time()*1000-saved['checkpoint']['saved']<=7*86400000:
                 result['suspended']={k:saved['checkpoint'][k] for k in ('wave','score','saved')}|{'run':saved['id']}
-            return result
+            return save_reply(a)|result|{'bestScore':tower_records.best_score(con,aid,b.get('char')),'floors':tower_records.floor_info(tower_records.floor_state(con,aid,b.get('char')))}
         if action.startswith('endless/'):
-            operation={'endless/upgrade':'towerUpgrade','endless/skills':'towerSkills','endless/floors/reset':'towerReset'}.get(action)
+            operation={'endless/upgrade':'towerUpgrade','endless/skills':'towerSkills','endless/floors/reset':'towerFloorReset'}.get(action)
             if not operation:raise Reject('bad')
             wid=b.get('wid')
             if not isinstance(wid,str) or not re.fullmatch('[a-zA-Z0-9_-]{8,80}',wid):raise Reject('bad')
@@ -369,12 +374,17 @@ def dispatch(method,action,b,token):
             if old:
                 if old['digest']!=digest:raise Reject('intent',409)
                 return old['reply']
-            result=native(a['doc'],b|{'op':operation})
-            row=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(result.pop('doc')),aid)).fetchone()
+            if operation=='towerFloorReset':
+                info=native(a['doc'],{'op':'towerInfo','char':b.get('char')})
+                if not info['eligible']:raise Reject('missing')
+                result={'floors':tower_records.reset_floor(con,aid,b['char'])};row=a
+            else:
+                result=native(a['doc'],b|{'op':operation})
+                row=con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s RETURNING *',(Jsonb(result.pop('doc')),aid)).fetchone()
             reply=save_reply(row)|result
             con.execute('INSERT INTO localro.writes VALUES(%s,%s,%s,%s)',(aid,wid,digest,Jsonb(reply)))
             return reply
-        if action=='ladder':return {'rows':[],'me':[],'season':'local'}
+        if action=='ladder':return tower_records.ladder(con,aid,b.get('season','current'),b.get('job','all'),Reject)
         raise Reject('unsupported',501)
 
 def run_cap(stage,request):

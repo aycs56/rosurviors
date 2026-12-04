@@ -1,0 +1,24 @@
+{
+  "base": "be2868530f4f0e03e27fe47a8bac790e18b38861",
+  "sha256": {
+    "client/build/main-BhDiOjbR.js": "7104f3c61a6d47d8a44d7cfc049bd9af0f829612476b6527f3253f9018b9411a",
+    "client/build/soul_linker-B1Cg7XXW.js": "38be80eae2208f0dd0b73a8383cc52c82b682c53f7cc3de0dde36e1a2ab44738",
+    "native-engine.mjs": "f4fa05aa1d03902ec7bd0a4f032688289e336a4bfa137ba96f0d42eee9e4efdc",
+    "scripts/native-api.js": "df2a8e1f3d1d3568be7cb241600b2b6e8694e962829db030c1e6f2f7ae3fb4b3",
+    "scripts/native-host.mjs": "f821421cdf1530e42cf4e64ec16ebadaa1e712fd8b550864ba485d2bed3f8ace",
+    "scripts/native-simulation-api.js": "9207c1899d0827b3b4d3d581303c42205ba6dee1b635f0b4f3a4c93264362707",
+    "scripts/native-tower.mjs": "2d33c9cf5d6ccd02d52989be462d654230e1ed537e1ee8480178a9d2af8a046f",
+    "scripts/prepare-client.py": "1a65d2a3cfecac8c31e8fc4a656d14fa7f8b9067be661ae5e55b6fc5653fabb3",
+    "scripts/prepare-tower-client.py": "3758d21923f51d8aa263ee3008d0f2787eca01166f1d261e7b8e546032134f98",
+    "scripts/test-tower-client.mjs": "64e31f1964c44e620ce15df3f7d0ba2a7376205334da246cc24c04f883c1043d",
+    "scripts/test-tower-guardian.mjs": "cc9aa6fef8b6f121064698919a24ae369d7d00bb18bf89029599bd30b493eb5c",
+    "scripts/test-tower-guardian.py": "ea577edd3069b2ca27a41a26554401baeaefc9a25907c4dafda1c7a86226d0eb",
+    "scripts/test-tower-guardian-ui.py": "f2b209cde154bf257b631370b88d683ecee4de01e2eaea20ee8d53fb8cd9559d",
+    "scripts/test-admin-integration.py": "64dab0bc6cd3c1c12ef1438841f1a2561fa9b2de3d9ce14c63da55129e07a588",
+    "scripts/test-client-deployment.py": "0f7fb9b16008267b66a80068e8bb17178ca05dc5b39ae7dd9d49a7eb63b2dfbb",
+    "standalone.py": "b6153c8a7d9815666eaee0d265855188f3ac5dae70fd28fcb9aadaadd8ad87b1",
+    "standalone-schema.sql": "01224ee02ac53979d3a009a8f42f920e19f7cb092a68850d2b420d768f742fee",
+    "tower.py": "dc9f2feecfdafd8336d73af424808fdcc785d8afed8fb93fb8835f120dd18c1d",
+    "tower_records.py": "5ed14ee5a0554e6a9aa7af104143b3e39b23096e7db6569e8a781c889561dc42"
+  }
+}

@@ -1,16 +1,31 @@
 // Rendering adapters for running the preserved deterministic simulation in Node.
 // Collision, movement, skill, enemy, wave and reward code remain the original code.
 class NativeWorld {
-  constructor(){return new Proxy(this,{get:(o,k)=>k in o?o[k]:(...args)=>undefined});}
+  constructor(){
+    // Deity effects own real Three objects even without a GPU renderer. Keep
+    // their normal add/remove lifecycle; a callable Proxy is not a scene.
+    this.scene=new eo;
+    this.perspective={fov:50,position:new dk(0,1000,1000)};
+    this.renderer={domElement:{width:1280,height:720},setClearColor(){},getPixelRatio(){return 1;},info:{render:{calls:0,triangles:0}}};
+    return new Proxy(this,{get:(o,k)=>k in o?o[k]:(...args)=>undefined});
+  }
   destroy(){}
   heightAt(){return 0;}
+  setView(x,y){this.perspective.position.set(x,1000,y+1000);}
+  get activeCamera(){return this.perspective;}
+  scaleAt(){return 1;}
+  spriteLift(){return 0;}
+  addGroundSprite(){return {x:0,y:0,size:1,sizeY:1,rotation:0,alpha:1,tint:0xffffff,visible:true,disposed:false,dispose(){this.disposed=true;}};}
+  addZone(){return {x:0,y:0,w:64,h:64,rotation:0,progress:0,flash:0,alpha:1,visible:true,disposed:false,floor:undefined,get size(){return Math.max(this.w,this.h);},setTint(r,g,b){this.tint=[r,g,b];},dispose(){this.disposed=true;}};}
   project(){return {x:-1,y:-1};}
 }
 class NativeAvatar {
   constructor(def){
     this.def=def;this.view=new be;this.x=0;this.y=0;this.facingX=0;this.facingY=1;
     this.moving=false;this.castLock=0;this.hurtFlash=0;this.dead=false;this.sitting=false;this.rushLeft=0;
-    this.sprite=new Proxy({},{get:(o,k)=>o[k]??(()=>{})});
+    const sprite=new be;sprite.sheets={};
+    this.sprite=new Proxy(sprite,{get:(o,k)=>k in o?o[k]:(()=>{})});
+    this.view.addChild(this.sprite);
   }
   cast(){this.castLock=350;}
   attack(){this.castLock=350;}
@@ -27,7 +42,7 @@ class NativeAvatar {
   die(){this.dead=true;}
   revive(){this.dead=false;this.castLock=0;}
 }
-export function nativeTower(doc,cid,seed,map,wave=1,sheets={}){
+export function nativeTower(doc,cid,seed,map,wave=1,sheets={},preset=null){
   ng(1);Fu(doc);
   const char=it(cid);if(!char)throw new Error('missing');
   const texture=Mn.EMPTY;
@@ -44,7 +59,10 @@ export function nativeTower(doc,cid,seed,map,wave=1,sheets={}){
   Is.prototype.setStageMood=()=>{};
   const app={stage:new be,canvas:document.createElement('canvas'),ticker:{add(){},remove(){}},screen:{width:1280,height:720}};
   const events=new Proxy({},{get:()=>()=>{}});
-  const game=e9(app,{},events,{char,seed,wave},events);
+  const hooks=new Proxy({onCleared(next){
+    if(preset)game.nativeFloorClear={next:next+1,cards:structuredClone(game.endless.build),deity:game.runItems.slots.get('deity')?.item??null};
+  }},{get:(o,k)=>k in o?o[k]:()=>{}});
+  const game=e9(app,{},events,{char,seed,wave,preset},hooks);
   return game;
 }
 export function nativeTowerClaim(game){return Og(game.endless);}
@@ -59,5 +77,5 @@ export function nativeTowerFinish(game,doc,cid){
   progress.earned+=claim.points;char.endless=progress;
   for(const loot of game.runLoot)char.inventory.push({...Eh(loot.id,tg(loot.id,loot.quality)),quality:loot.quality,affixes:loot.affixes,ilvl:loot.ilvl,tier:loot.tier,isNew:true});
   for(const card of game.runCards)char.cards[card]=(char.cards[card]??0)+1;
-  io(char);return {doc:Wc(),progress,claim};
+  io(char);return {doc:Wc(),progress,claim,floors:game.nativeFloorClear??null};
 }

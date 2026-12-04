@@ -1,0 +1,26 @@
+{
+  "reviewer": "tower_review",
+  "readOnly": true,
+  "critical": 0,
+  "important": 0,
+  "readyToMerge": true,
+  "closedFindings": [
+    "Native scene/camera/ground/zone/sprite/Canvas contracts",
+    "Canvas constructor own getContext override",
+    "Save failure does not dispatch tower request or overwrite local talents",
+    "Serialized writes and stale revision refresh",
+    "New character cannot forge tower progress",
+    "Floor generation protects reset from late settlement",
+    "Paid reset uses shared transaction boundary",
+    "Real error dialog receives required actions array"
+  ],
+  "independentChecks": [
+    "Latest generated test-tower-client.mjs passed",
+    "Real Ys failure injection: two PUT saves, zero tower requests and zero Qo overwrite",
+    "Read account/run lock order, revision CAS, epoch and prior-run settlement/config refresh"
+  ],
+  "limits": [
+    "Full browser matrices owned by primary agent",
+    "Deployment and HTTPS verified separately"
+  ]
+}

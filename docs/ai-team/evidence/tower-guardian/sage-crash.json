@@ -1,0 +1,39 @@
+{
+  "failure": null,
+  "time": 200.0000000000513,
+  "claim": {
+    "wave": 4,
+    "cleared": 3,
+    "points": 3,
+    "bestWave": 3,
+    "score": 45041
+  },
+  "state": "fight",
+  "failed": null,
+  "casts": [
+    {
+      "id": "atk_rod",
+      "casts": 599
+    },
+    {
+      "id": "fire_wall",
+      "casts": 31
+    },
+    {
+      "id": "earth_spike",
+      "casts": 55
+    },
+    {
+      "id": "heavens_drive",
+      "casts": 33
+    },
+    {
+      "id": "firebolt",
+      "casts": 69
+    },
+    {
+      "id": "coldbolt",
+      "casts": 66
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "progress": {
+    "reached": 4,
+    "best": 3,
+    "earned": 100000003,
+    "spent": 1000000,
+    "ups": {
+      "damage": 100,
+      "crit": 100,
+      "critDmg": 100,
+      "hp": 100,
+      "haste": 100,
+      "cast": 100,
+      "area": 15,
+      "targets": 3,
+      "proj": 5,
+      "regen": 12,
+      "guard": 40
+    },
+    "skills": [
+      "fire_wall",
+      "earth_spike",
+      "heavens_drive",
+      "firebolt",
+      "coldbolt"
+    ]
+  },
+  "rows": [
+    {
+      "character_id": "tower-sage",
+      "wave": 1,
+      "status": {
+        "wave": 4,
+        "score": 58130,
+        "points": 3,
+        "status": "verified",
+        "cleared": 3,
+        "bestWave": 3
+      },
+      "checkpoint": null,
+      "config": null,
+      "packets": 36
+    }
+  ],
+  "errors": []
+}

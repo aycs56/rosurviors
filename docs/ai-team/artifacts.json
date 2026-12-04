@@ -24,7 +24,8 @@
     "extended-jobs-1",
     "extended-gear-1",
     "extended-stages-1",
-    "second-affixes-1"
+    "second-affixes-1",
+    "tower-guardian-1"
   ],
   "artifacts": [
     {
@@ -2690,6 +2691,136 @@
         "probability-mail-admin-2"
       ],
       "protected_reason": "Canonical R53 generation, all 61 actual skill damage, saved reward, browser, legacy replay and production acceptance. No redundant revisions in this lineage."
+    },
+    {
+      "id": "tower-guardian-1",
+      "category": "test",
+      "purpose": "tower-guardian-second-job-and-all-floor-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/tower-guardian.md",
+          "sha256": "ad88bedfc3ccc11efe71d6b3cd78d6de650a40501f1a6b2e39c28b071f7cd76e"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/bosses.json",
+          "sha256": "4f9c356a1a3c36bcc304d0995991f3c49bf669aa0aee86131b5c2efb8d200584"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/browser-default-renderer.json",
+          "sha256": "16feb4a6c7400860c0f3b99ea230f0bb544624ed81467298420702ed87799357"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/browser-floors.json",
+          "sha256": "8d8d8bd0832d848fc5aea87afdd4ca841efdf16fc11f6e322b266bb385956f7c"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/browser-jobs.json",
+          "sha256": "644e5873bd4300c010325a40c0ee82a8b51ae98efc74ff23a7a22274c670a779"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/browser-sage.json",
+          "sha256": "59943db4c43873dcc67184f61d34ceb772620cdb4bf8487057edf2df8c13596d"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/browser-settlement.json",
+          "sha256": "4466d37c28f4b5b43f191b313482ba15c423b4031cd50608319d91afe1a96ff0"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/browser-ui.json",
+          "sha256": "2d46c6ab93bc867593a3ce3fb713d0c37d55f02d51df920cbefe43f24d7706ad"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/browser-wizard.json",
+          "sha256": "2a5c2cc6c94d60f6cb7927f3fd2928b0b2695262d2c9c0269163f0837a9dbaf9"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/cleanup.json",
+          "sha256": "913866dce0d2efa259699d76df383f6404cf14863c4dac4a4e090413d07b390a"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/combat-skills.json",
+          "sha256": "88c0e8f7289359535f3048b6aae436fec1f0266f861cfd27ccc2c0934e962564"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/effects-red.json",
+          "sha256": "8dc61b8fec7e19c3b864c0d3c60ac50008450317c3996ab7081dc01462bb7d4c"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/effects.json",
+          "sha256": "cdc222473761e99cadc55c470b8d0031c1ac388a00dc7ba620768e6e0e2c1685"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/floors-resume.png",
+          "sha256": "a360502e47821f4cb83ea09c7b3272d466294ee4b147331fa9a0a6e82a1b8bad"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/floors-settled.png",
+          "sha256": "47e9cc697c4f7cb7a718f595f8f5a9e72675e440c4ecb1b3d4e3362703a39d52"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/floors.json",
+          "sha256": "281b1c539dbf29354c8b4006262864340bea0927c56361032a40185c456b1624"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/ladder.png",
+          "sha256": "e24484e20e0bf24b8117b9a895de01d6521cf8d4a8659c130caad9020d602deb"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/mobile-skills.png",
+          "sha256": "2e06374a6ba23e187f8222dfa46ceeec3890afbf4a6cbc8a5ec5533c65ff0043"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/production.json",
+          "sha256": "8735a627882c71978ffef5602ffad7d5389e411405c8ea78f8f3d142bee57dd0"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/regressions.json",
+          "sha256": "d6b12baf199300ba5063fddcb6529ff3130cd500c36479e3f71908ff369ae185"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/release-hashes.json",
+          "sha256": "4e73abebcbd6eb5f2aa60cb15fcb42a20830d3a0d9d31f7c4b9f0329b8db96d1"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/review.json",
+          "sha256": "0f923247fb9e2d14c5fc0f53758ceb30bb2256d0c04e8fd6c8eca94d00c11cb0"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/rewards.json",
+          "sha256": "0f9baeff07d7d10332a9f71cb28dc285195a7361470d0c492be93581a6870759"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/sage-crash.json",
+          "sha256": "ac29bd4cdda2547dd825e86473f88850e2c9bd944cf469e140ee04ddf9d7e618"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/sage-live.png",
+          "sha256": "61640d01ec72e675687b2b4beb83f7b6eec66046bfc1e885519159e4f9f6f211"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/sage-settled.png",
+          "sha256": "481c20aae4ae2479513a1fe1c2e4dacdcf409f592fc214be180a45536bfd6f8d"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/sage-skills.png",
+          "sha256": "0022b408216e1b868c277c46ec8dac7d45796ba5d1e1901c9f754abd3f6ea1c5"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/selection.json",
+          "sha256": "72775f46020aa4d33db4214570a73fde6e2d9b9cda7f2569da9d121d04a36748"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian/source-hashes.json",
+          "sha256": "0a112ae8220bdec2fce9d2b73e251ea5b6d95485f5862ba4539561bc6f25bf76"
+        }
+      ],
+      "depends_on": [
+        "second-affixes-1",
+        "extended-stages-1",
+        "all-stage-settlement-1"
+      ],
+      "protected_reason": "R54 native effects, 840 controlled floors, 188 skills, persistence, browser and deployed HTTPS evidence. One unexplained SwiftShader browser exit and policy-blocked scratch cleanup remain explicitly documented."
     }
   ]
 }

@@ -1,0 +1,7602 @@
+{
+  "timeline": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "time": 0.08333333333333333,
+      "wave": 1,
+      "state": "pick",
+      "checks": 0,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 0.49999999999999994,
+      "wave": 1,
+      "state": "pick",
+      "checks": 1,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 1.3833333333333333,
+      "wave": 1,
+      "state": "pick",
+      "checks": 2,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 2.199999999999997,
+      "wave": 1,
+      "state": "intro",
+      "checks": 4,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 3.2833333333333266,
+      "wave": 1,
+      "state": "intro",
+      "checks": 6,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 4.416666666666656,
+      "wave": 1,
+      "state": "intro",
+      "checks": 8,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 5.499999999999986,
+      "wave": 1,
+      "state": "intro",
+      "checks": 11,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 6.5333333333333155,
+      "wave": 1,
+      "state": "fight",
+      "checks": 13,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 7.583333333333312,
+      "wave": 1,
+      "state": "fight",
+      "checks": 15,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 8.65000000000001,
+      "wave": 1,
+      "state": "fight",
+      "checks": 17,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 9.566666666666721,
+      "wave": 1,
+      "state": "fight",
+      "checks": 19,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 1
+        },
+        {
+          "id": "coldbolt",
+          "casts": 1
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "time": 10.566666666666771,
+      "wave": 1,
+      "state": "fight",
+      "checks": 21,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 1
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 1
+        },
+        {
+          "id": "firebolt",
+          "casts": 1
+        },
+        {
+          "id": "coldbolt",
+          "casts": 1
+        },
+        {
+          "id": "lightning",
+          "casts": 1
+        }
+      ]
+    },
+    {
+      "time": 11.416666666666814,
+      "wave": 1,
+      "state": "fight",
+      "checks": 22,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 2
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 1
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 1
+        },
+        {
+          "id": "firebolt",
+          "casts": 1
+        },
+        {
+          "id": "coldbolt",
+          "casts": 1
+        },
+        {
+          "id": "lightning",
+          "casts": 1
+        }
+      ]
+    },
+    {
+      "time": 12.000000000000176,
+      "wave": 1,
+      "state": "fight",
+      "checks": 24,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 4
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 1
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 1
+        },
+        {
+          "id": "firebolt",
+          "casts": 2
+        },
+        {
+          "id": "coldbolt",
+          "casts": 1
+        },
+        {
+          "id": "lightning",
+          "casts": 1
+        }
+      ]
+    },
+    {
+      "time": 12.5000000000002,
+      "wave": 1,
+      "state": "fight",
+      "checks": 25,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 6
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 1
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 1
+        },
+        {
+          "id": "firebolt",
+          "casts": 2
+        },
+        {
+          "id": "coldbolt",
+          "casts": 2
+        },
+        {
+          "id": "lightning",
+          "casts": 1
+        }
+      ]
+    },
+    {
+      "time": 13.083333333333563,
+      "wave": 1,
+      "state": "fight",
+      "checks": 26,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 8
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 1
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 1
+        },
+        {
+          "id": "firebolt",
+          "casts": 2
+        },
+        {
+          "id": "coldbolt",
+          "casts": 2
+        },
+        {
+          "id": "lightning",
+          "casts": 2
+        }
+      ]
+    },
+    {
+      "time": 13.750000000000263,
+      "wave": 1,
+      "state": "fight",
+      "checks": 27,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 11
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 1
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 1
+        },
+        {
+          "id": "firebolt",
+          "casts": 2
+        },
+        {
+          "id": "coldbolt",
+          "casts": 2
+        },
+        {
+          "id": "lightning",
+          "casts": 2
+        }
+      ]
+    },
+    {
+      "time": 14.600000000000305,
+      "wave": 1,
+      "state": "fight",
+      "checks": 29,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 14
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 1
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 1
+        },
+        {
+          "id": "firebolt",
+          "casts": 3
+        },
+        {
+          "id": "coldbolt",
+          "casts": 2
+        },
+        {
+          "id": "lightning",
+          "casts": 2
+        }
+      ]
+    },
+    {
+      "time": 15.516666666667017,
+      "wave": 1,
+      "state": "fight",
+      "checks": 31,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 17
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 1
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 2
+        },
+        {
+          "id": "firebolt",
+          "casts": 3
+        },
+        {
+          "id": "coldbolt",
+          "casts": 3
+        },
+        {
+          "id": "lightning",
+          "casts": 2
+        }
+      ]
+    },
+    {
+      "time": 16.48333333333368,
+      "wave": 1,
+      "state": "fight",
+      "checks": 32,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 20
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 2
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 2
+        },
+        {
+          "id": "firebolt",
+          "casts": 3
+        },
+        {
+          "id": "coldbolt",
+          "casts": 3
+        },
+        {
+          "id": "lightning",
+          "casts": 3
+        }
+      ]
+    },
+    {
+      "time": 17.53333333333362,
+      "wave": 1,
+      "state": "fight",
+      "checks": 35,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 24
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 2
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 2
+        },
+        {
+          "id": "firebolt",
+          "casts": 4
+        },
+        {
+          "id": "coldbolt",
+          "casts": 4
+        },
+        {
+          "id": "lightning",
+          "casts": 3
+        }
+      ]
+    },
+    {
+      "time": 18.35000000000024,
+      "wave": 1,
+      "state": "fight",
+      "checks": 36,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 27
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 2
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 2
+        },
+        {
+          "id": "firebolt",
+          "casts": 4
+        },
+        {
+          "id": "coldbolt",
+          "casts": 4
+        },
+        {
+          "id": "lightning",
+          "casts": 3
+        }
+      ]
+    },
+    {
+      "time": 18.93333333333354,
+      "wave": 1,
+      "state": "fight",
+      "checks": 37,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 29
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 2
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 2
+        },
+        {
+          "id": "firebolt",
+          "casts": 4
+        },
+        {
+          "id": "coldbolt",
+          "casts": 4
+        },
+        {
+          "id": "lightning",
+          "casts": 3
+        }
+      ]
+    },
+    {
+      "time": 19.75000000000016,
+      "wave": 1,
+      "state": "fight",
+      "checks": 39,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 32
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 2
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 3
+        },
+        {
+          "id": "firebolt",
+          "casts": 5
+        },
+        {
+          "id": "coldbolt",
+          "casts": 4
+        },
+        {
+          "id": "lightning",
+          "casts": 4
+        }
+      ]
+    },
+    {
+      "time": 20.750000000000103,
+      "wave": 1,
+      "state": "fight",
+      "checks": 41,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 35
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 2
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 3
+        },
+        {
+          "id": "firebolt",
+          "casts": 5
+        },
+        {
+          "id": "coldbolt",
+          "casts": 5
+        },
+        {
+          "id": "lightning",
+          "casts": 4
+        }
+      ]
+    },
+    {
+      "time": 21.516666666666726,
+      "wave": 1,
+      "state": "fight",
+      "checks": 43,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 38
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 2
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 3
+        },
+        {
+          "id": "firebolt",
+          "casts": 5
+        },
+        {
+          "id": "coldbolt",
+          "casts": 5
+        },
+        {
+          "id": "lightning",
+          "casts": 4
+        }
+      ]
+    },
+    {
+      "time": 22.533333333333335,
+      "wave": 1,
+      "state": "fight",
+      "checks": 45,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 42
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 3
+        },
+        {
+          "id": "firebolt",
+          "casts": 6
+        },
+        {
+          "id": "coldbolt",
+          "casts": 6
+        },
+        {
+          "id": "lightning",
+          "casts": 5
+        }
+      ]
+    },
+    {
+      "time": 23.416666666666618,
+      "wave": 1,
+      "state": "fight",
+      "checks": 46,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 45
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 3
+        },
+        {
+          "id": "firebolt",
+          "casts": 6
+        },
+        {
+          "id": "coldbolt",
+          "casts": 6
+        },
+        {
+          "id": "lightning",
+          "casts": 5
+        }
+      ]
+    },
+    {
+      "time": 24.06666666666658,
+      "wave": 1,
+      "state": "fight",
+      "checks": 48,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 47
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 4
+        },
+        {
+          "id": "firebolt",
+          "casts": 6
+        },
+        {
+          "id": "coldbolt",
+          "casts": 6
+        },
+        {
+          "id": "lightning",
+          "casts": 5
+        }
+      ]
+    },
+    {
+      "time": 24.399999999999896,
+      "wave": 1,
+      "state": "fight",
+      "checks": 48,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 48
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 4
+        },
+        {
+          "id": "firebolt",
+          "casts": 7
+        },
+        {
+          "id": "coldbolt",
+          "casts": 6
+        },
+        {
+          "id": "lightning",
+          "casts": 5
+        }
+      ]
+    },
+    {
+      "time": 25.149999999999853,
+      "wave": 1,
+      "state": "fight",
+      "checks": 50,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 51
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 4
+        },
+        {
+          "id": "firebolt",
+          "casts": 7
+        },
+        {
+          "id": "coldbolt",
+          "casts": 7
+        },
+        {
+          "id": "lightning",
+          "casts": 5
+        }
+      ]
+    },
+    {
+      "time": 25.849999999999813,
+      "wave": 1,
+      "state": "fight",
+      "checks": 51,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 53
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 4
+        },
+        {
+          "id": "firebolt",
+          "casts": 7
+        },
+        {
+          "id": "coldbolt",
+          "casts": 7
+        },
+        {
+          "id": "lightning",
+          "casts": 6
+        }
+      ]
+    },
+    {
+      "time": 26.0999999999998,
+      "wave": 1,
+      "state": "fight",
+      "checks": 52,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 54
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 4
+        },
+        {
+          "id": "firebolt",
+          "casts": 7
+        },
+        {
+          "id": "coldbolt",
+          "casts": 7
+        },
+        {
+          "id": "lightning",
+          "casts": 6
+        }
+      ]
+    },
+    {
+      "time": 26.349999999999785,
+      "wave": 1,
+      "state": "fight",
+      "checks": 52,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 55
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 4
+        },
+        {
+          "id": "firebolt",
+          "casts": 7
+        },
+        {
+          "id": "coldbolt",
+          "casts": 7
+        },
+        {
+          "id": "lightning",
+          "casts": 6
+        }
+      ]
+    },
+    {
+      "time": 26.6833333333331,
+      "wave": 1,
+      "state": "fight",
+      "checks": 53,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 56
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 4
+        },
+        {
+          "id": "firebolt",
+          "casts": 7
+        },
+        {
+          "id": "coldbolt",
+          "casts": 7
+        },
+        {
+          "id": "lightning",
+          "casts": 6
+        }
+      ]
+    },
+    {
+      "time": 27.099999999999742,
+      "wave": 1,
+      "state": "fight",
+      "checks": 54,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 58
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 4
+        },
+        {
+          "id": "firebolt",
+          "casts": 8
+        },
+        {
+          "id": "coldbolt",
+          "casts": 7
+        },
+        {
+          "id": "lightning",
+          "casts": 6
+        }
+      ]
+    },
+    {
+      "time": 27.599999999999714,
+      "wave": 1,
+      "state": "fight",
+      "checks": 55,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 59
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 4
+        },
+        {
+          "id": "firebolt",
+          "casts": 8
+        },
+        {
+          "id": "coldbolt",
+          "casts": 7
+        },
+        {
+          "id": "lightning",
+          "casts": 6
+        }
+      ]
+    },
+    {
+      "time": 28.016666666666357,
+      "wave": 1,
+      "state": "fight",
+      "checks": 56,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 61
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 3
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 4
+        },
+        {
+          "id": "firebolt",
+          "casts": 8
+        },
+        {
+          "id": "coldbolt",
+          "casts": 8
+        },
+        {
+          "id": "lightning",
+          "casts": 6
+        }
+      ]
+    },
+    {
+      "time": 28.516666666666328,
+      "wave": 1,
+      "state": "fight",
+      "checks": 57,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 63
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 8
+        },
+        {
+          "id": "coldbolt",
+          "casts": 8
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 29.0166666666663,
+      "wave": 1,
+      "state": "fight",
+      "checks": 58,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 64
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 8
+        },
+        {
+          "id": "coldbolt",
+          "casts": 8
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 29.433333333332943,
+      "wave": 1,
+      "state": "fight",
+      "checks": 58,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 66
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 8
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 29.766666666666257,
+      "wave": 1,
+      "state": "fight",
+      "checks": 59,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 67
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 8
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 30.016666666666243,
+      "wave": 1,
+      "state": "fight",
+      "checks": 60,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 68
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 8
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 30.26666666666623,
+      "wave": 1,
+      "state": "fight",
+      "checks": 60,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 69
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 30.433333333332886,
+      "wave": 1,
+      "state": "fight",
+      "checks": 60,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 69
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 30.599999999999543,
+      "wave": 1,
+      "state": "fight",
+      "checks": 61,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 70
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 30.7666666666662,
+      "wave": 1,
+      "state": "fight",
+      "checks": 61,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 71
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 30.933333333332858,
+      "wave": 1,
+      "state": "fight",
+      "checks": 61,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 71
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 31.099999999999515,
+      "wave": 1,
+      "state": "fight",
+      "checks": 62,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 72
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 31.183333333332843,
+      "wave": 1,
+      "state": "fight",
+      "checks": 62,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 72
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 31.3499999999995,
+      "wave": 1,
+      "state": "fight",
+      "checks": 62,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 73
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 31.516666666666158,
+      "wave": 1,
+      "state": "fight",
+      "checks": 63,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 73
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 7
+        }
+      ]
+    },
+    {
+      "time": 31.766666666666143,
+      "wave": 1,
+      "state": "fight",
+      "checks": 63,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 74
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 9
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 31.9333333333328,
+      "wave": 1,
+      "state": "fight",
+      "checks": 63,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 75
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 32.09999999999946,
+      "wave": 1,
+      "state": "fight",
+      "checks": 64,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 75
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 32.34999999999945,
+      "wave": 1,
+      "state": "fight",
+      "checks": 64,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 76
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 5
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 32.516666666666104,
+      "wave": 1,
+      "state": "fight",
+      "checks": 65,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 77
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 32.68333333333276,
+      "wave": 1,
+      "state": "fight",
+      "checks": 65,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 77
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 9
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 32.84999999999942,
+      "wave": 1,
+      "state": "fight",
+      "checks": 65,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 78
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 33.016666666666076,
+      "wave": 1,
+      "state": "fight",
+      "checks": 66,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 79
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 33.26666666666606,
+      "wave": 1,
+      "state": "fight",
+      "checks": 66,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 79
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 33.43333333333272,
+      "wave": 1,
+      "state": "fight",
+      "checks": 66,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 80
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 33.599999999999376,
+      "wave": 1,
+      "state": "fight",
+      "checks": 67,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 81
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 33.76666666666603,
+      "wave": 1,
+      "state": "fight",
+      "checks": 67,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 81
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 33.93333333333269,
+      "wave": 1,
+      "state": "fight",
+      "checks": 67,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 82
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 34.09999999999935,
+      "wave": 1,
+      "state": "fight",
+      "checks": 68,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 82
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 4
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 10
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 34.34999999999933,
+      "wave": 1,
+      "state": "fight",
+      "checks": 68,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 83
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 34.51666666666599,
+      "wave": 1,
+      "state": "fight",
+      "checks": 69,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 84
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 8
+        }
+      ]
+    },
+    {
+      "time": 34.68333333333265,
+      "wave": 1,
+      "state": "fight",
+      "checks": 69,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 84
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 34.933333333332634,
+      "wave": 1,
+      "state": "fight",
+      "checks": 69,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 85
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 35.09999999999929,
+      "wave": 1,
+      "state": "fight",
+      "checks": 70,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 86
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 35.26666666666595,
+      "wave": 1,
+      "state": "fight",
+      "checks": 70,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 86
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 10
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 35.433333333332605,
+      "wave": 1,
+      "state": "fight",
+      "checks": 70,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 87
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 35.68333333333259,
+      "wave": 1,
+      "state": "fight",
+      "checks": 71,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 88
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 35.84999999999925,
+      "wave": 1,
+      "state": "fight",
+      "checks": 71,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 89
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 36.016666666665905,
+      "wave": 1,
+      "state": "fight",
+      "checks": 72,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 89
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 36.18333333333256,
+      "wave": 1,
+      "state": "fight",
+      "checks": 72,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 90
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 36.34999999999922,
+      "wave": 1,
+      "state": "fight",
+      "checks": 72,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 90
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 36.51666666666588,
+      "wave": 1,
+      "state": "fight",
+      "checks": 73,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 91
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 36.76666666666586,
+      "wave": 1,
+      "state": "fight",
+      "checks": 73,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 92
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 6
+        },
+        {
+          "id": "firebolt",
+          "casts": 11
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 36.93333333333252,
+      "wave": 1,
+      "state": "fight",
+      "checks": 73,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 92
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 37.09999999999918,
+      "wave": 1,
+      "state": "fight",
+      "checks": 74,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 93
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 37.266666666665834,
+      "wave": 1,
+      "state": "fight",
+      "checks": 74,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 94
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 37.43333333333249,
+      "wave": 1,
+      "state": "fight",
+      "checks": 74,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 94
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 37.68333333333248,
+      "wave": 1,
+      "state": "fight",
+      "checks": 75,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 95
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 9
+        }
+      ]
+    },
+    {
+      "time": 37.849999999999135,
+      "wave": 1,
+      "state": "fight",
+      "checks": 75,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 96
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 11
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 38.01666666666579,
+      "wave": 1,
+      "state": "fight",
+      "checks": 76,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 96
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 38.18333333333245,
+      "wave": 1,
+      "state": "fight",
+      "checks": 76,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 97
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 38.349999999999106,
+      "wave": 1,
+      "state": "fight",
+      "checks": 76,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 97
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 38.59999999999909,
+      "wave": 1,
+      "state": "fight",
+      "checks": 77,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 98
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 38.76666666666575,
+      "wave": 1,
+      "state": "fight",
+      "checks": 77,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 99
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 38.933333333332406,
+      "wave": 1,
+      "state": "fight",
+      "checks": 77,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 99
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 39.09999999999906,
+      "wave": 1,
+      "state": "fight",
+      "checks": 78,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 100
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 12
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 39.34999999999905,
+      "wave": 1,
+      "state": "fight",
+      "checks": 78,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 101
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 39.51666666666571,
+      "wave": 1,
+      "state": "fight",
+      "checks": 79,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 101
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 39.683333333332364,
+      "wave": 1,
+      "state": "fight",
+      "checks": 79,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 102
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 39.84999999999902,
+      "wave": 1,
+      "state": "fight",
+      "checks": 79,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 103
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 5
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 40.09999999999901,
+      "wave": 1,
+      "state": "fight",
+      "checks": 80,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 104
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 40.266666666665664,
+      "wave": 1,
+      "state": "fight",
+      "checks": 80,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 104
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 40.43333333333232,
+      "wave": 1,
+      "state": "fight",
+      "checks": 80,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 105
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 12
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 40.68333333333231,
+      "wave": 1,
+      "state": "fight",
+      "checks": 81,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 106
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 40.849999999998964,
+      "wave": 1,
+      "state": "fight",
+      "checks": 81,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 106
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 10
+        }
+      ]
+    },
+    {
+      "time": 41.01666666666562,
+      "wave": 1,
+      "state": "fight",
+      "checks": 82,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 107
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 41.26666666666561,
+      "wave": 1,
+      "state": "fight",
+      "checks": 82,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 108
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 7
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 41.433333333332264,
+      "wave": 1,
+      "state": "fight",
+      "checks": 82,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 108
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 41.68333333333225,
+      "wave": 1,
+      "state": "fight",
+      "checks": 83,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 109
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 13
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 41.84999999999891,
+      "wave": 1,
+      "state": "fight",
+      "checks": 83,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 110
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 42.016666666665564,
+      "wave": 1,
+      "state": "fight",
+      "checks": 84,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 110
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 42.18333333333222,
+      "wave": 1,
+      "state": "fight",
+      "checks": 84,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 111
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 42.34999999999888,
+      "wave": 1,
+      "state": "fight",
+      "checks": 84,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 111
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 42.516666666665536,
+      "wave": 1,
+      "state": "fight",
+      "checks": 85,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 112
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 42.68333333333219,
+      "wave": 1,
+      "state": "fight",
+      "checks": 85,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 113
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 42.93333333333218,
+      "wave": 1,
+      "state": "fight",
+      "checks": 85,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 114
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 43.099999999998836,
+      "wave": 1,
+      "state": "fight",
+      "checks": 86,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 114
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 13
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 43.26666666666549,
+      "wave": 1,
+      "state": "fight",
+      "checks": 86,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 115
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 43.51666666666548,
+      "wave": 1,
+      "state": "fight",
+      "checks": 87,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 116
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 43.683333333332136,
+      "wave": 1,
+      "state": "fight",
+      "checks": 87,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 116
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 43.93333333333212,
+      "wave": 1,
+      "state": "fight",
+      "checks": 87,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 117
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 11
+        }
+      ]
+    },
+    {
+      "time": 44.09999999999878,
+      "wave": 1,
+      "state": "fight",
+      "checks": 88,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 118
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 14
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 44.349999999998765,
+      "wave": 1,
+      "state": "fight",
+      "checks": 88,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 119
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 44.51666666666542,
+      "wave": 1,
+      "state": "fight",
+      "checks": 89,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 119
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 44.68333333333208,
+      "wave": 1,
+      "state": "fight",
+      "checks": 89,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 120
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 44.933333333332065,
+      "wave": 1,
+      "state": "fight",
+      "checks": 89,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 121
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 45.09999999999872,
+      "wave": 1,
+      "state": "fight",
+      "checks": 90,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 121
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 45.34999999999871,
+      "wave": 1,
+      "state": "fight",
+      "checks": 90,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 122
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 45.516666666665365,
+      "wave": 1,
+      "state": "fight",
+      "checks": 91,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 123
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 8
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 45.76666666666535,
+      "wave": 1,
+      "state": "fight",
+      "checks": 91,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 124
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 6
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 14
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 46.01666666666534,
+      "wave": 1,
+      "state": "fight",
+      "checks": 92,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 124
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 46.183333333331994,
+      "wave": 1,
+      "state": "fight",
+      "checks": 92,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 125
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 46.34999999999865,
+      "wave": 1,
+      "state": "fight",
+      "checks": 92,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 126
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 46.59999999999864,
+      "wave": 1,
+      "state": "fight",
+      "checks": 93,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 126
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 46.766666666665294,
+      "wave": 1,
+      "state": "fight",
+      "checks": 93,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 127
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 15
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 47.01666666666528,
+      "wave": 1,
+      "state": "fight",
+      "checks": 94,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 128
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 47.18333333333194,
+      "wave": 1,
+      "state": "fight",
+      "checks": 94,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 129
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 12
+        }
+      ]
+    },
+    {
+      "time": 47.349999999998595,
+      "wave": 1,
+      "state": "fight",
+      "checks": 94,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 129
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 47.51666666666525,
+      "wave": 1,
+      "state": "fight",
+      "checks": 95,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 130
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 47.68333333333191,
+      "wave": 1,
+      "state": "fight",
+      "checks": 95,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 130
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 47.849999999998566,
+      "wave": 1,
+      "state": "fight",
+      "checks": 95,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 131
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 48.01666666666522,
+      "wave": 1,
+      "state": "fight",
+      "checks": 96,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 131
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 48.18333333333188,
+      "wave": 1,
+      "state": "fight",
+      "checks": 96,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 132
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 48.34999999999854,
+      "wave": 1,
+      "state": "fight",
+      "checks": 96,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 133
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 15
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 48.516666666665195,
+      "wave": 1,
+      "state": "fight",
+      "checks": 97,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 133
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 48.76666666666518,
+      "wave": 1,
+      "state": "fight",
+      "checks": 97,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 134
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 48.93333333333184,
+      "wave": 1,
+      "state": "fight",
+      "checks": 97,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 135
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 49.099999999998495,
+      "wave": 1,
+      "state": "fight",
+      "checks": 98,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 135
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 49.26666666666515,
+      "wave": 1,
+      "state": "fight",
+      "checks": 98,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 136
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 16
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 49.43333333333181,
+      "wave": 1,
+      "state": "fight",
+      "checks": 98,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 136
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 17
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 49.683333333331795,
+      "wave": 1,
+      "state": "fight",
+      "checks": 99,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 137
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 17
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 49.84999999999845,
+      "wave": 1,
+      "state": "fight",
+      "checks": 99,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 138
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 17
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 50.09999999999844,
+      "wave": 1,
+      "state": "fight",
+      "checks": 100,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 139
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 9
+        },
+        {
+          "id": "firebolt",
+          "casts": 17
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 50.266666666665095,
+      "wave": 1,
+      "state": "fight",
+      "checks": 100,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 139
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 17
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 13
+        }
+      ]
+    },
+    {
+      "time": 50.51666666666508,
+      "wave": 1,
+      "state": "fight",
+      "checks": 101,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 140
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 17
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 50.76666666666507,
+      "wave": 1,
+      "state": "fight",
+      "checks": 101,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 141
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 17
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 50.933333333331724,
+      "wave": 1,
+      "state": "fight",
+      "checks": 101,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 142
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 17
+        },
+        {
+          "id": "coldbolt",
+          "casts": 16
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 51.09999999999838,
+      "wave": 1,
+      "state": "fight",
+      "checks": 102,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 142
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 7
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 17
+        },
+        {
+          "id": "coldbolt",
+          "casts": 17
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 52.099999999998325,
+      "wave": 1,
+      "state": "fight",
+      "checks": 104,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 146
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 17
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 52.26666666666498,
+      "wave": 1,
+      "state": "fight",
+      "checks": 104,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 146
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 17
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 52.51666666666497,
+      "wave": 1,
+      "state": "fight",
+      "checks": 105,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 147
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 17
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 52.76666666666495,
+      "wave": 1,
+      "state": "fight",
+      "checks": 105,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 148
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 17
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 52.93333333333161,
+      "wave": 1,
+      "state": "fight",
+      "checks": 105,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 149
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 17
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 53.09999999999827,
+      "wave": 1,
+      "state": "fight",
+      "checks": 106,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 149
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 17
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 53.34999999999825,
+      "wave": 1,
+      "state": "fight",
+      "checks": 106,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 150
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 17
+        },
+        {
+          "id": "lightning",
+          "casts": 14
+        }
+      ]
+    },
+    {
+      "time": 53.51666666666491,
+      "wave": 1,
+      "state": "fight",
+      "checks": 107,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 151
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 17
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 53.68333333333157,
+      "wave": 1,
+      "state": "fight",
+      "checks": 107,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 151
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 53.849999999998225,
+      "wave": 1,
+      "state": "fight",
+      "checks": 107,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 152
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 54.01666666666488,
+      "wave": 1,
+      "state": "fight",
+      "checks": 108,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 153
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 54.18333333333154,
+      "wave": 1,
+      "state": "fight",
+      "checks": 108,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 153
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 18
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 54.3499999999982,
+      "wave": 1,
+      "state": "fight",
+      "checks": 108,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 154
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 10
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 54.59999999999818,
+      "wave": 1,
+      "state": "fight",
+      "checks": 109,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 155
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 54.76666666666484,
+      "wave": 1,
+      "state": "fight",
+      "checks": 109,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 155
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 54.9333333333315,
+      "wave": 1,
+      "state": "fight",
+      "checks": 109,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 156
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 55.099999999998154,
+      "wave": 1,
+      "state": "fight",
+      "checks": 110,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 156
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 55.26666666666481,
+      "wave": 1,
+      "state": "fight",
+      "checks": 110,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 157
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 55.5166666666648,
+      "wave": 1,
+      "state": "fight",
+      "checks": 111,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 158
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 55.683333333331454,
+      "wave": 1,
+      "state": "fight",
+      "checks": 111,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 159
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 55.93333333333144,
+      "wave": 1,
+      "state": "fight",
+      "checks": 111,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 159
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 56.0999999999981,
+      "wave": 1,
+      "state": "fight",
+      "checks": 112,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 160
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 18
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 56.266666666664754,
+      "wave": 1,
+      "state": "fight",
+      "checks": 112,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 161
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 56.51666666666474,
+      "wave": 1,
+      "state": "fight",
+      "checks": 113,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 161
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 15
+        }
+      ]
+    },
+    {
+      "time": 56.6833333333314,
+      "wave": 1,
+      "state": "fight",
+      "checks": 113,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 162
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 19
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 56.849999999998055,
+      "wave": 1,
+      "state": "fight",
+      "checks": 113,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 163
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 57.09999999999804,
+      "wave": 1,
+      "state": "fight",
+      "checks": 114,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 164
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 57.2666666666647,
+      "wave": 1,
+      "state": "fight",
+      "checks": 114,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 164
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 57.433333333331355,
+      "wave": 1,
+      "state": "fight",
+      "checks": 114,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 165
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 57.68333333333134,
+      "wave": 1,
+      "state": "fight",
+      "checks": 115,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 166
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 57.849999999998,
+      "wave": 1,
+      "state": "fight",
+      "checks": 115,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 166
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 8
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 58.016666666664655,
+      "wave": 1,
+      "state": "fight",
+      "checks": 116,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 167
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 58.26666666666464,
+      "wave": 1,
+      "state": "fight",
+      "checks": 116,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 168
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 58.4333333333313,
+      "wave": 1,
+      "state": "fight",
+      "checks": 116,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 168
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 58.599999999997955,
+      "wave": 1,
+      "state": "fight",
+      "checks": 117,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 169
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 58.76666666666461,
+      "wave": 1,
+      "state": "fight",
+      "checks": 117,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 169
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 11
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 19
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 59.0166666666646,
+      "wave": 1,
+      "state": "fight",
+      "checks": 118,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 170
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 59.183333333331255,
+      "wave": 1,
+      "state": "fight",
+      "checks": 118,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 171
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 20
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 59.43333333333124,
+      "wave": 1,
+      "state": "fight",
+      "checks": 118,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 172
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 59.5999999999979,
+      "wave": 1,
+      "state": "fight",
+      "checks": 119,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 172
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 16
+        }
+      ]
+    },
+    {
+      "time": 59.766666666664555,
+      "wave": 1,
+      "state": "fight",
+      "checks": 119,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 173
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 60.01666666666454,
+      "wave": 1,
+      "state": "fight",
+      "checks": 120,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 174
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 60.1833333333312,
+      "wave": 1,
+      "state": "fight",
+      "checks": 120,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 174
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 60.349999999997856,
+      "wave": 1,
+      "state": "fight",
+      "checks": 120,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 175
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 60.51666666666451,
+      "wave": 1,
+      "state": "fight",
+      "checks": 121,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 176
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 60.7666666666645,
+      "wave": 1,
+      "state": "fight",
+      "checks": 121,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 176
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 60.933333333331156,
+      "wave": 1,
+      "state": "fight",
+      "checks": 121,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 177
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 61.18333333333114,
+      "wave": 1,
+      "state": "fight",
+      "checks": 122,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 178
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 61.3499999999978,
+      "wave": 1,
+      "state": "fight",
+      "checks": 122,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 179
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 20
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 61.516666666664456,
+      "wave": 1,
+      "state": "fight",
+      "checks": 123,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 179
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 61.68333333333111,
+      "wave": 1,
+      "state": "fight",
+      "checks": 123,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 180
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 21
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 61.9333333333311,
+      "wave": 1,
+      "state": "fight",
+      "checks": 123,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 181
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 62.099999999997756,
+      "wave": 1,
+      "state": "fight",
+      "checks": 124,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 181
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 62.34999999999774,
+      "wave": 1,
+      "state": "fight",
+      "checks": 124,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 182
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 62.5166666666644,
+      "wave": 1,
+      "state": "fight",
+      "checks": 125,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 183
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 62.766666666664385,
+      "wave": 1,
+      "state": "fight",
+      "checks": 125,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 184
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 17
+        }
+      ]
+    },
+    {
+      "time": 62.93333333333104,
+      "wave": 1,
+      "state": "fight",
+      "checks": 125,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 184
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 63.18333333333103,
+      "wave": 1,
+      "state": "fight",
+      "checks": 126,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 185
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 63.349999999997685,
+      "wave": 1,
+      "state": "fight",
+      "checks": 126,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 186
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 12
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 63.51666666666434,
+      "wave": 1,
+      "state": "fight",
+      "checks": 127,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 186
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 63.76666666666433,
+      "wave": 1,
+      "state": "fight",
+      "checks": 127,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 187
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 9
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 63.933333333330985,
+      "wave": 1,
+      "state": "fight",
+      "checks": 127,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 188
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 21
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 64.18333333333098,
+      "wave": 1,
+      "state": "fight",
+      "checks": 128,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 189
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 22
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 64.34999999999764,
+      "wave": 1,
+      "state": "fight",
+      "checks": 128,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 189
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 64.59999999999762,
+      "wave": 1,
+      "state": "fight",
+      "checks": 129,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 190
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 64.76666666666428,
+      "wave": 1,
+      "state": "fight",
+      "checks": 129,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 191
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 65.01666666666426,
+      "wave": 1,
+      "state": "fight",
+      "checks": 130,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 191
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 65.18333333333092,
+      "wave": 1,
+      "state": "fight",
+      "checks": 130,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 192
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 65.4333333333309,
+      "wave": 1,
+      "state": "fight",
+      "checks": 130,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 193
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 65.59999999999756,
+      "wave": 1,
+      "state": "fight",
+      "checks": 131,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 194
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 65.76666666666422,
+      "wave": 1,
+      "state": "fight",
+      "checks": 131,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 194
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 18
+        }
+      ]
+    },
+    {
+      "time": 66.01666666666421,
+      "wave": 1,
+      "state": "fight",
+      "checks": 132,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 195
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 19
+        }
+      ]
+    },
+    {
+      "time": 66.18333333333086,
+      "wave": 2,
+      "state": "pick",
+      "checks": 132,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 195
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 19
+        }
+      ]
+    },
+    {
+      "time": 66.34999999999752,
+      "wave": 2,
+      "state": "pick",
+      "checks": 132,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 195
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 19
+        }
+      ]
+    },
+    {
+      "time": 66.51666666666418,
+      "wave": 2,
+      "state": "rest",
+      "checks": 133,
+      "failed": null,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 195
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 10
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 13
+        },
+        {
+          "id": "firebolt",
+          "casts": 23
+        },
+        {
+          "id": "coldbolt",
+          "casts": 22
+        },
+        {
+          "id": "lightning",
+          "casts": 19
+        }
+      ]
+    }
+  ],
+  "done": true,
+  "error": null
+}

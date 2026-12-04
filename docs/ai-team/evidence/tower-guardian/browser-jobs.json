@@ -1,0 +1,552 @@
+{
+  "rows": [
+    {
+      "job": "knight",
+      "selected": [
+        "brandish_spear",
+        "charge_attack",
+        "bash",
+        "magnum",
+        "sword_dance"
+      ],
+      "time": 10.266666666666756,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_sword",
+          "casts": 0
+        },
+        {
+          "id": "brandish_spear",
+          "casts": 0
+        },
+        {
+          "id": "charge_attack",
+          "casts": 0
+        },
+        {
+          "id": "bash",
+          "casts": 0
+        },
+        {
+          "id": "magnum",
+          "casts": 0
+        },
+        {
+          "id": "sword_dance",
+          "casts": 0
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "crusader",
+      "selected": [
+        "spear_quicken",
+        "bash",
+        "magnum",
+        "sword_dance",
+        "provoke"
+      ],
+      "time": 10.400000000000096,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_sword",
+          "casts": 0
+        },
+        {
+          "id": "spear_quicken",
+          "casts": 0
+        },
+        {
+          "id": "bash",
+          "casts": 0
+        },
+        {
+          "id": "magnum",
+          "casts": 0
+        },
+        {
+          "id": "sword_dance",
+          "casts": 0
+        },
+        {
+          "id": "provoke",
+          "casts": 0
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "wizard",
+      "selected": [
+        "meteor_storm",
+        "fire_pillar",
+        "firebolt",
+        "coldbolt",
+        "lightning"
+      ],
+      "time": 10.466666666666766,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "meteor_storm",
+          "casts": 0
+        },
+        {
+          "id": "fire_pillar",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 1
+        },
+        {
+          "id": "coldbolt",
+          "casts": 1
+        },
+        {
+          "id": "lightning",
+          "casts": 1
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "sage",
+      "selected": [
+        "earth_spike",
+        "heavens_drive",
+        "firebolt",
+        "coldbolt",
+        "lightning"
+      ],
+      "time": 10.416666666666764,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "earth_spike",
+          "casts": 0
+        },
+        {
+          "id": "heavens_drive",
+          "casts": 0
+        },
+        {
+          "id": "firebolt",
+          "casts": 0
+        },
+        {
+          "id": "coldbolt",
+          "casts": 0
+        },
+        {
+          "id": "lightning",
+          "casts": 0
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "hunter",
+      "selected": [
+        "blitz_beat",
+        "detecting",
+        "double_strafe",
+        "arrow_shower",
+        "arrow_rain"
+      ],
+      "time": 10.233333333333421,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_bow",
+          "casts": 0
+        },
+        {
+          "id": "blitz_beat",
+          "casts": 0
+        },
+        {
+          "id": "detecting",
+          "casts": 1
+        },
+        {
+          "id": "double_strafe",
+          "casts": 0
+        },
+        {
+          "id": "arrow_shower",
+          "casts": 0
+        },
+        {
+          "id": "arrow_rain",
+          "casts": 1
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "bard",
+      "selected": [
+        "arrow_vulcan",
+        "dissonance",
+        "double_strafe",
+        "arrow_shower",
+        "arrow_rain"
+      ],
+      "time": 10.500000000000101,
+      "checks": 21,
+      "casts": [
+        {
+          "id": "atk_bow",
+          "casts": 0
+        },
+        {
+          "id": "arrow_vulcan",
+          "casts": 0
+        },
+        {
+          "id": "dissonance",
+          "casts": 0
+        },
+        {
+          "id": "double_strafe",
+          "casts": 0
+        },
+        {
+          "id": "arrow_shower",
+          "casts": 0
+        },
+        {
+          "id": "arrow_rain",
+          "casts": 1
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "priest",
+      "selected": [
+        "sanctuary",
+        "safety_wall",
+        "heal",
+        "holy_light",
+        "ruwach"
+      ],
+      "time": 10.166666666666751,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_blunt",
+          "casts": 0
+        },
+        {
+          "id": "sanctuary",
+          "casts": 0
+        },
+        {
+          "id": "safety_wall",
+          "casts": 0
+        },
+        {
+          "id": "heal",
+          "casts": 0
+        },
+        {
+          "id": "holy_light",
+          "casts": 1
+        },
+        {
+          "id": "ruwach",
+          "casts": 0
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "monk",
+      "selected": [
+        "call_spirits",
+        "finger_offensive",
+        "heal",
+        "holy_light",
+        "ruwach"
+      ],
+      "time": 10.350000000000094,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_blunt",
+          "casts": 0
+        },
+        {
+          "id": "call_spirits",
+          "casts": 0
+        },
+        {
+          "id": "finger_offensive",
+          "casts": 0
+        },
+        {
+          "id": "heal",
+          "casts": 0
+        },
+        {
+          "id": "holy_light",
+          "casts": 1
+        },
+        {
+          "id": "ruwach",
+          "casts": 0
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "assassin",
+      "selected": [
+        "sonic_blow",
+        "grimtooth",
+        "envenom",
+        "sand_attack",
+        "hiding"
+      ],
+      "time": 10.066666666666746,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_dagger",
+          "casts": 0
+        },
+        {
+          "id": "sonic_blow",
+          "casts": 0
+        },
+        {
+          "id": "grimtooth",
+          "casts": 0
+        },
+        {
+          "id": "envenom",
+          "casts": 0
+        },
+        {
+          "id": "sand_attack",
+          "casts": 0
+        },
+        {
+          "id": "hiding",
+          "casts": 0
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "rogue",
+      "selected": [
+        "back_stab",
+        "raid",
+        "envenom",
+        "sand_attack",
+        "hiding"
+      ],
+      "time": 10.316666666666759,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_dagger",
+          "casts": 0
+        },
+        {
+          "id": "back_stab",
+          "casts": 0
+        },
+        {
+          "id": "raid",
+          "casts": 0
+        },
+        {
+          "id": "envenom",
+          "casts": 0
+        },
+        {
+          "id": "sand_attack",
+          "casts": 0
+        },
+        {
+          "id": "hiding",
+          "casts": 0
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "blacksmith",
+      "selected": [
+        "axe_tornado",
+        "axe_boomerang",
+        "mammonite",
+        "cart_revolution",
+        "zeny_rain"
+      ],
+      "time": 10.516666666666769,
+      "checks": 21,
+      "casts": [
+        {
+          "id": "atk_axe",
+          "casts": 0
+        },
+        {
+          "id": "axe_tornado",
+          "casts": 0
+        },
+        {
+          "id": "axe_boomerang",
+          "casts": 0
+        },
+        {
+          "id": "mammonite",
+          "casts": 0
+        },
+        {
+          "id": "cart_revolution",
+          "casts": 0
+        },
+        {
+          "id": "zeny_rain",
+          "casts": 1
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "alchemist",
+      "selected": [
+        "acid_terror",
+        "demonstration",
+        "mammonite",
+        "cart_revolution",
+        "zeny_rain"
+      ],
+      "time": 10.100000000000081,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_axe",
+          "casts": 0
+        },
+        {
+          "id": "acid_terror",
+          "casts": 0
+        },
+        {
+          "id": "demonstration",
+          "casts": 1
+        },
+        {
+          "id": "mammonite",
+          "casts": 0
+        },
+        {
+          "id": "cart_revolution",
+          "casts": 0
+        },
+        {
+          "id": "zeny_rain",
+          "casts": 1
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "star_gladiator",
+      "selected": [
+        "warmth_sun",
+        "solar_burst",
+        "tornado_kick",
+        "heel_drop",
+        "roundhouse"
+      ],
+      "time": 10.250000000000089,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_fist",
+          "casts": 0
+        },
+        {
+          "id": "warmth_sun",
+          "casts": 0
+        },
+        {
+          "id": "solar_burst",
+          "casts": 0
+        },
+        {
+          "id": "tornado_kick",
+          "casts": 0
+        },
+        {
+          "id": "heel_drop",
+          "casts": 0
+        },
+        {
+          "id": "roundhouse",
+          "casts": 0
+        }
+      ],
+      "receipt": "empty"
+    },
+    {
+      "job": "soul_linker",
+      "selected": [
+        "esma",
+        "estin",
+        "tornado_kick",
+        "heel_drop",
+        "roundhouse"
+      ],
+      "time": 10.350000000000094,
+      "checks": 20,
+      "casts": [
+        {
+          "id": "atk_rod",
+          "casts": 0
+        },
+        {
+          "id": "esma",
+          "casts": 0
+        },
+        {
+          "id": "estin",
+          "casts": 0
+        },
+        {
+          "id": "tornado_kick",
+          "casts": 0
+        },
+        {
+          "id": "heel_drop",
+          "casts": 0
+        },
+        {
+          "id": "roundhouse",
+          "casts": 0
+        }
+      ],
+      "receipt": "empty"
+    }
+  ],
+  "error": null,
+  "done": true
+}

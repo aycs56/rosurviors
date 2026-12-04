@@ -5,6 +5,7 @@ containing ephemeral credentials; it must not be copied to logs or evidence.
 """
 import hashlib
 import asyncio
+from contextlib import closing
 import json
 import os
 from pathlib import Path
@@ -64,7 +65,7 @@ class IntegrationFixture:
         self.server = AdminServer(port=0, config=config, executor=self.execute)
         # Unique actor IDs keep concurrent QA cleanup separate from other fixtures.
         primary_id = 1_000_000_000 + secrets.randbelow(900_000_000)
-        with sqlite3.connect(config.with_suffix('.sqlite3')) as con:
+        with closing(sqlite3.connect(config.with_suffix('.sqlite3'))) as con,con:
             con.execute('UPDATE administrators SET id=? WHERE protected=1', (primary_id,))
         self.actor_ids.append(primary_id)
         actor = self.server.admins.login(self.prefix, self.password)
@@ -198,6 +199,10 @@ class IntegrationFixture:
                 con.execute(f'DELETE FROM localro.{table} WHERE account=ANY(%s)', (self.ids,))
             con.execute('DELETE FROM localro.accounts WHERE id=ANY(%s)', (self.ids,))
             con.execute('DELETE FROM local_access.accounts WHERE id=ANY(%s)', (self.entry_ids,))
+        # sqlite connection context managers commit but do not close. Collect
+        # released temporary admin connections before Windows removes the file.
+        import gc
+        gc.collect()
         self.temporary.cleanup()
 
 

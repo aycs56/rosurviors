@@ -1,0 +1,35 @@
+[
+  {
+    "name": "bastion",
+    "ok": false,
+    "error": "e.world3d.scene.add is not a function",
+    "stack": [
+      "TypeError: e.world3d.scene.add is not a function",
+      "    at new CH (file:///D:/coffee-surviors/var/tower-guardian-test/engine.mjs:836:468)",
+      "    at Co.raiseBastion (file:///D:/coffee-surviors/var/tower-guardian-test/engine.mjs:904:168353)",
+      "    at file:///D:/coffee-surviors/scripts/test-tower-guardian.mjs:30:26"
+    ]
+  },
+  {
+    "name": "yggdrasil",
+    "ok": false,
+    "error": "e.world3d.scene.add is not a function",
+    "stack": [
+      "TypeError: e.world3d.scene.add is not a function",
+      "    at new PH (file:///D:/coffee-surviors/var/tower-guardian-test/engine.mjs:904:1346)",
+      "    at Co.plantYggdrasil (file:///D:/coffee-surviors/var/tower-guardian-test/engine.mjs:904:169331)",
+      "    at file:///D:/coffee-surviors/scripts/test-tower-guardian.mjs:31:28"
+    ]
+  },
+  {
+    "name": "holy-trail",
+    "ok": false,
+    "error": "e.world3d.scene.add is not a function",
+    "stack": [
+      "TypeError: e.world3d.scene.add is not a function",
+      "    at new xH (file:///D:/coffee-surviors/var/tower-guardian-test/engine.mjs:785:1961)",
+      "    at Co.growHolyTrail (file:///D:/coffee-surviors/var/tower-guardian-test/engine.mjs:904:194129)",
+      "    at file:///D:/coffee-surviors/scripts/test-tower-guardian.mjs:32:29"
+    ]
+  }
+]

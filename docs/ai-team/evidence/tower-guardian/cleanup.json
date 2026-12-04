@@ -1,0 +1,32 @@
+{
+  "productionEntryRemoved": true,
+  "ownedQaOrphanAccountsRemoved": 4,
+  "ownedQaOrphanEntriesRemoved": 4,
+  "lastUiFixtureExitCode": 0,
+  "lastUiFixtureCleanup": true,
+  "playerWrites": false,
+  "retained": [
+    "var/backups/before-tower-guardian-20261204",
+    "docs/ai-team/evidence/tower-guardian"
+  ],
+  "scratchRemoval": "blocked by automatic tool policy; retained without retry",
+  "retainedScratch": [
+    "var/tower-guardian-test",
+    "var/qa-tower-guardian-build",
+    "var/second-affix-test",
+    "C:/Users/User/AppData/Local/Temp/coffee-admin-integration-1j_kwcf9",
+    "C:/Users/User/AppData/Local/Temp/coffee-admin-integration-41f7yvv0"
+  ],
+  "qaDatabaseStopped": true,
+  "ownedBrowserProcessesRemaining": 0,
+  "browserConcurrencyRule": {
+    "default": 1,
+    "maximum": 2,
+    "appliesTo": [
+      "browser processes",
+      "validation contexts",
+      "validation tabs"
+    ],
+    "recordedIn": "work governance"
+  }
+}

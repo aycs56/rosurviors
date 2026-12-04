@@ -1,0 +1,419 @@
+{
+  "rows": [
+    {
+      "id": "eclipse",
+      "floor": 3,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "eclipse",
+      "floor": 3,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "eclipse",
+      "floor": 3,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "toad",
+      "floor": 5,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "toad",
+      "floor": 5,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "toad",
+      "floor": 5,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "dragon_fly",
+      "floor": 7,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "dragon_fly",
+      "floor": 7,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "dragon_fly",
+      "floor": 7,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "mastering",
+      "floor": 10,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "mastering",
+      "floor": 10,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "mastering",
+      "floor": 10,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "tarou_bite",
+      "floor": 13,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "tarou_bite",
+      "floor": 13,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "tarou_bite",
+      "floor": 13,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "tarou_plague",
+      "floor": 15,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "tarou_plague",
+      "floor": 15,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "tarou_plague",
+      "floor": 15,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "tarou_burrow",
+      "floor": 17,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "tarou_burrow",
+      "floor": 17,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "tarou_burrow",
+      "floor": 17,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "golden_thief_bug",
+      "floor": 20,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "golden_thief_bug",
+      "floor": 20,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "golden_thief_bug",
+      "floor": 20,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "ghostring",
+      "floor": 23,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "ghostring",
+      "floor": 23,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "ghostring",
+      "floor": 23,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "penomena",
+      "floor": 25,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "penomena",
+      "floor": 25,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "penomena",
+      "floor": 25,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "drake",
+      "floor": 30,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "drake",
+      "floor": 30,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "drake",
+      "floor": 30,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "deviace",
+      "floor": 33,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "deviace",
+      "floor": 33,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "deviace",
+      "floor": 33,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "strouf",
+      "floor": 35,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "strouf",
+      "floor": 35,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "strouf",
+      "floor": 35,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "king_dramoh",
+      "floor": 37,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "king_dramoh",
+      "floor": 37,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "king_dramoh",
+      "floor": 37,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "kraken",
+      "floor": 40,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "kraken",
+      "floor": 40,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "kraken",
+      "floor": 40,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "angeling",
+      "floor": 43,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "angeling",
+      "floor": 43,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "angeling",
+      "floor": 43,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "deviling",
+      "floor": 45,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "deviling",
+      "floor": 45,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "deviling",
+      "floor": 45,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "vagabond_wolf",
+      "floor": 47,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "vagabond_wolf",
+      "floor": 47,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "vagabond_wolf",
+      "floor": 47,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "eddga",
+      "floor": 50,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "eddga",
+      "floor": 50,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "eddga",
+      "floor": 50,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "skeleton_general",
+      "floor": 53,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "skeleton_general",
+      "floor": 53,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "skeleton_general",
+      "floor": 53,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "cat_o_nine_tail",
+      "floor": 55,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "cat_o_nine_tail",
+      "floor": 55,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "cat_o_nine_tail",
+      "floor": 55,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "hyegun",
+      "floor": 57,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "hyegun",
+      "floor": 57,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "hyegun",
+      "floor": 57,
+      "fraction": 0.15,
+      "ticks": 5400
+    },
+    {
+      "id": "moonlight",
+      "floor": 60,
+      "fraction": 1,
+      "ticks": 5400
+    },
+    {
+      "id": "moonlight",
+      "floor": 60,
+      "fraction": 0.5,
+      "ticks": 5400
+    },
+    {
+      "id": "moonlight",
+      "floor": 60,
+      "fraction": 0.15,
+      "ticks": 5400
+    }
+  ],
+  "failures": []
+}

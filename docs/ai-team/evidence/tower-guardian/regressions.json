@@ -1,0 +1,63 @@
+{
+  "guardianIntegration": {
+    "tests": 10,
+    "passed": 10,
+    "seconds": 73.265,
+    "scope": "Owned QA PostgreSQL, native worker and websocket",
+    "additionalTargetedRerun": {
+      "tests": 2,
+      "passed": 2,
+      "seconds": 13.887,
+      "addedCoverage": [
+        "previous UTC month versus current and all-time",
+        "floor scores excluded from endless rankings",
+        "rechoose starts authoritative next floor with rechoose preset"
+      ]
+    }
+  },
+  "settlement": {
+    "tests": 16,
+    "passed": 16
+  },
+  "probabilitySnapshots": {
+    "tests": 1,
+    "passed": 1
+  },
+  "clientDeployment": {
+    "tests": 3,
+    "passed": 3,
+    "seconds": 6.361
+  },
+  "secondAffixVersions": {
+    "tests": 3,
+    "passed": 3
+  },
+  "secondAffixRules": {
+    "gearCombinations": 12852,
+    "mailCandidates": 40058,
+    "jobs": 14,
+    "skills": 61,
+    "passed": true
+  },
+  "towerClient": {
+    "passed": true,
+    "checks": [
+      "flush-before-request",
+      "resolved-save-failure",
+      "account-isolation",
+      "stale-receipt-refresh",
+      "serialized-mutations",
+      "real-error-dialog-required-actions"
+    ]
+  },
+  "controls": [
+    "Native matrices are controlled and do not certify natural equipment balance",
+    "Headed browser retains original anti-cheat",
+    "One wrapper test intentionally identified old production main when COFFEE_CLIENT_MAIN was omitted; isolated main passed"
+  ],
+  "diffCheck": {
+    "passed": true,
+    "command": "git -c core.whitespace=cr-at-eol diff --cached --check",
+    "note": "client/** is preserved with -text in .gitattributes; generated Windows CRLF is intentional"
+  }
+}

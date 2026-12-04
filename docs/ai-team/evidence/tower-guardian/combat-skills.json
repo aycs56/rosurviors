@@ -1,0 +1,1510 @@
+{
+  "rows": [
+    {
+      "job": "knight",
+      "skill": "bash",
+      "casts": 10,
+      "deity": true,
+      "damage": 5188,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "magnum",
+      "casts": 7,
+      "deity": true,
+      "damage": 828,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "sword_dance",
+      "casts": 6,
+      "deity": true,
+      "damage": 1604,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "provoke",
+      "casts": 5,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "demoralizing_shout",
+      "casts": 4,
+      "deity": true,
+      "damage": 266,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "endure",
+      "casts": 3,
+      "deity": true,
+      "damage": 358,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "hp_recovery",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "brandish_spear",
+      "casts": 9,
+      "deity": true,
+      "damage": 2192,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "charge_attack",
+      "casts": 9,
+      "deity": true,
+      "damage": 1297,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "pierce",
+      "casts": 10,
+      "deity": true,
+      "damage": 1266,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "spear_boomerang",
+      "casts": 10,
+      "deity": true,
+      "damage": 3090,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "auto_counter",
+      "casts": 11,
+      "deity": true,
+      "damage": 1389,
+      "ticks": 3900
+    },
+    {
+      "job": "knight",
+      "skill": "bowling_bash",
+      "casts": 6,
+      "deity": true,
+      "damage": 892,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "bash",
+      "casts": 10,
+      "deity": true,
+      "damage": 5188,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "magnum",
+      "casts": 7,
+      "deity": true,
+      "damage": 828,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "sword_dance",
+      "casts": 6,
+      "deity": true,
+      "damage": 1604,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "provoke",
+      "casts": 5,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "demoralizing_shout",
+      "casts": 4,
+      "deity": true,
+      "damage": 266,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "endure",
+      "casts": 3,
+      "deity": true,
+      "damage": 368,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "hp_recovery",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "spear_quicken",
+      "casts": 5,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "shield_charge",
+      "casts": 8,
+      "deity": true,
+      "damage": 938,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "holy_cross",
+      "casts": 6,
+      "deity": true,
+      "damage": 746,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "grand_cross",
+      "casts": 4,
+      "deity": true,
+      "damage": 1708,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "shield_boomerang",
+      "casts": 11,
+      "deity": true,
+      "damage": 2133,
+      "ticks": 3900
+    },
+    {
+      "job": "crusader",
+      "skill": "auto_guard",
+      "casts": 3,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "firebolt",
+      "casts": 9,
+      "deity": true,
+      "damage": 580,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "coldbolt",
+      "casts": 9,
+      "deity": true,
+      "damage": 1173,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "lightning",
+      "casts": 8,
+      "deity": true,
+      "damage": 741,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "soul_strike",
+      "casts": 16,
+      "deity": true,
+      "damage": 2712,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "napalm",
+      "casts": 9,
+      "deity": true,
+      "damage": 10245,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "fire_wall",
+      "casts": 5,
+      "deity": true,
+      "damage": 1774,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "frost_diver",
+      "casts": 8,
+      "deity": true,
+      "damage": 315,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "sight",
+      "casts": 4,
+      "deity": true,
+      "damage": 4311,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "thunderstorm",
+      "casts": 6,
+      "deity": true,
+      "damage": 5202,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "meteor_storm",
+      "casts": 4,
+      "deity": true,
+      "damage": 2996,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "fire_pillar",
+      "casts": 5,
+      "deity": true,
+      "damage": 1787,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "frost_nova",
+      "casts": 5,
+      "deity": true,
+      "damage": 852,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "storm_gust",
+      "casts": 4,
+      "deity": true,
+      "damage": 1039,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "jupitel_thunder",
+      "casts": 9,
+      "deity": true,
+      "damage": 1653,
+      "ticks": 3900
+    },
+    {
+      "job": "wizard",
+      "skill": "lord_of_vermilion",
+      "casts": 3,
+      "deity": true,
+      "damage": 647,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "firebolt",
+      "casts": 9,
+      "deity": true,
+      "damage": 552,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "coldbolt",
+      "casts": 9,
+      "deity": true,
+      "damage": 906,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "lightning",
+      "casts": 8,
+      "deity": true,
+      "damage": 608,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "soul_strike",
+      "casts": 16,
+      "deity": true,
+      "damage": 2476,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "napalm",
+      "casts": 9,
+      "deity": true,
+      "damage": 9196,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "fire_wall",
+      "casts": 5,
+      "deity": true,
+      "damage": 1643,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "frost_diver",
+      "casts": 8,
+      "deity": true,
+      "damage": 293,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "sight",
+      "casts": 4,
+      "deity": true,
+      "damage": 3848,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "thunderstorm",
+      "casts": 6,
+      "deity": true,
+      "damage": 5063,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "volcano",
+      "casts": 3,
+      "deity": true,
+      "damage": 10010,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "deluge",
+      "casts": 3,
+      "deity": true,
+      "damage": 2247,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "earth_spike",
+      "casts": 9,
+      "deity": true,
+      "damage": 557,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "heavens_drive",
+      "casts": 5,
+      "deity": true,
+      "damage": 806,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "hindsight",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "sage",
+      "skill": "abracadabra",
+      "casts": 6,
+      "deity": true,
+      "damage": 1902,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "double_strafe",
+      "casts": 24,
+      "deity": true,
+      "damage": 4148,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "arrow_shower",
+      "casts": 8,
+      "deity": true,
+      "damage": 1558,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "arrow_rain",
+      "casts": 8,
+      "deity": true,
+      "damage": 8053,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "arrow_repel",
+      "casts": 3,
+      "deity": true,
+      "damage": 2243,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "retreat",
+      "casts": 2,
+      "deity": true,
+      "damage": 286,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "arcane_shot",
+      "casts": 12,
+      "deity": true,
+      "damage": 1547,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "fire_arrow",
+      "casts": 9,
+      "deity": true,
+      "damage": 5312,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "concentration",
+      "casts": 3,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "blitz_beat",
+      "casts": 14,
+      "deity": true,
+      "damage": 3986,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "detecting",
+      "casts": 6,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "claymore_trap",
+      "casts": 8,
+      "deity": true,
+      "damage": 591,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "sandman",
+      "casts": 6,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "beast_strafing",
+      "casts": 15,
+      "deity": true,
+      "damage": 2219,
+      "ticks": 3900
+    },
+    {
+      "job": "hunter",
+      "skill": "phantasmic_arrow",
+      "casts": 5,
+      "deity": true,
+      "damage": 815,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "double_strafe",
+      "casts": 24,
+      "deity": true,
+      "damage": 4558,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "arrow_shower",
+      "casts": 8,
+      "deity": true,
+      "damage": 1738,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "arrow_rain",
+      "casts": 8,
+      "deity": true,
+      "damage": 8053,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "arrow_repel",
+      "casts": 3,
+      "deity": true,
+      "damage": 2243,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "retreat",
+      "casts": 2,
+      "deity": true,
+      "damage": 286,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "arcane_shot",
+      "casts": 12,
+      "deity": true,
+      "damage": 1547,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "fire_arrow",
+      "casts": 9,
+      "deity": true,
+      "damage": 5312,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "concentration",
+      "casts": 3,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "arrow_vulcan",
+      "casts": 15,
+      "deity": true,
+      "damage": 1174,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "dissonance",
+      "casts": 9,
+      "deity": true,
+      "damage": 1421,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "lullaby",
+      "casts": 5,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "lokis_veil",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "drum_battlefield",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "bard",
+      "skill": "siegfried",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "heal",
+      "casts": 7,
+      "deity": true,
+      "damage": 414,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "holy_light",
+      "casts": 8,
+      "deity": true,
+      "damage": 12596,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "ruwach",
+      "casts": 4,
+      "deity": true,
+      "damage": 225,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "decrease_agi",
+      "casts": 5,
+      "deity": true,
+      "damage": 393,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "signum_crucis",
+      "casts": 3,
+      "deity": true,
+      "damage": 2254,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "aqua_benedicta",
+      "casts": 5,
+      "deity": true,
+      "damage": 2461,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "blessing",
+      "casts": 3,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "holy_smite",
+      "casts": 14,
+      "deity": true,
+      "damage": 8176,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "sanctuary",
+      "casts": 4,
+      "deity": true,
+      "damage": 6164,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "safety_wall",
+      "casts": 5,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "benedictio",
+      "casts": 7,
+      "deity": true,
+      "damage": 1426,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "magnus_exorcismus",
+      "casts": 3,
+      "deity": true,
+      "damage": 3002,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "impositio",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "priest",
+      "skill": "magnificat",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "heal",
+      "casts": 7,
+      "deity": true,
+      "damage": 423,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "holy_light",
+      "casts": 8,
+      "deity": true,
+      "damage": 14428,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "ruwach",
+      "casts": 4,
+      "deity": true,
+      "damage": 225,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "decrease_agi",
+      "casts": 5,
+      "deity": true,
+      "damage": 434,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "signum_crucis",
+      "casts": 3,
+      "deity": true,
+      "damage": 2324,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "aqua_benedicta",
+      "casts": 5,
+      "deity": true,
+      "damage": 2634,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "blessing",
+      "casts": 3,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "holy_smite",
+      "casts": 14,
+      "deity": true,
+      "damage": 8884,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "call_spirits",
+      "casts": 3,
+      "deity": true,
+      "damage": 122,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "finger_offensive",
+      "casts": 13,
+      "deity": true,
+      "damage": 1270,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "chain_combo",
+      "casts": 7,
+      "deity": true,
+      "damage": 897,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "combo_finish",
+      "casts": 8,
+      "deity": true,
+      "damage": 912,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "fury",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "monk",
+      "skill": "asura_strike",
+      "casts": 3,
+      "deity": true,
+      "damage": 1452,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "envenom",
+      "casts": 15,
+      "deity": true,
+      "damage": 4491,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "sand_attack",
+      "casts": 10,
+      "deity": true,
+      "damage": 741,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "hiding",
+      "casts": 2,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "throw_stone",
+      "casts": 11,
+      "deity": true,
+      "damage": 1770,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "poison_bomb",
+      "casts": 6,
+      "deity": true,
+      "damage": 3744,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "shadowstep",
+      "casts": 5,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "fan_of_knives",
+      "casts": 8,
+      "deity": true,
+      "damage": 2398,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "caltrops",
+      "casts": 8,
+      "deity": true,
+      "damage": 7167,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "sonic_blow",
+      "casts": 4,
+      "deity": true,
+      "damage": 1409,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "grimtooth",
+      "casts": 13,
+      "deity": true,
+      "damage": 1761,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "enchant_poison",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "venom_dust",
+      "casts": 6,
+      "deity": true,
+      "damage": 8325,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "cloaking",
+      "casts": 5,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "assassin",
+      "skill": "venom_knife",
+      "casts": 14,
+      "deity": true,
+      "damage": 3672,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "envenom",
+      "casts": 15,
+      "deity": true,
+      "damage": 5114,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "sand_attack",
+      "casts": 10,
+      "deity": true,
+      "damage": 852,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "hiding",
+      "casts": 2,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "throw_stone",
+      "casts": 11,
+      "deity": true,
+      "damage": 2035,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "poison_bomb",
+      "casts": 6,
+      "deity": true,
+      "damage": 4293,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "shadowstep",
+      "casts": 5,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "fan_of_knives",
+      "casts": 8,
+      "deity": true,
+      "damage": 2758,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "caltrops",
+      "casts": 8,
+      "deity": true,
+      "damage": 8091,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "back_stab",
+      "casts": 14,
+      "deity": true,
+      "damage": 2486,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "raid",
+      "casts": 9,
+      "deity": true,
+      "damage": 2058,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "divest_weapon",
+      "casts": 6,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "intimidate",
+      "casts": 9,
+      "deity": true,
+      "damage": 1487,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "steal_coin",
+      "casts": 14,
+      "deity": true,
+      "damage": 1652,
+      "ticks": 3900
+    },
+    {
+      "job": "rogue",
+      "skill": "graffiti",
+      "casts": 5,
+      "deity": true,
+      "damage": 5687,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "mammonite",
+      "casts": 5,
+      "deity": true,
+      "damage": 2155,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "cart_revolution",
+      "casts": 8,
+      "deity": true,
+      "damage": 1520,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "zeny_rain",
+      "casts": 8,
+      "deity": true,
+      "damage": 1966,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "cart_rush",
+      "casts": 1,
+      "deity": true,
+      "damage": 438,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "vending",
+      "casts": 5,
+      "deity": true,
+      "damage": 2090,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "crazy_uproar",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "enlarge_weight",
+      "casts": 2,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "axe_tornado",
+      "casts": 11,
+      "deity": true,
+      "damage": 605,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "axe_boomerang",
+      "casts": 12,
+      "deity": true,
+      "damage": 5993,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "weapon_perfection",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "rush_quake",
+      "casts": 6,
+      "deity": true,
+      "damage": 1241,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "greed",
+      "casts": 5,
+      "deity": true,
+      "damage": 1134,
+      "ticks": 3900
+    },
+    {
+      "job": "blacksmith",
+      "skill": "ore_discovery",
+      "casts": 7,
+      "deity": true,
+      "damage": 1284,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "mammonite",
+      "casts": 4,
+      "deity": true,
+      "damage": 2162,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "cart_revolution",
+      "casts": 8,
+      "deity": true,
+      "damage": 1775,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "zeny_rain",
+      "casts": 8,
+      "deity": true,
+      "damage": 2006,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "cart_rush",
+      "casts": 1,
+      "deity": true,
+      "damage": 382,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "vending",
+      "casts": 5,
+      "deity": true,
+      "damage": 2418,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "crazy_uproar",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "enlarge_weight",
+      "casts": 2,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "acid_terror",
+      "casts": 14,
+      "deity": true,
+      "damage": 11443,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "demonstration",
+      "casts": 6,
+      "deity": true,
+      "damage": 21354,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "call_homunculus",
+      "casts": 3,
+      "deity": true,
+      "damage": 1586,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "summon_flora",
+      "casts": 5,
+      "deity": true,
+      "damage": 1880,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "potion_pitcher",
+      "casts": 6,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "alchemist",
+      "skill": "chemical_protection",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "tornado_kick",
+      "casts": 9,
+      "deity": true,
+      "damage": 347,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "heel_drop",
+      "casts": 11,
+      "deity": true,
+      "damage": 2100,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "roundhouse",
+      "casts": 9,
+      "deity": true,
+      "damage": 260,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "counter_kick",
+      "casts": 11,
+      "deity": true,
+      "damage": 1517,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "sprint",
+      "casts": 5,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "warmth_sun",
+      "casts": 5,
+      "deity": true,
+      "damage": 339,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "solar_burst",
+      "casts": 9,
+      "deity": true,
+      "damage": 3010,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "full_moon_kick",
+      "casts": 8,
+      "deity": true,
+      "damage": 876,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "new_moon_kick",
+      "casts": 9,
+      "deity": true,
+      "damage": 1032,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "falling_star",
+      "casts": 9,
+      "deity": true,
+      "damage": 2218,
+      "ticks": 3900
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "union",
+      "casts": 3,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "tornado_kick",
+      "casts": 9,
+      "deity": true,
+      "damage": 404,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "heel_drop",
+      "casts": 12,
+      "deity": true,
+      "damage": 2238,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "roundhouse",
+      "casts": 9,
+      "deity": true,
+      "damage": 260,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "counter_kick",
+      "casts": 11,
+      "deity": true,
+      "damage": 1517,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "sprint",
+      "casts": 5,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "esma",
+      "casts": 12,
+      "deity": true,
+      "damage": 2021,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "estin",
+      "casts": 10,
+      "deity": true,
+      "damage": 675,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "estun",
+      "casts": 9,
+      "deity": true,
+      "damage": 1359,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "kaizel",
+      "casts": 2,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "kaahi",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    },
+    {
+      "job": "soul_linker",
+      "skill": "kaupe",
+      "casts": 4,
+      "deity": true,
+      "damage": 0,
+      "ticks": 3900
+    }
+  ],
+  "failures": [],
+  "scope": "65 seconds per skill with real deity effects, production native adapters, stationary QA targets and invulnerability."
+}

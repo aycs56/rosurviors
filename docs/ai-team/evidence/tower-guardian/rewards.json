@@ -1,0 +1,156 @@
+[
+  {
+    "job": "knight",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "crusader",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "wizard",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "sage",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "hunter",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "bard",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "priest",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "monk",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "assassin",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "rogue",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "blacksmith",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "alchemist",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "star_gladiator",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  },
+  {
+    "job": "soul_linker",
+    "earned": [
+      {
+        "floor": 50,
+        "dye": "Blood Savage"
+      }
+    ],
+    "cosmetics": 0,
+    "serialized": true
+  }
+]

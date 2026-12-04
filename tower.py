@@ -9,6 +9,7 @@ from access_web import AccessWebSocket, same_origin
 from psycopg.types.json import Jsonb
 from psycopg.errors import UniqueViolation
 from probability_settings import snapshot, original_snapshot
+import tower_records
 
 ROOT=Path(__file__).resolve().parent
 slots=asyncio.Semaphore(4)
@@ -58,7 +59,7 @@ class Worker:
 async def replay_worker(row):
     worker=await Worker.start()
     try:
-        initial=await worker.call({'op':'start','doc':row['initial'],'char':row['character_id'],'seed':row['seed'],'wave':row['wave'],'probabilities':row.get('probabilities') or original_snapshot()})
+        initial=await worker.call({'op':'start','doc':row['initial'],'char':row['character_id'],'seed':row['seed'],'wave':row['wave'],'preset':(row.get('config') or {}).get('preset'),'probabilities':row.get('probabilities') or original_snapshot()})
         for packet in row['packets']:await worker.call(packet|{'op':'in'})
         return worker,initial
     except BaseException:
@@ -71,7 +72,7 @@ async def settle_run(connect,worker,row,claim):
             with connect() as con:return con.execute('SELECT doc,rev FROM localro.accounts WHERE id=%s',(row['account'],)).fetchone()
         saved=await asyncio.to_thread(current)
         final=await worker.call({'op':'finish','doc':saved['doc'],'char':row['character_id'],'claim':claim})
-        receipt={'status':'pending' if final['claim']['cleared'] else 'empty',**final['claim']}
+        receipt={'status':'verified' if final['claim']['cleared'] else 'empty',**final['claim']}
         def commit():
             with connect() as con:
                 # Same lock order as authenticate/save: account before run.
@@ -82,6 +83,7 @@ async def settle_run(connect,worker,row,claim):
                 if a['rev']!=saved['rev']:return None
                 con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s',(Jsonb(final['doc']),row['account']))
                 con.execute('UPDATE localro.tower_runs SET status=%s WHERE id=%s',(Jsonb(receipt),row['id']))
+                tower_records.advance_floor(con,row,final)
                 return receipt
         result=await asyncio.to_thread(commit)
         if result is not None:return result
@@ -97,6 +99,20 @@ async def websocket(request,connect,authenticate,Reject):
             first=await asyncio.wait_for(ws.receive(),10)
             if first.type!=WSMsgType.TEXT:raise RuntimeError('hello')
             hello=json.loads(first.data)
+            def wire_status(status):
+                return 'pending' if status=='verified' and hello.get('towerRules')!=1 else status
+            def configure(con,account,cid):
+                if hello.get('mode') not in (None,'floors'):raise Reject('mode')
+                if hello.get('mode')!='floors':
+                    if hello['wave']!=1:raise Reject('wave')
+                    return 1,None
+                if hello.get('rechoose') not in (None,True,False):raise Reject('bad')
+                state=tower_records.floor_state(con,account['id'],cid)
+                char=next(c for c in json.loads(account['doc']['characters.v1']) if c['id']==cid)
+                loadout={k:char.get(k) for k in ('job','talents','equipped','spec')}|{'skills':(char.get('endless') or {}).get('skills',[])}
+                rechoose=hello.get('rechoose') is True or state['next']>1 and state.get('loadout')!=loadout
+                preset={'rechoose':True} if rechoose else {'deity':state['deity'],'cards':state['cards']}
+                return state['next'],{'mode':'floors','preset':preset,'generation':state['generation'],'loadout':loadout}
             def load():
                 with connect() as con:
                     account=authenticate(con,hello.get('token',''))
@@ -104,9 +120,10 @@ async def websocket(request,connect,authenticate,Reject):
                         cid=hello.get('charId');chars=json.loads(account['doc'].get('characters.v1','[]'))
                         if not any(c['id']==cid for c in chars):raise Reject('missing',403)
                         if type(hello.get('wave')) is not int or not 1<=hello['wave']<=10000:raise Reject('wave')
+                        wave,config=configure(con,account,cid)
                         rid=secrets.token_urlsafe(24);seed=secrets.randbelow(2147483646)+1
                         previous=con.execute('UPDATE localro.tower_runs SET epoch=epoch+1 WHERE account=%s AND status IS NULL RETURNING *',(account['id'],)).fetchone()
-                        return account,{'id':rid,'account':account['id'],'character_id':cid,'seed':seed,'wave':hello['wave'],'initial':account['doc'],'packets':[],'status':None,'checkpoint':None,'epoch':1,'probabilities':client_affix_snapshot(snapshot(con),hello)},True,previous
+                        return account,{'id':rid,'account':account['id'],'character_id':cid,'seed':seed,'wave':wave,'config':config,'initial':account['doc'],'packets':[],'status':None,'checkpoint':None,'epoch':1,'probabilities':client_affix_snapshot(snapshot(con),hello)},True,previous
                     if hello.get('t')=='resume':
                         saved=con.execute('SELECT probabilities FROM localro.tower_runs WHERE id=%s AND account=%s FOR UPDATE',(hello.get('run'),account['id'])).fetchone()
                         if saved and (saved['probabilities'] or {}).get('secondAffixRules')==1 and 'secondAffixRules' not in client_affix_snapshot(saved['probabilities'],hello):
@@ -117,7 +134,7 @@ async def websocket(request,connect,authenticate,Reject):
                     raise Reject('hello')
             account,row,new,previous=await asyncio.to_thread(load);aid=account['id']
             if row['status'] is not None:
-                await ws.send_json({'t':'saved','status':row['status']['status']});return ws
+                await ws.send_json({'t':'saved','status':wire_status(row['status']['status'])});return ws
             # Validate the requested character/wave before settling an old run.
             worker,initial=await replay_worker(row)
             if previous:
@@ -127,8 +144,11 @@ async def websocket(request,connect,authenticate,Reject):
                     await settle_run(connect,old_worker,previous,state['claim'])
                 finally:await old_worker.close()
                 def refreshed():
-                    with connect() as con:return con.execute('SELECT doc FROM localro.accounts WHERE id=%s',(aid,)).fetchone()['doc']
-                row['initial']=await asyncio.to_thread(refreshed)
+                    with connect() as con:
+                        current=con.execute('SELECT id,doc FROM localro.accounts WHERE id=%s FOR UPDATE',(aid,)).fetchone()
+                        wave,config=configure(con,current,row['character_id'])
+                        return current['doc'],wave,config
+                row['initial'],row['wave'],row['config']=await asyncio.to_thread(refreshed)
                 await worker.close();worker=None
                 worker,initial=await replay_worker(row)
             rates=row.get('probabilities') or original_snapshot()
@@ -136,16 +156,16 @@ async def websocket(request,connect,authenticate,Reject):
             if new:
                 def insert():
                     with connect() as con:
-                        con.execute('INSERT INTO localro.tower_runs(id,account,character_id,seed,wave,initial,probabilities,epoch) VALUES(%s,%s,%s,%s,%s,%s,%s,%s)',(row['id'],aid,row['character_id'],row['seed'],row['wave'],Jsonb(row['initial']),Jsonb(rates),row['epoch']))
+                        con.execute('INSERT INTO localro.tower_runs(id,account,character_id,seed,wave,initial,probabilities,epoch,config) VALUES(%s,%s,%s,%s,%s,%s,%s,%s,%s)',(row['id'],aid,row['character_id'],row['seed'],row['wave'],Jsonb(row['initial']),Jsonb(rates),row['epoch'],Jsonb(row['config'])))
                 await asyncio.to_thread(insert)
-                await ws.send_json({'t':'started','run':row['id'],'char':info['char'],'seed':row['seed'],'wave':row['wave'],'last':info['max'],'best':info['progress']['best'],'probabilities':rates})
+                await ws.send_json({'t':'started','run':row['id'],'char':info['char'],'seed':row['seed'],'wave':row['wave'],'last':info['max'],'best':info['progress']['best'],'preset':(row.get('config') or {}).get('preset'),'probabilities':rates})
             else:
                 state=await worker.call({'op':'state'})
                 checkpoint=row.get('checkpoint') or {}
                 if checkpoint.get('suspended'):
                     if time.time()*1000-checkpoint['saved']>7*86400000:
                         result=await settle_run(connect,worker,row,state['claim'])
-                        await ws.send_json({'t':'saved','status':result['status']});return ws
+                        await ws.send_json({'t':'saved','status':wire_status(result['status'])});return ws
                     if hello.get('restore') is not True:
                         await ws.send_json({'t':'suspended'});return ws
                     checkpoint=checkpoint|{'suspended':False,'resumed':True}
@@ -155,7 +175,7 @@ async def websocket(request,connect,authenticate,Reject):
                     if not await asyncio.to_thread(resumed):raise Reject('gone',409)
                     row['checkpoint']=checkpoint
                 replay=await worker.call({'op':'restore'})
-                restore={'run':row['id'],'char':info['char'],'seed':row['seed'],'wave':row['wave'],'last':info['max'],'best':info['progress']['best'],'runs':replay['runs'],'picks':replay['picks'],'probabilities':rates}
+                restore={'run':row['id'],'char':info['char'],'seed':row['seed'],'wave':row['wave'],'last':info['max'],'best':info['progress']['best'],'runs':replay['runs'],'picks':replay['picks'],'preset':(row.get('config') or {}).get('preset'),'probabilities':rates}
                 await ws.send_json({'t':'resumed','ticks':state['ticks'],'checks':state['checks'],'probabilities':rates,'restore':restore})
             packets=list(row['packets'])
             async for message in ws:
@@ -169,7 +189,7 @@ async def websocket(request,connect,authenticate,Reject):
                     def checkpoint():
                         with connect() as con:return con.execute('UPDATE localro.tower_runs SET packets=%s WHERE id=%s AND account=%s AND epoch=%s AND status IS NULL RETURNING id',(Jsonb(packets),row['id'],aid,row['epoch'])).fetchone()
                     if not await asyncio.to_thread(checkpoint):raise RuntimeError('stale')
-                elif b.get('t')=='suspend' and not (row.get('checkpoint') or {}).get('resumed'):
+                elif b.get('t')=='suspend' and (row.get('config') or {}).get('mode')!='floors' and not (row.get('checkpoint') or {}).get('resumed'):
                     cut=await worker.call({'op':'suspend','claim':b.get('claim'),'cut':b.get('cut')})
                     truncated=row|{'packets':checkpoint_packets(cut['packet'])}
                     replayed,_=await replay_worker(truncated)
@@ -189,7 +209,7 @@ async def websocket(request,connect,authenticate,Reject):
                     await ws.send_json({'t':'suspended'});break
                 elif b.get('t') in ('end','suspend'):
                     result=await settle_run(connect,worker,row,b.get('claim'))
-                    await ws.send_json({'t':'saved','status':result['status']});break
+                    await ws.send_json({'t':'saved','status':wire_status(result['status'])});break
                 else:raise RuntimeError('message')
         except (Reject,ValueError,RuntimeError,asyncio.TimeoutError,UniqueViolation) as error:
             code=str(error) if isinstance(error,RuntimeError) else 'transport'

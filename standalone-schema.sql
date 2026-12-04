@@ -59,6 +59,7 @@ CREATE TABLE IF NOT EXISTS localro.tower_runs (
 CREATE UNIQUE INDEX IF NOT EXISTS one_tower_run ON localro.tower_runs(account) WHERE status IS NULL;
 ALTER TABLE localro.tower_runs ADD COLUMN IF NOT EXISTS checkpoint jsonb;
 ALTER TABLE localro.tower_runs ADD COLUMN IF NOT EXISTS epoch integer NOT NULL DEFAULT 0;
+ALTER TABLE localro.tower_runs ADD COLUMN IF NOT EXISTS config jsonb;
 CREATE TABLE IF NOT EXISTS localro.services (
  account bigint NOT NULL REFERENCES localro.accounts(id),
  key text NOT NULL,
