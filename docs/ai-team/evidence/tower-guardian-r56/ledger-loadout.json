@@ -1,0 +1,384 @@
+[
+  {
+    "job": "swordsman",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "swordsman",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "mage",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "mage",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "archer",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "archer",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "acolyte",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": [
+      "heal"
+    ]
+  },
+  {
+    "job": "acolyte",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": [
+      "heal"
+    ]
+  },
+  {
+    "job": "thief",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "thief",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "merchant",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "merchant",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "taekwon",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "taekwon",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "ninja",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "ninja",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "gunslinger",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "gunslinger",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "knight",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "knight",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "crusader",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "crusader",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "wizard",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "wizard",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "sage",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "sage",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "hunter",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "hunter",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "bard",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "bard",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "priest",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "priest",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "monk",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "monk",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "assassin",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "assassin",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "rogue",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "rogue",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "blacksmith",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "blacksmith",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "alchemist",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "alchemist",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "star_gladiator",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "star_gladiator",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "soul_linker",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "soul_linker",
+    "kind": "basic",
+    "equipped": true,
+    "exit": 0,
+    "error": "",
+    "skills": []
+  },
+  {
+    "job": "acolyte",
+    "kind": "skill",
+    "equipped": false,
+    "exit": 0,
+    "error": "",
+    "skills": [
+      "heal"
+    ]
+  }
+]

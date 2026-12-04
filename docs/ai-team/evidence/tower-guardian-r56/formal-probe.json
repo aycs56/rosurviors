@@ -1,0 +1,66 @@
+[
+  {
+    "method": "POST",
+    "path": "/access/login",
+    "status": 200,
+    "error": null,
+    "rev": null,
+    "skills": null
+  },
+  {
+    "method": "POST",
+    "path": "/api/register",
+    "status": 200,
+    "error": null,
+    "rev": 0,
+    "skills": null
+  },
+  {
+    "method": "GET",
+    "path": "/api/endless?char=tower-acolyte",
+    "status": 200,
+    "error": null,
+    "rev": 0,
+    "skills": []
+  },
+  {
+    "method": "POST",
+    "path": "/api/endless/skills",
+    "status": 200,
+    "error": null,
+    "rev": 1,
+    "skills": [
+      "heal"
+    ]
+  },
+  {
+    "method": "PUT",
+    "path": "/api/save",
+    "status": 200,
+    "error": null,
+    "rev": 2,
+    "skills": null
+  },
+  {
+    "method": "GET",
+    "path": "/api/endless?char=tower-acolyte",
+    "status": 200,
+    "error": null,
+    "rev": 2,
+    "skills": [
+      "heal"
+    ]
+  },
+  {
+    "asset": "main-BhDiOjbR.js",
+    "matchesLocal": true
+  },
+  {
+    "asset": "soul_linker-B1Cg7XXW.js",
+    "matchesLocal": true
+  },
+  {
+    "ownedAccountRemoved": true,
+    "realPlayerWrites": false
+  }
+]

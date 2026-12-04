@@ -2,6 +2,7 @@ import './native-host.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {spawnSync} from 'node:child_process';
+import {pathToFileURL} from 'node:url';
 try {
   let engine;
   if(process.argv.includes('--source')){
@@ -22,7 +23,7 @@ try {
     source+='\nexport {M9 as renderMail,$9 as mailClaimSummary};';
     writeFileSync(new URL('engine.mjs',dir),source);
     engine=await import(new URL('engine.mjs',dir));
-  }else engine=await import('../native-engine.mjs');
+  }else engine=await import(process.env.COFFEE_ENGINE_PATH?pathToFileURL(process.env.COFFEE_ENGINE_PATH).href:'../native-engine.mjs');
   assert.equal(typeof engine.nativeMail,'function','Server-only mail rules are missing');
   const manifest=JSON.parse(readFileSync(new URL('../client/assets/manifest.json',import.meta.url)));
   const call=(doc,request)=>engine.nativeMail(doc,request,manifest);

@@ -1,5 +1,27 @@
 # R54 塔之守護者修復與驗收
 
+## R56 同一技能選取缺陷再次重開（2026-12-04）
+
+初始狀態：`stopped-for-diagnosis / awaiting-pm-replan`，基準 `371d9af`；下方已完成定位、重新規劃與本輪正式驗收。使用者再次回報無法選技並見伺服器斷線時，未取得實際錯誤碼，沒有預設是前次 `missing`。原始 R54 保存／對話錯誤與 R55 一轉 Au gate 反例均有證據，但測試角色成功不足以證明使用者既有完整狀態成功。
+
+未解項：守護者技能點選必須成功保存；目前使用者仍失敗，根因未確認。主代理／tower_review 唯讀共同檢查保存前置、正式 engine/Python/runtime 與既有角色差異。正式 native SHA 確為 R55 `b4569a...`；game.log 最後更新為 14:06、無此次 HTTP 400 診斷，因此不能用舊 ConnectionResetError 或 scene.add 紀錄解釋本次回報。先取得真請求界線，PM 再比較最小根因修復與可靠診斷替代方案；不移除資料權威驗證、不重設玩家、不猜改天賦或資格。現有視覺設計仍有效，本輪不是版面改版。
+
+診斷已定位：使用者提供角色名稱後，僅以唯讀交易取出該帳號，在記憶體中執行同一 ledger。原 doc 與正常化後 doc 的保存驗證都通過、無欄位差異；直接選 heal 卻回 `native`。例外為 `Cannot read properties of undefined (reading 'items')`：裝備技能詞綴計算 `hg → ea → jY → Rg` 讀取未初始化的 manifest。真角色穿有技能詞綴；R55 fixture 為無詞綴 starter，漏掉此分支。獨立 reviewer 用單一服事／2301 護甲重現：穿技能或普攻詞綴均失敗，卸下即成功；只注入 manifest 後成功，加成仍 0.1、RNG 零次。正式 HTTPS 自建乾淨服事亦成功，排除一般部署版本錯誤；自建帳號已清除。
+
+PM 限縮重訂計畫：A 在 ledger 冷啟動時載入本機 metadata，經 engine 自己的 setter 初始化同一 shared 實例；B 在每個 hg 呼叫處繞過名稱或吞例外；C 補空 manifest 讓名稱只回 fallback。採 A，沿用既有郵件入口的完整 manifest，改動集中、保持名稱與原詞綴計算，避免 B 分散處理或 C 隱藏 metadata 缺口；不啟動圖像／GPU、不改角色或裝備。UI/UX 原版型與互動仍適用，不新增畫面。這是同一缺陷的受控續修，尚待驗收：先記錄冷 ledger RED，修正共用初始化，再驗技能／普攻詞綴穿戴與未穿戴、全部 23 職業、固定槽數／二轉限制、郵件入口，以及真玩家記憶體計算與正式自建帳號 UI/HTTP。發布時 native 新 setter 先就位，再更新 ledger；回復順序相反，無須重啟 Python 服務。
+
+R56 驗收完成：新增 `nativeSetManifest`，ledger 每次冷啟動讀本機 manifest 後設定同一 engine 的資源實例；郵件共用此入口。沒有改技能／詞綴運算或權威保存驗證。47 組獨立冷啟動（23 職業 × 技能／普攻詞綴，再加未穿戴控制）通過；這組確認裝備詞綴分支，其他職業選空配置，不冒稱逐一重測所有技能。原 52 配置／81 已學／168 未學與固定技能槽數回歸、客戶端保存保護、1,254 項郵件目錄及既有郵件編譯／領取回歸另行通過。獨立 reviewer 的相同反例、完整裝備欄位不變及郵件查詢複驗通過。
+
+最重要的前後證據：用提供角色名稱找到的存檔，僅在唯讀交易與記憶體計算，原 ledger 精確重現 `native` 例外；候選與部署後 ledger 均能選 heal、裝備內容完全不變，無正式玩家寫入。正式 HTTPS 自建服事穿技能詞綴並帶固定神聖重擊，同一畫面部署前 `POST endless/skills → 400 native`，部署後直接再點成功 `200`，治癒術／緩速術可選、可取消、登出重登後保留，固定天賦仍占槽。登入中一次舊 autosave `409 conflict` 由重新讀取恢復，最終伺服器與畫面均保留 heal，無 JS 例外。正式證據不含玩家名稱、ID、完整 doc 或憑證。
+
+部署與回復：`var/backups/before-tower-loadout-20261204` 保存原 native 與 ledger。先原子替換 native（SHA256 `a3ba7de5ce0c05a7c4947c1c5e6f171c16737849386977026f9c7d9fe7995ef8`），再原子替換 ledger（`552ffd4ce4202f570674e4f01ed255e96e209bb57eaaddba53b039ca79684cdf`）；main/shared 未變，服務未重啟且健康。若需回復，先 ledger 再 native，不回灌資料庫。整輪只有一個 headed Chromium／context／分頁，已關閉；正式自建入口與遊戲帳號皆依擁有權刪除。證據為 [R56 summary](evidence/tower-guardian-r56/summary.json)，同一 lineage 第三版。未重跑不受本次初始化影響的 840 層戰鬥矩陣；R54 的長局／跨瀏覽器界線仍保留。
+
+R56 重跑：設定 `COFFEE_ENGINE_PATH` 指向隔離 engine，`COFFEE_LEDGER_PATH` 指向同一隔離根的 `scripts/native-ledger.mjs`（相對 `client/assets/manifest.json` 必須齊備），執行 `scripts/test-native-ledger-loadout.mjs`。`LEDGER_LOADOUT_RED=1` 只跑最小服事反例；正常模式逐例新 Node，避免前面的 tower/mail 污染 manifest 狀態。`test-mail-rules.mjs` 現支援隔離 engine；`test-tower-selection.mjs` 可用 `TOWER_SELECTION_REPORT_ROOT` 將 fixture 放在本輪暫存。正式真玩家診斷腳本及原始 metadata 僅留任務私有暫存，不進 Git。
+
+另列診斷候選：reviewer 用合成舊存檔重現其他角色缺 starter 標記／故事武器標記、裝備缺 tier 時可能觸發整理後的 `authority` 拒絕，以及二轉角色缺 jobExp 的 `bad` 拒絕。使用者本次完整 doc 不符合這些條件且保存驗證通過，因此沒有將其當作本次原因或放寬保護；這些舊資料相容情境仍待獨立追查，不代表全面遷移相容性已驗收。
+
+R56 收尾：來源與匿名證據保存在正式位置後，核對本輪暫存無 reparse point，清除 `var/tower-selection-live-repro`（含帶角色名稱的私有診斷腳本）；正式回復備份保留。R54 政策拒絕的舊暫存未重試。沿使用者既有 GitHub 指示提交並同步同一修復續作。
+
 ## R55 選技缺陷重開（2026-12-04）
 
 使用者在 `f6952c8` 後仍遇到技能選取失敗，並確認截圖角色為一轉服事。截圖為四格技能槽、固定「神聖重擊」、零強化點。R54 的二轉高等 fixture 不能代表此情境；原一轉測試錯把後端拒絕當成正確契約。

@@ -26,7 +26,8 @@
     "extended-stages-1",
     "second-affixes-1",
     "tower-guardian-1",
-    "tower-guardian-2"
+    "tower-guardian-2",
+    "tower-guardian-3"
   ],
   "artifacts": [
     {
@@ -2826,10 +2827,6 @@
       "sequence": 2,
       "files": [
         {
-          "path": "docs/ai-team/tower-guardian.md",
-          "sha256": "3e7e26924b65b40bb8f1f1e29d076c20351ad29ab341553d6cde59967cc58d50"
-        },
-        {
           "path": "docs/ai-team/evidence/tower-guardian-r55/acolyte-full.png",
           "sha256": "c07c57c87d8b76f14031c552368c28a7235e364726136550ba77b8cc12099d8b"
         },
@@ -2882,6 +2879,70 @@
         "tower-guardian-1"
       ],
       "protected_reason": "R55 first-job selection reopening: true acolyte UI/HTTP RED-GREEN, all-job regressions, persistence and deployed native proof."
+    },
+    {
+      "id": "tower-guardian-3",
+      "category": "test",
+      "purpose": "tower-guardian-second-job-and-all-floor-acceptance",
+      "sequence": 3,
+      "files": [
+        {
+          "path": "docs/ai-team/tower-guardian.md",
+          "sha256": "64dbb932ebdf2153a3785c25254964462f8e22793181b83d458a2bda4e88a515"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/deploy.json",
+          "sha256": "c1341f640d4faf44bf5cb1a850e6e57211ed2ce4886f1b186cddd1ac2c39fb5b"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/formal-green.png",
+          "sha256": "993cbaefc93de072d8d1d884c0a3666cce6f8c8d1d6a3eb1fdba89941cdf0fd2"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/formal-probe.json",
+          "sha256": "4bfcc689ed726f550d7911062a68195447f102b200cd2cab2ebf9c6df9b81312"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/formal-red.json",
+          "sha256": "a6d0dcd3a33f65e882b78835a9e4636e045c9555ee30c4ebf1180232fabf2443"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/formal-red.png",
+          "sha256": "7aab458389c545202c847992f9e5dbd4fbfa185f1759a21c36b4b14df6dd15fc"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/formal-relogin.png",
+          "sha256": "7f22214ea82d2c349c565b874c418e583001f9f089cdbafc604fda0d6a15f7f8"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/formal-ui.json",
+          "sha256": "140f81da3bd45a55f29815ff98df254df52bc749d4823f9b78f8992b014ae1f4"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/ledger-loadout.json",
+          "sha256": "cfc5278ea170aed104a8f7657bcc29cc130b41673101a1a91d82c86b9c1e0766"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/ledger-red.json",
+          "sha256": "5e3293a4296a38202a85f78fa6b73a1019acd5f2b3ade462bcd629ebea89db0c"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/player-readonly-check.json",
+          "sha256": "3cfc095bfcd974db8b608057da31824be3c064193b2a2e1a7e989ff7143adb2f"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/selection.json",
+          "sha256": "e830394cff47091282028b057414c50dfd3d6d92d38fc6e17456afa2c7687947"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r56/summary.json",
+          "sha256": "43b60487e7a1e61a17eb6bf87a9c590256b925b07bf4e93388789bd0485c164a"
+        }
+      ],
+      "depends_on": [
+        "tower-guardian-2"
+      ],
+      "protected_reason": "R56 exact player read-only reproduction, equipped skill/basic affix cold-ledger regressions, live HTTPS UI RED/GREEN and paired deployment."
     }
   ]
 }

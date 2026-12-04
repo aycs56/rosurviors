@@ -1,4 +1,9 @@
 // Runs only in the server-side Node process, using the preserved build's rules.
+export function nativeSetManifest(manifest) {
+  // Loadout affix descriptions use the same item metadata as the browser.
+  // Set the resource instance belonging to this engine (including staged builds).
+  re.manifest=manifest;
+}
 export function nativeSecondJobLoadout(doc,id) {
   ng(1);Fu(doc);
   const c=js().find(c=>c.id===id);if(!c)throw new Error('missing');

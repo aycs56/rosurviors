@@ -19,10 +19,11 @@ try {
   const {doc,body,run,mail}=JSON.parse(Buffer.concat(chunks).toString('utf8'));
   const {pathToFileURL}=await import('node:url');
   const m=await import(process.env.COFFEE_ENGINE_PATH?pathToFileURL(process.env.COFFEE_ENGINE_PATH).href:'../native-engine.mjs');
+  const {readFileSync}=await import('node:fs');
+  const manifest=JSON.parse(readFileSync(new URL('../client/assets/manifest.json',import.meta.url),'utf8'));
+  m.nativeSetManifest(manifest);
   let result;
   if(mail){
-    const {readFileSync}=await import('node:fs');
-    const manifest=JSON.parse(readFileSync(new URL('../client/assets/manifest.json',import.meta.url),'utf8'));
     result=m.nativeMail(doc,mail,manifest);
   }else result=m.nativeTransaction(doc,body,run);
   // On Linux a pipe write is asynchronous; exiting early truncates large saves.

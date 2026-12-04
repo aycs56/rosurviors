@@ -5,7 +5,7 @@ import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
 import {pathToFileURL} from 'node:url';
 process.on('uncaughtException',e=>{console.error(e.message);console.error(e.stack?.split('\n').filter(s=>s.length<400).slice(1,9).join('\n'));process.exit(1)});
-const root=resolve('.'),work=resolve('var/tower-selection-repro');mkdirSync(work,{recursive:true});
+const root=resolve('.'),work=resolve(process.env.TOWER_SELECTION_REPORT_ROOT||'var/tower-selection-repro');mkdirSync(work,{recursive:true});
 const engine=resolve(process.env.COFFEE_ENGINE_PATH||'native-engine.mjs');
 const source=readFileSync(engine,'utf8').replaceAll('from"./client/build/','from"'+pathToFileURL(resolve(dirname(engine),'client/build')).href+'/');
 writeFileSync(resolve(work,'engine.mjs'),source+'\nexport const selectionQA={RI,ng,Fu,Wc,js,io,hg,zE,NE,Bc,we,It,Ps,Au,Ae,Ao,Eh,tg,G5};');

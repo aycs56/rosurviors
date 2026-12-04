@@ -1,0 +1,1157 @@
+[
+  {
+    "job": "acolyte",
+    "key": "acolyte_fixed",
+    "slots": 4,
+    "fixed": [
+      "holy_smite"
+    ],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [],
+    "entryEligible": false
+  },
+  {
+    "job": "swordsman",
+    "key": "swordsman",
+    "slots": 4,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [],
+    "entryEligible": false
+  },
+  {
+    "job": "mage",
+    "key": "mage",
+    "slots": 4,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [],
+    "entryEligible": false
+  },
+  {
+    "job": "archer",
+    "key": "archer",
+    "slots": 4,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [],
+    "entryEligible": false
+  },
+  {
+    "job": "acolyte",
+    "key": "acolyte",
+    "slots": 4,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [],
+    "entryEligible": false
+  },
+  {
+    "job": "thief",
+    "key": "thief",
+    "slots": 4,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [],
+    "entryEligible": false
+  },
+  {
+    "job": "merchant",
+    "key": "merchant",
+    "slots": 4,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [],
+    "entryEligible": false
+  },
+  {
+    "job": "taekwon",
+    "key": "taekwon",
+    "slots": 4,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [],
+    "entryEligible": false
+  },
+  {
+    "job": "ninja",
+    "key": "ninja",
+    "slots": 4,
+    "fixed": [],
+    "selected": [
+      "shuriken",
+      "kunai",
+      "huuma",
+      "flaming_petals"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [],
+    "entryEligible": false
+  },
+  {
+    "job": "gunslinger",
+    "key": "gunslinger",
+    "slots": 4,
+    "fixed": [],
+    "selected": [
+      "triple_action",
+      "rapid_shower",
+      "spread_attack",
+      "desperado"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [],
+    "entryEligible": false
+  },
+  {
+    "job": "knight",
+    "key": "knight:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ],
+    "learnedSelected": [
+      "brandish_spear",
+      "charge_attack"
+    ],
+    "unlearnedRejected": [
+      "pierce",
+      "spear_boomerang",
+      "auto_counter",
+      "bowling_bash"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "knight",
+    "key": "knight:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ],
+    "learnedSelected": [
+      "pierce",
+      "spear_boomerang"
+    ],
+    "unlearnedRejected": [
+      "brandish_spear",
+      "charge_attack",
+      "auto_counter",
+      "bowling_bash"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "knight",
+    "key": "knight:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ],
+    "learnedSelected": [
+      "auto_counter",
+      "bowling_bash"
+    ],
+    "unlearnedRejected": [
+      "brandish_spear",
+      "charge_attack",
+      "pierce",
+      "spear_boomerang"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "crusader",
+    "key": "crusader:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ],
+    "learnedSelected": [
+      "spear_quicken"
+    ],
+    "unlearnedRejected": [
+      "holy_cross",
+      "grand_cross",
+      "shield_boomerang",
+      "auto_guard"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "crusader",
+    "key": "crusader:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ],
+    "learnedSelected": [
+      "holy_cross",
+      "grand_cross"
+    ],
+    "unlearnedRejected": [
+      "spear_quicken",
+      "shield_charge",
+      "shield_boomerang",
+      "auto_guard"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "crusader",
+    "key": "crusader:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ],
+    "learnedSelected": [],
+    "unlearnedRejected": [
+      "spear_quicken",
+      "shield_charge",
+      "holy_cross",
+      "grand_cross"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "wizard",
+    "key": "wizard:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ],
+    "learnedSelected": [
+      "meteor_storm",
+      "fire_pillar"
+    ],
+    "unlearnedRejected": [
+      "frost_nova",
+      "storm_gust",
+      "jupitel_thunder",
+      "lord_of_vermilion"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "wizard",
+    "key": "wizard:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ],
+    "learnedSelected": [
+      "frost_nova",
+      "storm_gust"
+    ],
+    "unlearnedRejected": [
+      "meteor_storm",
+      "fire_pillar",
+      "jupitel_thunder",
+      "lord_of_vermilion"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "wizard",
+    "key": "wizard:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ],
+    "learnedSelected": [
+      "jupitel_thunder",
+      "lord_of_vermilion"
+    ],
+    "unlearnedRejected": [
+      "meteor_storm",
+      "fire_pillar",
+      "frost_nova",
+      "storm_gust"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "sage",
+    "key": "sage:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ],
+    "learnedSelected": [
+      "volcano",
+      "deluge"
+    ],
+    "unlearnedRejected": [
+      "earth_spike",
+      "heavens_drive",
+      "hindsight",
+      "abracadabra"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "sage",
+    "key": "sage:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ],
+    "learnedSelected": [
+      "earth_spike",
+      "heavens_drive"
+    ],
+    "unlearnedRejected": [
+      "volcano",
+      "deluge",
+      "hindsight",
+      "abracadabra"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "sage",
+    "key": "sage:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ],
+    "learnedSelected": [
+      "hindsight",
+      "abracadabra"
+    ],
+    "unlearnedRejected": [
+      "volcano",
+      "deluge",
+      "earth_spike",
+      "heavens_drive"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "hunter",
+    "key": "hunter:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ],
+    "learnedSelected": [
+      "blitz_beat",
+      "detecting"
+    ],
+    "unlearnedRejected": [
+      "claymore_trap",
+      "sandman",
+      "beast_strafing",
+      "phantasmic_arrow"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "hunter",
+    "key": "hunter:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ],
+    "learnedSelected": [
+      "claymore_trap",
+      "sandman"
+    ],
+    "unlearnedRejected": [
+      "blitz_beat",
+      "detecting",
+      "beast_strafing",
+      "phantasmic_arrow"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "hunter",
+    "key": "hunter:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ],
+    "learnedSelected": [
+      "beast_strafing",
+      "phantasmic_arrow"
+    ],
+    "unlearnedRejected": [
+      "blitz_beat",
+      "detecting",
+      "claymore_trap",
+      "sandman"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "bard",
+    "key": "bard:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ],
+    "learnedSelected": [
+      "arrow_vulcan",
+      "dissonance"
+    ],
+    "unlearnedRejected": [
+      "lullaby",
+      "lokis_veil",
+      "drum_battlefield",
+      "siegfried"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "bard",
+    "key": "bard:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ],
+    "learnedSelected": [
+      "lullaby",
+      "lokis_veil"
+    ],
+    "unlearnedRejected": [
+      "arrow_vulcan",
+      "dissonance",
+      "drum_battlefield",
+      "siegfried"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "bard",
+    "key": "bard:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ],
+    "learnedSelected": [
+      "drum_battlefield",
+      "siegfried"
+    ],
+    "unlearnedRejected": [
+      "arrow_vulcan",
+      "dissonance",
+      "lullaby",
+      "lokis_veil"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "priest",
+    "key": "priest:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ],
+    "learnedSelected": [
+      "sanctuary",
+      "safety_wall"
+    ],
+    "unlearnedRejected": [
+      "benedictio",
+      "magnus_exorcismus",
+      "impositio",
+      "magnificat"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "priest",
+    "key": "priest:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ],
+    "learnedSelected": [
+      "benedictio",
+      "magnus_exorcismus"
+    ],
+    "unlearnedRejected": [
+      "sanctuary",
+      "safety_wall",
+      "impositio",
+      "magnificat"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "priest",
+    "key": "priest:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ],
+    "learnedSelected": [
+      "impositio",
+      "magnificat"
+    ],
+    "unlearnedRejected": [
+      "sanctuary",
+      "safety_wall",
+      "benedictio",
+      "magnus_exorcismus"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "monk",
+    "key": "monk:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ],
+    "learnedSelected": [
+      "call_spirits",
+      "finger_offensive"
+    ],
+    "unlearnedRejected": [
+      "chain_combo",
+      "combo_finish",
+      "fury",
+      "asura_strike"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "monk",
+    "key": "monk:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ],
+    "learnedSelected": [
+      "chain_combo",
+      "combo_finish"
+    ],
+    "unlearnedRejected": [
+      "call_spirits",
+      "finger_offensive",
+      "fury",
+      "asura_strike"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "monk",
+    "key": "monk:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ],
+    "learnedSelected": [
+      "fury",
+      "asura_strike"
+    ],
+    "unlearnedRejected": [
+      "call_spirits",
+      "finger_offensive",
+      "chain_combo",
+      "combo_finish"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "assassin",
+    "key": "assassin:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ],
+    "learnedSelected": [
+      "sonic_blow",
+      "grimtooth"
+    ],
+    "unlearnedRejected": [
+      "enchant_poison",
+      "venom_dust",
+      "cloaking",
+      "venom_knife"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "assassin",
+    "key": "assassin:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ],
+    "learnedSelected": [
+      "enchant_poison",
+      "venom_dust"
+    ],
+    "unlearnedRejected": [
+      "sonic_blow",
+      "grimtooth",
+      "cloaking",
+      "venom_knife"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "assassin",
+    "key": "assassin:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ],
+    "learnedSelected": [
+      "cloaking",
+      "venom_knife"
+    ],
+    "unlearnedRejected": [
+      "sonic_blow",
+      "grimtooth",
+      "enchant_poison",
+      "venom_dust"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "rogue",
+    "key": "rogue:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ],
+    "learnedSelected": [
+      "back_stab",
+      "raid"
+    ],
+    "unlearnedRejected": [
+      "divest_weapon",
+      "intimidate",
+      "steal_coin",
+      "graffiti"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "rogue",
+    "key": "rogue:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ],
+    "learnedSelected": [
+      "divest_weapon",
+      "intimidate"
+    ],
+    "unlearnedRejected": [
+      "back_stab",
+      "raid",
+      "steal_coin",
+      "graffiti"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "rogue",
+    "key": "rogue:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ],
+    "learnedSelected": [
+      "steal_coin",
+      "graffiti"
+    ],
+    "unlearnedRejected": [
+      "back_stab",
+      "raid",
+      "divest_weapon",
+      "intimidate"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "blacksmith",
+    "key": "blacksmith:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ],
+    "learnedSelected": [
+      "axe_tornado",
+      "axe_boomerang"
+    ],
+    "unlearnedRejected": [
+      "weapon_perfection",
+      "rush_quake",
+      "greed",
+      "ore_discovery"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "blacksmith",
+    "key": "blacksmith:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ],
+    "learnedSelected": [
+      "weapon_perfection",
+      "rush_quake"
+    ],
+    "unlearnedRejected": [
+      "axe_tornado",
+      "axe_boomerang",
+      "greed",
+      "ore_discovery"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "blacksmith",
+    "key": "blacksmith:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ],
+    "learnedSelected": [
+      "greed",
+      "ore_discovery"
+    ],
+    "unlearnedRejected": [
+      "axe_tornado",
+      "axe_boomerang",
+      "weapon_perfection",
+      "rush_quake"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "alchemist",
+    "key": "alchemist:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ],
+    "learnedSelected": [
+      "acid_terror",
+      "demonstration"
+    ],
+    "unlearnedRejected": [
+      "call_homunculus",
+      "summon_flora",
+      "potion_pitcher",
+      "chemical_protection"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "alchemist",
+    "key": "alchemist:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ],
+    "learnedSelected": [
+      "call_homunculus",
+      "summon_flora"
+    ],
+    "unlearnedRejected": [
+      "acid_terror",
+      "demonstration",
+      "potion_pitcher",
+      "chemical_protection"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "alchemist",
+    "key": "alchemist:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ],
+    "learnedSelected": [
+      "potion_pitcher",
+      "chemical_protection"
+    ],
+    "unlearnedRejected": [
+      "acid_terror",
+      "demonstration",
+      "call_homunculus",
+      "summon_flora"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "star_gladiator",
+    "key": "star_gladiator:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ],
+    "learnedSelected": [
+      "warmth_sun",
+      "solar_burst"
+    ],
+    "unlearnedRejected": [
+      "full_moon_kick",
+      "new_moon_kick",
+      "falling_star",
+      "union"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "star_gladiator",
+    "key": "star_gladiator:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ],
+    "learnedSelected": [
+      "full_moon_kick",
+      "new_moon_kick"
+    ],
+    "unlearnedRejected": [
+      "warmth_sun",
+      "solar_burst",
+      "falling_star",
+      "union"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "star_gladiator",
+    "key": "star_gladiator:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ],
+    "learnedSelected": [
+      "falling_star",
+      "union"
+    ],
+    "unlearnedRejected": [
+      "warmth_sun",
+      "solar_burst",
+      "full_moon_kick",
+      "new_moon_kick"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "soul_linker",
+    "key": "soul_linker:0",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ],
+    "learnedSelected": [
+      "esma",
+      "estin"
+    ],
+    "unlearnedRejected": [
+      "estun",
+      "kaizel",
+      "kaahi",
+      "kaupe"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "soul_linker",
+    "key": "soul_linker:1",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ],
+    "learnedSelected": [
+      "estun",
+      "kaizel"
+    ],
+    "unlearnedRejected": [
+      "esma",
+      "estin",
+      "kaahi",
+      "kaupe"
+    ],
+    "entryEligible": true
+  },
+  {
+    "job": "soul_linker",
+    "key": "soul_linker:2",
+    "slots": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ],
+    "learnedSelected": [
+      "kaahi",
+      "kaupe"
+    ],
+    "unlearnedRejected": [
+      "esma",
+      "estin",
+      "estun",
+      "kaizel"
+    ],
+    "entryEligible": true
+  }
+]

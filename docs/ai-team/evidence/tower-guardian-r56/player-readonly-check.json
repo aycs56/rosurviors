@@ -1,0 +1,77 @@
+[
+  {
+    "phase": "player-current",
+    "nativeInfo": {
+      "ok": true
+    },
+    "nativeSelectHeal": {
+      "ok": false,
+      "error": "native",
+      "status": 400
+    },
+    "unchangedNativeValidate": {
+      "ok": true
+    },
+    "normalizedProjection": {
+      "ok": true
+    },
+    "normalizedNativeValidate": {
+      "ok": true
+    },
+    "normalizationKeys": [],
+    "databaseReadOnly": true,
+    "exception": {
+      "name": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'items')",
+      "calls": [
+        "Rg",
+        "jY",
+        "ea",
+        "hg",
+        "nativeTransaction"
+      ]
+    }
+  },
+  {
+    "phase": "player-candidate",
+    "nativeInfo": {
+      "ok": true
+    },
+    "nativeSelectHeal": {
+      "ok": true
+    },
+    "inventoryUnchanged": true,
+    "unchangedNativeValidate": {
+      "ok": true
+    },
+    "normalizedProjection": {
+      "ok": true
+    },
+    "normalizedNativeValidate": {
+      "ok": true
+    },
+    "normalizationKeys": [],
+    "databaseReadOnly": true
+  },
+  {
+    "phase": "player-deployed",
+    "nativeInfo": {
+      "ok": true
+    },
+    "nativeSelectHeal": {
+      "ok": true
+    },
+    "inventoryUnchanged": true,
+    "unchangedNativeValidate": {
+      "ok": true
+    },
+    "normalizedProjection": {
+      "ok": true
+    },
+    "normalizedNativeValidate": {
+      "ok": true
+    },
+    "normalizationKeys": [],
+    "databaseReadOnly": true
+  }
+]

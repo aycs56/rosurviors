@@ -1,0 +1,27 @@
+{
+  "network": [
+    {
+      "path": "/api/save",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "path": "/api/save",
+      "status": 200,
+      "method": "PUT"
+    },
+    {
+      "path": "/api/endless",
+      "status": 200,
+      "method": "GET",
+      "skills": []
+    },
+    {
+      "path": "/api/endless/skills",
+      "status": 400,
+      "method": "POST",
+      "error": "native"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+{
+  "backup": "var/backups/before-tower-loadout-20261204",
+  "order": [
+    "native-engine.mjs",
+    "scripts/native-ledger.mjs"
+  ],
+  "files": [
+    {
+      "path": "native-engine.mjs",
+      "before": "b4569a4360f2f3c8a1312db5560a85cb087634cfa478b8643b9e3fc22052c38e",
+      "after": "a3ba7de5ce0c05a7c4947c1c5e6f171c16737849386977026f9c7d9fe7995ef8"
+    },
+    {
+      "path": "scripts/native-ledger.mjs",
+      "before": "b3a603343ffb3234ea50fa402a6cf0c9afc317f609c7132021d0de6f7e2c4c99",
+      "after": "552ffd4ce4202f570674e4f01ed255e96e209bb57eaaddba53b039ca79684cdf"
+    }
+  ],
+  "playerWrites": false,
+  "restart": false,
+  "clientUnchanged": true
+}

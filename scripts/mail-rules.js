@@ -1,6 +1,6 @@
 // Server-only adapter. Never appended to a browser bundle or reachable via a player op.
 export function nativeMail(doc, request, manifest) {
-  re.manifest=manifest; Be.lang='zh-TW';
+  nativeSetManifest(manifest); Be.lang='zh-TW';
   const catalog=[];
   const add=(key,name,id,category,image,max,info='',extra={})=>catalog.push({key,name,id,category,image,max,info,...extra});
   add('currency:kafra','卡普拉點數','KP','點數','icons/gd_kafracontract.png',999999999,'領取後加入帳號卡普拉點數；每位收件人 1–999,999,999 點');

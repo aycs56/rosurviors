@@ -1,0 +1,9 @@
+[
+  {
+    "job": "acolyte",
+    "kind": "skill",
+    "equipped": true,
+    "exit": 1,
+    "error": "native"
+  }
+]
