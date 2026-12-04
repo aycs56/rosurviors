@@ -1,0 +1,8 @@
+{
+  "backup": "var\\backups\\before-tower-selection-20261204",
+  "before": "f4fa05aa1d03902ec7bd0a4f032688289e336a4bfa137ba96f0d42eee9e4efdc",
+  "after": "b4569a4360f2f3c8a1312db5560a85cb087634cfa478b8643b9e3fc22052c38e",
+  "clientUnchanged": true,
+  "serviceRestarted": false,
+  "playerWrites": false
+}

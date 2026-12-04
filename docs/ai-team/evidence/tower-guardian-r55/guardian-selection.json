@@ -1,0 +1,722 @@
+[
+  {
+    "job": "swordsman",
+    "eligible": false,
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke"
+    ]
+  },
+  {
+    "job": "mage",
+    "eligible": false,
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike"
+    ]
+  },
+  {
+    "job": "archer",
+    "eligible": false,
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel"
+    ]
+  },
+  {
+    "job": "acolyte",
+    "eligible": false,
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi"
+    ]
+  },
+  {
+    "job": "thief",
+    "eligible": false,
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone"
+    ]
+  },
+  {
+    "job": "merchant",
+    "eligible": false,
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush"
+    ]
+  },
+  {
+    "job": "taekwon",
+    "eligible": false,
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick"
+    ]
+  },
+  {
+    "job": "ninja",
+    "eligible": false,
+    "selected": [
+      "shuriken",
+      "kunai",
+      "huuma",
+      "flaming_petals"
+    ]
+  },
+  {
+    "job": "gunslinger",
+    "eligible": false,
+    "selected": [
+      "triple_action",
+      "rapid_shower",
+      "spread_attack",
+      "desperado"
+    ]
+  },
+  {
+    "job": "knight",
+    "branch": 0,
+    "eligible": true,
+    "count": 9,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ]
+  },
+  {
+    "job": "knight",
+    "branch": 1,
+    "eligible": true,
+    "count": 9,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ]
+  },
+  {
+    "job": "knight",
+    "branch": 2,
+    "eligible": true,
+    "count": 9,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ]
+  },
+  {
+    "job": "crusader",
+    "branch": 0,
+    "eligible": true,
+    "count": 8,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ]
+  },
+  {
+    "job": "crusader",
+    "branch": 1,
+    "eligible": true,
+    "count": 9,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ]
+  },
+  {
+    "job": "crusader",
+    "branch": 2,
+    "eligible": true,
+    "count": 7,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "bash",
+      "magnum",
+      "sword_dance",
+      "provoke",
+      "demoralizing_shout"
+    ]
+  },
+  {
+    "job": "wizard",
+    "branch": 0,
+    "eligible": true,
+    "count": 11,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ]
+  },
+  {
+    "job": "wizard",
+    "branch": 1,
+    "eligible": true,
+    "count": 11,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ]
+  },
+  {
+    "job": "wizard",
+    "branch": 2,
+    "eligible": true,
+    "count": 11,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ]
+  },
+  {
+    "job": "sage",
+    "branch": 0,
+    "eligible": true,
+    "count": 11,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ]
+  },
+  {
+    "job": "sage",
+    "branch": 1,
+    "eligible": true,
+    "count": 11,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ]
+  },
+  {
+    "job": "sage",
+    "branch": 2,
+    "eligible": true,
+    "count": 11,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "firebolt",
+      "coldbolt",
+      "lightning",
+      "soul_strike",
+      "napalm"
+    ]
+  },
+  {
+    "job": "hunter",
+    "branch": 0,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ]
+  },
+  {
+    "job": "hunter",
+    "branch": 1,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ]
+  },
+  {
+    "job": "hunter",
+    "branch": 2,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ]
+  },
+  {
+    "job": "bard",
+    "branch": 0,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ]
+  },
+  {
+    "job": "bard",
+    "branch": 1,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ]
+  },
+  {
+    "job": "bard",
+    "branch": 2,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "double_strafe",
+      "arrow_shower",
+      "arrow_rain",
+      "arrow_repel",
+      "retreat"
+    ]
+  },
+  {
+    "job": "priest",
+    "branch": 0,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ]
+  },
+  {
+    "job": "priest",
+    "branch": 1,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ]
+  },
+  {
+    "job": "priest",
+    "branch": 2,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ]
+  },
+  {
+    "job": "monk",
+    "branch": 0,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ]
+  },
+  {
+    "job": "monk",
+    "branch": 1,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ]
+  },
+  {
+    "job": "monk",
+    "branch": 2,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "heal",
+      "holy_light",
+      "ruwach",
+      "decrease_agi",
+      "signum_crucis"
+    ]
+  },
+  {
+    "job": "assassin",
+    "branch": 0,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ]
+  },
+  {
+    "job": "assassin",
+    "branch": 1,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ]
+  },
+  {
+    "job": "assassin",
+    "branch": 2,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ]
+  },
+  {
+    "job": "rogue",
+    "branch": 0,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ]
+  },
+  {
+    "job": "rogue",
+    "branch": 1,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ]
+  },
+  {
+    "job": "rogue",
+    "branch": 2,
+    "eligible": true,
+    "count": 10,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "envenom",
+      "sand_attack",
+      "hiding",
+      "throw_stone",
+      "poison_bomb"
+    ]
+  },
+  {
+    "job": "blacksmith",
+    "branch": 0,
+    "eligible": true,
+    "count": 9,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ]
+  },
+  {
+    "job": "blacksmith",
+    "branch": 1,
+    "eligible": true,
+    "count": 9,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ]
+  },
+  {
+    "job": "blacksmith",
+    "branch": 2,
+    "eligible": true,
+    "count": 9,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ]
+  },
+  {
+    "job": "alchemist",
+    "branch": 0,
+    "eligible": true,
+    "count": 9,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ]
+  },
+  {
+    "job": "alchemist",
+    "branch": 1,
+    "eligible": true,
+    "count": 9,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ]
+  },
+  {
+    "job": "alchemist",
+    "branch": 2,
+    "eligible": true,
+    "count": 9,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "mammonite",
+      "cart_revolution",
+      "zeny_rain",
+      "cart_rush",
+      "vending"
+    ]
+  },
+  {
+    "job": "star_gladiator",
+    "branch": 0,
+    "eligible": true,
+    "count": 7,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ]
+  },
+  {
+    "job": "star_gladiator",
+    "branch": 1,
+    "eligible": true,
+    "count": 7,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ]
+  },
+  {
+    "job": "star_gladiator",
+    "branch": 2,
+    "eligible": true,
+    "count": 7,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ]
+  },
+  {
+    "job": "soul_linker",
+    "branch": 0,
+    "eligible": true,
+    "count": 7,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ]
+  },
+  {
+    "job": "soul_linker",
+    "branch": 1,
+    "eligible": true,
+    "count": 7,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ]
+  },
+  {
+    "job": "soul_linker",
+    "branch": 2,
+    "eligible": true,
+    "count": 7,
+    "cap": 5,
+    "fixed": [],
+    "selected": [
+      "tornado_kick",
+      "heel_drop",
+      "roundhouse",
+      "counter_kick",
+      "sprint"
+    ]
+  }
+]

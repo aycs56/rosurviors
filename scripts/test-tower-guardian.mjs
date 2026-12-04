@@ -4,7 +4,7 @@ import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
 import {pathToFileURL} from 'node:url';
 process.on('uncaughtException',e=>{console.error(e.message);console.error(e.stack?.split('\n').filter(s=>s.length<400).slice(1,9).join('\n'));process.exit(1)});
-const work=resolve('var/tower-guardian-test');mkdirSync(work,{recursive:true});
+const work=resolve(process.env.TOWER_QA_REPORT_ROOT||'var/tower-guardian-test');mkdirSync(work,{recursive:true});
 const engine=resolve(process.env.COFFEE_ENGINE_PATH||'native-engine.mjs');
 let src=readFileSync(engine,'utf8').replaceAll('from"./client/build/','from"'+pathToFileURL(resolve(dirname(engine),'client/build')).href+'/');
 src+='\nexport const towerQA={RI,ng,Fu,Wc,js,io,hg,zE,NE,Bc,we,It,Ps,Tu,Xn,Ae,Eh,tg,G5,Ie,ao,Ao,hu,jf,mv,ew,j1,Q5,wq,Pa,Wv};';
@@ -41,7 +41,11 @@ if(mode==='rewards'){
 if(mode==='selection'){
  const docs=JSON.parse(readFileSync(resolve(work,'docs.json'),'utf8')),cases=JSON.parse(readFileSync(resolve(work,'skills.json'),'utf8')),rows=[];
  for(const row of cases){const doc=docs[row.job+(row.branch===null?'':':'+row.branch)],cid='tower-'+row.job,info=mod.nativeTowerInfo(doc,cid);
-  if(!info.eligible){assert.throws(()=>mod.nativeTransaction(doc,{op:'towerSkills',char:cid,skills:[]}));rows.push({job:row.job,eligible:false});continue;}
+  if(!info.eligible){
+   const selected=row.pool.filter(id=>!row.fixed.includes(id)).slice(0,p.NE(p.Bc(info.char).rank)-row.fixed.length);
+   const result=mod.nativeTransaction(doc,{op:'towerSkills',char:cid,skills:selected});assert.deepEqual(result.progress.skills,selected);
+   assert.equal(mod.nativeTowerInfo(result.doc,cid).eligible,false);rows.push({job:row.job,eligible:false,selected});continue;
+  }
   let count=0;for(const skill of row.pool.filter(id=>!row.fixed.includes(id))){
    const result=mod.nativeTransaction(doc,{op:'towerSkills',char:cid,skills:[skill]});assert.deepEqual(result.progress.skills,[skill]);
    const g=mod.nativeTower(result.doc,cid,123,map,1,sheets);assert.ok(g.skillLevel(skill)>0,skill+' selected and granted');for(const fixed of row.fixed)assert.ok(g.skillLevel(fixed)>0);g.destroy();count++;

@@ -1,0 +1,42 @@
+{
+  "role": "acolyte",
+  "promotion": null,
+  "fixed": [
+    "holy_smite"
+  ],
+  "slots": 4,
+  "network": [
+    {
+      "path": "/api/save",
+      "method": "GET",
+      "status": 200,
+      "rev": 1
+    },
+    {
+      "path": "/api/save",
+      "method": "GET",
+      "status": 200,
+      "rev": 2
+    },
+    {
+      "path": "/api/save",
+      "method": "PUT",
+      "status": 200,
+      "rev": 3
+    },
+    {
+      "path": "/api/endless",
+      "method": "GET",
+      "status": 200,
+      "skills": [],
+      "rev": 3
+    },
+    {
+      "path": "/api/endless/skills",
+      "method": "POST",
+      "status": 400,
+      "error": "missing"
+    }
+  ],
+  "errors": []
+}

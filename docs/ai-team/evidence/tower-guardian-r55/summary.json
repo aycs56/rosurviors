@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Taipei",
+  "baseline": "f6952c8a7efec31b40f69975b06f2724d4f00213",
+  "userRole": "first-job acolyte",
+  "cause": "towerSkills incorrectly shared the entry-eligibility gate",
+  "nativeCases": 52,
+  "learnedChoices": 81,
+  "unlearnedRejected": 168,
+  "guardianBuilds": 51,
+  "guardianSecondChoices": 393,
+  "databaseTests": 5,
+  "databaseTestExit": 0,
+  "clientRegressionExit": 0,
+  "review": "tower_review read-only review and independent probes passed",
+  "browser": {
+    "maxConcurrentBrowsers": 1,
+    "maxConcurrentContexts": 1,
+    "maxConcurrentPages": 1,
+    "headed": true,
+    "uiHooks": false,
+    "firstJobFillRemoveRelogin": true,
+    "secondJobLearnedSkill": true
+  },
+  "qaAccountsRemoved": true,
+  "qaPostgresStopped": true,
+  "testBrowserClosed": true,
+  "liveServiceHealthy": true,
+  "formalPlayerWrites": false,
+  "limits": [
+    "840 floor combat matrix not rerun for this gate-only change",
+    "Prior R54 unexplained SwiftShader exit remains recorded",
+    "Initial QA copy missed splash resources and synthetic fixture record; corrected before acceptance"
+  ],
+  "sourceHashes": {
+    "scripts/native-api.js": "826f97cff7d83dd75b12c5e269dbc6b8fa9a2239e8b3a8f8eef89256d35be564",
+    "scripts/test-tower-selection.mjs": "3b9197b8497e81c0ff042f0fbe4e2b0272b9e0fac38d7d9ab48f050dd1e5bc06",
+    "scripts/test-tower-selection.py": "d2ecbed3f9e8fb6c59105088276f1adbc9b5be466ab2d6e21a6f72e4b87d5977",
+    "scripts/test-tower-guardian.mjs": "f5a5969d98722b39fb38eed73b150025607179f82f0822e09415b8eb3b6dc3f8",
+    "scripts/test-tower-guardian-ui.py": "5cf87eeee1654af4fd25e85aa63c9756650115d9645e0690a8173234d560f9d8",
+    "native-engine.mjs": "b4569a4360f2f3c8a1312db5560a85cb087634cfa478b8643b9e3fc22052c38e"
+  },
+  "scratchRemoved": true,
+  "priorPolicyBlockedScratch": "retained, no deletion retry"
+}

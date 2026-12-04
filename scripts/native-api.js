@@ -127,7 +127,9 @@ export function nativeTransaction(doc, b, run=null) {
       const c=character(b.char);result={progress:Xn(c),max:Uc(c),eligible:Au(c),verified:{level:c.level,jobLevel:c.jobLevel,mvps:c.mvpsDefeated??[],promotion:c.promotion??null}};break;
     }
     case 'towerUpgrade':case 'towerSkills':case 'towerReset': {
-      const c=character(b.char);if(!Au(c))fail('missing');const p=Xn(c);
+      // The guardian lets first jobs prepare a loadout before they can enter.
+      // Entry eligibility still gates paid progression operations.
+      const c=character(b.char);if(b.op!=='towerSkills'&&!Au(c))fail('missing');const p=Xn(c);
       if(b.op==='towerUpgrade'){
         const definition=jf.find(x=>x.id===b.id);if(!definition)fail();const level=p.ups[b.id]??0,cost=tS(definition,level);
         if(level>=mv(b.id)||Ep(p)<cost)fail('missing');p.ups[b.id]=level+1;p.spent+=cost;

@@ -1,0 +1,109 @@
+{
+  "fixed": [
+    "holy_smite"
+  ],
+  "slots": 4,
+  "filled": true,
+  "removed": true,
+  "relogin": true,
+  "storedSkills": [
+    "heal",
+    "decrease_agi"
+  ],
+  "network": [
+    {
+      "path": "/api/save",
+      "method": "GET",
+      "status": 200,
+      "rev": 1
+    },
+    {
+      "path": "/api/save",
+      "method": "GET",
+      "status": 200,
+      "rev": 1
+    },
+    {
+      "path": "/api/save",
+      "method": "GET",
+      "status": 200,
+      "rev": 2
+    },
+    {
+      "path": "/api/save",
+      "method": "PUT",
+      "status": 200,
+      "rev": 3
+    },
+    {
+      "path": "/api/endless",
+      "method": "GET",
+      "status": 200,
+      "skills": [],
+      "rev": 3
+    },
+    {
+      "path": "/api/endless/skills",
+      "method": "POST",
+      "status": 400,
+      "error": "missing"
+    },
+    {
+      "path": "/api/endless/skills",
+      "method": "POST",
+      "status": 200,
+      "skills": [
+        "heal"
+      ],
+      "rev": 4
+    },
+    {
+      "path": "/api/endless/skills",
+      "method": "POST",
+      "status": 200,
+      "skills": [
+        "heal",
+        "holy_light"
+      ],
+      "rev": 5
+    },
+    {
+      "path": "/api/endless/skills",
+      "method": "POST",
+      "status": 200,
+      "skills": [
+        "heal",
+        "holy_light",
+        "decrease_agi"
+      ],
+      "rev": 6
+    },
+    {
+      "path": "/api/endless/skills",
+      "method": "POST",
+      "status": 200,
+      "skills": [
+        "heal",
+        "decrease_agi"
+      ],
+      "rev": 7
+    },
+    {
+      "path": "/api/save",
+      "method": "GET",
+      "status": 200,
+      "rev": 7
+    },
+    {
+      "path": "/api/endless",
+      "method": "GET",
+      "status": 200,
+      "skills": [
+        "heal",
+        "decrease_agi"
+      ],
+      "rev": 7
+    }
+  ],
+  "errors": []
+}

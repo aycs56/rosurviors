@@ -1,0 +1,21 @@
+[
+  {
+    "session": "warm",
+    "status": 200,
+    "cacheControl": "no-store",
+    "anonymousApiStatus": 401,
+    "errors": []
+  },
+  {
+    "session": "normal-reload",
+    "status": 200,
+    "entryVisible": true
+  },
+  {
+    "session": "fresh",
+    "status": 200,
+    "cacheControl": "no-store",
+    "anonymousApiStatus": 401,
+    "errors": []
+  }
+]

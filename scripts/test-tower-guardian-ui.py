@@ -12,7 +12,10 @@ Fixture=runpy.run_path(str(ROOT/'scripts/test-admin-integration.py'))['Integrati
 fixture=Fixture()
 try:
     ready=fixture.start()
-    owner=ROOT/'var/tower-guardian-test'/('ui-owner-'+fixture.prefix+'.json')
+    report_root=Path(os.environ.get('TOWER_QA_REPORT_ROOT',str(ROOT/'var/tower-guardian-test'))).resolve()
+    if not report_root.is_relative_to(ROOT/'var'):raise RuntimeError('QA reports must remain under var')
+    report_root.mkdir(parents=True,exist_ok=True)
+    owner=report_root/('ui-owner-'+fixture.prefix+'.json')
     owner.write_text(json.dumps({'ids':fixture.ids,'entries':fixture.entry_ids,'actors':fixture.actor_ids,'temp':fixture.temporary.name,'cleaned':False}),encoding='utf8')
     print(json.dumps(ready),flush=True)
     for line in sys.stdin:

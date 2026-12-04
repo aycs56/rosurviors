@@ -25,7 +25,8 @@
     "extended-gear-1",
     "extended-stages-1",
     "second-affixes-1",
-    "tower-guardian-1"
+    "tower-guardian-1",
+    "tower-guardian-2"
   ],
   "artifacts": [
     {
@@ -2699,10 +2700,6 @@
       "sequence": 1,
       "files": [
         {
-          "path": "docs/ai-team/tower-guardian.md",
-          "sha256": "ad88bedfc3ccc11efe71d6b3cd78d6de650a40501f1a6b2e39c28b071f7cd76e"
-        },
-        {
           "path": "docs/ai-team/evidence/tower-guardian/bosses.json",
           "sha256": "4f9c356a1a3c36bcc304d0995991f3c49bf669aa0aee86131b5c2efb8d200584"
         },
@@ -2821,6 +2818,70 @@
         "all-stage-settlement-1"
       ],
       "protected_reason": "R54 native effects, 840 controlled floors, 188 skills, persistence, browser and deployed HTTPS evidence. One unexplained SwiftShader browser exit and policy-blocked scratch cleanup remain explicitly documented."
+    },
+    {
+      "id": "tower-guardian-2",
+      "category": "test",
+      "purpose": "tower-guardian-second-job-and-all-floor-acceptance",
+      "sequence": 2,
+      "files": [
+        {
+          "path": "docs/ai-team/tower-guardian.md",
+          "sha256": "3e7e26924b65b40bb8f1f1e29d076c20351ad29ab341553d6cde59967cc58d50"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/acolyte-full.png",
+          "sha256": "c07c57c87d8b76f14031c552368c28a7235e364726136550ba77b8cc12099d8b"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/acolyte-relogin.png",
+          "sha256": "e1a1345b578f4783a4ca6ccfc003472a46cedd389871a669c751503fc440095e"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/browser-acolyte.json",
+          "sha256": "c890ef2410ca77a8b342c53bb2891b61bb3b49cb82ff075525687104ac0a08e4"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/browser-sage.json",
+          "sha256": "a60c0f91f835997399209d83a227ea4a88624447a58176c9888bf911440a899c"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/deploy.json",
+          "sha256": "19a9c6457d33f3222aa88c9e400bd8323b4ddb8de7882c601d16ed5eccec2b1d"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/guardian-selection.json",
+          "sha256": "bd85b918c693ccd0aabde9552ff4fcde129a4592ebcd8e1c45ab63d5a25e301f"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/production.json",
+          "sha256": "b2661b24ae62c86bb34d89a72fbc0e2f91aa9c4589f448cbee71977dc36881fe"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/red.json",
+          "sha256": "c763c86232a78af75686261432f96ffea98615292e5e557433eced5a05285e84"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/red.png",
+          "sha256": "b72c0d6c7b6abf1a71bc13b048dd0e998dc750ed59fd7dca5fe935a39bce5055"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/sage-selected.png",
+          "sha256": "5d893a482101b2f0769b851223505e27fd6db3af8c653c7a59a2680a974bc112"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/selection.json",
+          "sha256": "e830394cff47091282028b057414c50dfd3d6d92d38fc6e17456afa2c7687947"
+        },
+        {
+          "path": "docs/ai-team/evidence/tower-guardian-r55/summary.json",
+          "sha256": "a9a3ec484faea4a8d1c51c6a44cf2daddd500d7037a27dff57e18233f550e8f6"
+        }
+      ],
+      "depends_on": [
+        "tower-guardian-1"
+      ],
+      "protected_reason": "R55 first-job selection reopening: true acolyte UI/HTTP RED-GREEN, all-job regressions, persistence and deployed native proof."
     }
   ]
 }
