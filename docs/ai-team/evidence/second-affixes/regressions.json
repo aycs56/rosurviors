@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "checks": {
+    "test-client-deployment.py": {
+      "methods": 3
+    },
+    "test-second-affix-version.py": {
+      "methods": 3
+    },
+    "test-probability-rules.mjs": {
+      "settings": 69,
+      "invalidNumericCases": 483,
+      "weightedCases": 12,
+      "gachaCases": 6,
+      "refineCases": 6
+    },
+    "test-probability-recovery.mjs": {
+      "scenarios": 7
+    },
+    "test-party-loot-native.mjs": {
+      "nonStorySharedPoolStages": 10
+    },
+    "test-progression-rules.mjs": {
+      "skills": 59,
+      "upgrades": 885,
+      "legacyRolls": 33600,
+      "xpCases": 7
+    },
+    "test-tower-settlement.py": {
+      "methods": 16
+    },
+    "test-probability-social.py": {
+      "methods": 10
+    },
+    "test-mail-service.py": {
+      "methods": 10
+    },
+    "test-second-affixes.py SecondAffixTests": {
+      "methods": 2,
+      "jobs": 14,
+      "towerVersions": 2
+    }
+  },
+  "notes": [
+    "Separate test layers are not summed into one test count.",
+    "Existing multiple Three instances warning, asynchronous slow-task diagnostics and a subprocess transport ResourceWarning did not fail tests.",
+    "Initial harness fixes: zero-damage counter trigger, poison observer, additive upgraded damage expectation, non-refinable starter armor, renderer disposal adapter, correct tower hash array and UI locator races. Product damage formulas unchanged."
+  ]
+}

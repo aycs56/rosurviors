@@ -1,0 +1,677 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "job": "knight",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "knight",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "knight",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "knight",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "knight",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "knight",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "crusader",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "crusader",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "crusader",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "crusader",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "crusader",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "crusader",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "wizard",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "wizard",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "wizard",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "wizard",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "wizard",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "wizard",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 6,
+      "saved": true
+    },
+    {
+      "job": "sage",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "sage",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "sage",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "sage",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "sage",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "sage",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "hunter",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "hunter",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "hunter",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "hunter",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "hunter",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "hunter",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "bard",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 2,
+      "saved": true
+    },
+    {
+      "job": "bard",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 2,
+      "saved": true
+    },
+    {
+      "job": "bard",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 2,
+      "saved": true
+    },
+    {
+      "job": "bard",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 2,
+      "saved": true
+    },
+    {
+      "job": "bard",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 2,
+      "saved": true
+    },
+    {
+      "job": "bard",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 2,
+      "saved": true
+    },
+    {
+      "job": "priest",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "priest",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "priest",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "priest",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "priest",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "priest",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "monk",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "monk",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "monk",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "monk",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "monk",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "monk",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "assassin",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "assassin",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "assassin",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "assassin",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "assassin",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "assassin",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "rogue",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "rogue",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "rogue",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "rogue",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "rogue",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "rogue",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "blacksmith",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "blacksmith",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "blacksmith",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "blacksmith",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "blacksmith",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "blacksmith",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "alchemist",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "alchemist",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "alchemist",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "alchemist",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "alchemist",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "alchemist",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 4,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 5,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "tier": 1,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "tier": 1,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "tier": 2,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "tier": 2,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "tier": 3,
+      "quality": 4,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    },
+    {
+      "job": "soul_linker",
+      "tier": 3,
+      "quality": 5,
+      "rewards": 600,
+      "ownSkills": 3,
+      "saved": true
+    }
+  ]
+}

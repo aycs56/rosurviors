@@ -8,12 +8,12 @@ export function localMailAffixSlots(itemId, quality) {
   const option=(id,value)=>({id,label:k8({stat:id,value}).text(1).replace(/<[^>]*>/g,''),value});
   const slots=Zb[quality].map(kind=>({kind:kind<=2?'attribute':kind===3?'offense':'defense',options:
     (kind<=2?Object.keys(Iu):kind===3?f8(itemId):g8).map(id=>option(id,kind<=2?p8*mult:Number((E1[id].base*mult).toFixed(3))))}));
-  if(quality>=ml)slots.push({kind:'skill',options:[option(Hu,y8(1)),...ay(itemId,undefined,1).map(skill=>({id:'skill:'+skill,label:DJ(skill)+' +10–20%',min:z0[0],max:z0[1]}))]});
+  if(quality>=ml)slots.push({kind:'skill',options:[option(Hu,y8(1)),...ay(itemId,undefined,1,true).map(skill=>({id:'skill:'+skill,label:DJ(skill)+' +10–20%',min:z0[0],max:z0[1]}))]});
   return slots;
 }
 
 export function localMailAffixes(itemId,quality,choices) {
-  if(choices===undefined)return BJ(quality,1,itemId);
+  if(choices===undefined)return BJ(quality,1,itemId,undefined,true);
   const slots=localMailAffixSlots(itemId,quality);
   if(!Array.isArray(choices)||choices.length!==slots.length)throw new Error('bad');
   const reserved=new Set;

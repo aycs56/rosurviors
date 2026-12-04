@@ -1,0 +1,19 @@
+{
+  "reviewer": "affix_review",
+  "readOnly": true,
+  "critical": 0,
+  "important": 0,
+  "readyToMerge": true,
+  "independentChecks": [
+    "All 306 items, nine first jobs, T1-T3 and six qualities preserve baseline RNG",
+    "Legacy runs preserve all 24 contexts",
+    "Mail ignores active legacy run for newly compiled rewards",
+    "Fourteen jobs refine +10, unequip, re-equip and serialize/reload preserve correct modifier",
+    "Tower strict capability and epoch protection",
+    "Ordinary online settlement creates affixes on server; old clients support all 61 second-job skills"
+  ],
+  "limits": [
+    "600-tick tower session does not prove a naturally acquired legendary drop; explicit roll/reward tests cover generation separately",
+    "No full-run balance, other browsers or load certification"
+  ]
+}

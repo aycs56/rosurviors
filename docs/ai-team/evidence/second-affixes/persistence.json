@@ -1,0 +1,128 @@
+[
+  {
+    "job": "knight",
+    "skill": "brandish_spear",
+    "value": 0.17,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "crusader",
+    "skill": "shield_charge",
+    "value": 0.16,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "wizard",
+    "skill": "meteor_storm",
+    "value": 0.11,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "sage",
+    "skill": "volcano",
+    "value": 0.16,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "hunter",
+    "skill": "blitz_beat",
+    "value": 0.13,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "bard",
+    "skill": "arrow_vulcan",
+    "value": 0.19,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "priest",
+    "skill": "sanctuary",
+    "value": 0.16,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "monk",
+    "skill": "call_spirits",
+    "value": 0.19,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "assassin",
+    "skill": "sonic_blow",
+    "value": 0.15,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "rogue",
+    "skill": "back_stab",
+    "value": 0.12,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "blacksmith",
+    "skill": "axe_tornado",
+    "value": 0.13,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "alchemist",
+    "skill": "acid_terror",
+    "value": 0.11,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "star_gladiator",
+    "skill": "warmth_sun",
+    "value": 0.11,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  },
+  {
+    "job": "soul_linker",
+    "skill": "esma",
+    "value": 0.15,
+    "claimed": true,
+    "saved": true,
+    "deduplicated": true,
+    "newRun": true
+  }
+]

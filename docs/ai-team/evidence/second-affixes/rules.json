@@ -1,0 +1,1684 @@
+{
+  "ok": true,
+  "combinations": 12852,
+  "mail": 40058,
+  "rows": [
+    {
+      "job": "knight",
+      "own": [
+        "brandish_spear",
+        "charge_attack",
+        "pierce",
+        "spear_boomerang",
+        "auto_counter",
+        "bowling_bash"
+      ],
+      "inherited": [
+        "bash",
+        "magnum",
+        "sword_dance",
+        "shield_bash"
+      ]
+    },
+    {
+      "job": "crusader",
+      "own": [
+        "shield_charge",
+        "holy_cross",
+        "grand_cross",
+        "shield_boomerang"
+      ],
+      "inherited": [
+        "bash",
+        "magnum",
+        "sword_dance",
+        "shield_bash"
+      ]
+    },
+    {
+      "job": "wizard",
+      "own": [
+        "meteor_storm",
+        "fire_pillar",
+        "frost_nova",
+        "storm_gust",
+        "jupitel_thunder",
+        "lord_of_vermilion"
+      ],
+      "inherited": [
+        "firebolt",
+        "coldbolt",
+        "lightning",
+        "soul_strike",
+        "napalm",
+        "fire_wall",
+        "sight",
+        "thunderstorm"
+      ]
+    },
+    {
+      "job": "sage",
+      "own": [
+        "volcano",
+        "deluge",
+        "earth_spike",
+        "heavens_drive",
+        "abracadabra"
+      ],
+      "inherited": [
+        "firebolt",
+        "coldbolt",
+        "lightning",
+        "soul_strike",
+        "napalm",
+        "fire_wall",
+        "sight",
+        "thunderstorm"
+      ]
+    },
+    {
+      "job": "hunter",
+      "own": [
+        "blitz_beat",
+        "claymore_trap",
+        "beast_strafing",
+        "phantasmic_arrow"
+      ],
+      "inherited": [
+        "double_strafe",
+        "arrow_shower",
+        "arrow_rain",
+        "arrow_repel",
+        "retreat",
+        "arcane_shot",
+        "fire_arrow"
+      ]
+    },
+    {
+      "job": "bard",
+      "own": [
+        "arrow_vulcan",
+        "dissonance"
+      ],
+      "inherited": [
+        "double_strafe",
+        "arrow_shower",
+        "arrow_rain",
+        "arrow_repel",
+        "retreat",
+        "arcane_shot",
+        "fire_arrow"
+      ]
+    },
+    {
+      "job": "priest",
+      "own": [
+        "sanctuary",
+        "benedictio",
+        "magnus_exorcismus"
+      ],
+      "inherited": [
+        "heal",
+        "holy_light",
+        "ruwach",
+        "signum_crucis",
+        "aqua_benedicta",
+        "holy_smite"
+      ]
+    },
+    {
+      "job": "monk",
+      "own": [
+        "call_spirits",
+        "finger_offensive",
+        "chain_combo",
+        "combo_finish",
+        "asura_strike"
+      ],
+      "inherited": [
+        "heal",
+        "holy_light",
+        "ruwach",
+        "signum_crucis",
+        "aqua_benedicta",
+        "holy_smite"
+      ]
+    },
+    {
+      "job": "assassin",
+      "own": [
+        "sonic_blow",
+        "grimtooth",
+        "venom_dust",
+        "venom_knife"
+      ],
+      "inherited": [
+        "envenom",
+        "sand_attack",
+        "throw_stone",
+        "poison_bomb",
+        "fan_of_knives",
+        "caltrops"
+      ]
+    },
+    {
+      "job": "rogue",
+      "own": [
+        "back_stab",
+        "raid",
+        "intimidate",
+        "steal_coin",
+        "graffiti"
+      ],
+      "inherited": [
+        "envenom",
+        "sand_attack",
+        "throw_stone",
+        "poison_bomb",
+        "fan_of_knives",
+        "caltrops"
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "own": [
+        "axe_tornado",
+        "axe_boomerang",
+        "rush_quake",
+        "greed",
+        "ore_discovery"
+      ],
+      "inherited": [
+        "mammonite",
+        "cart_revolution",
+        "zeny_rain",
+        "cart_rush",
+        "vending"
+      ]
+    },
+    {
+      "job": "alchemist",
+      "own": [
+        "acid_terror",
+        "demonstration",
+        "call_homunculus",
+        "summon_flora"
+      ],
+      "inherited": [
+        "mammonite",
+        "cart_revolution",
+        "zeny_rain",
+        "cart_rush",
+        "vending"
+      ]
+    },
+    {
+      "job": "star_gladiator",
+      "own": [
+        "warmth_sun",
+        "solar_burst",
+        "full_moon_kick",
+        "new_moon_kick",
+        "falling_star"
+      ],
+      "inherited": [
+        "tornado_kick",
+        "heel_drop",
+        "roundhouse",
+        "counter_kick"
+      ]
+    },
+    {
+      "job": "soul_linker",
+      "own": [
+        "esma",
+        "estin",
+        "estun"
+      ],
+      "inherited": [
+        "tornado_kick",
+        "heel_drop",
+        "roundhouse",
+        "counter_kick"
+      ]
+    }
+  ],
+  "rolled": [
+    {
+      "job": "knight",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "auto_counter",
+        "pierce",
+        "shield_bash",
+        "spear_boomerang",
+        "bowling_bash",
+        "sword_dance",
+        "brandish_spear",
+        "magnum",
+        "charge_attack",
+        "bash"
+      ]
+    },
+    {
+      "job": "knight",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "pierce",
+        "bash",
+        "shield_bash",
+        "sword_dance",
+        "brandish_spear",
+        "magnum",
+        "charge_attack",
+        "spear_boomerang",
+        "auto_counter",
+        "bowling_bash"
+      ]
+    },
+    {
+      "job": "knight",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "spear_boomerang",
+        "shield_bash",
+        "auto_counter",
+        "bowling_bash",
+        "bash",
+        "magnum",
+        "brandish_spear",
+        "pierce",
+        "charge_attack",
+        "sword_dance"
+      ]
+    },
+    {
+      "job": "knight",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "spear_boomerang",
+        "charge_attack",
+        "magnum",
+        "shield_bash",
+        "pierce",
+        "bowling_bash",
+        "auto_counter",
+        "brandish_spear",
+        "sword_dance",
+        "bash"
+      ]
+    },
+    {
+      "job": "knight",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "spear_boomerang",
+        "magnum",
+        "sword_dance",
+        "auto_counter",
+        "shield_bash",
+        "pierce",
+        "bash",
+        "bowling_bash",
+        "brandish_spear",
+        "charge_attack"
+      ]
+    },
+    {
+      "job": "knight",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "charge_attack",
+        "bowling_bash",
+        "auto_counter",
+        "bash",
+        "pierce",
+        "sword_dance",
+        "shield_bash",
+        "spear_boomerang",
+        "brandish_spear",
+        "magnum"
+      ]
+    },
+    {
+      "job": "crusader",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "holy_cross",
+        "magnum",
+        "shield_boomerang",
+        "shield_bash",
+        "shield_charge",
+        "sword_dance",
+        "grand_cross",
+        "bash"
+      ]
+    },
+    {
+      "job": "crusader",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "grand_cross",
+        "shield_boomerang",
+        "magnum",
+        "sword_dance",
+        "holy_cross",
+        "shield_bash",
+        "bash",
+        "shield_charge"
+      ]
+    },
+    {
+      "job": "crusader",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "sword_dance",
+        "bash",
+        "holy_cross",
+        "shield_boomerang",
+        "magnum",
+        "shield_charge",
+        "shield_bash",
+        "grand_cross"
+      ]
+    },
+    {
+      "job": "crusader",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "grand_cross",
+        "sword_dance",
+        "shield_boomerang",
+        "magnum",
+        "holy_cross",
+        "bash",
+        "shield_bash",
+        "shield_charge"
+      ]
+    },
+    {
+      "job": "crusader",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "magnum",
+        "sword_dance",
+        "shield_bash",
+        "holy_cross",
+        "shield_boomerang",
+        "grand_cross",
+        "shield_charge",
+        "bash"
+      ]
+    },
+    {
+      "job": "crusader",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "bash",
+        "shield_bash",
+        "grand_cross",
+        "shield_boomerang",
+        "holy_cross",
+        "sword_dance",
+        "magnum",
+        "shield_charge"
+      ]
+    },
+    {
+      "job": "wizard",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "meteor_storm",
+        "thunderstorm",
+        "lightning",
+        "storm_gust",
+        "frost_nova",
+        "soul_strike",
+        "coldbolt",
+        "sight",
+        "napalm",
+        "lord_of_vermilion",
+        "fire_wall",
+        "jupitel_thunder",
+        "firebolt",
+        "fire_pillar"
+      ]
+    },
+    {
+      "job": "wizard",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "meteor_storm",
+        "fire_wall",
+        "firebolt",
+        "thunderstorm",
+        "frost_nova",
+        "lightning",
+        "lord_of_vermilion",
+        "jupitel_thunder",
+        "coldbolt",
+        "soul_strike",
+        "sight",
+        "storm_gust",
+        "fire_pillar",
+        "napalm"
+      ]
+    },
+    {
+      "job": "wizard",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "soul_strike",
+        "coldbolt",
+        "fire_pillar",
+        "jupitel_thunder",
+        "sight",
+        "lightning",
+        "firebolt",
+        "lord_of_vermilion",
+        "napalm",
+        "frost_nova",
+        "storm_gust",
+        "thunderstorm",
+        "fire_wall",
+        "meteor_storm"
+      ]
+    },
+    {
+      "job": "wizard",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "lord_of_vermilion",
+        "firebolt",
+        "fire_wall",
+        "fire_pillar",
+        "napalm",
+        "meteor_storm",
+        "jupitel_thunder",
+        "lightning",
+        "soul_strike",
+        "thunderstorm",
+        "storm_gust",
+        "frost_nova",
+        "coldbolt",
+        "sight"
+      ]
+    },
+    {
+      "job": "wizard",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "jupitel_thunder",
+        "fire_pillar",
+        "frost_nova",
+        "napalm",
+        "lightning",
+        "fire_wall",
+        "storm_gust",
+        "thunderstorm",
+        "sight",
+        "firebolt",
+        "lord_of_vermilion",
+        "coldbolt",
+        "soul_strike",
+        "meteor_storm"
+      ]
+    },
+    {
+      "job": "wizard",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "fire_wall",
+        "jupitel_thunder",
+        "lightning",
+        "frost_nova",
+        "lord_of_vermilion",
+        "soul_strike",
+        "firebolt",
+        "meteor_storm",
+        "coldbolt",
+        "fire_pillar",
+        "storm_gust",
+        "napalm",
+        "thunderstorm",
+        "sight"
+      ]
+    },
+    {
+      "job": "sage",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "coldbolt",
+        "volcano",
+        "heavens_drive",
+        "napalm",
+        "earth_spike",
+        "lightning",
+        "deluge",
+        "soul_strike",
+        "fire_wall",
+        "sight",
+        "firebolt",
+        "abracadabra",
+        "thunderstorm"
+      ]
+    },
+    {
+      "job": "sage",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "thunderstorm",
+        "volcano",
+        "soul_strike",
+        "fire_wall",
+        "abracadabra",
+        "sight",
+        "napalm",
+        "lightning",
+        "firebolt",
+        "earth_spike",
+        "heavens_drive",
+        "deluge",
+        "coldbolt"
+      ]
+    },
+    {
+      "job": "sage",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "napalm",
+        "abracadabra",
+        "soul_strike",
+        "fire_wall",
+        "volcano",
+        "thunderstorm",
+        "earth_spike",
+        "deluge",
+        "coldbolt",
+        "heavens_drive",
+        "lightning",
+        "firebolt",
+        "sight"
+      ]
+    },
+    {
+      "job": "sage",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "sight",
+        "heavens_drive",
+        "volcano",
+        "napalm",
+        "earth_spike",
+        "soul_strike",
+        "thunderstorm",
+        "abracadabra",
+        "fire_wall",
+        "firebolt",
+        "coldbolt",
+        "lightning",
+        "deluge"
+      ]
+    },
+    {
+      "job": "sage",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "earth_spike",
+        "napalm",
+        "volcano",
+        "abracadabra",
+        "fire_wall",
+        "soul_strike",
+        "deluge",
+        "heavens_drive",
+        "sight",
+        "lightning",
+        "firebolt",
+        "coldbolt",
+        "thunderstorm"
+      ]
+    },
+    {
+      "job": "sage",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "soul_strike",
+        "sight",
+        "fire_wall",
+        "heavens_drive",
+        "thunderstorm",
+        "earth_spike",
+        "napalm",
+        "lightning",
+        "volcano",
+        "abracadabra",
+        "deluge",
+        "coldbolt",
+        "firebolt"
+      ]
+    },
+    {
+      "job": "hunter",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "fire_arrow",
+        "blitz_beat",
+        "arcane_shot",
+        "retreat",
+        "arrow_shower",
+        "double_strafe",
+        "arrow_repel",
+        "beast_strafing",
+        "arrow_rain",
+        "claymore_trap",
+        "phantasmic_arrow"
+      ]
+    },
+    {
+      "job": "hunter",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "blitz_beat",
+        "arcane_shot",
+        "arrow_repel",
+        "fire_arrow",
+        "arrow_rain",
+        "retreat",
+        "beast_strafing",
+        "claymore_trap",
+        "double_strafe",
+        "arrow_shower",
+        "phantasmic_arrow"
+      ]
+    },
+    {
+      "job": "hunter",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "arrow_repel",
+        "fire_arrow",
+        "double_strafe",
+        "phantasmic_arrow",
+        "beast_strafing",
+        "retreat",
+        "blitz_beat",
+        "claymore_trap",
+        "arrow_shower",
+        "arrow_rain",
+        "arcane_shot"
+      ]
+    },
+    {
+      "job": "hunter",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "claymore_trap",
+        "phantasmic_arrow",
+        "arcane_shot",
+        "retreat",
+        "arrow_shower",
+        "arrow_repel",
+        "double_strafe",
+        "arrow_rain",
+        "blitz_beat",
+        "fire_arrow",
+        "beast_strafing"
+      ]
+    },
+    {
+      "job": "hunter",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "beast_strafing",
+        "double_strafe",
+        "arrow_rain",
+        "retreat",
+        "phantasmic_arrow",
+        "arrow_shower",
+        "arcane_shot",
+        "blitz_beat",
+        "fire_arrow",
+        "claymore_trap",
+        "arrow_repel"
+      ]
+    },
+    {
+      "job": "hunter",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "arrow_shower",
+        "claymore_trap",
+        "phantasmic_arrow",
+        "retreat",
+        "blitz_beat",
+        "arrow_rain",
+        "arrow_repel",
+        "beast_strafing",
+        "fire_arrow",
+        "double_strafe",
+        "arcane_shot"
+      ]
+    },
+    {
+      "job": "bard",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "fire_arrow",
+        "arrow_shower",
+        "dissonance",
+        "double_strafe",
+        "arcane_shot",
+        "arrow_rain",
+        "arrow_repel",
+        "retreat",
+        "arrow_vulcan"
+      ]
+    },
+    {
+      "job": "bard",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "arrow_repel",
+        "arrow_vulcan",
+        "arcane_shot",
+        "retreat",
+        "double_strafe",
+        "fire_arrow",
+        "arrow_rain",
+        "dissonance",
+        "arrow_shower"
+      ]
+    },
+    {
+      "job": "bard",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "arcane_shot",
+        "dissonance",
+        "arrow_repel",
+        "double_strafe",
+        "fire_arrow",
+        "arrow_shower",
+        "retreat",
+        "arrow_vulcan",
+        "arrow_rain"
+      ]
+    },
+    {
+      "job": "bard",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "arrow_vulcan",
+        "fire_arrow",
+        "arcane_shot",
+        "arrow_repel",
+        "retreat",
+        "dissonance",
+        "arrow_rain",
+        "double_strafe",
+        "arrow_shower"
+      ]
+    },
+    {
+      "job": "bard",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "dissonance",
+        "fire_arrow",
+        "arrow_vulcan",
+        "retreat",
+        "arcane_shot",
+        "arrow_repel",
+        "double_strafe",
+        "arrow_rain",
+        "arrow_shower"
+      ]
+    },
+    {
+      "job": "bard",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "arcane_shot",
+        "fire_arrow",
+        "dissonance",
+        "arrow_vulcan",
+        "arrow_rain",
+        "double_strafe",
+        "retreat",
+        "arrow_shower",
+        "arrow_repel"
+      ]
+    },
+    {
+      "job": "priest",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "heal",
+        "aqua_benedicta",
+        "benedictio",
+        "holy_smite",
+        "sanctuary",
+        "holy_light",
+        "magnus_exorcismus",
+        "signum_crucis",
+        "ruwach"
+      ]
+    },
+    {
+      "job": "priest",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "aqua_benedicta",
+        "ruwach",
+        "heal",
+        "sanctuary",
+        "holy_light",
+        "holy_smite",
+        "benedictio",
+        "magnus_exorcismus",
+        "signum_crucis"
+      ]
+    },
+    {
+      "job": "priest",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "ruwach",
+        "holy_light",
+        "holy_smite",
+        "signum_crucis",
+        "aqua_benedicta",
+        "sanctuary",
+        "magnus_exorcismus",
+        "benedictio",
+        "heal"
+      ]
+    },
+    {
+      "job": "priest",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "holy_smite",
+        "sanctuary",
+        "magnus_exorcismus",
+        "ruwach",
+        "signum_crucis",
+        "holy_light",
+        "heal",
+        "benedictio",
+        "aqua_benedicta"
+      ]
+    },
+    {
+      "job": "priest",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "aqua_benedicta",
+        "holy_light",
+        "benedictio",
+        "magnus_exorcismus",
+        "ruwach",
+        "heal",
+        "holy_smite",
+        "signum_crucis",
+        "sanctuary"
+      ]
+    },
+    {
+      "job": "priest",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "heal",
+        "aqua_benedicta",
+        "ruwach",
+        "signum_crucis",
+        "holy_light",
+        "magnus_exorcismus",
+        "sanctuary",
+        "benedictio",
+        "holy_smite"
+      ]
+    },
+    {
+      "job": "monk",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "finger_offensive",
+        "asura_strike",
+        "combo_finish",
+        "holy_light",
+        "holy_smite",
+        "signum_crucis",
+        "ruwach",
+        "aqua_benedicta",
+        "heal",
+        "chain_combo",
+        "call_spirits"
+      ]
+    },
+    {
+      "job": "monk",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "call_spirits",
+        "finger_offensive",
+        "signum_crucis",
+        "asura_strike",
+        "ruwach",
+        "chain_combo",
+        "heal",
+        "holy_smite",
+        "aqua_benedicta",
+        "holy_light",
+        "combo_finish"
+      ]
+    },
+    {
+      "job": "monk",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "holy_light",
+        "ruwach",
+        "signum_crucis",
+        "call_spirits",
+        "heal",
+        "holy_smite",
+        "asura_strike",
+        "chain_combo",
+        "aqua_benedicta",
+        "combo_finish",
+        "finger_offensive"
+      ]
+    },
+    {
+      "job": "monk",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "holy_smite",
+        "ruwach",
+        "finger_offensive",
+        "holy_light",
+        "combo_finish",
+        "signum_crucis",
+        "aqua_benedicta",
+        "heal",
+        "asura_strike",
+        "chain_combo",
+        "call_spirits"
+      ]
+    },
+    {
+      "job": "monk",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "holy_light",
+        "holy_smite",
+        "combo_finish",
+        "call_spirits",
+        "finger_offensive",
+        "aqua_benedicta",
+        "signum_crucis",
+        "asura_strike",
+        "heal",
+        "chain_combo",
+        "ruwach"
+      ]
+    },
+    {
+      "job": "monk",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "aqua_benedicta",
+        "ruwach",
+        "chain_combo",
+        "combo_finish",
+        "holy_light",
+        "heal",
+        "call_spirits",
+        "signum_crucis",
+        "asura_strike",
+        "holy_smite",
+        "finger_offensive"
+      ]
+    },
+    {
+      "job": "assassin",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "venom_knife",
+        "throw_stone",
+        "poison_bomb",
+        "sand_attack",
+        "grimtooth",
+        "fan_of_knives",
+        "caltrops",
+        "sonic_blow",
+        "envenom",
+        "venom_dust"
+      ]
+    },
+    {
+      "job": "assassin",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "envenom",
+        "poison_bomb",
+        "caltrops",
+        "sonic_blow",
+        "fan_of_knives",
+        "throw_stone",
+        "grimtooth",
+        "venom_dust",
+        "venom_knife",
+        "sand_attack"
+      ]
+    },
+    {
+      "job": "assassin",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "caltrops",
+        "venom_knife",
+        "sonic_blow",
+        "throw_stone",
+        "envenom",
+        "sand_attack",
+        "venom_dust",
+        "poison_bomb",
+        "grimtooth",
+        "fan_of_knives"
+      ]
+    },
+    {
+      "job": "assassin",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "poison_bomb",
+        "sand_attack",
+        "venom_dust",
+        "venom_knife",
+        "fan_of_knives",
+        "sonic_blow",
+        "grimtooth",
+        "caltrops",
+        "envenom",
+        "throw_stone"
+      ]
+    },
+    {
+      "job": "assassin",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "sand_attack",
+        "sonic_blow",
+        "venom_dust",
+        "throw_stone",
+        "grimtooth",
+        "venom_knife",
+        "caltrops",
+        "poison_bomb",
+        "envenom",
+        "fan_of_knives"
+      ]
+    },
+    {
+      "job": "assassin",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "throw_stone",
+        "caltrops",
+        "venom_dust",
+        "sand_attack",
+        "grimtooth",
+        "fan_of_knives",
+        "poison_bomb",
+        "sonic_blow",
+        "venom_knife",
+        "envenom"
+      ]
+    },
+    {
+      "job": "rogue",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "intimidate",
+        "envenom",
+        "poison_bomb",
+        "graffiti",
+        "throw_stone",
+        "fan_of_knives",
+        "raid",
+        "back_stab",
+        "steal_coin",
+        "caltrops",
+        "sand_attack"
+      ]
+    },
+    {
+      "job": "rogue",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "graffiti",
+        "sand_attack",
+        "raid",
+        "throw_stone",
+        "back_stab",
+        "caltrops",
+        "poison_bomb",
+        "steal_coin",
+        "fan_of_knives",
+        "intimidate",
+        "envenom"
+      ]
+    },
+    {
+      "job": "rogue",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "sand_attack",
+        "raid",
+        "poison_bomb",
+        "graffiti",
+        "envenom",
+        "fan_of_knives",
+        "throw_stone",
+        "caltrops",
+        "steal_coin",
+        "intimidate",
+        "back_stab"
+      ]
+    },
+    {
+      "job": "rogue",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "poison_bomb",
+        "raid",
+        "back_stab",
+        "intimidate",
+        "graffiti",
+        "envenom",
+        "sand_attack",
+        "throw_stone",
+        "steal_coin",
+        "caltrops",
+        "fan_of_knives"
+      ]
+    },
+    {
+      "job": "rogue",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "back_stab",
+        "poison_bomb",
+        "sand_attack",
+        "throw_stone",
+        "raid",
+        "intimidate",
+        "fan_of_knives",
+        "steal_coin",
+        "graffiti",
+        "caltrops",
+        "envenom"
+      ]
+    },
+    {
+      "job": "rogue",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "throw_stone",
+        "poison_bomb",
+        "fan_of_knives",
+        "back_stab",
+        "graffiti",
+        "intimidate",
+        "envenom",
+        "steal_coin",
+        "caltrops",
+        "sand_attack",
+        "raid"
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "cart_revolution",
+        "cart_rush",
+        "mammonite",
+        "zeny_rain",
+        "vending",
+        "rush_quake",
+        "ore_discovery",
+        "axe_boomerang",
+        "greed",
+        "axe_tornado"
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "ore_discovery",
+        "axe_boomerang",
+        "cart_rush",
+        "zeny_rain",
+        "vending",
+        "axe_tornado",
+        "cart_revolution",
+        "greed",
+        "rush_quake",
+        "mammonite"
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "cart_rush",
+        "mammonite",
+        "ore_discovery",
+        "zeny_rain",
+        "cart_revolution",
+        "axe_tornado",
+        "greed",
+        "rush_quake",
+        "axe_boomerang",
+        "vending"
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "cart_rush",
+        "rush_quake",
+        "axe_tornado",
+        "vending",
+        "axe_boomerang",
+        "zeny_rain",
+        "ore_discovery",
+        "mammonite",
+        "greed",
+        "cart_revolution"
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "ore_discovery",
+        "cart_rush",
+        "zeny_rain",
+        "rush_quake",
+        "greed",
+        "axe_boomerang",
+        "mammonite",
+        "axe_tornado",
+        "cart_revolution",
+        "vending"
+      ]
+    },
+    {
+      "job": "blacksmith",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "vending",
+        "greed",
+        "axe_boomerang",
+        "cart_rush",
+        "rush_quake",
+        "ore_discovery",
+        "mammonite",
+        "axe_tornado",
+        "zeny_rain",
+        "cart_revolution"
+      ]
+    },
+    {
+      "job": "alchemist",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "zeny_rain",
+        "demonstration",
+        "mammonite",
+        "cart_rush",
+        "summon_flora",
+        "vending",
+        "call_homunculus",
+        "cart_revolution",
+        "acid_terror"
+      ]
+    },
+    {
+      "job": "alchemist",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "vending",
+        "acid_terror",
+        "cart_revolution",
+        "demonstration",
+        "mammonite",
+        "cart_rush",
+        "zeny_rain",
+        "summon_flora",
+        "call_homunculus"
+      ]
+    },
+    {
+      "job": "alchemist",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "vending",
+        "zeny_rain",
+        "mammonite",
+        "summon_flora",
+        "acid_terror",
+        "cart_rush",
+        "demonstration",
+        "cart_revolution",
+        "call_homunculus"
+      ]
+    },
+    {
+      "job": "alchemist",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "demonstration",
+        "call_homunculus",
+        "cart_rush",
+        "mammonite",
+        "zeny_rain",
+        "vending",
+        "acid_terror",
+        "summon_flora",
+        "cart_revolution"
+      ]
+    },
+    {
+      "job": "alchemist",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "cart_rush",
+        "cart_revolution",
+        "zeny_rain",
+        "acid_terror",
+        "call_homunculus",
+        "summon_flora",
+        "mammonite",
+        "vending",
+        "demonstration"
+      ]
+    },
+    {
+      "job": "alchemist",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "vending",
+        "cart_revolution",
+        "call_homunculus",
+        "cart_rush",
+        "acid_terror",
+        "summon_flora",
+        "mammonite",
+        "demonstration",
+        "zeny_rain"
+      ]
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "tornado_kick",
+        "new_moon_kick",
+        "solar_burst",
+        "counter_kick",
+        "full_moon_kick",
+        "falling_star",
+        "heel_drop",
+        "warmth_sun",
+        "roundhouse"
+      ]
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "warmth_sun",
+        "heel_drop",
+        "new_moon_kick",
+        "tornado_kick",
+        "counter_kick",
+        "solar_burst",
+        "falling_star",
+        "full_moon_kick",
+        "roundhouse"
+      ]
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "tornado_kick",
+        "falling_star",
+        "full_moon_kick",
+        "heel_drop",
+        "solar_burst",
+        "new_moon_kick",
+        "warmth_sun",
+        "roundhouse",
+        "counter_kick"
+      ]
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "heel_drop",
+        "solar_burst",
+        "counter_kick",
+        "full_moon_kick",
+        "warmth_sun",
+        "new_moon_kick",
+        "falling_star",
+        "roundhouse",
+        "tornado_kick"
+      ]
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "falling_star",
+        "new_moon_kick",
+        "counter_kick",
+        "tornado_kick",
+        "roundhouse",
+        "heel_drop",
+        "full_moon_kick",
+        "solar_burst",
+        "warmth_sun"
+      ]
+    },
+    {
+      "job": "star_gladiator",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "falling_star",
+        "full_moon_kick",
+        "new_moon_kick",
+        "solar_burst",
+        "tornado_kick",
+        "heel_drop",
+        "counter_kick",
+        "roundhouse",
+        "warmth_sun"
+      ]
+    },
+    {
+      "job": "soul_linker",
+      "tier": 1,
+      "quality": 4,
+      "skills": [
+        "tornado_kick",
+        "counter_kick",
+        "estun",
+        "esma",
+        "roundhouse",
+        "estin",
+        "heel_drop"
+      ]
+    },
+    {
+      "job": "soul_linker",
+      "tier": 1,
+      "quality": 5,
+      "skills": [
+        "estun",
+        "counter_kick",
+        "tornado_kick",
+        "estin",
+        "esma",
+        "heel_drop",
+        "roundhouse"
+      ]
+    },
+    {
+      "job": "soul_linker",
+      "tier": 2,
+      "quality": 4,
+      "skills": [
+        "esma",
+        "counter_kick",
+        "tornado_kick",
+        "estun",
+        "roundhouse",
+        "estin",
+        "heel_drop"
+      ]
+    },
+    {
+      "job": "soul_linker",
+      "tier": 2,
+      "quality": 5,
+      "skills": [
+        "esma",
+        "roundhouse",
+        "estun",
+        "estin",
+        "tornado_kick",
+        "heel_drop",
+        "counter_kick"
+      ]
+    },
+    {
+      "job": "soul_linker",
+      "tier": 3,
+      "quality": 4,
+      "skills": [
+        "esma",
+        "heel_drop",
+        "estun",
+        "counter_kick",
+        "tornado_kick",
+        "roundhouse",
+        "estin"
+      ]
+    },
+    {
+      "job": "soul_linker",
+      "tier": 3,
+      "quality": 5,
+      "skills": [
+        "tornado_kick",
+        "estin",
+        "estun",
+        "counter_kick",
+        "heel_drop",
+        "esma",
+        "roundhouse"
+      ]
+    }
+  ],
+  "legacyHash": "3e48d5609edf2ddcd9d960ea70237b3862b57ba70b291d1bcf1c0c2b08f5693f",
+  "firstJobHash": "8ad2dc3a6b86ffc077dfbaf6b9bea33c1434913164332586086e351016b113e7"
+}

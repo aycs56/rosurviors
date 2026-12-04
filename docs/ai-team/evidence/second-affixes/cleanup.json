@@ -1,0 +1,8 @@
+{
+  "qaDb": "coffee_access_qa:55432",
+  "ownedAccountsRemaining": 0,
+  "ownBrowserProcessesStopped": true,
+  "productionEntryCleaned": true,
+  "firstSessionTimeoutCleanup": 2,
+  "qaPostgresStopped": true
+}

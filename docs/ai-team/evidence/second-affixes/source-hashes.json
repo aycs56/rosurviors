@@ -1,0 +1,19 @@
+{
+  "baseCommit": "2b28da850e85a1540ff7944da516cda1e72e00d7",
+  "files": {
+    "probability_settings.py": "79b19ad19c6a0ad69f0638a0cd238f918af656fcb85b55107ee4341f574a76db",
+    "tower.py": "b7aa9fcad9d5772f8bccd64c88094b68f2d4b1e0014216876622a3847d9fa5c2",
+    "scripts/prepare-client.py": "15f581fa613bb42e9bc44c5e818097aeec039d2ef5e3a69612de6d5c398aae41",
+    "scripts/prepare-second-affixes.py": "c824dc90d8bb4542f8b495d3245b34bd12619f4a17d87f0979042cff1d656b9d",
+    "scripts/probability-rules.js": "6d8726597bda21d6bb4507a4e0ed92423f43aa9c8b4c8565e735587bebf57188",
+    "scripts/mail-affixes.js": "171b21aa4141b17426b3411426f1fc5ea519ba801dd588fcf3a2348f21d4cff3",
+    "scripts/test-client-deployment.py": "74a3b521e1c014ac8b9dead2110f33326ee39962bb8958fe961ab664118e7c04",
+    "scripts/test-second-affix-version.py": "a9ae3bca4b5bd3e5a5b8254d89d71b20064786dc2977b8b44f82ae0a5652037b",
+    "scripts/test-second-affixes.mjs": "c83d45b4f4c8668fca2e44d2df30b807192e1a6ce06e301f2d51e87685789656",
+    "scripts/test-second-affixes.py": "f5e1d583f39bc11e436b84ce860d533d1a70d7b956ada59fd7ffe73377aae783",
+    "scripts/test-second-affixes-ui.py": "d3e9dc9bf4e11bb0c6390a96b23ddc53d5c326409b4485b6809122329c2b373b",
+    "client/build/main-BhDiOjbR.js": "8ff5ccae846444196c1ef36d010c7ae6a809ce5dd8841f7a40613ca062edbc44",
+    "client/build/soul_linker-B1Cg7XXW.js": "38be80eae2208f0dd0b73a8383cc52c82b682c53f7cc3de0dde36e1a2ab44738",
+    "native-engine.mjs": "b0f4abd5eba10a4a9beafdb48720381a3c695ee5f62fa1e72dc44637698aa491"
+  }
+}

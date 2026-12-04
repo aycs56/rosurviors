@@ -13,6 +13,13 @@ from probability_settings import snapshot, original_snapshot
 ROOT=Path(__file__).resolve().parent
 slots=asyncio.Semaphore(4)
 
+def client_affix_snapshot(rates, hello):
+    """Old open tabs may start a tower; their RNG must stay on the old pool."""
+    selected=dict(rates)
+    if type(hello.get('secondAffixRules')) is not int or hello['secondAffixRules']!=1:
+        selected.pop('secondAffixRules',None)
+    return selected
+
 def checkpoint_packets(packet,checks=()):
     """Use the existing input limits even for server-created long checkpoints."""
     packets=[];runs=[];at=0;count=0
@@ -99,8 +106,11 @@ async def websocket(request,connect,authenticate,Reject):
                         if type(hello.get('wave')) is not int or not 1<=hello['wave']<=10000:raise Reject('wave')
                         rid=secrets.token_urlsafe(24);seed=secrets.randbelow(2147483646)+1
                         previous=con.execute('UPDATE localro.tower_runs SET epoch=epoch+1 WHERE account=%s AND status IS NULL RETURNING *',(account['id'],)).fetchone()
-                        return account,{'id':rid,'account':account['id'],'character_id':cid,'seed':seed,'wave':hello['wave'],'initial':account['doc'],'packets':[],'status':None,'checkpoint':None,'epoch':1,'probabilities':snapshot(con)},True,previous
+                        return account,{'id':rid,'account':account['id'],'character_id':cid,'seed':seed,'wave':hello['wave'],'initial':account['doc'],'packets':[],'status':None,'checkpoint':None,'epoch':1,'probabilities':client_affix_snapshot(snapshot(con),hello)},True,previous
                     if hello.get('t')=='resume':
+                        saved=con.execute('SELECT probabilities FROM localro.tower_runs WHERE id=%s AND account=%s FOR UPDATE',(hello.get('run'),account['id'])).fetchone()
+                        if saved and (saved['probabilities'] or {}).get('secondAffixRules')==1 and 'secondAffixRules' not in client_affix_snapshot(saved['probabilities'],hello):
+                            raise Reject('version',426)
                         r=con.execute('UPDATE localro.tower_runs SET epoch=epoch+1 WHERE id=%s AND account=%s RETURNING *',(hello.get('run'),account['id'])).fetchone()
                         if not r:raise Reject('gone',404)
                         return account,r,False,None
@@ -186,7 +196,8 @@ async def websocket(request,connect,authenticate,Reject):
             print(f'tower_error stage={code[:100]}',flush=True)
             # Keep the last verified packet checkpoint. A rejected packet or
             # stale socket must not erase a newer connection's saved run.
-            if not ws.closed:await ws.send_json({'t':'error','why':'gone' if row is not None else 'net'})
+            why='version' if isinstance(error,Reject) and error.body.get('error')=='version' else 'gone' if row is not None else 'net'
+            if not ws.closed:await ws.send_json({'t':'error','why':why})
         finally:
             if worker:await worker.close()
             await ws.close()

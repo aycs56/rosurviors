@@ -23,7 +23,8 @@
     "party-loot-1",
     "extended-jobs-1",
     "extended-gear-1",
-    "extended-stages-1"
+    "extended-stages-1",
+    "second-affixes-1"
   ],
   "artifacts": [
     {
@@ -2608,6 +2609,87 @@
         "party-loot-1"
       ],
       "protected_reason": "R52 accepted five-job stages, second-job skills/promotions, old replay compatibility, browser and production evidence. Historical QA fixture failures and test controls are explained in the canonical release record."
+    },
+    {
+      "id": "second-affixes-1",
+      "category": "test",
+      "purpose": "second-job-affix-acceptance",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/second-affixes.md",
+          "sha256": "2469d32a88dd4c10dd888bcbe19d3a7f79bcb3b9f015f8a5973ec79e40798422"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/admin-affix.png",
+          "sha256": "ad5ef057b6eade632b3a069e75356432140bc276464c260c02085e6f7bf06d49"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/baseline.json",
+          "sha256": "859e8f7d4c2c49e2fb792e77ee708dfa9f82bd1d3adc5207cfe2f8bd4778d396"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/browser.json",
+          "sha256": "166714c6f0caa787a281e5fb275d75a50f8aa190bb45abc3bb7d53a608bf180d"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/cleanup.json",
+          "sha256": "eafb1fcce6e7a6e3018e9978dcd638407ed0fb476842b93bf0677822895ab770"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/combat.json",
+          "sha256": "30fdfc17568850d59b281f5a1f1705f07f76b3b3bc56ab0868281d6a1713ee92"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/persistence.json",
+          "sha256": "c1ec7508278b5caa3286f565a31587a35d077d2b4fc853574c73435aec4f7bd5"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/player-combat.png",
+          "sha256": "1cf1925fd38ef561e53dd2b287c576839d5a61e197b72bc5ae7bb02a098d3e9c"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/player-equipped.png",
+          "sha256": "1a9604b5ff67591ed8159af31e655ea1cf398ad1617882d9262cfba5b3f72858"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/player-mail.png",
+          "sha256": "6ba225f9e32f559712a308149d791926f61ff130fbf4216acb288cd1069c8fd9"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/production.json",
+          "sha256": "3b473e34dbf8605570111608a642f68a7a706b03aee7648401f891c912fbe1f5"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/regressions.json",
+          "sha256": "20b0808052346be742bd2f8994350850cbe467913d8eb7e584ca1ba664c75edd"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/review.json",
+          "sha256": "310d6911ba323a188c838c8bc14b84281e80f30ec8d1fa233f3c35a31dc7b398"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/rewards.json",
+          "sha256": "78a04aa2e53cd7e6547e28c85fac0a70a34290ed46a3b4dc7efdc45f316ba8e8"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/rules.json",
+          "sha256": "2f2fe8389d3bb15098ab0fd68cfd59c05926826ea2209865dfa7bbdec8561f94"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/source-hashes.json",
+          "sha256": "2f062d1bfccb356bd305beb6e01f57689c0af1274643f7717c05fe502e40c002"
+        },
+        {
+          "path": "docs/ai-team/evidence/second-affixes/tower.json",
+          "sha256": "ee57b33d1e660537141a2cdd4aeb2816f1710bf59484dc8407f8d4e96592b276"
+        }
+      ],
+      "depends_on": [
+        "extended-stages-1",
+        "probability-mail-admin-2"
+      ],
+      "protected_reason": "Canonical R53 generation, all 61 actual skill damage, saved reward, browser, legacy replay and production acceptance. No redundant revisions in this lineage."
     }
   ]
 }

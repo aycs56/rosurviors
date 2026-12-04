@@ -24,7 +24,7 @@ class ClientDeploymentTests(unittest.TestCase):
         shutil.copy2(ROOT/'probability-defaults.json',self.root/'probability-defaults.json')
         shutil.copy2(ROOT/'extended-gear-drops.json',self.root/'extended-gear-drops.json')
         shutil.copy2(ROOT/'client/rules.json',self.root/'client/rules.json')
-        for name in ('prepare-party-client.py','party-loot-client.js','prepare-extended-jobs.py'):
+        for name in ('prepare-party-client.py','party-loot-client.js','prepare-extended-jobs.py','prepare-second-affixes.py'):
             shutil.copy2(ROOT/'scripts'/name,self.root/'scripts'/name)
 
     def tearDown(self): self.temp.cleanup()

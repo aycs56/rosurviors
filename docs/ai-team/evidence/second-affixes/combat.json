@@ -1,0 +1,5619 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "job": "knight",
+      "skill": "brandish_spear",
+      "upgrades": 0,
+      "base": {
+        "job": "knight",
+        "skill": "brandish_spear",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 28.839464882943144,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 73.51357423656425,
+          "src": "brandish_spear"
+        },
+        "raw": 1176.217187785028,
+        "damage": 1238,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "brandish_spear",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 28.839464882943144,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 88.21628908387709,
+          "src": "brandish_spear"
+        },
+        "raw": 1411.4606253420338,
+        "damage": 1485,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000002
+    },
+    {
+      "job": "knight",
+      "skill": "brandish_spear",
+      "upgrades": 9,
+      "base": {
+        "job": "knight",
+        "skill": "brandish_spear",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 121.29739749033101,
+          "src": "brandish_spear"
+        },
+        "raw": 2425.9479498066203,
+        "damage": 2541,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "brandish_spear",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 136.00011233764386,
+          "src": "brandish_spear"
+        },
+        "raw": 2720.002246752877,
+        "damage": 2846,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.121212121212121
+    },
+    {
+      "job": "knight",
+      "skill": "charge_attack",
+      "upgrades": 0,
+      "base": {
+        "job": "knight",
+        "skill": "charge_attack",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 102.6463783832205,
+          "src": "charge_attack"
+        },
+        "raw": 420.7928976944638,
+        "damage": 435,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "charge_attack",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 123.1756540598646,
+          "src": "charge_attack"
+        },
+        "raw": 504.95147723335657,
+        "damage": 522,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "knight",
+      "skill": "charge_attack",
+      "upgrades": 9,
+      "base": {
+        "job": "knight",
+        "skill": "charge_attack",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0,
+        "seconds": 26.6565842065464,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 210.425075685602,
+          "src": "charge_attack"
+        },
+        "raw": 862.6254402736507,
+        "damage": 838,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "charge_attack",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 26.6565842065464,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 230.95435136224611,
+          "src": "charge_attack"
+        },
+        "raw": 946.7840198125436,
+        "damage": 920,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.0975609756097562
+    },
+    {
+      "job": "knight",
+      "skill": "pierce",
+      "upgrades": 0,
+      "base": {
+        "job": "knight",
+        "skill": "pierce",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 18,
+        "first": {
+          "raw": 27.16806004394766,
+          "src": "pierce"
+        },
+        "raw": 489.02508079105786,
+        "damage": 500,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "pierce",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 18,
+        "first": {
+          "raw": 32.601672052737186,
+          "src": "pierce"
+        },
+        "raw": 586.8300969492692,
+        "damage": 600,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "knight",
+      "skill": "pierce",
+      "upgrades": 9,
+      "base": {
+        "job": "knight",
+        "skill": "pierce",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 7,
+        "hits": 21,
+        "first": {
+          "raw": 44.82729907251364,
+          "src": "pierce"
+        },
+        "raw": 941.3732805227861,
+        "damage": 969,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "pierce",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 7,
+        "hits": 21,
+        "first": {
+          "raw": 50.26091108130317,
+          "src": "pierce"
+        },
+        "raw": 1055.479132707367,
+        "damage": 1088,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.121212121212122
+    },
+    {
+      "job": "knight",
+      "skill": "spear_boomerang",
+      "upgrades": 0,
+      "base": {
+        "job": "knight",
+        "skill": "spear_boomerang",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25.859531772575252,
+        "casts": 4,
+        "hits": 32,
+        "first": {
+          "raw": 47.943635371672336,
+          "src": "spear_boomerang"
+        },
+        "raw": 1534.1963318935154,
+        "damage": 1520,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "spear_boomerang",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25.859531772575252,
+        "casts": 4,
+        "hits": 32,
+        "first": {
+          "raw": 57.5323624460068,
+          "src": "spear_boomerang"
+        },
+        "raw": 1841.0355982722176,
+        "damage": 1824,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "knight",
+      "skill": "spear_boomerang",
+      "upgrades": 9,
+      "base": {
+        "job": "knight",
+        "skill": "spear_boomerang",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 240,
+        "first": {
+          "raw": 57.5323624460068,
+          "src": "spear_boomerang"
+        },
+        "raw": 13807.766987041678,
+        "damage": 14054,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "spear_boomerang",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 240,
+        "first": {
+          "raw": 67.12108952034127,
+          "src": "spear_boomerang"
+        },
+        "raw": 16109.061484882002,
+        "damage": 16396,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1666666666666698
+    },
+    {
+      "job": "knight",
+      "skill": "auto_counter",
+      "upgrades": 0,
+      "base": {
+        "job": "knight",
+        "skill": "auto_counter",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 112.78734588614108,
+          "src": "auto_counter"
+        },
+        "raw": 1353.4481506336926,
+        "damage": 1435,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "auto_counter",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 135.34481506336928,
+          "src": "auto_counter"
+        },
+        "raw": 1624.137780760431,
+        "damage": 1723,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "knight",
+      "skill": "auto_counter",
+      "upgrades": 9,
+      "base": {
+        "job": "knight",
+        "skill": "auto_counter",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 30,
+        "first": {
+          "raw": 186.0991207121328,
+          "src": "auto_counter"
+        },
+        "raw": 4094.1806556669235,
+        "damage": 4189,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "auto_counter",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 30,
+        "first": {
+          "raw": 208.65658988936102,
+          "src": "auto_counter"
+        },
+        "raw": 4590.444977565941,
+        "damage": 4696,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121204
+    },
+    {
+      "job": "knight",
+      "skill": "bowling_bash",
+      "upgrades": 0,
+      "base": {
+        "job": "knight",
+        "skill": "bowling_bash",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 10,
+        "first": {
+          "raw": 50.12770928272937,
+          "src": "bowling_bash"
+        },
+        "raw": 501.2770928272937,
+        "damage": 490,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "bowling_bash",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 10,
+        "first": {
+          "raw": 60.15325113927524,
+          "src": "bowling_bash"
+        },
+        "raw": 601.5325113927524,
+        "damage": 588,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "knight",
+      "skill": "bowling_bash",
+      "upgrades": 9,
+      "base": {
+        "job": "knight",
+        "skill": "bowling_bash",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 12,
+        "first": {
+          "raw": 102.7618040295952,
+          "src": "bowling_bash"
+        },
+        "raw": 1233.1416483551423,
+        "damage": 1275,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "knight",
+        "skill": "bowling_bash",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 12,
+        "first": {
+          "raw": 112.78734588614108,
+          "src": "bowling_bash"
+        },
+        "raw": 1353.448150633693,
+        "damage": 1401,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.0975609756097564
+    },
+    {
+      "job": "crusader",
+      "skill": "shield_charge",
+      "upgrades": 0,
+      "base": {
+        "job": "crusader",
+        "skill": "shield_charge",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 18,
+        "first": {
+          "raw": 62.65963660341171,
+          "src": "shield_charge"
+        },
+        "raw": 1127.873458861411,
+        "damage": 1112,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "crusader",
+        "skill": "shield_charge",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 18,
+        "first": {
+          "raw": 75.19156392409405,
+          "src": "shield_charge"
+        },
+        "raw": 1353.4481506336924,
+        "damage": 1334,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999993
+    },
+    {
+      "job": "crusader",
+      "skill": "shield_charge",
+      "upgrades": 9,
+      "base": {
+        "job": "crusader",
+        "skill": "shield_charge",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 28.963064786038725,
+        "casts": 4,
+        "hits": 22,
+        "first": {
+          "raw": 103.38840039562932,
+          "src": "shield_charge"
+        },
+        "raw": 2274.5448087038444,
+        "damage": 2370,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "crusader",
+        "skill": "shield_charge",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 28.963064786038725,
+        "casts": 4,
+        "hits": 22,
+        "first": {
+          "raw": 115.92032771631168,
+          "src": "shield_charge"
+        },
+        "raw": 2550.247209758856,
+        "damage": 2660,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121213
+    },
+    {
+      "job": "crusader",
+      "skill": "holy_cross",
+      "upgrades": 0,
+      "base": {
+        "job": "crusader",
+        "skill": "holy_cross",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 10,
+        "first": {
+          "raw": 40.72876379221761,
+          "src": "holy_cross"
+        },
+        "raw": 407.2876379221761,
+        "damage": 425,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "crusader",
+        "skill": "holy_cross",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 10,
+        "first": {
+          "raw": 48.874516550661134,
+          "src": "holy_cross"
+        },
+        "raw": 488.74516550661144,
+        "damage": 509,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000004
+    },
+    {
+      "job": "crusader",
+      "skill": "holy_cross",
+      "upgrades": 9,
+      "base": {
+        "job": "crusader",
+        "skill": "holy_cross",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 7,
+        "hits": 14,
+        "first": {
+          "raw": 67.20246025715906,
+          "src": "holy_cross"
+        },
+        "raw": 940.8344436002266,
+        "damage": 976,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "crusader",
+        "skill": "holy_cross",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 7,
+        "hits": 14,
+        "first": {
+          "raw": 75.3482130156026,
+          "src": "holy_cross"
+        },
+        "raw": 1054.8749822184363,
+        "damage": 1097,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121218
+    },
+    {
+      "job": "crusader",
+      "skill": "grand_cross",
+      "upgrades": 0,
+      "base": {
+        "job": "crusader",
+        "skill": "grand_cross",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 50.69253065774805,
+        "casts": 3,
+        "hits": 15,
+        "first": {
+          "raw": 109.65436405597049,
+          "src": "grand_cross"
+        },
+        "raw": 1644.8154608395575,
+        "damage": 1782,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "crusader",
+        "skill": "grand_cross",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 50.69253065774805,
+        "casts": 3,
+        "hits": 15,
+        "first": {
+          "raw": 131.58523686716458,
+          "src": "grand_cross"
+        },
+        "raw": 1973.7785530074693,
+        "damage": 2141,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000002
+    },
+    {
+      "job": "crusader",
+      "skill": "grand_cross",
+      "upgrades": 9,
+      "base": {
+        "job": "crusader",
+        "skill": "grand_cross",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0,
+        "seconds": 44.89004571583337,
+        "casts": 3,
+        "hits": 18,
+        "first": {
+          "raw": 197.3778553007469,
+          "src": "grand_cross"
+        },
+        "raw": 3552.801395413444,
+        "damage": 3933,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "crusader",
+        "skill": "grand_cross",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 44.89004571583337,
+        "casts": 3,
+        "hits": 18,
+        "first": {
+          "raw": 219.30872811194098,
+          "src": "grand_cross"
+        },
+        "raw": 3947.557106014938,
+        "damage": 4372,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1111111111111112
+    },
+    {
+      "job": "crusader",
+      "skill": "shield_boomerang",
+      "upgrades": 0,
+      "base": {
+        "job": "crusader",
+        "skill": "shield_boomerang",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 37,
+        "first": {
+          "raw": 43.8617456223882,
+          "src": "shield_boomerang"
+        },
+        "raw": 1622.8845880283645,
+        "damage": 1620,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "crusader",
+        "skill": "shield_boomerang",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 37,
+        "first": {
+          "raw": 52.634094746865834,
+          "src": "shield_boomerang"
+        },
+        "raw": 1947.461505634037,
+        "damage": 1945,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999997
+    },
+    {
+      "job": "crusader",
+      "skill": "shield_boomerang",
+      "upgrades": 9,
+      "base": {
+        "job": "crusader",
+        "skill": "shield_boomerang",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 280,
+        "first": {
+          "raw": 52.634094746865834,
+          "src": "shield_boomerang"
+        },
+        "raw": 14737.546529122377,
+        "damage": 14982,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "crusader",
+        "skill": "shield_boomerang",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 280,
+        "first": {
+          "raw": 61.40644387134347,
+          "src": "shield_boomerang"
+        },
+        "raw": 17193.804283976093,
+        "damage": 17481,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1666666666666656
+    },
+    {
+      "job": "wizard",
+      "skill": "meteor_storm",
+      "upgrades": 0,
+      "base": {
+        "job": "wizard",
+        "skill": "meteor_storm",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 56.242072612069634,
+        "casts": 3,
+        "hits": 28,
+        "first": {
+          "raw": 42.572015333147014,
+          "src": "meteor_storm"
+        },
+        "raw": 1192.0164293281157,
+        "damage": 1777,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "meteor_storm",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 56.242072612069634,
+        "casts": 3,
+        "hits": 28,
+        "first": {
+          "raw": 51.08641839977641,
+          "src": "meteor_storm"
+        },
+        "raw": 1430.41971519374,
+        "damage": 2129,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.200000000000001
+    },
+    {
+      "job": "wizard",
+      "skill": "meteor_storm",
+      "upgrades": 9,
+      "base": {
+        "job": "wizard",
+        "skill": "meteor_storm",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 49.59440562031391,
+        "casts": 3,
+        "hits": 27,
+        "first": {
+          "raw": 59.60082146640581,
+          "src": "meteor_storm"
+        },
+        "raw": 1609.2221795929559,
+        "damage": 2376,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "meteor_storm",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 49.59440562031391,
+        "casts": 3,
+        "hits": 27,
+        "first": {
+          "raw": 68.11522453303522,
+          "src": "meteor_storm"
+        },
+        "raw": 1839.1110623919503,
+        "damage": 2711,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571432
+    },
+    {
+      "job": "wizard",
+      "skill": "fire_pillar",
+      "upgrades": 0,
+      "base": {
+        "job": "wizard",
+        "skill": "fire_pillar",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 41.48895144109238,
+        "casts": 3,
+        "hits": 36,
+        "first": {
+          "raw": 21.286007666573507,
+          "src": "fire_pillar"
+        },
+        "raw": 766.2962759966457,
+        "damage": 1157,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "fire_pillar",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 41.48895144109238,
+        "casts": 3,
+        "hits": 36,
+        "first": {
+          "raw": 25.543209199888206,
+          "src": "fire_pillar"
+        },
+        "raw": 919.5555311959758,
+        "damage": 1387,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000013
+    },
+    {
+      "job": "wizard",
+      "skill": "fire_pillar",
+      "upgrades": 9,
+      "base": {
+        "job": "wizard",
+        "skill": "fire_pillar",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 37.21545123210655,
+        "casts": 3,
+        "hits": 84,
+        "first": {
+          "raw": 29.800410733202906,
+          "src": "fire_pillar"
+        },
+        "raw": 2503.234501589044,
+        "damage": 3814,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "fire_pillar",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 37.21545123210655,
+        "casts": 3,
+        "hits": 84,
+        "first": {
+          "raw": 34.05761226651761,
+          "src": "fire_pillar"
+        },
+        "raw": 2860.839430387479,
+        "damage": 4365,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571428
+    },
+    {
+      "job": "wizard",
+      "skill": "frost_nova",
+      "upgrades": 0,
+      "base": {
+        "job": "wizard",
+        "skill": "frost_nova",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 44.3674908103454,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 25.04236196067471,
+          "src": "frost_nova"
+        },
+        "raw": 500.8472392134944,
+        "damage": 502,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "frost_nova",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 44.3674908103454,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 30.050834352809655,
+          "src": "frost_nova"
+        },
+        "raw": 601.016687056193,
+        "damage": 603,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999993
+    },
+    {
+      "job": "wizard",
+      "skill": "frost_nova",
+      "upgrades": 9,
+      "base": {
+        "job": "wizard",
+        "skill": "frost_nova",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0,
+        "seconds": 38.669490531697626,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 45.07625152921449,
+          "src": "frost_nova"
+        },
+        "raw": 901.5250305842894,
+        "damage": 917,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "frost_nova",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 38.669490531697626,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 50.08472392134942,
+          "src": "frost_nova"
+        },
+        "raw": 1001.6944784269888,
+        "damage": 1019,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1111111111111116
+    },
+    {
+      "job": "wizard",
+      "skill": "storm_gust",
+      "upgrades": 0,
+      "base": {
+        "job": "wizard",
+        "skill": "storm_gust",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 62.14332108046054,
+        "casts": 3,
+        "hits": 64,
+        "first": {
+          "raw": 15.025417176404828,
+          "src": "storm_gust"
+        },
+        "raw": 961.6266992899094,
+        "damage": 988,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "storm_gust",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 62.14332108046054,
+        "casts": 3,
+        "hits": 64,
+        "first": {
+          "raw": 18.03050061168579,
+          "src": "storm_gust"
+        },
+        "raw": 1153.9520391478889,
+        "damage": 1191,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999975
+    },
+    {
+      "job": "wizard",
+      "skill": "storm_gust",
+      "upgrades": 9,
+      "base": {
+        "job": "wizard",
+        "skill": "storm_gust",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 54.54598737559684,
+        "casts": 3,
+        "hits": 41,
+        "first": {
+          "raw": 21.035584046966758,
+          "src": "storm_gust"
+        },
+        "raw": 862.4589459256364,
+        "damage": 867,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "storm_gust",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 54.54598737559684,
+        "casts": 3,
+        "hits": 41,
+        "first": {
+          "raw": 24.040667482247727,
+          "src": "storm_gust"
+        },
+        "raw": 985.6673667721568,
+        "damage": 990,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.142857142857144
+    },
+    {
+      "job": "wizard",
+      "skill": "jupitel_thunder",
+      "upgrades": 0,
+      "base": {
+        "job": "wizard",
+        "skill": "jupitel_thunder",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 26.6637454051727,
+        "casts": 4,
+        "hits": 8,
+        "first": {
+          "raw": 65.11014109775425,
+          "src": "jupitel_thunder"
+        },
+        "raw": 520.881128782034,
+        "damage": 552,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "jupitel_thunder",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 26.6637454051727,
+        "casts": 4,
+        "hits": 8,
+        "first": {
+          "raw": 78.1321693173051,
+          "src": "jupitel_thunder"
+        },
+        "raw": 625.0573545384408,
+        "damage": 660,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "wizard",
+      "skill": "jupitel_thunder",
+      "upgrades": 9,
+      "base": {
+        "job": "wizard",
+        "skill": "jupitel_thunder",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 48,
+        "first": {
+          "raw": 78.1321693173051,
+          "src": "jupitel_thunder"
+        },
+        "raw": 3750.3441272306422,
+        "damage": 3857,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "jupitel_thunder",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 48,
+        "first": {
+          "raw": 91.15419753685595,
+          "src": "jupitel_thunder"
+        },
+        "raw": 4375.401481769086,
+        "damage": 4506,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1666666666666676
+    },
+    {
+      "job": "wizard",
+      "skill": "lord_of_vermilion",
+      "upgrades": 0,
+      "base": {
+        "job": "wizard",
+        "skill": "lord_of_vermilion",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 68.04456954885144,
+        "casts": 3,
+        "hits": 31,
+        "first": {
+          "raw": 22.53812576460724,
+          "src": "lord_of_vermilion"
+        },
+        "raw": 698.6818987028242,
+        "damage": 724,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "lord_of_vermilion",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 68.04456954885144,
+        "casts": 3,
+        "hits": 31,
+        "first": {
+          "raw": 27.04575091752869,
+          "src": "lord_of_vermilion"
+        },
+        "raw": 838.4182784433896,
+        "damage": 869,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000006
+    },
+    {
+      "job": "wizard",
+      "skill": "lord_of_vermilion",
+      "upgrades": 9,
+      "base": {
+        "job": "wizard",
+        "skill": "lord_of_vermilion",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 59.49756913087977,
+        "casts": 3,
+        "hits": 26,
+        "first": {
+          "raw": 31.553376070450135,
+          "src": "lord_of_vermilion"
+        },
+        "raw": 820.3877778317033,
+        "damage": 845,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "wizard",
+        "skill": "lord_of_vermilion",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 59.49756913087977,
+        "casts": 3,
+        "hits": 26,
+        "first": {
+          "raw": 36.06100122337159,
+          "src": "lord_of_vermilion"
+        },
+        "raw": 937.5860318076614,
+        "damage": 967,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571435
+    },
+    {
+      "job": "sage",
+      "skill": "volcano",
+      "upgrades": 0,
+      "base": {
+        "job": "sage",
+        "skill": "volcano",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 68.04456954885144,
+        "casts": 3,
+        "hits": 240,
+        "first": {
+          "raw": 11.26906288230362,
+          "src": "volcano"
+        },
+        "raw": 2704.5750917528812,
+        "damage": 4515,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "sage",
+        "skill": "volcano",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 68.04456954885144,
+        "casts": 3,
+        "hits": 240,
+        "first": {
+          "raw": 13.522875458764345,
+          "src": "volcano"
+        },
+        "raw": 3245.4901101034275,
+        "damage": 5422,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999889
+    },
+    {
+      "job": "sage",
+      "skill": "volcano",
+      "upgrades": 9,
+      "base": {
+        "job": "sage",
+        "skill": "volcano",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 64.39593106036075,
+        "casts": 3,
+        "hits": 528,
+        "first": {
+          "raw": 15.776688035225067,
+          "src": "volcano"
+        },
+        "raw": 8330.091282598733,
+        "damage": 13895,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "sage",
+        "skill": "volcano",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 64.39593106036075,
+        "casts": 3,
+        "hits": 528,
+        "first": {
+          "raw": 18.030500611685795,
+          "src": "volcano"
+        },
+        "raw": 9520.104322970099,
+        "damage": 15884,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571572
+    },
+    {
+      "job": "sage",
+      "skill": "deluge",
+      "upgrades": 0,
+      "base": {
+        "job": "sage",
+        "skill": "deluge",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 73.94581801724233,
+        "casts": 3,
+        "hits": 240,
+        "first": {
+          "raw": 6.260590490168678,
+          "src": "deluge"
+        },
+        "raw": 1502.5417176404744,
+        "damage": 1546,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "sage",
+        "skill": "deluge",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 73.94581801724233,
+        "casts": 3,
+        "hits": 240,
+        "first": {
+          "raw": 7.512708588202414,
+          "src": "deluge"
+        },
+        "raw": 1803.0500611685843,
+        "damage": 1843,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.20000000000001
+    },
+    {
+      "job": "sage",
+      "skill": "deluge",
+      "upgrades": 9,
+      "base": {
+        "job": "sage",
+        "skill": "deluge",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 69.89177525225269,
+        "casts": 3,
+        "hits": 480,
+        "first": {
+          "raw": 8.764826686236148,
+          "src": "deluge"
+        },
+        "raw": 4207.116809393338,
+        "damage": 4239,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "sage",
+        "skill": "deluge",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 69.89177525225269,
+        "casts": 3,
+        "hits": 480,
+        "first": {
+          "raw": 10.016944784269885,
+          "src": "deluge"
+        },
+        "raw": 4808.133496449579,
+        "damage": 4851,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571546
+    },
+    {
+      "job": "sage",
+      "skill": "earth_spike",
+      "upgrades": 0,
+      "base": {
+        "job": "sage",
+        "skill": "earth_spike",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 26.6637454051727,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 27.546598156742185,
+          "src": "earth_spike"
+        },
+        "raw": 110.18639262696874,
+        "damage": 82,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "sage",
+        "skill": "earth_spike",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 26.6637454051727,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 33.05591778809062,
+          "src": "earth_spike"
+        },
+        "raw": 132.22367115236247,
+        "damage": 99,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "sage",
+      "skill": "earth_spike",
+      "upgrades": 9,
+      "base": {
+        "job": "sage",
+        "skill": "earth_spike",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 160,
+        "first": {
+          "raw": 45.4518869586246,
+          "src": "earth_spike"
+        },
+        "raw": 7272.301913379927,
+        "damage": 5479,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "sage",
+        "skill": "earth_spike",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 160,
+        "first": {
+          "raw": 50.96120658997304,
+          "src": "earth_spike"
+        },
+        "raw": 8153.793054395674,
+        "damage": 6148,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121209
+    },
+    {
+      "job": "sage",
+      "skill": "heavens_drive",
+      "upgrades": 0,
+      "base": {
+        "job": "sage",
+        "skill": "heavens_drive",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 47.390199909483286,
+        "casts": 3,
+        "hits": 27,
+        "first": {
+          "raw": 30.050834352809655,
+          "src": "heavens_drive"
+        },
+        "raw": 811.3725275258602,
+        "damage": 662,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "sage",
+        "skill": "heavens_drive",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 47.390199909483286,
+        "casts": 3,
+        "hits": 27,
+        "first": {
+          "raw": 36.06100122337158,
+          "src": "heavens_drive"
+        },
+        "raw": 973.6470330310328,
+        "damage": 790,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000008
+    },
+    {
+      "job": "sage",
+      "skill": "heavens_drive",
+      "upgrades": 9,
+      "base": {
+        "job": "sage",
+        "skill": "heavens_drive",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 42.16703298738949,
+        "casts": 3,
+        "hits": 35,
+        "first": {
+          "raw": 42.071168093933515,
+          "src": "heavens_drive"
+        },
+        "raw": 1472.490883287672,
+        "damage": 1145,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "sage",
+        "skill": "heavens_drive",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 42.16703298738949,
+        "casts": 3,
+        "hits": 35,
+        "first": {
+          "raw": 48.081334964495454,
+          "src": "heavens_drive"
+        },
+        "raw": 1682.846723757341,
+        "damage": 1307,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.142857142857144
+    },
+    {
+      "job": "sage",
+      "skill": "abracadabra",
+      "upgrades": 0,
+      "base": {
+        "job": "sage",
+        "skill": "abracadabra",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 46.3087392787363,
+        "casts": 4,
+        "hits": 10,
+        "first": {
+          "raw": 27.546598156742185,
+          "src": "abracadabra"
+        },
+        "raw": 275.46598156742186,
+        "damage": 277,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "sage",
+        "skill": "abracadabra",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 46.3087392787363,
+        "casts": 4,
+        "hits": 10,
+        "first": {
+          "raw": 33.05591778809062,
+          "src": "abracadabra"
+        },
+        "raw": 330.55917788090613,
+        "damage": 335,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999997
+    },
+    {
+      "job": "sage",
+      "skill": "abracadabra",
+      "upgrades": 9,
+      "base": {
+        "job": "sage",
+        "skill": "abracadabra",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0,
+        "seconds": 35.178180454583945,
+        "casts": 4,
+        "hits": 6,
+        "first": {
+          "raw": 123.20842084651957,
+          "src": "abracadabra"
+        },
+        "raw": 739.2505250791176,
+        "damage": 737,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "sage",
+        "skill": "abracadabra",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 35.178180454583945,
+        "casts": 4,
+        "hits": 6,
+        "first": {
+          "raw": 135.22875458764344,
+          "src": "abracadabra"
+        },
+        "raw": 811.3725275258605,
+        "damage": 809,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.0975609756097557
+    },
+    {
+      "job": "hunter",
+      "skill": "blitz_beat",
+      "upgrades": 0,
+      "base": {
+        "job": "hunter",
+        "skill": "blitz_beat",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 27,
+        "first": {
+          "raw": 26.54813092753657,
+          "src": "blitz_beat"
+        },
+        "raw": 621.2262637043557,
+        "damage": 546,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "hunter",
+        "skill": "blitz_beat",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 27,
+        "first": {
+          "raw": 31.85775711304388,
+          "src": "blitz_beat"
+        },
+        "raw": 745.4715164452272,
+        "damage": 653,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000006
+    },
+    {
+      "job": "hunter",
+      "skill": "blitz_beat",
+      "upgrades": 9,
+      "base": {
+        "job": "hunter",
+        "skill": "blitz_beat",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 192,
+        "first": {
+          "raw": 43.80441603043534,
+          "src": "blitz_beat"
+        },
+        "raw": 7070.032747312262,
+        "damage": 6151,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "hunter",
+        "skill": "blitz_beat",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 192,
+        "first": {
+          "raw": 49.11404221594265,
+          "src": "blitz_beat"
+        },
+        "raw": 7927.006413653123,
+        "damage": 6879,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121184
+    },
+    {
+      "job": "hunter",
+      "skill": "claymore_trap",
+      "upgrades": 0,
+      "base": {
+        "job": "hunter",
+        "skill": "claymore_trap",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 34.799331103678924,
+        "casts": 4,
+        "hits": 30,
+        "first": {
+          "raw": 74.3347665971024,
+          "src": "claymore_trap"
+        },
+        "raw": 2230.042997913071,
+        "damage": 1870,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "hunter",
+        "skill": "claymore_trap",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 34.799331103678924,
+        "casts": 4,
+        "hits": 30,
+        "first": {
+          "raw": 89.20171991652286,
+          "src": "claymore_trap"
+        },
+        "raw": 2676.0515974956875,
+        "damage": 2247,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.200000000000001
+    },
+    {
+      "job": "hunter",
+      "skill": "claymore_trap",
+      "upgrades": 9,
+      "base": {
+        "job": "hunter",
+        "skill": "claymore_trap",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 32.73325033071357,
+        "casts": 4,
+        "hits": 104,
+        "first": {
+          "raw": 104.06867323594335,
+          "src": "claymore_trap"
+        },
+        "raw": 10823.142016538099,
+        "damage": 9274,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "hunter",
+        "skill": "claymore_trap",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 32.73325033071357,
+        "casts": 4,
+        "hits": 104,
+        "first": {
+          "raw": 118.93562655536385,
+          "src": "claymore_trap"
+        },
+        "raw": 12369.305161757835,
+        "damage": 10596,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571437
+    },
+    {
+      "job": "hunter",
+      "skill": "beast_strafing",
+      "upgrades": 0,
+      "base": {
+        "job": "hunter",
+        "skill": "beast_strafing",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 10,
+        "first": {
+          "raw": 53.09626185507314,
+          "src": "beast_strafing"
+        },
+        "raw": 530.9626185507313,
+        "damage": 465,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "hunter",
+        "skill": "beast_strafing",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 10,
+        "first": {
+          "raw": 63.71551422608776,
+          "src": "beast_strafing"
+        },
+        "raw": 637.1551422608776,
+        "damage": 557,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "hunter",
+      "skill": "beast_strafing",
+      "upgrades": 9,
+      "base": {
+        "job": "hunter",
+        "skill": "beast_strafing",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 80,
+        "first": {
+          "raw": 63.71551422608776,
+          "src": "beast_strafing"
+        },
+        "raw": 5097.2411380870235,
+        "damage": 4516,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "hunter",
+        "skill": "beast_strafing",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 80,
+        "first": {
+          "raw": 74.33476659710239,
+          "src": "beast_strafing"
+        },
+        "raw": 5946.781327768187,
+        "damage": 5265,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1666666666666654
+    },
+    {
+      "job": "hunter",
+      "skill": "phantasmic_arrow",
+      "upgrades": 0,
+      "base": {
+        "job": "hunter",
+        "skill": "phantasmic_arrow",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 81.41426817777881,
+          "src": "phantasmic_arrow"
+        },
+        "raw": 1302.6282908444614,
+        "damage": 1100,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "hunter",
+        "skill": "phantasmic_arrow",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 97.69712181333456,
+          "src": "phantasmic_arrow"
+        },
+        "raw": 1563.1539490133534,
+        "damage": 1319,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999997
+    },
+    {
+      "job": "hunter",
+      "skill": "phantasmic_arrow",
+      "upgrades": 9,
+      "base": {
+        "job": "hunter",
+        "skill": "phantasmic_arrow",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 28.648240168684293,
+        "casts": 4,
+        "hits": 112,
+        "first": {
+          "raw": 97.69712181333456,
+          "src": "phantasmic_arrow"
+        },
+        "raw": 10942.077643093491,
+        "damage": 9306,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "hunter",
+        "skill": "phantasmic_arrow",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 28.648240168684293,
+        "casts": 4,
+        "hits": 112,
+        "first": {
+          "raw": 113.97997544889033,
+          "src": "phantasmic_arrow"
+        },
+        "raw": 12765.757250275723,
+        "damage": 10861,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1666666666666652
+    },
+    {
+      "job": "bard",
+      "skill": "arrow_vulcan",
+      "upgrades": 0,
+      "base": {
+        "job": "bard",
+        "skill": "arrow_vulcan",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 25,
+        "first": {
+          "raw": 17.68754424471448,
+          "src": "arrow_vulcan"
+        },
+        "raw": 442.18860611786215,
+        "damage": 410,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "bard",
+        "skill": "arrow_vulcan",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 25,
+        "first": {
+          "raw": 21.225053093657376,
+          "src": "arrow_vulcan"
+        },
+        "raw": 530.6263273414344,
+        "damage": 494,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "bard",
+      "skill": "arrow_vulcan",
+      "upgrades": 9,
+      "base": {
+        "job": "bard",
+        "skill": "arrow_vulcan",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 105,
+        "first": {
+          "raw": 21.225053093657376,
+          "src": "arrow_vulcan"
+        },
+        "raw": 2228.630574834023,
+        "damage": 2070,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "bard",
+        "skill": "arrow_vulcan",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 105,
+        "first": {
+          "raw": 24.76256194260027,
+          "src": "arrow_vulcan"
+        },
+        "raw": 2600.0690039730316,
+        "damage": 2410,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.166666666666669
+    },
+    {
+      "job": "bard",
+      "skill": "dissonance",
+      "upgrades": 0,
+      "base": {
+        "job": "bard",
+        "skill": "dissonance",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 30.794518785383428,
+        "casts": 4,
+        "hits": 80,
+        "first": {
+          "raw": 20.903461380117115,
+          "src": "dissonance"
+        },
+        "raw": 1672.2769104093682,
+        "damage": 1531,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "bard",
+        "skill": "dissonance",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 30.794518785383428,
+        "casts": 4,
+        "hits": 80,
+        "first": {
+          "raw": 25.084153656140536,
+          "src": "dissonance"
+        },
+        "raw": 2006.7322924912469,
+        "damage": 1844,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.200000000000003
+    },
+    {
+      "job": "bard",
+      "skill": "dissonance",
+      "upgrades": 9,
+      "base": {
+        "job": "bard",
+        "skill": "dissonance",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 28.141521412905462,
+        "casts": 4,
+        "hits": 120,
+        "first": {
+          "raw": 34.490711277193235,
+          "src": "dissonance"
+        },
+        "raw": 4138.885353263199,
+        "damage": 3869,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "bard",
+        "skill": "dissonance",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 28.141521412905462,
+        "casts": 4,
+        "hits": 120,
+        "first": {
+          "raw": 38.67140355321666,
+          "src": "dissonance"
+        },
+        "raw": 4640.568426386008,
+        "damage": 4330,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121202
+    },
+    {
+      "job": "priest",
+      "skill": "sanctuary",
+      "upgrades": 0,
+      "base": {
+        "job": "priest",
+        "skill": "sanctuary",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 64.59866220735785,
+        "casts": 4,
+        "hits": 285,
+        "first": {
+          "raw": 10.016944784269885,
+          "src": "sanctuary"
+        },
+        "raw": 2854.829263516933,
+        "damage": 2917,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "priest",
+        "skill": "sanctuary",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 64.59866220735785,
+        "casts": 4,
+        "hits": 285,
+        "first": {
+          "raw": 12.020333741123862,
+          "src": "sanctuary"
+        },
+        "raw": 3425.7951162203044,
+        "damage": 3493,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999946
+    },
+    {
+      "job": "priest",
+      "skill": "sanctuary",
+      "upgrades": 9,
+      "base": {
+        "job": "priest",
+        "skill": "sanctuary",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 54.9278539708334,
+        "casts": 4,
+        "hits": 465,
+        "first": {
+          "raw": 14.023722697977838,
+          "src": "sanctuary"
+        },
+        "raw": 6521.031054559732,
+        "damage": 6688,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "priest",
+        "skill": "sanctuary",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 54.9278539708334,
+        "casts": 4,
+        "hits": 465,
+        "first": {
+          "raw": 16.027111654831817,
+          "src": "sanctuary"
+        },
+        "raw": 7452.606919496842,
+        "damage": 7644,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571437
+    },
+    {
+      "job": "priest",
+      "skill": "benedictio",
+      "upgrades": 0,
+      "base": {
+        "job": "priest",
+        "skill": "benedictio",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 32.79946488294314,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 35.0593067449446,
+          "src": "benedictio"
+        },
+        "raw": 701.186134898892,
+        "damage": 705,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "priest",
+        "skill": "benedictio",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 32.79946488294314,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 42.071168093933515,
+          "src": "benedictio"
+        },
+        "raw": 841.42336187867,
+        "damage": 848,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "priest",
+      "skill": "benedictio",
+      "upgrades": 9,
+      "base": {
+        "job": "priest",
+        "skill": "benedictio",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0,
+        "seconds": 28.931141588333357,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 63.106752140900284,
+          "src": "benedictio"
+        },
+        "raw": 1262.1350428180058,
+        "damage": 1260,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "priest",
+        "skill": "benedictio",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 28.931141588333357,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 70.1186134898892,
+          "src": "benedictio"
+        },
+        "raw": 1402.372269797784,
+        "damage": 1398,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.111111111111111
+    },
+    {
+      "job": "priest",
+      "skill": "magnus_exorcismus",
+      "upgrades": 0,
+      "base": {
+        "job": "priest",
+        "skill": "magnus_exorcismus",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 62.61226309921962,
+        "casts": 3,
+        "hits": 90,
+        "first": {
+          "raw": 25.04236196067471,
+          "src": "magnus_exorcismus"
+        },
+        "raw": 2253.812576460723,
+        "damage": 2325,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "priest",
+        "skill": "magnus_exorcismus",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 62.61226309921962,
+        "casts": 3,
+        "hits": 90,
+        "first": {
+          "raw": 30.050834352809655,
+          "src": "magnus_exorcismus"
+        },
+        "raw": 2704.5750917528667,
+        "damage": 2783,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "priest",
+      "skill": "magnus_exorcismus",
+      "upgrades": 9,
+      "base": {
+        "job": "priest",
+        "skill": "magnus_exorcismus",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 54.87561651000004,
+        "casts": 3,
+        "hits": 135,
+        "first": {
+          "raw": 35.05930674494459,
+          "src": "magnus_exorcismus"
+        },
+        "raw": 4733.006410567508,
+        "damage": 4867,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "priest",
+        "skill": "magnus_exorcismus",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 54.87561651000004,
+        "casts": 3,
+        "hits": 135,
+        "first": {
+          "raw": 40.06777913707954,
+          "src": "magnus_exorcismus"
+        },
+        "raw": 5409.150183505745,
+        "damage": 5568,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571475
+    },
+    {
+      "job": "monk",
+      "skill": "call_spirits",
+      "upgrades": 0,
+      "base": {
+        "job": "monk",
+        "skill": "call_spirits",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 46.719063545150505,
+        "casts": 2,
+        "hits": 30,
+        "first": {
+          "raw": 19.51860913863595,
+          "src": "call_spirits"
+        },
+        "raw": 585.5582741590785,
+        "damage": 607,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "monk",
+        "skill": "call_spirits",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 46.719063545150505,
+        "casts": 2,
+        "hits": 30,
+        "first": {
+          "raw": 23.422330966363138,
+          "src": "call_spirits"
+        },
+        "raw": 702.6699289908938,
+        "damage": 729,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "monk",
+      "skill": "call_spirits",
+      "upgrades": 9,
+      "base": {
+        "job": "monk",
+        "skill": "call_spirits",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 42.27587855606024,
+        "casts": 2,
+        "hits": 47,
+        "first": {
+          "raw": 23.422330966363138,
+          "src": "call_spirits"
+        },
+        "raw": 1100.8495554190672,
+        "damage": 1125,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "monk",
+        "skill": "call_spirits",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 42.27587855606024,
+        "casts": 2,
+        "hits": 47,
+        "first": {
+          "raw": 27.326052794090323,
+          "src": "call_spirits"
+        },
+        "raw": 1284.3244813222454,
+        "damage": 1304,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.166666666666667
+    },
+    {
+      "job": "monk",
+      "skill": "finger_offensive",
+      "upgrades": 0,
+      "base": {
+        "job": "monk",
+        "skill": "finger_offensive",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 15,
+        "first": {
+          "raw": 35.78411675416591,
+          "src": "finger_offensive"
+        },
+        "raw": 536.7617513124885,
+        "damage": 568,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "monk",
+        "skill": "finger_offensive",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 15,
+        "first": {
+          "raw": 42.940940104999086,
+          "src": "finger_offensive"
+        },
+        "raw": 644.1141015749862,
+        "damage": 682,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "monk",
+      "skill": "finger_offensive",
+      "upgrades": 9,
+      "base": {
+        "job": "monk",
+        "skill": "finger_offensive",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 76,
+        "first": {
+          "raw": 42.940940104999086,
+          "src": "finger_offensive"
+        },
+        "raw": 3263.5114479799363,
+        "damage": 3361,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "monk",
+        "skill": "finger_offensive",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 76,
+        "first": {
+          "raw": 50.097763455832265,
+          "src": "finger_offensive"
+        },
+        "raw": 3807.4300226432492,
+        "damage": 3920,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1666666666666636
+    },
+    {
+      "job": "monk",
+      "skill": "chain_combo",
+      "upgrades": 0,
+      "base": {
+        "job": "monk",
+        "skill": "chain_combo",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 20,
+        "first": {
+          "raw": 19.51860913863595,
+          "src": "chain_combo"
+        },
+        "raw": 390.372182772719,
+        "damage": 394,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "monk",
+        "skill": "chain_combo",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 20,
+        "first": {
+          "raw": 23.422330966363138,
+          "src": "chain_combo"
+        },
+        "raw": 468.4466193272626,
+        "damage": 473,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "monk",
+      "skill": "chain_combo",
+      "upgrades": 9,
+      "base": {
+        "job": "monk",
+        "skill": "chain_combo",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 7,
+        "hits": 28,
+        "first": {
+          "raw": 32.20570507874932,
+          "src": "chain_combo"
+        },
+        "raw": 901.7597422049813,
+        "damage": 894,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "monk",
+        "skill": "chain_combo",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 7,
+        "hits": 28,
+        "first": {
+          "raw": 36.10942690647651,
+          "src": "chain_combo"
+        },
+        "raw": 1011.0639533813426,
+        "damage": 1003,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.121212121212121
+    },
+    {
+      "job": "monk",
+      "skill": "combo_finish",
+      "upgrades": 0,
+      "base": {
+        "job": "monk",
+        "skill": "combo_finish",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 74.8213350314378,
+          "src": "combo_finish"
+        },
+        "raw": 1197.1413605030048,
+        "damage": 1215,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "monk",
+        "skill": "combo_finish",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 89.78560203772535,
+          "src": "combo_finish"
+        },
+        "raw": 1436.5696326036052,
+        "damage": 1457,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "monk",
+      "skill": "combo_finish",
+      "upgrades": 9,
+      "base": {
+        "job": "monk",
+        "skill": "combo_finish",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 27.46753428687503,
+        "casts": 4,
+        "hits": 72,
+        "first": {
+          "raw": 104.74986904401291,
+          "src": "combo_finish"
+        },
+        "raw": 7541.990571168916,
+        "damage": 7742,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "monk",
+        "skill": "combo_finish",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 27.46753428687503,
+        "casts": 4,
+        "hits": 72,
+        "first": {
+          "raw": 119.7141360503005,
+          "src": "combo_finish"
+        },
+        "raw": 8619.417795621626,
+        "damage": 8847,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.142857142857144
+    },
+    {
+      "job": "monk",
+      "skill": "asura_strike",
+      "upgrades": 0,
+      "base": {
+        "job": "monk",
+        "skill": "asura_strike",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 74.51852842809365,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 276.5136294640093,
+          "src": "asura_strike"
+        },
+        "raw": 1106.0545178560371,
+        "damage": 1296,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "monk",
+        "skill": "asura_strike",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 74.51852842809365,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 331.81635535681113,
+          "src": "asura_strike"
+        },
+        "raw": 1327.2654214272445,
+        "damage": 1557,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "monk",
+      "skill": "asura_strike",
+      "upgrades": 9,
+      "base": {
+        "job": "monk",
+        "skill": "asura_strike",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 61.2689650019347,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 456.2474886156153,
+          "src": "asura_strike"
+        },
+        "raw": 1824.9899544624611,
+        "damage": 1855,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "monk",
+        "skill": "asura_strike",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 61.2689650019347,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 511.5502145084172,
+          "src": "asura_strike"
+        },
+        "raw": 2046.2008580336687,
+        "damage": 2081,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121213
+    },
+    {
+      "job": "assassin",
+      "skill": "sonic_blow",
+      "upgrades": 0,
+      "base": {
+        "job": "assassin",
+        "skill": "sonic_blow",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25.859531772575252,
+        "casts": 4,
+        "hits": 32,
+        "first": {
+          "raw": 16.759172985746297,
+          "src": "sonic_blow"
+        },
+        "raw": 536.2935355438817,
+        "damage": 580,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "assassin",
+        "skill": "sonic_blow",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25.859531772575252,
+        "casts": 4,
+        "hits": 32,
+        "first": {
+          "raw": 20.111007582895557,
+          "src": "sonic_blow"
+        },
+        "raw": 643.5522426526583,
+        "damage": 697,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000004
+    },
+    {
+      "job": "assassin",
+      "skill": "sonic_blow",
+      "upgrades": 9,
+      "base": {
+        "job": "assassin",
+        "skill": "sonic_blow",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 40,
+        "first": {
+          "raw": 27.65263542648139,
+          "src": "sonic_blow"
+        },
+        "raw": 1106.1054170592558,
+        "damage": 1240,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "assassin",
+        "skill": "sonic_blow",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 40,
+        "first": {
+          "raw": 31.00447002363065,
+          "src": "sonic_blow"
+        },
+        "raw": 1240.178800945226,
+        "damage": 1389,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121209
+    },
+    {
+      "job": "assassin",
+      "skill": "grimtooth",
+      "upgrades": 0,
+      "base": {
+        "job": "assassin",
+        "skill": "grimtooth",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 20,
+        "first": {
+          "raw": 59.58817061598683,
+          "src": "grimtooth"
+        },
+        "raw": 1191.7634123197372,
+        "damage": 1340,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "assassin",
+        "skill": "grimtooth",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 20,
+        "first": {
+          "raw": 71.5058047391842,
+          "src": "grimtooth"
+        },
+        "raw": 1430.116094783684,
+        "damage": 1609,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "assassin",
+      "skill": "grimtooth",
+      "upgrades": 9,
+      "base": {
+        "job": "assassin",
+        "skill": "grimtooth",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 24,
+        "first": {
+          "raw": 98.32048151637827,
+          "src": "grimtooth"
+        },
+        "raw": 2359.6915563930784,
+        "damage": 2661,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "assassin",
+        "skill": "grimtooth",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 24,
+        "first": {
+          "raw": 110.23811563957564,
+          "src": "grimtooth"
+        },
+        "raw": 2645.7147753498143,
+        "damage": 2986,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121209
+    },
+    {
+      "job": "assassin",
+      "skill": "venom_dust",
+      "upgrades": 0,
+      "base": {
+        "job": "assassin",
+        "skill": "venom_dust",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 40.759197324414714,
+        "casts": 4,
+        "hits": 225,
+        "first": {
+          "raw": 12.821633552513767,
+          "src": "venom_dust"
+        },
+        "raw": 2884.867549315606,
+        "damage": 5040,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "assassin",
+        "skill": "venom_dust",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 40.759197324414714,
+        "casts": 4,
+        "hits": 225,
+        "first": {
+          "raw": 15.38596026301652,
+          "src": "venom_dust"
+        },
+        "raw": 3461.84105917871,
+        "damage": 6090,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.199999999999994
+    },
+    {
+      "job": "assassin",
+      "skill": "venom_dust",
+      "upgrades": 9,
+      "base": {
+        "job": "assassin",
+        "skill": "venom_dust",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 34.95671238250004,
+        "casts": 4,
+        "hits": 360,
+        "first": {
+          "raw": 17.950286973519272,
+          "src": "venom_dust"
+        },
+        "raw": 6462.103310466997,
+        "damage": 9135,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "assassin",
+        "skill": "venom_dust",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 34.95671238250004,
+        "casts": 4,
+        "hits": 360,
+        "first": {
+          "raw": 20.514613684022027,
+          "src": "venom_dust"
+        },
+        "raw": 7385.260926247957,
+        "damage": 10490,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571368
+    },
+    {
+      "job": "assassin",
+      "skill": "venom_knife",
+      "upgrades": 0,
+      "base": {
+        "job": "assassin",
+        "skill": "venom_knife",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 10,
+        "first": {
+          "raw": 39.494727452558784,
+          "src": "venom_knife"
+        },
+        "raw": 394.94727452558783,
+        "damage": 818,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "assassin",
+        "skill": "venom_knife",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 10,
+        "first": {
+          "raw": 47.39367294307054,
+          "src": "venom_knife"
+        },
+        "raw": 473.9367294307055,
+        "damage": 900,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000002
+    },
+    {
+      "job": "assassin",
+      "skill": "venom_knife",
+      "upgrades": 9,
+      "base": {
+        "job": "assassin",
+        "skill": "venom_knife",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 72,
+        "first": {
+          "raw": 47.39367294307054,
+          "src": "venom_knife"
+        },
+        "raw": 3412.3444519010804,
+        "damage": 6552,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "assassin",
+        "skill": "venom_knife",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 72,
+        "first": {
+          "raw": 55.2926184335823,
+          "src": "venom_knife"
+        },
+        "raw": 3981.0685272179294,
+        "damage": 7124,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1666666666666674
+    },
+    {
+      "job": "rogue",
+      "skill": "back_stab",
+      "upgrades": 0,
+      "base": {
+        "job": "rogue",
+        "skill": "back_stab",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 5,
+        "first": {
+          "raw": 102.0280459191102,
+          "src": "back_stab"
+        },
+        "raw": 510.140229595551,
+        "damage": 522,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "rogue",
+        "skill": "back_stab",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 5,
+        "first": {
+          "raw": 122.43365510293224,
+          "src": "back_stab"
+        },
+        "raw": 612.1682755146612,
+        "damage": 627,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000002
+    },
+    {
+      "job": "rogue",
+      "skill": "back_stab",
+      "upgrades": 9,
+      "base": {
+        "job": "rogue",
+        "skill": "back_stab",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 6,
+        "first": {
+          "raw": 209.1574941341759,
+          "src": "back_stab"
+        },
+        "raw": 1254.9449648050554,
+        "damage": 1305,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "rogue",
+        "skill": "back_stab",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 6,
+        "first": {
+          "raw": 229.56310331799796,
+          "src": "back_stab"
+        },
+        "raw": 1377.3786199079877,
+        "damage": 1432,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.0975609756097562
+    },
+    {
+      "job": "rogue",
+      "skill": "raid",
+      "upgrades": 0,
+      "base": {
+        "job": "rogue",
+        "skill": "raid",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 56.61500529681403,
+          "src": "raid"
+        },
+        "raw": 1132.3001059362807,
+        "damage": 1169,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "rogue",
+        "skill": "raid",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 67.93800635617684,
+          "src": "raid"
+        },
+        "raw": 1358.760127123537,
+        "damage": 1401,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "rogue",
+      "skill": "raid",
+      "upgrades": 9,
+      "base": {
+        "job": "rogue",
+        "skill": "raid",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0,
+        "seconds": 27.46753428687503,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 101.90700953426527,
+          "src": "raid"
+        },
+        "raw": 2038.1401906853046,
+        "damage": 2095,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "rogue",
+        "skill": "raid",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 27.46753428687503,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 113.23001059362807,
+          "src": "raid"
+        },
+        "raw": 2264.6002118725614,
+        "damage": 2331,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1111111111111116
+    },
+    {
+      "job": "rogue",
+      "skill": "intimidate",
+      "upgrades": 0,
+      "base": {
+        "job": "rogue",
+        "skill": "intimidate",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 28.839464882943144,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 62.53331846655141,
+          "src": "intimidate"
+        },
+        "raw": 250.13327386620563,
+        "damage": 263,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "rogue",
+        "skill": "intimidate",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 28.839464882943144,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 75.0399821598617,
+          "src": "intimidate"
+        },
+        "raw": 300.1599286394468,
+        "damage": 315,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000002
+    },
+    {
+      "job": "rogue",
+      "skill": "intimidate",
+      "upgrades": 9,
+      "base": {
+        "job": "rogue",
+        "skill": "intimidate",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 103.17997546980982,
+          "src": "intimidate"
+        },
+        "raw": 412.7199018792393,
+        "damage": 431,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "rogue",
+        "skill": "intimidate",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 115.68663916312012,
+          "src": "intimidate"
+        },
+        "raw": 462.7465566524805,
+        "damage": 485,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121213
+    },
+    {
+      "job": "rogue",
+      "skill": "steal_coin",
+      "upgrades": 0,
+      "base": {
+        "job": "rogue",
+        "skill": "steal_coin",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 5,
+        "first": {
+          "raw": 49.36840931569848,
+          "src": "steal_coin"
+        },
+        "raw": 246.8420465784924,
+        "damage": 294,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "rogue",
+        "skill": "steal_coin",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 5,
+        "first": {
+          "raw": 59.24209117883818,
+          "src": "steal_coin"
+        },
+        "raw": 296.2104558941909,
+        "damage": 354,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000002
+    },
+    {
+      "job": "rogue",
+      "skill": "steal_coin",
+      "upgrades": 9,
+      "base": {
+        "job": "rogue",
+        "skill": "steal_coin",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 18,
+        "first": {
+          "raw": 69.11577304197787,
+          "src": "steal_coin"
+        },
+        "raw": 1244.0839147556017,
+        "damage": 1412,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "rogue",
+        "skill": "steal_coin",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 6,
+        "hits": 18,
+        "first": {
+          "raw": 78.98945490511757,
+          "src": "steal_coin"
+        },
+        "raw": 1421.8101882921162,
+        "damage": 1613,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571428
+    },
+    {
+      "job": "rogue",
+      "skill": "graffiti",
+      "upgrades": 0,
+      "base": {
+        "job": "rogue",
+        "skill": "graffiti",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 46.719063545150505,
+        "casts": 4,
+        "hits": 255,
+        "first": {
+          "raw": 9.990883287673064,
+          "src": "graffiti"
+        },
+        "raw": 2547.675238356641,
+        "damage": 2811,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "rogue",
+        "skill": "graffiti",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 46.719063545150505,
+        "casts": 4,
+        "hits": 255,
+        "first": {
+          "raw": 11.989059945207678,
+          "src": "graffiti"
+        },
+        "raw": 3057.210286027965,
+        "damage": 3364,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999984
+    },
+    {
+      "job": "rogue",
+      "skill": "graffiti",
+      "upgrades": 9,
+      "base": {
+        "job": "rogue",
+        "skill": "graffiti",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 39.94949777958337,
+        "casts": 4,
+        "hits": 405,
+        "first": {
+          "raw": 13.98723660274229,
+          "src": "graffiti"
+        },
+        "raw": 5664.830824110578,
+        "damage": 6342,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "rogue",
+        "skill": "graffiti",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 39.94949777958337,
+        "casts": 4,
+        "hits": 405,
+        "first": {
+          "raw": 15.985413260276905,
+          "src": "graffiti"
+        },
+        "raw": 6474.092370412111,
+        "damage": 7261,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571468
+    },
+    {
+      "job": "blacksmith",
+      "skill": "axe_tornado",
+      "upgrades": 0,
+      "base": {
+        "job": "blacksmith",
+        "skill": "axe_tornado",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 28.839464882943144,
+        "casts": 4,
+        "hits": 60,
+        "first": {
+          "raw": 30.08788171787478,
+          "src": "axe_tornado"
+        },
+        "raw": 1805.2729030724868,
+        "damage": 1875,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "blacksmith",
+        "skill": "axe_tornado",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 28.839464882943144,
+        "casts": 4,
+        "hits": 60,
+        "first": {
+          "raw": 36.10545806144973,
+          "src": "axe_tornado"
+        },
+        "raw": 2166.327483686985,
+        "damage": 2245,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000004
+    },
+    {
+      "job": "blacksmith",
+      "skill": "axe_tornado",
+      "upgrades": 9,
+      "base": {
+        "job": "blacksmith",
+        "skill": "axe_tornado",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 26.300502032034423,
+        "casts": 4,
+        "hits": 100,
+        "first": {
+          "raw": 49.645004834493385,
+          "src": "axe_tornado"
+        },
+        "raw": 4964.500483449328,
+        "damage": 4972,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "blacksmith",
+        "skill": "axe_tornado",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 26.300502032034423,
+        "casts": 4,
+        "hits": 100,
+        "first": {
+          "raw": 55.66258117806834,
+          "src": "axe_tornado"
+        },
+        "raw": 5566.2581178068385,
+        "damage": 5584,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121244
+    },
+    {
+      "job": "blacksmith",
+      "skill": "axe_boomerang",
+      "upgrades": 0,
+      "base": {
+        "job": "blacksmith",
+        "skill": "axe_boomerang",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25.859531772575252,
+        "casts": 4,
+        "hits": 32,
+        "first": {
+          "raw": 56.63601264541135,
+          "src": "axe_boomerang"
+        },
+        "raw": 1812.3524046531622,
+        "damage": 1784,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "blacksmith",
+        "skill": "axe_boomerang",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25.859531772575252,
+        "casts": 4,
+        "hits": 32,
+        "first": {
+          "raw": 67.96321517449361,
+          "src": "axe_boomerang"
+        },
+        "raw": 2174.8228855837956,
+        "damage": 2139,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000004
+    },
+    {
+      "job": "blacksmith",
+      "skill": "axe_boomerang",
+      "upgrades": 9,
+      "base": {
+        "job": "blacksmith",
+        "skill": "axe_boomerang",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 247,
+        "first": {
+          "raw": 67.96321517449361,
+          "src": "axe_boomerang"
+        },
+        "raw": 16786.91414809993,
+        "damage": 16957,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "blacksmith",
+        "skill": "axe_boomerang",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 247,
+        "first": {
+          "raw": 79.29041770357588,
+          "src": "axe_boomerang"
+        },
+        "raw": 19584.73317278322,
+        "damage": 19792,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1666666666666647
+    },
+    {
+      "job": "blacksmith",
+      "skill": "rush_quake",
+      "upgrades": 0,
+      "base": {
+        "job": "blacksmith",
+        "skill": "rush_quake",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 40.759197324414714,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 65.82454575426465,
+          "src": "rush_quake"
+        },
+        "raw": 1316.4909150852923,
+        "damage": 989,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "blacksmith",
+        "skill": "rush_quake",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 40.759197324414714,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 78.98945490511757,
+          "src": "rush_quake"
+        },
+        "raw": 1579.7890981023513,
+        "damage": 1186,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000004
+    },
+    {
+      "job": "blacksmith",
+      "skill": "rush_quake",
+      "upgrades": 9,
+      "base": {
+        "job": "blacksmith",
+        "skill": "rush_quake",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0,
+        "seconds": 34.95671238250004,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 118.48418235767636,
+          "src": "rush_quake"
+        },
+        "raw": 2369.6836471535275,
+        "damage": 1784,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "blacksmith",
+        "skill": "rush_quake",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 34.95671238250004,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 131.6490915085293,
+          "src": "rush_quake"
+        },
+        "raw": 2632.9818301705845,
+        "damage": 1982,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1111111111111105
+    },
+    {
+      "job": "blacksmith",
+      "skill": "greed",
+      "upgrades": 0,
+      "base": {
+        "job": "blacksmith",
+        "skill": "greed",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 52.67892976588629,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 39.494727452558784,
+          "src": "greed"
+        },
+        "raw": 789.8945490511757,
+        "damage": 781,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "blacksmith",
+        "skill": "greed",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 52.67892976588629,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 47.39367294307054,
+          "src": "greed"
+        },
+        "raw": 947.873458861411,
+        "damage": 937,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000002
+    },
+    {
+      "job": "blacksmith",
+      "skill": "greed",
+      "upgrades": 9,
+      "base": {
+        "job": "blacksmith",
+        "skill": "greed",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0,
+        "seconds": 44.94228317666671,
+        "casts": 4,
+        "hits": 24,
+        "first": {
+          "raw": 71.0905094146058,
+          "src": "greed"
+        },
+        "raw": 1706.1722259505389,
+        "damage": 1712,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "blacksmith",
+        "skill": "greed",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 44.94228317666671,
+        "casts": 4,
+        "hits": 24,
+        "first": {
+          "raw": 78.98945490511757,
+          "src": "greed"
+        },
+        "raw": 1895.7469177228215,
+        "damage": 1899,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1111111111111114
+    },
+    {
+      "job": "blacksmith",
+      "skill": "ore_discovery",
+      "upgrades": 0,
+      "base": {
+        "job": "blacksmith",
+        "skill": "ore_discovery",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 37.779264214046826,
+        "casts": 4,
+        "hits": 39,
+        "first": {
+          "raw": 36.20350016484555,
+          "src": "ore_discovery"
+        },
+        "raw": 1411.9365064289761,
+        "damage": 1075,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "blacksmith",
+        "skill": "ore_discovery",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 37.779264214046826,
+        "casts": 4,
+        "hits": 39,
+        "first": {
+          "raw": 43.444200197814666,
+          "src": "ore_discovery"
+        },
+        "raw": 1694.3238077147703,
+        "damage": 1287,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999993
+    },
+    {
+      "job": "blacksmith",
+      "skill": "ore_discovery",
+      "upgrades": 9,
+      "base": {
+        "job": "blacksmith",
+        "skill": "ore_discovery",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 32.46031968395836,
+        "casts": 4,
+        "hits": 54,
+        "first": {
+          "raw": 50.684900230783775,
+          "src": "ore_discovery"
+        },
+        "raw": 2736.984612462322,
+        "damage": 2096,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "blacksmith",
+        "skill": "ore_discovery",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 32.46031968395836,
+        "casts": 4,
+        "hits": 54,
+        "first": {
+          "raw": 57.925600263752884,
+          "src": "ore_discovery"
+        },
+        "raw": 3127.982414242658,
+        "damage": 2393,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571443
+    },
+    {
+      "job": "alchemist",
+      "skill": "acid_terror",
+      "upgrades": 0,
+      "base": {
+        "job": "alchemist",
+        "skill": "acid_terror",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 5,
+        "first": {
+          "raw": 59.24209117883818,
+          "src": "acid_terror"
+        },
+        "raw": 296.2104558941909,
+        "damage": 302,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "alchemist",
+        "skill": "acid_terror",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 5,
+        "first": {
+          "raw": 71.0905094146058,
+          "src": "acid_terror"
+        },
+        "raw": 355.452547073029,
+        "damage": 362,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999997
+    },
+    {
+      "job": "alchemist",
+      "skill": "acid_terror",
+      "upgrades": 9,
+      "base": {
+        "job": "alchemist",
+        "skill": "acid_terror",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 45,
+        "first": {
+          "raw": 71.0905094146058,
+          "src": "acid_terror"
+        },
+        "raw": 3199.072923657264,
+        "damage": 3518,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "alchemist",
+        "skill": "acid_terror",
+        "upgrades": 9,
+        "upgradeDamage": 0.2,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 45,
+        "first": {
+          "raw": 82.93892765037344,
+          "src": "acid_terror"
+        },
+        "raw": 3732.251744266805,
+        "damage": 4106,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1666666666666659
+    },
+    {
+      "job": "alchemist",
+      "skill": "demonstration",
+      "upgrades": 0,
+      "base": {
+        "job": "alchemist",
+        "skill": "demonstration",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 40.759197324414714,
+        "casts": 4,
+        "hits": 220,
+        "first": {
+          "raw": 16.651472146121776,
+          "src": "demonstration"
+        },
+        "raw": 3663.3238721467806,
+        "damage": 5615,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "alchemist",
+        "skill": "demonstration",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 40.759197324414714,
+        "casts": 4,
+        "hits": 220,
+        "first": {
+          "raw": 19.98176657534613,
+          "src": "demonstration"
+        },
+        "raw": 4395.988646576164,
+        "damage": 6733,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000075
+    },
+    {
+      "job": "alchemist",
+      "skill": "demonstration",
+      "upgrades": 9,
+      "base": {
+        "job": "alchemist",
+        "skill": "demonstration",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 34.95671238250004,
+        "casts": 4,
+        "hits": 355,
+        "first": {
+          "raw": 23.312061004570484,
+          "src": "demonstration"
+        },
+        "raw": 8275.781656622552,
+        "damage": 12549,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "alchemist",
+        "skill": "demonstration",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 34.95671238250004,
+        "casts": 4,
+        "hits": 355,
+        "first": {
+          "raw": 26.64235543379484,
+          "src": "demonstration"
+        },
+        "raw": 9458.03617899721,
+        "damage": 14338,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.142857142857144
+    },
+    {
+      "job": "alchemist",
+      "skill": "call_homunculus",
+      "upgrades": 0,
+      "base": {
+        "job": "alchemist",
+        "skill": "call_homunculus",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 82.47826086956522,
+        "casts": 4,
+        "hits": 59,
+        "first": {
+          "raw": 32.912272877132324,
+          "src": "call_homunculus"
+        },
+        "raw": 1941.8240997508087,
+        "damage": 1981,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "alchemist",
+        "skill": "call_homunculus",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 82.47826086956522,
+        "casts": 4,
+        "hits": 59,
+        "first": {
+          "raw": 39.494727452558784,
+          "src": "call_homunculus"
+        },
+        "raw": 2330.188919700972,
+        "damage": 2382,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000006
+    },
+    {
+      "job": "alchemist",
+      "skill": "call_homunculus",
+      "upgrades": 9,
+      "base": {
+        "job": "alchemist",
+        "skill": "call_homunculus",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 69.90621016208341,
+        "casts": 4,
+        "hits": 380,
+        "first": {
+          "raw": 46.077182027985245,
+          "src": "call_homunculus"
+        },
+        "raw": 17509.329170634497,
+        "damage": 18025,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "alchemist",
+        "skill": "call_homunculus",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 69.90621016208341,
+        "casts": 4,
+        "hits": 380,
+        "first": {
+          "raw": 52.65963660341171,
+          "src": "call_homunculus"
+        },
+        "raw": 20010.661909296374,
+        "damage": 20599,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571317
+    },
+    {
+      "job": "alchemist",
+      "skill": "summon_flora",
+      "upgrades": 0,
+      "base": {
+        "job": "alchemist",
+        "skill": "summon_flora",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 52.67892976588629,
+        "casts": 4,
+        "hits": 53,
+        "first": {
+          "raw": 23.312061004570484,
+          "src": "summon_flora"
+        },
+        "raw": 1235.5392332422366,
+        "damage": 1271,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "alchemist",
+        "skill": "summon_flora",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 52.67892976588629,
+        "casts": 4,
+        "hits": 53,
+        "first": {
+          "raw": 27.974473205484582,
+          "src": "summon_flora"
+        },
+        "raw": 1482.6470798906842,
+        "damage": 1526,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000002
+    },
+    {
+      "job": "alchemist",
+      "skill": "summon_flora",
+      "upgrades": 9,
+      "base": {
+        "job": "alchemist",
+        "skill": "summon_flora",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 49.373200529141705,
+        "casts": 4,
+        "hits": 360,
+        "first": {
+          "raw": 32.636885406398676,
+          "src": "summon_flora"
+        },
+        "raw": 11749.278746303477,
+        "damage": 12023,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "alchemist",
+        "skill": "summon_flora",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 49.373200529141705,
+        "casts": 4,
+        "hits": 360,
+        "first": {
+          "raw": 37.29929760731278,
+          "src": "summon_flora"
+        },
+        "raw": 13427.74713863262,
+        "damage": 13755,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571492
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "warmth_sun",
+      "upgrades": 0,
+      "base": {
+        "job": "star_gladiator",
+        "skill": "warmth_sun",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 52.67892976588629,
+        "casts": 4,
+        "hits": 228,
+        "first": {
+          "raw": 14.149676208184037,
+          "src": "warmth_sun"
+        },
+        "raw": 3226.126175465976,
+        "damage": 5349,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "star_gladiator",
+        "skill": "warmth_sun",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 52.67892976588629,
+        "casts": 4,
+        "hits": 228,
+        "first": {
+          "raw": 16.979611449820844,
+          "src": "warmth_sun"
+        },
+        "raw": 3871.351410559148,
+        "damage": 6422,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999929
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "warmth_sun",
+      "upgrades": 9,
+      "base": {
+        "job": "star_gladiator",
+        "skill": "warmth_sun",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 44.94228317666671,
+        "casts": 4,
+        "hits": 465,
+        "first": {
+          "raw": 19.809546691457648,
+          "src": "warmth_sun"
+        },
+        "raw": 9211.439211527808,
+        "damage": 15360,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "star_gladiator",
+        "skill": "warmth_sun",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 44.94228317666671,
+        "casts": 4,
+        "hits": 465,
+        "first": {
+          "raw": 22.63948193309446,
+          "src": "warmth_sun"
+        },
+        "raw": 10527.359098888912,
+        "damage": 17561,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571417
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "solar_burst",
+      "upgrades": 0,
+      "base": {
+        "job": "star_gladiator",
+        "skill": "solar_burst",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 12,
+        "first": {
+          "raw": 78.60931226768909,
+          "src": "solar_burst"
+        },
+        "raw": 943.3117472122693,
+        "damage": 1576,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "star_gladiator",
+        "skill": "solar_burst",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 12,
+        "first": {
+          "raw": 94.3311747212269,
+          "src": "solar_burst"
+        },
+        "raw": 1131.974096654723,
+        "damage": 1892,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "solar_burst",
+      "upgrades": 9,
+      "base": {
+        "job": "star_gladiator",
+        "skill": "solar_burst",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 26.399122046246013,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 129.705365241687,
+          "src": "solar_burst"
+        },
+        "raw": 2075.2858438669928,
+        "damage": 3710,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "star_gladiator",
+        "skill": "solar_burst",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 26.399122046246013,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 145.42722769522481,
+          "src": "solar_burst"
+        },
+        "raw": 2326.835643123596,
+        "damage": 4158,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121204
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "full_moon_kick",
+      "upgrades": 0,
+      "base": {
+        "job": "star_gladiator",
+        "skill": "full_moon_kick",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 66.03182230485884,
+          "src": "full_moon_kick"
+        },
+        "raw": 1320.6364460971768,
+        "damage": 1435,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "star_gladiator",
+        "skill": "full_moon_kick",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 31.819397993311036,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 79.2381867658306,
+          "src": "full_moon_kick"
+        },
+        "raw": 1584.7637353166115,
+        "damage": 1721,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "full_moon_kick",
+      "upgrades": 9,
+      "base": {
+        "job": "star_gladiator",
+        "skill": "full_moon_kick",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0,
+        "seconds": 27.46753428687503,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 118.8572801487459,
+          "src": "full_moon_kick"
+        },
+        "raw": 2377.1456029749183,
+        "damage": 2557,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "star_gladiator",
+        "skill": "full_moon_kick",
+        "upgrades": 9,
+        "upgradeDamage": 0.8,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 27.46753428687503,
+        "casts": 4,
+        "hits": 20,
+        "first": {
+          "raw": 132.06364460971767,
+          "src": "full_moon_kick"
+        },
+        "raw": 2641.2728921943535,
+        "damage": 2842,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.111111111111111
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "new_moon_kick",
+      "upgrades": 0,
+      "base": {
+        "job": "star_gladiator",
+        "skill": "new_moon_kick",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 28.839464882943144,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 91.18680223051935,
+          "src": "new_moon_kick"
+        },
+        "raw": 364.7472089220774,
+        "damage": 407,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "star_gladiator",
+        "skill": "new_moon_kick",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 28.839464882943144,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 109.42416267662321,
+          "src": "new_moon_kick"
+        },
+        "raw": 437.69665070649285,
+        "damage": 488,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "new_moon_kick",
+      "upgrades": 9,
+      "base": {
+        "job": "star_gladiator",
+        "skill": "new_moon_kick",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 5,
+        "first": {
+          "raw": 186.93294457256465,
+          "src": "new_moon_kick"
+        },
+        "raw": 934.6647228628233,
+        "damage": 1054,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "star_gladiator",
+        "skill": "new_moon_kick",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 5,
+        "hits": 5,
+        "first": {
+          "raw": 205.17030501866853,
+          "src": "new_moon_kick"
+        },
+        "raw": 1025.8515250933426,
+        "damage": 1156,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.0975609756097562
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "falling_star",
+      "upgrades": 0,
+      "base": {
+        "job": "star_gladiator",
+        "skill": "falling_star",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 28.839464882943144,
+        "casts": 4,
+        "hits": 34,
+        "first": {
+          "raw": 37.73246988849076,
+          "src": "falling_star"
+        },
+        "raw": 1079.1486388108358,
+        "damage": 1225,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "star_gladiator",
+        "skill": "falling_star",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 28.839464882943144,
+        "casts": 4,
+        "hits": 34,
+        "first": {
+          "raw": 45.27896386618892,
+          "src": "falling_star"
+        },
+        "raw": 1294.9783665730024,
+        "damage": 1467,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999995
+    },
+    {
+      "job": "star_gladiator",
+      "skill": "falling_star",
+      "upgrades": 9,
+      "base": {
+        "job": "star_gladiator",
+        "skill": "falling_star",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 48,
+        "first": {
+          "raw": 62.258575316009754,
+          "src": "falling_star"
+        },
+        "raw": 2540.1498728931983,
+        "damage": 3022,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "star_gladiator",
+        "skill": "falling_star",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 48,
+        "first": {
+          "raw": 69.80506929370792,
+          "src": "falling_star"
+        },
+        "raw": 2848.046827183286,
+        "damage": 3389,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121224
+    },
+    {
+      "job": "soul_linker",
+      "skill": "esma",
+      "upgrades": 0,
+      "base": {
+        "job": "soul_linker",
+        "skill": "esma",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 29.27791370795392,
+          "src": "esma"
+        },
+        "raw": 117.11165483181568,
+        "damage": 118,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "soul_linker",
+        "skill": "esma",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 35.13349644954471,
+          "src": "esma"
+        },
+        "raw": 140.53398579817883,
+        "damage": 141,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.2000000000000002
+    },
+    {
+      "job": "soul_linker",
+      "skill": "esma",
+      "upgrades": 9,
+      "base": {
+        "job": "soul_linker",
+        "skill": "esma",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 160,
+        "first": {
+          "raw": 48.30855761812397,
+          "src": "esma"
+        },
+        "raw": 7729.369218899818,
+        "damage": 7760,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "soul_linker",
+        "skill": "esma",
+        "upgrades": 9,
+        "upgradeDamage": 0.65,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 160,
+        "first": {
+          "raw": 54.16414035971476,
+          "src": "esma"
+        },
+        "raw": 8666.262457554376,
+        "damage": 8697,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1212121212121255
+    },
+    {
+      "job": "soul_linker",
+      "skill": "estin",
+      "upgrades": 0,
+      "base": {
+        "job": "soul_linker",
+        "skill": "estin",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 26.800390741415278,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 42.29031980037789,
+          "src": "estin"
+        },
+        "raw": 676.6451168060464,
+        "damage": 720,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "soul_linker",
+        "skill": "estin",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 26.800390741415278,
+        "casts": 4,
+        "hits": 16,
+        "first": {
+          "raw": 50.748383760453464,
+          "src": "estin"
+        },
+        "raw": 811.9741401672552,
+        "damage": 867,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999993
+    },
+    {
+      "job": "soul_linker",
+      "skill": "estin",
+      "upgrades": 9,
+      "base": {
+        "job": "soul_linker",
+        "skill": "estin",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 64,
+        "first": {
+          "raw": 59.206447720529034,
+          "src": "estin"
+        },
+        "raw": 3789.2126541138573,
+        "damage": 3901,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "soul_linker",
+        "skill": "estin",
+        "upgrades": 9,
+        "upgradeDamage": 0.4,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 64,
+        "first": {
+          "raw": 67.66451168060463,
+          "src": "estin"
+        },
+        "raw": 4330.528747558703,
+        "damage": 4457,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1428571428571452
+    },
+    {
+      "job": "soul_linker",
+      "skill": "estun",
+      "upgrades": 0,
+      "base": {
+        "job": "soul_linker",
+        "skill": "estun",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0,
+        "seconds": 26.800390741415278,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 45.543421323483884,
+          "src": "estun"
+        },
+        "raw": 182.17368529393553,
+        "damage": 195,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "soul_linker",
+        "skill": "estun",
+        "upgrades": 0,
+        "upgradeDamage": 0,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 26.800390741415278,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 54.65210558818065,
+          "src": "estun"
+        },
+        "raw": 218.6084223527226,
+        "damage": 234,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.1999999999999997
+    },
+    {
+      "job": "soul_linker",
+      "skill": "estun",
+      "upgrades": 9,
+      "base": {
+        "job": "soul_linker",
+        "skill": "estun",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 93.36401371314194,
+          "src": "estun"
+        },
+        "raw": 373.4560548525678,
+        "damage": 373,
+        "mod": 0,
+        "other": 0,
+        "finite": true
+      },
+      "bonus": {
+        "job": "soul_linker",
+        "skill": "estun",
+        "upgrades": 9,
+        "upgradeDamage": 1.05,
+        "refine": 0,
+        "value": 0.2,
+        "seconds": 25,
+        "casts": 4,
+        "hits": 4,
+        "first": {
+          "raw": 102.47269797783872,
+          "src": "estun"
+        },
+        "raw": 409.8907919113549,
+        "damage": 408,
+        "mod": 0.2,
+        "other": 0,
+        "finite": true
+      },
+      "ratio": 1.0975609756097562
+    }
+  ],
+  "failures": [],
+  "scope": "Real hit callbacks, HP changes and repeated 60Hz ticks; stationary QA targets and rendering adapters, no damage mocks."
+}

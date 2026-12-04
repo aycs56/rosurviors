@@ -1,12 +1,14 @@
 // Shared by the browser and original Node engine; settings originate at the server.
 const localProbabilityDefaults=__PROBABILITY_DEFAULTS__;
-let localCurrentRates={version:0,values:{...localProbabilityDefaults},targetCardCap:15,extendedTalentRules:1,secondTalentRules:1};
-let localRunRates={version:0,values:{...localProbabilityDefaults},targetCardCap:15,extendedTalentRules:1,secondTalentRules:1};
+let localCurrentRates={version:0,values:{...localProbabilityDefaults},targetCardCap:15,extendedTalentRules:1,secondTalentRules:1,secondAffixRules:1};
+let localRunRates={version:0,values:{...localProbabilityDefaults},targetCardCap:15,extendedTalentRules:1,secondTalentRules:1,secondAffixRules:1};
 // Some skill definitions are instantiated while the preserved module is loading.
 // A hoisted scalar avoids touching the later snapshot initialization in that phase.
 var localActiveTargetCap;
 var localActiveExtendedTalentRules;
 var localActiveSecondTalentRules;
+var localActiveSecondAffixRules;
+export function localSecondAffixVersion(){return localActiveSecondAffixRules??1;}
 export function localExtendedTalentVersion(){return localActiveExtendedTalentRules??1;}
 export function localSecondTalentVersion(){return localActiveSecondTalentRules??1;}
 export function localCardTargetLimit(){return localActiveTargetCap??15;}
@@ -30,16 +32,18 @@ export function localSetProbabilities(snapshot,scope='current') {
   if(snapshot.targetCardCap!==undefined&&snapshot.targetCardCap!==15)throw Error('bad');
   if(snapshot.extendedTalentRules!==undefined&&snapshot.extendedTalentRules!==1)throw Error('bad');
   if(snapshot.secondTalentRules!==undefined&&snapshot.secondTalentRules!==1)throw Error('bad');
+  if(snapshot.secondAffixRules!==undefined&&snapshot.secondAffixRules!==1)throw Error('bad');
   const safe={version:snapshot.version,values:{...values},
     ...(snapshot.experience!==undefined?{experience:localExperienceSnapshot(snapshot.experience)}:{}),
     ...(snapshot.targetCardCap!==undefined?{targetCardCap:snapshot.targetCardCap}:{}),
     ...(snapshot.extendedTalentRules!==undefined?{extendedTalentRules:1}:{}),
-    ...(snapshot.secondTalentRules!==undefined?{secondTalentRules:1}:{})};
-  if(scope==='run'){localRunRates=safe;localActiveTargetCap=safe.targetCardCap??4;localActiveExtendedTalentRules=safe.extendedTalentRules??0;localActiveSecondTalentRules=safe.secondTalentRules??0;}else localCurrentRates=safe;
+    ...(snapshot.secondTalentRules!==undefined?{secondTalentRules:1}:{}),
+    ...(snapshot.secondAffixRules!==undefined?{secondAffixRules:1}:{})};
+  if(scope==='run'){localRunRates=safe;localActiveTargetCap=safe.targetCardCap??4;localActiveExtendedTalentRules=safe.extendedTalentRules??0;localActiveSecondTalentRules=safe.secondTalentRules??0;localActiveSecondAffixRules=safe.secondAffixRules??0;}else localCurrentRates=safe;
 }
 export function localRunProbability(key,values=localRunRates.values){return values[key]/100;}
 export function localCurrentProbability(key){return localCurrentRates.values[key];}
-export function localProbabilitySnapshot(scope='run'){const s=scope==='run'?localRunRates:localCurrentRates;return {version:s.version,values:{...s.values},...(s.experience!==undefined?{experience:localExperienceSnapshot(s.experience)}:{}),...(s.targetCardCap!==undefined?{targetCardCap:s.targetCardCap}:{}),...(s.extendedTalentRules!==undefined?{extendedTalentRules:1}:{}),...(s.secondTalentRules!==undefined?{secondTalentRules:1}:{})};}
+export function localProbabilitySnapshot(scope='run'){const s=scope==='run'?localRunRates:localCurrentRates;return {version:s.version,values:{...s.values},...(s.experience!==undefined?{experience:localExperienceSnapshot(s.experience)}:{}),...(s.targetCardCap!==undefined?{targetCardCap:s.targetCardCap}:{}),...(s.extendedTalentRules!==undefined?{extendedTalentRules:1}:{}),...(s.secondTalentRules!==undefined?{secondTalentRules:1}:{}),...(s.secondAffixRules!==undefined?{secondAffixRules:1}:{})};}
 export function localWeightedCosmetic(ball,ids,random=Math.random){
   const weights=ids.map(id=>localCurrentRates.values[`gacha.weight.${ball}.${id}`]);
   if(weights.some(v=>!Number.isInteger(v)||v<0))throw Error('bad');

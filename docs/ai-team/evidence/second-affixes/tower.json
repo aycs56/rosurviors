@@ -1,0 +1,16 @@
+[
+  {
+    "capable": false,
+    "marker": null,
+    "ticks": 600,
+    "checks": 20,
+    "resumed": true
+  },
+  {
+    "capable": true,
+    "marker": 1,
+    "ticks": 600,
+    "checks": 20,
+    "resumed": true
+  }
+]

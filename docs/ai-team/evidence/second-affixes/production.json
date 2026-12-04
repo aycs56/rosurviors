@@ -1,0 +1,70 @@
+{
+  "healthy": true,
+  "newRuleMarker": 1,
+  "probabilitySettingsUnchanged": true,
+  "experienceSettingsUnchanged": true,
+  "playerWrites": false,
+  "backup": "var\\backups\\before-second-affixes-20261204",
+  "hashes": {
+    "client/build/main-BhDiOjbR.js": "8ff5ccae846444196c1ef36d010c7ae6a809ce5dd8841f7a40613ca062edbc44",
+    "client/build/soul_linker-B1Cg7XXW.js": "38be80eae2208f0dd0b73a8383cc52c82b682c53f7cc3de0dde36e1a2ab44738",
+    "native-engine.mjs": "b0f4abd5eba10a4a9beafdb48720381a3c695ee5f62fa1e72dc44637698aa491"
+  },
+  "productionContainsTestHooks": false,
+  "https": {
+    "checks": [
+      {
+        "session": "returning-first",
+        "path": "/build/main-BhDiOjbR.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "8ff5ccae846444196c1ef36d010c7ae6a809ce5dd8841f7a40613ca062edbc44"
+      },
+      {
+        "session": "returning-first",
+        "path": "/build/soul_linker-B1Cg7XXW.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "38be80eae2208f0dd0b73a8383cc52c82b682c53f7cc3de0dde36e1a2ab44738"
+      },
+      {
+        "session": "returning-reload",
+        "path": "/build/main-BhDiOjbR.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "8ff5ccae846444196c1ef36d010c7ae6a809ce5dd8841f7a40613ca062edbc44"
+      },
+      {
+        "session": "returning-reload",
+        "path": "/build/soul_linker-B1Cg7XXW.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "38be80eae2208f0dd0b73a8383cc52c82b682c53f7cc3de0dde36e1a2ab44738"
+      },
+      {
+        "session": "fresh",
+        "path": "/build/main-BhDiOjbR.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "8ff5ccae846444196c1ef36d010c7ae6a809ce5dd8841f7a40613ca062edbc44"
+      },
+      {
+        "session": "fresh",
+        "path": "/build/soul_linker-B1Cg7XXW.js",
+        "status": 200,
+        "cacheControl": "no-store",
+        "sha256": "38be80eae2208f0dd0b73a8383cc52c82b682c53f7cc3de0dde36e1a2ab44738"
+      }
+    ],
+    "anonymousStatus": 401,
+    "liveRules": {
+      "marker": 1,
+      "mailEsma": true,
+      "mailBrandish": true,
+      "testHook": false
+    },
+    "errors": [],
+    "cache": "Normal browser reload and fresh context; no cache-busting, storage purge or cache disabling."
+  },
+  "entryCleanup": true
+}

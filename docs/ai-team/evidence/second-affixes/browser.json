@@ -1,0 +1,41 @@
+{
+  "mail": {
+    "skill": "brandish_spear",
+    "value": 0.2,
+    "refine": 10,
+    "actualModifier": 0.34,
+    "claimed": true,
+    "equipped": true,
+    "persisted": true
+  },
+  "combat": {
+    "seconds": 30.1833333333329,
+    "state": "levelup",
+    "dead": false,
+    "casts": 4,
+    "hits": 109,
+    "modifier": 0.3400000000000001,
+    "targetDamage": [
+      405,
+      225,
+      215
+    ],
+    "finite": true,
+    "testControls": [
+      "QA-only API",
+      "native god flag",
+      "automation trap disabled only on test instance",
+      "direct skill start",
+      "high-HP targets",
+      "outgoing damage observer"
+    ]
+  },
+  "resume": {
+    "time": 30.433333333332886,
+    "modifier": 0.3400000000000001,
+    "job": "knight"
+  },
+  "errors": [],
+  "httpErrors": [],
+  "scope": "Chromium isolated QA. Real mail/equip/save/rendered combat/local resume; instrumentation and anti-automation controls limited to test build/instance. All 61 damage comparisons are separate native-engine tests."
+}
