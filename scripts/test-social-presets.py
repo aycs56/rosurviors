@@ -7,11 +7,13 @@ from pathlib import Path
 import secrets
 import sys
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from aiohttp import CookieJar, WSMsgType
 from aiohttp.test_utils import TestClient, TestServer
+import psycopg
 from psycopg.types.json import Jsonb
 
 
@@ -149,11 +151,59 @@ class SocialPresets(unittest.IsolatedAsyncioTestCase):
         self.client.session.cookie_jar.clear()
         self.assertEqual((await self.client.get('/api/lobbies')).status, 401)
 
+    async def test_character_creation_resumes_own_unsaved_name_reservation(self):
+        name = 'QA' + secrets.token_hex(4)
+        original = secrets.token_hex(12)
+        retry = secrets.token_hex(12)
+        self.assertEqual((await self.api('name', {'name': name, 'char': original}))[0], 200)
+        self.assertEqual((await self.api('name', {'name': name, 'char': retry}, user=1))[0], 409)
+        self.assertEqual((await self.api('name', {'name': name, 'char': retry}))[0], 409)
+        resume = {'name': name, 'char': retry, 'resume': True}
+        self.assertEqual((await self.api('name', resume, user=1))[0], 409)
+        self.assertEqual(await self.api('name', resume), (200, {'ok': True}))
+
+        status, saved = await self.api('save')
+        self.assertEqual(status, 200)
+        characters = json.loads(saved['doc']['characters.v1'])
+        self.assertNotIn(original, {character['id'] for character in characters})
+        async def save_new_character(cid):
+            next_characters = [*characters, {'id': cid, 'name': name, 'job': 'ninja', 'slot': 1}]
+            return await self.client.put('/api/save', headers={'Origin': self.origin, 'x-session': self.users[0]['token']}, json={
+                'rev': saved['rev'], 'wid': secrets.token_hex(12), 'patch': {'characters.v1': json.dumps(next_characters)},
+            })
+
+        self.assertEqual((await save_new_character(original)).status, 409)
+        self.assertEqual((await save_new_character(retry)).status, 200)
+        self.assertEqual((await self.api('name', resume | {'char': secrets.token_hex(12)}))[0], 409)
+
     async def test_channels_use_client_tuple_contract(self):
         ws, _ = await self.lobby()
         await ws.send_json({'t': 'channels'})
         reply = await self.message(ws, 'channels')
         self.assertTrue(all(isinstance(x, list) and len(x) == 2 for x in reply['c']))
+
+    async def test_temporary_database_connection_failure_keeps_active_socket(self):
+        ws, _ = await self.lobby()
+        failures = iter([True])
+        connect = psycopg.connect
+
+        def connect_after_one_failure(*args, **kwargs):
+            if next(failures, False):
+                raise psycopg.OperationalError('temporary failure opening the database connection')
+            return connect(*args, **kwargs)
+
+        with patch.object(psycopg, 'connect', connect_after_one_failure):
+            await ws.send_json({'t': 'channels'})
+            reply = await self.message(ws, 'channels')
+            self.assertEqual(reply['me'], 1)
+
+        # A sustained database failure must still prevent delivery.
+        with patch.object(psycopg, 'connect', side_effect=psycopg.OperationalError('database unavailable')) as connection:
+            await ws.send_json({'t': 'channels'})
+            closed = await asyncio.wait_for(ws.receive(), 3)
+            self.assertEqual(closed.type, WSMsgType.CLOSE)
+            self.assertEqual(closed.data, 1008)
+            self.assertEqual(connection.call_count, 2)
 
     async def test_two_players_see_each_other(self):
         first, welcome_a = await self.lobby()

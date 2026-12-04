@@ -39,7 +39,12 @@ def native(doc,body,run=None):
         raise Reject(code,501 if code=='unsupported' else 400)
     return json.loads(result.stdout)
 
-def connect(): return psycopg.connect(DSN,row_factory=dict_row,connect_timeout=3)
+def connect():
+    try:
+        return psycopg.connect(DSN,row_factory=dict_row,connect_timeout=3)
+    except psycopg.OperationalError:
+        # Retry a failed connection startup before any transaction has begun.
+        return psycopg.connect(DSN,row_factory=dict_row,connect_timeout=3)
 def password_hash(password,salt=None):
     salt=salt or secrets.token_hex(16)
     return salt+':'+hashlib.scrypt(password.encode(),salt=bytes.fromhex(salt),n=16384,r=8,p=1).hex()
@@ -203,6 +208,12 @@ def dispatch(method,action,b,token):
             before_chars={c['id']:c for c in json.loads(a['doc'].get('characters.v1','[]'))}
             for character in json.loads(doc.get('characters.v1','[]')):
                 before=before_chars.get(character['id'])
+                name=character.get('name')
+                if before is None and isinstance(name,str) and con.execute(
+                    'SELECT 1 FROM localro.names WHERE name=%s AND account=%s AND character_id<>%s',
+                    (name.casefold(),aid,character['id']),
+                ).fetchone():
+                    raise Reject('conflict',409,rev=a['rev'],doc=a['doc'])
                 if before and before['job']!=character['job']:
                     con.execute('INSERT INTO localro.migrations(account,version,before_doc) VALUES(%s,%s,%s) ON CONFLICT DO NOTHING',(aid,LOCAL_VERSION+':'+character['id'],Jsonb(a['doc'])))
             if b.get('run'):
@@ -225,9 +236,19 @@ def dispatch(method,action,b,token):
         if action=='name':
             name=b.get('name');cid=b.get('char')
             if not isinstance(name,str) or not 1<=len(name)<=24 or not isinstance(cid,str):raise Reject('bad')
+            name=name.casefold()
+            reclaim=False
+            if b.get('resume') is True:
+                saved_ids={character['id'] for character in json.loads(a['doc'].get('characters.v1','[]'))}
+                if cid not in saved_ids:
+                    reservation=con.execute('SELECT character_id FROM localro.names WHERE name=%s AND account=%s',(name,aid)).fetchone()
+                    reclaim=reservation is not None and reservation['character_id'] not in saved_ids|{cid}
             try:
                 con.execute('DELETE FROM localro.names WHERE account=%s AND character_id=%s',(aid,cid))
-                con.execute('INSERT INTO localro.names VALUES(%s,%s,%s)',(name.casefold(),aid,cid))
+                if reclaim:
+                    con.execute('UPDATE localro.names SET character_id=%s WHERE name=%s AND account=%s',(cid,name,aid))
+                else:
+                    con.execute('INSERT INTO localro.names VALUES(%s,%s,%s)',(name,aid,cid))
             except psycopg.errors.UniqueViolation:raise Reject('nameTaken',409)
             return {'ok':True}
         if action=='run':

@@ -32,6 +32,31 @@ def patch_once(old,new):
 patch_once('function qI(a){const e=', 'function qI(a){a={...a};localActivateSecond(a);const e=')
 patch_once('taken:d("Ese usuario ya existe.")', 'mailFull:iq("La cuenta no tiene espacio. Organiza el inventario e inténtalo de nuevo.","Your account is full. Make room and try again.","帳號容量不足，請整理背包後再領取。附件會保留。"),taken:d("Ese usuario ya existe.")')
 patch_once('function io(a){const e=', 'function io(a){if((a.stagesCleared??[]).includes("prt_castle"))localActivateSecond(a);const e=')
+# A creation retry can reclaim the account's orphaned name with a fresh character ID.
+patch_once('async function aT(a,e){', 'async function aT(a,e,resume=false){')
+patch_once('et("POST","name",{char:a,name:e})', 'et("POST","name",{char:a,name:e,...(resume?{resume:true}:{})})')
+patch_once('try{await aT(q.id,q.name)}', 'try{await aT(q.id,q.name,true)}')
+patch_once('ft("loading"),!fe&&await TR(a)', '''ft("loading"),
+    !e.dev&&!await localSaveBeforeTown(e)){
+      ve("loading");
+      if(!Xw){Tc();Re(d("Sin conexión"),"<p>"+d("No se pudo conectar con el servidor.")+"</p>",[{label:d("Vale"),primary:!0}])}
+      return;
+    }if(!fe&&await TR(a)''')
+source+='''
+async function localSaveBeforeTown(character){
+  const session=se;
+  if(!en()||session.guest)return true;
+  const saved=()=>{
+    const snapshot=JSON.parse(Wt(session.id).sent||"{}");
+    return JSON.parse(snapshot["characters.v1"]??"[]").some(c=>c.id===character.id&&c.name===character.name);
+  };
+  for(let attempt=0;attempt<2&&se===session&&!Xw;attempt++){
+    if(saved())return true;
+    await Ys(true);
+  }
+  return se===session&&!Xw&&saved();
+}
+'''
 patch_once('c=!s.jobLvMin||a.jobLevel>=s.jobLvMin', 'c=!s.jobLvMin||a.jobLevel>=s.jobLvMin||(s.id==="prt_castle"&&Ie(a.job).rank===2)')
 patch_once('h=!!s.storyOnly&&(!!a.promotion||', 'h=!!s.storyOnly&&(!!localSecondJobId(a)||')
 patch_once('a.flatMap(s=>s.promotion?[s.promotion]:[])', 'a.flatMap(s=>localSecondJobId(s)?[localSecondJobId(s)]:[])')
