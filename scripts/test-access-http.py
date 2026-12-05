@@ -65,6 +65,26 @@ class EntranceHTTPTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(r.status, 200)
         self.assertEqual((await self.client.get('/rules.json')).status, 401)
 
+    async def test_reconnect_requests_only_site_cache_refresh_after_entrance_expires(self):
+        login = await self.login()
+        cookie = login.cookies['coffee_access'].value
+        await asyncio.to_thread(self.gate.store.logout, cookie)
+
+        game = await self.client.get('/api/save')
+        self.assertEqual(game.status, 401)
+        self.assertIs((await game.json()).get('entranceRequired'), True)
+        for headers in ({}, {'Origin': 'https://unrelated.example'}):
+            rejected = await self.client.post('/access/reconnect', headers=headers)
+            self.assertEqual(rejected.status, 403)
+            self.assertNotIn('Clear-Site-Data', rejected.headers)
+        refresh = await self.client.post('/access/reconnect', headers={'Origin': self.origin})
+        self.assertEqual(refresh.status, 204)
+        self.assertEqual(refresh.headers['Clear-Site-Data'], '"cache"')
+        self.assertEqual(refresh.headers['Cache-Control'], 'no-store')
+        self.assertEqual((await self.client.get('/rules.json')).status, 401)
+        self.assertEqual((await self.login()).status, 200)
+        self.assertEqual((await self.client.get('/rules.json')).status, 200)
+
     async def test_host_origin_and_csrf_cannot_be_bypassed_with_forwarded_headers(self):
         self.assertEqual((await self.client.get('/access/login', headers={'Host': 'evil.test'})).status, 403)
         for origin in ['', 'http://evil.test', 'https://games.example.test.evil.test']:

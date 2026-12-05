@@ -39,7 +39,7 @@ patch_once('try{await aT(q.id,q.name)}', 'try{await aT(q.id,q.name,true)}')
 patch_once('ft("loading"),!fe&&await TR(a)', '''ft("loading"),
     !e.dev&&!await localSaveBeforeTown(e)){
       ve("loading");
-      if(!Xw){Tc();Re(d("Sin conexión"),"<p>"+d("No se pudo conectar con el servidor.")+"</p>",[{label:d("Vale"),primary:!0}])}
+      if(!Xw){Tc();localReconnectDialog(d("Sin conexión"),d("No se pudo conectar con el servidor."))}
       return;
     }if(!fe&&await TR(a)''')
 source+='''
@@ -57,6 +57,22 @@ async function localSaveBeforeTown(character){
   return se===session&&!Xw&&saved();
 }
 '''
+patch_once('else y.status===401?(Zo(),ku(', 'else y.status===401?!localEntranceRequired(y)&&(Zo(),ku(')
+patch_once('e instanceof Ot&&e.status===401?Zo():Oc(e)&&',
+           'e instanceof Ot&&e.status===401&&!localEntranceRequired(e)?Zo():Oc(e)&&')
+patch_once('se===e&&t instanceof Ot&&(t.status===401||Oc(t))',
+           'se===e&&t instanceof Ot&&(t.status===401&&!localEntranceRequired(t)||Oc(t))')
+patch_once('if(p instanceof Ot&&p.status===409)break;', 'if(localEntranceRequired(p)||p instanceof Ot&&p.status===409)break;')
+offline_run_dialog='Re(d("Sin conexión"),"<p>"+d("Sin conexión con el servidor no se puede empezar una partida. Comprueba tu conexión e inténtalo de nuevo.")+"</p>",[{label:d("Vale"),primary:!0}])'
+assert source.count(offline_run_dialog)==2  # new run and resume
+source=source.replace(offline_run_dialog,'localReconnectDialog(d("Sin conexión"),d("Sin conexión con el servidor no se puede empezar una partida. Comprueba tu conexión e inténtalo de nuevo."))')
+patch_once('Re(d("Saltar historia"),"<p>"+d("No se puede saltar la historia ahora mismo. Prueba dentro de un momento.")+"</p>",[{label:d("Vale"),primary:!0}])',
+           'localReconnectDialog(d("Saltar historia"),d("No se puede saltar la historia ahora mismo. Prueba dentro de un momento."))')
+patch_once('{label:d("Volver a la plaza"),run:()=>I(!1)},{label:d("Reintentar"),primary:!0,run:()=>I(!0)}',
+           '{label:d("Volver a la plaza"),run:()=>I(!1)},{...localReconnectChoice(),primary:!1},{label:d("Reintentar"),primary:!0,run:()=>I(!0)}')
+patch_once('const e=(async()=>{for(const t of await navigator.serviceWorker.getRegistrations())await t.unregister().catch(()=>!1);if("caches"in window)for(const t of await caches.keys())t.startsWith("ro-")&&await caches.delete(t).catch(()=>!1)})().catch(()=>{});',
+           'const e=localRefreshGameCaches().catch(()=>{});')
+source+='\n'+(ROOT/'scripts/reconnect-client.js').read_text('utf8')
 patch_once('c=!s.jobLvMin||a.jobLevel>=s.jobLvMin', 'c=!s.jobLvMin||a.jobLevel>=s.jobLvMin||(s.id==="prt_castle"&&Ie(a.job).rank===2)')
 patch_once('h=!!s.storyOnly&&(!!a.promotion||', 'h=!!s.storyOnly&&(!!localSecondJobId(a)||')
 patch_once('a.flatMap(s=>s.promotion?[s.promotion]:[])', 'a.flatMap(s=>localSecondJobId(s)?[localSecondJobId(s)]:[])')

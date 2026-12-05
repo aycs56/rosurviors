@@ -48,6 +48,7 @@ class AccessGate:
         if not self.same_origin(request, required):
             return web.json_response({'error': '來源不符，請重新開啟正確網址。'}, status=403)
         public = request.path in ('/access/login', '/access/ui/style.css', '/access/ui/login.js', '/access/ui/remember.js', '/robots.txt', '/access/health')
+        public = public or (request.method == 'POST' and request.path == '/access/reconnect')
         if public: return await handler(request)
         token = request.cookies.get(COOKIE, '')
         try: valid = await asyncio.to_thread(self.store.valid_session, token)
@@ -56,7 +57,7 @@ class AccessGate:
         if not valid:
             if request.method in ('GET', 'HEAD') and (request.path in ('/', '/index.html') or 'text/html' in request.headers.get('Accept', '')):
                 raise web.HTTPSeeOther('/access/login')
-            return web.json_response({'error': '請先登入遊戲空間。'}, status=401)
+            return web.json_response({'error': '請先登入遊戲空間。', 'entranceRequired': True}, status=401)
         request[TOKEN_KEY] = token
         return await handler(request)
 
@@ -89,6 +90,9 @@ class AccessGate:
         response.del_cookie(COOKIE, path='/')
         return response
 
+    async def reconnect(self, request):
+        return web.Response(status=204, headers={'Clear-Site-Data': '"cache"'})
+
     async def assets(self, request):
         name = request.match_info['name']
         if name not in ('style.css', 'login.js', 'remember.js'): raise web.HTTPNotFound()
@@ -117,6 +121,7 @@ class AccessGate:
         app.on_shutdown.append(self.shutdown)
         app.router.add_get('/access/login', self.login)
         app.router.add_post('/access/login', self.login)
+        app.router.add_post('/access/reconnect', self.reconnect)
         app.router.add_post('/access/logout', self.logout)
         app.router.add_get('/access/ui/{name}', self.assets)
         app.router.add_get('/robots.txt', robots)
