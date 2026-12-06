@@ -1,0 +1,17 @@
+{
+  "version": "V1.6.1",
+  "scope": "Design-only searchable listbox",
+  "keyword": "INT",
+  "selected": "+1 INT",
+  "checks": [
+    "keyboard selects filtered existing value",
+    "unmatched text shows empty state and never changes selected value",
+    "Escape closes list without cancelling mail",
+    "empty query lists random option",
+    "back retains selected value",
+    "mobile input visible"
+  ],
+  "errors": [],
+  "userConfirmation": "approved 2026-12-06",
+  "designDiagnosis": "Native datalist experiment did not commit a keyboard selection; PM selected an explicit bounded listbox. Earlier keyword used Chinese while options expose INT; a PowerShell Unicode replacement did not alter that fixture. No production code changed in these probes."
+}

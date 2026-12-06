@@ -32,6 +32,19 @@ def identifier(value):
     return value
 
 
+def mail_configuration(entries):
+    """Compare already validated choices, ignoring editor defaults and row order."""
+    result=[]
+    for entry in entries:
+        value={'key':entry['key'],'count':entry['count']}
+        if entry['key'].startswith('gear:'):
+            affixes=entry.get('affixes')
+            value.update(quality=entry.get('quality',0),refine=entry.get('refine',0),
+                         affixes=affixes if affixes and any(x is not None for x in affixes) else None)
+        result.append(value)
+    return sorted(result,key=lambda value:value['key'])
+
+
 class MailStore:
     def __init__(self, connect): self.connect = connect
 
@@ -69,10 +82,20 @@ class MailStore:
         if not isinstance(wanted,list) or len(wanted)>10000: raise AccessError('玩家名單不正確。')
         wanted=set(identifier(x) for x in wanted)
         with self.connect() as con:
+            copy_info={}
+            if 'copyFrom' in body:
+                source=con.execute('SELECT entries,selected,attach FROM localro.mail_batches WHERE id=%s',
+                                   (identifier(body['copyFrom']),)).fetchone()
+                if not source: raise AccessError('找不到發送紀錄，請更新紀錄後再試。',404)
+                same=mail_configuration(entries)==mail_configuration(source['entries'])
+                frozen=source['attach'] is None or source['attach'].get('schema') in ('mail.v2','mail.v3')
+                if same and frozen:compiled={'selected':source['selected'],'attach':source['attach']}
+                copy_info={'copyFrom':body['copyFrom'],'copyRewardsPreserved':same and frozen,
+                           'copyLegacyRewards':same and not frozen}
             roster=self.roster(con)
             recipients=[p for p in roster if mode=='everyone' or p['id'] in wanted]
             if not recipients or mode=='selected' and len(recipients)!=len(wanted): raise AccessError('請重新選擇有效的遊戲玩家。')
-            payload={'title':title.strip(),'body':content.strip(),'mode':mode,'entries':entries,**compiled}
+            payload={'title':title.strip(),'body':content.strip(),'mode':mode,'entries':entries,**compiled,**copy_info}
             token=secrets.token_urlsafe(32)
             con.execute('DELETE FROM localro.mail_previews WHERE expires<now() AND sent_batch IS NULL')
             con.execute('INSERT INTO localro.mail_previews(token,actor_id,payload,recipients) VALUES(%s,%s,%s,%s)',
@@ -105,7 +128,8 @@ class MailStore:
     def batch_rows(con, bid=None):
         rows=con.execute('SELECT b.*, (SELECT count(*) FROM localro.mail_deliveries d WHERE d.batch=b.id AND d.claimed_at IS NOT NULL) AS claimed FROM localro.mail_batches b '+('WHERE b.id=%s ' if bid else '')+'ORDER BY b.id DESC', (bid,) if bid else ()).fetchall()
         for row in rows:
-            row['at']=row.pop('created_at').isoformat();row['attachments']=row.pop('selected');row.pop('attach');row.pop('entries')
+            row['at']=row.pop('created_at').isoformat();row['attachments']=row.pop('selected');row.pop('attach')
+            if bid is None:row.pop('entries')
         return rows
 
     def history(self):

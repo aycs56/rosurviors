@@ -9,3 +9,10 @@ button:disabled,button:disabled:hover{opacity:1;background:#e3ebf7;color:#405879
 /* These two panels start directly with filters instead of a panel heading. */
 #screen-history .account-panel>.filters,#screen-admins .account-panel>.filters{padding-top:24px}
 @media(max-width:700px){#screen-history .account-panel>.filters,#screen-admins .account-panel>.filters{padding-top:18px}}
+
+.affix-choice{min-width:0}.affix-choice>label{display:block;margin:0 0 6px}.affix-choice>input{width:100%;min-width:0}
+.affix-options{margin-top:6px;border:1px solid #7e8faa;border-radius:8px;background:#fff;max-height:176px;overflow-y:auto;padding:4px;text-align:left;color:#14213b}
+.affix-options [role=option]{padding:10px 12px;min-height:44px;display:flex;align-items:center;border-radius:5px;cursor:pointer;overflow-wrap:anywhere}
+.affix-options [role=option]:hover,.affix-options [role=option].active{background:#e5edff;color:#173e8f}.affix-options [aria-selected=true]{font-weight:700;background:#edf3ff}
+.affix-empty{padding:10px 12px;margin:0;font-size:13px;line-height:1.5;color:#52627a}
+@media(max-width:700px){.affix-editor .affix-fields{grid-template-columns:minmax(0,1fr);width:calc(100vw - 96px);max-width:100%}.affix-editor>p{max-width:calc(100vw - 96px)}}

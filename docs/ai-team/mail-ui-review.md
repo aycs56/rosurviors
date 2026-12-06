@@ -5,7 +5,7 @@
 ## MAILUI01：確認寄送按鈕可讀性
 
 - 初次發現：未勾選同意時，白字與 opacity .6 的按鈕，對比約 2.76–3.16:1，未達本案 disabled 標籤也需 4.5:1 的規範。
-- 第一修正：背景 #e3ebf7、文字 #405879、opacity 1；預設對比 6.05:1。產品與 canonical 同步，原核准來源保留於 design/versions/mail-v1.3。
+- 第一修正：背景 #e3ebf7、文字 #405879、opacity 1；預設對比 6.05:1。產品與 canonical 同步，原核准來源保留於[歷史 V1.3 來源](https://github.com/aycs56/rosurviors/tree/cc60241d9771638017083b7cd8ebf70ab4d7db97/docs/ai-team/design/versions/mail-v1.3)。
 - 鄰接狀態發現：原 `.primary:hover` specificity 高於 `button:disabled`，hover 時仍覆蓋背景，與新深色文字產生回歸。立即停止該畫面驗收，交 PM／UI/UX／Engineering 診斷；沒有繼續調整整體設計。
 - PM 修訂決策：改用明確 disabled:hover 選擇器，讓停用狀態不套用互動漸層。相較修改所有 primary hover 或移除 hover，這是影響範圍最小且能保留原可點按樣式的方案；CEO 既有內部管理、無新增服務與維護成本判斷仍適用。
 - 修訂驗收：桌面／手機的 disabled 預設與 hover 都維持相同可讀顏色，啟用後仍用原漸層；後端不受影響。這是核准介面內的必要可讀性修正，沿用既有設計授權。

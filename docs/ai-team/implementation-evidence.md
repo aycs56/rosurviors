@@ -126,7 +126,7 @@ QA14個合法舊promotion經登入遷移，真實巫師選專精及學習後save
 詳見 [載入修復與界線](game-loading-repair.md)。臨時正式入口／遊戲帳號及其關聯行已精確刪除，其他玩家未寫入，瀏覽器關閉、正式服務未重啟。原始上游502與Windows PG487的確切因果未獨立定位；本次不是全網路／主機根治宣告。
 # MAIL01 設計階段（2026-12-03）
 
-v11 範圍已確認；新可視 V1.3 尚待使用者確認。新增 docs/ai-team/design/mail-admin.{html,css,js}、Preview-Mail-Admin.bat，47 項設計互動與尺寸檢查通過，page errors 0；證據在 design/evidence/mail-v1.3/qa.json 與同目錄截圖。此階段只改 docs／功能主檔／工作規範，正式後台與遊戲程式、DB、憑證未更動。模擬寄信／管理員不產生網路或持久寫入。
+v11 範圍已確認；新可視 V1.3 尚待使用者確認。新增 docs/ai-team/design/mail-admin.{html,css,js}、Preview-Mail-Admin.bat，47 項設計互動與尺寸檢查通過，page errors 0；證據在[歷史 qa.json](https://github.com/aycs56/rosurviors/blob/cc60241d9771638017083b7cd8ebf70ab4d7db97/docs/ai-team/design/evidence/mail-v1.3/qa.json)與同目錄截圖。此階段只改 docs／功能主檔／工作規範，正式後台與遊戲程式、DB、憑證未更動。模擬寄信／管理員不產生網路或持久寫入。
 
 實際來源：standalone.py:241 空信箱；scripts/access_admin.py 單一憑證與單一 session；原 main 的 E9／M9 提供 mailbox 顯示與附件契約，qB 送 /api/op op=mail。後續須實作實際交易、唯一領取、身分與管理員保護，不能將此設計證據當產品驗收。臨時只讀 Node 查目錄程序已停止，Playwright QA 瀏覽器在設計收尾關閉；無新 HTTP 預覽常駐。既有 Git 作者缺失未解除，不偽造提交。
 

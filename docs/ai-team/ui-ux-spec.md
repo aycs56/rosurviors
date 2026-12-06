@@ -21,7 +21,7 @@
 | R28／US-M2 | P 原遊戲郵差／mailbox | 遊戲畫面沿用原 M9/E9；已有附件格、領取、刪除與錯誤提示，新增後端而不重畫 | 來源已核對；真實收信／領取尚待實作與 QA |
 | R31 | review-flow、驗證矩陣 | 測試與正式資料隔離、真正冪等／交易／越權／容量與遷移驗證 | 設計不證明後端安全；必須工程驗收 |
 
-PM／UI/UX 在同會話逐項核對 v11，47 項設計互動／排版斷言、Chromium 151.0.7922.34、1440×1000／390×844／360×800、DPR 1，JS page errors 0。結果見 [qa.json](design/evidence/mail-v1.3/qa.json)。實際檢視桌面總覽、確認信件、管理員名單與手機確認信件；各主頁 15 組尺寸無頁面水平溢位。此通過僅表示設計覆蓋，使用者尚未確認 V1.3 可視版本，正式功能未完成。
+PM／UI/UX 在同會話逐項核對 v11，47 項設計互動／排版斷言、Chromium 151.0.7922.34、1440×1000／390×844／360×800、DPR 1，JS page errors 0。結果見 [qa.json](https://github.com/aycs56/rosurviors/blob/cc60241d9771638017083b7cd8ebf70ab4d7db97/docs/ai-team/design/evidence/mail-v1.3/qa.json)。實際檢視桌面總覽、確認信件、管理員名單與手機確認信件；各主頁 15 組尺寸無頁面水平溢位。此通過僅表示設計覆蓋，使用者尚未確認 V1.3 可視版本，正式功能未完成。
 
 ### 尺寸、素材與移交
 
@@ -150,11 +150,11 @@ PM／UI/UX於2026-12-02在同會話完成局部審查，需求v6，canonical HTM
 R18局部規則更新：使用者直接指定8–128，canonical新增帳號對話框與產品同步為minlength=8及8–128提示；沿用V1.2版面。實際新增流程及上限／下限已通過，最新來源雜湊以evidence/password-length-results.json為準；歷史V1／V1.1來源及舊驗收證據保留原規則。
 
 ## V1.3 正式交付與可讀性修正（2026-12-03）
-原確認HTML SHA256 cb78cbffc6f528df4952f8ac72bae0b3957504c16595ef7ef5780915f3b7e7cd 保留於 design/versions/mail-v1.3/mail-admin.html。產品移除設計工具列／示意資料，使用相同HTML布局、CSS、SVG及遊戲原圖。資料標籤以真實帳號與1204項目錄替代示意；寵物依唯一解鎖規則每種1份。必要disabled/hover文字對比修正同步canonical與產品，6.05:1；原風格／流程與使用者授權不變。比較與修正紀錄見 [mail-ui-review.md](mail-ui-review.md)，實圖見 evidence/mail-admin/contrast*.png。R32以使用者截圖為明確刪減指示，隱藏兩個登入社群按鈕，無新增介面。
+原確認HTML SHA256 cb78cbffc6f528df4952f8ac72bae0b3957504c16595ef7ef5780915f3b7e7cd 保留於[歷史 V1.3 HTML](https://github.com/aycs56/rosurviors/blob/cc60241d9771638017083b7cd8ebf70ab4d7db97/docs/ai-team/design/versions/mail-v1.3/mail-admin.html)。產品移除設計工具列／示意資料，使用相同HTML布局、CSS、SVG及遊戲原圖。資料標籤以真實帳號與1204項目錄替代示意；寵物依唯一解鎖規則每種1份。必要disabled/hover文字對比修正同步canonical與產品，6.05:1；原風格／流程與使用者授權不變。比較與修正紀錄見 [mail-ui-review.md](mail-ui-review.md)，實圖見 evidence/mail-admin/contrast*.png。R32以使用者截圖為明確刪減指示，隱藏兩個登入社群按鈕，無新增介面。
 
 ## V1.4：機率設置及郵件屬性（待確認）
 
-需求 v12／R34–R40；本次仍用 Glassmorphism。canonical 為 `design/mail-admin.html`，新增 `mail-rates.css`、`mail-rates.js`，使用 `Preview-Rates-Mail.bat` 開啟。V1.3 初版及實際交付版分別保留 `versions/mail-v1.3`、`versions/mail-v1.3-delivered`，連同 V1.4 共三個設計來源版本。原始遊戲資料與技術界線見 [來源紀錄](probability-mail-v12.md)。
+需求 v12／R34–R40；本次仍用 Glassmorphism。canonical 為 `design/mail-admin.html`，新增 `mail-rates.css`、`mail-rates.js`，使用 `Preview-Rates-Mail.bat` 開啟。V1.3 初版及實際交付版分別保留 [V1.3 初版](https://github.com/aycs56/rosurviors/tree/cc60241d9771638017083b7cd8ebf70ab4d7db97/docs/ai-team/design/versions/mail-v1.3)、`versions/mail-v1.3-delivered`，連同 V1.4 共三個設計來源版本。原始遊戲資料與技術界線見 [來源紀錄](probability-mail-v12.md)。
 
 ### 新元件決策
 
@@ -223,3 +223,11 @@ W2-border補正：使用者指出表頭左右白帶。picked-table-scroll paddin
 R45 W2T修訂1（手機定位）：左右空間不足時改用圖片上／下方，選較充足空間並限制可捲動高度；提示不得蓋住觸發圖片。QA須實際第二次點圖關閉，不使用force點擊。保留桌面樣式，Taste同一位置第1次修整。
 
 R45設計／產品驗收：21項真browser通過，桌面卡片與已選裝備、手機及canonical均已看圖核對；tooltip同一份JS/CSS。正式卡片使用遊戲現有卡片icon，canonical已對齊。詞條範例使用native查詢建立effects表，支援選定品質／精煉／詞條；文字已依speak-human-tw校對。沒有新視覺方向或再次風格選單。
+
+## V1.6.1／R60：信件副本與詞條搜尋
+
+使用者分別核准 V1.6 副本及 V1.6.1 搜尋；PM 需求覆蓋已通過。H 操作列沿用現有 quiet 按鈕與 row-actions；W1–W4 增加既有 alert 提示，保留四步驟和發送確認。W2 搜尋依 [Atlas Combobox](https://huangchiyu.com/Vibe-UI-Atlas/components/combobox/) 的輸入／選項責任及共享 picker-range、search-filter-list 模式，以原生 DOM 實作，沒有導入套件或複製來源碼。
+
+欄位使用有標籤的 combobox 與內嵌 listbox，清單高上限 176px；焦點和選中態可見，查無結果有文字提示。滑鼠、↑／↓、Enter 選取；Esc 只關清單不關信件，失焦恢復已選名稱。手機 700px 以下詞條單欄，390px 實圖中的輸入與結果完整可見；原附件表其他欄仍維持既有區內橫捲。沒有新增動畫、圖示或風格方向。
+
+canonical：`design/mail-admin.html`、`mail-admin.js`、`mail-admin.css`；產品：`tools/access-admin/index.html`、`mail.js`、`mail.css`。同一組詞條元件行為及樣式已同步。設計圖 `design/evidence/mail-v1.6/affix-search-{desktop,mobile}.png` 與實際產品 `evidence/mail-copy/search-{desktop,mobile}.png`、`copy-preview.png`、`history-mobile.png` 已逐一看圖核對。提示文字依 speak-human-tw 校對；新副本與來源快照、載入／失敗／重新登入及取消均由29項實際操作證據覆蓋，未將設計示意當成真實發送。首次鍵盤 ↑ 與登入載入修正為必要行為修復，不增加美術修訂次數；本輪無額外美術修訂。

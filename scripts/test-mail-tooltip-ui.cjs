@@ -33,7 +33,7 @@ const root=path.resolve(__dirname,'..'),evidence=path.join(root,'docs/ai-team/ev
   await trigger(page,'card:4001').click();check('image click does not select reward',!(await page.locator('[data-item="card:4001"]').isChecked()));await page.keyboard.press('Escape');
   await search(page,'1604');await page.locator('[data-item="gear:1604"]').check();
   await page.locator('[data-quality="gear:1604"]').selectOption('4');await page.locator('[data-refine="gear:1604"]').selectOption('10');
-  const affix=page.locator('[data-affix="gear:1604"]').first();if(await affix.count()){await page.locator('[data-affix-editor="gear:1604"] summary').click();await affix.selectOption({index:1});}
+  const affix=page.locator('[data-affix="gear:1604"]').first();if(await affix.count()){await page.locator('[data-affix-editor="gear:1604"] summary').click();await affix.focus();await affix.press('ArrowDown');await affix.press('ArrowDown');await affix.press('Enter');}
   await ready(page,'gear:1604',true);const selectedText=await tooltip(page).innerText();
   check('selected gear reflects current quality and refine',selectedText.includes('傳說')&&selectedText.includes('精煉 +10')&&selectedText.includes('MATK'));
   check('random affixes are disclosed rather than invented',selectedText.includes('尚未抽定'));

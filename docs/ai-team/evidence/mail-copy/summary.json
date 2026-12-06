@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "pythonTests": 14,
+  "browserChecks": 29,
+  "browserCount": 1,
+  "qaDatabasePort": 55432,
+  "noRealPlayerMail": true,
+  "readOnlyReview": "No blocking findings after composer readiness and keyboard corrections",
+  "productFiles": {
+    "mail_rewards.py": "715d25acb01dade6a57b518c3b061b2a173380af22115975e6e797ed035cf889",
+    "tools/access-admin/index.html": "7a442090ea3257cc759b69ed2fe21688564293d439e7fdd138bbeaf12220a044",
+    "tools/access-admin/mail.js": "efc3949d6563c04264f7aa2597cdbe0100d209055c629ae77937ffd95370e48c",
+    "tools/access-admin/mail.css": "262da5b749816df3c055c26e6845c4e8f5d4d9f9d5328be36794dadaa3ef0884"
+  },
+  "deployment": "pending"
+}

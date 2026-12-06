@@ -6,7 +6,6 @@
     "chest-assets-acceptance-1",
     "second-job-talents-acceptance-1",
     "game-loading-acceptance-1",
-    "mail-admin-design-1",
     "mail-admin-acceptance-1",
     "performance-review-1",
     "login-domain-acceptance-1",
@@ -28,7 +27,8 @@
     "tower-guardian-1",
     "tower-guardian-2",
     "tower-guardian-3",
-    "mail-admin-design-5"
+    "mail-admin-design-5",
+    "mail-copy-1"
   ],
   "artifacts": [
     {
@@ -244,148 +244,6 @@
       "protected_reason": "Current startup repair acceptance; prior feature evidence preserved as history"
     },
     {
-      "id": "mail-admin-design-1",
-      "category": "design",
-      "purpose": "mail-rewards-and-multiple-administrators",
-      "sequence": 1,
-      "files": [
-        {
-          "path": "docs/ai-team/design/versions/mail-v1.3/mail-admin.html",
-          "sha256": "cb78cbffc6f528df4952f8ac72bae0b3957504c16595ef7ef5780915f3b7e7cd"
-        },
-        {
-          "path": "docs/ai-team/design/versions/mail-v1.3/mail-admin.css",
-          "sha256": "a9093847099754d5fef4172ae8b9ac9a26cbe092bd46e3c429203296747c068e"
-        },
-        {
-          "path": "docs/ai-team/design/versions/mail-v1.3/mail-admin.js",
-          "sha256": "e07a945900e093a560968f3d57190496c09186df5e54b53da104868912e0f2b3"
-        },
-        {
-          "path": "docs/ai-team/design/Preview-Mail-Admin.bat",
-          "sha256": "ed0332fad3cf0178b18da7d582e59a0bfb65caea2df5d970b73af942a300903d"
-        },
-        {
-          "path": "docs/ai-team/design/access.css",
-          "sha256": "36ca22feeeeec3c736c80d923d90526d4d183f2242d334f18e873dcb3494d23f"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/access-desktop.png",
-          "sha256": "5f33e9be6db508d384cf0b87f2ce4a4a4cf31cec0c188cc5802e99cd76810fcb"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/access-mobile.png",
-          "sha256": "d99d80b6cc51121ad2b65ba30bf2de6b68a2f56b71e50c63a8fb53b9a5761913"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-create-mobile.png",
-          "sha256": "893b4959d914c2c18533cc242bb8f2d231140f552d374e2724f83e1e27c7633b"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-create.png",
-          "sha256": "7a7d8e357f716a4a004e563edd0fd771b1acd11c5bc2284687dfee747b5217a8"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-delete.png",
-          "sha256": "ea5537381e869124ef79e695d1d8330994095bce805b8a873b76a6e917587811"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-disable.png",
-          "sha256": "eb8168d974b8b4bb2db66e7336944423173140985a8e4c0a303694ea9723c7c6"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/admins-desktop.png",
-          "sha256": "ccb2dcebca7dfef854a3c63d5ec925a88835fc161bcb0ed3583129cdacc82561"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/admins-mobile.png",
-          "sha256": "8c32eec0800030f527f0bc654e8a95716c02a4a64fc4404b0571a9049ed5bea1"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/all-recipients-desktop.png",
-          "sha256": "50a5c83cf7a99ddbe1d972c83a677e9e6cd74bb65c62d4cef9ce63279a170046"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/all-recipients-mobile.png",
-          "sha256": "7322ffa0ee954078924d3b9b4adc419f5395e780d551e5eef1227245cb9b4afb"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/attachments-desktop.png",
-          "sha256": "6f16c944073ba0eb0d1198c6baf2315392ec2ee68a53687919795d5e37ffb855"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/attachments-mobile.png",
-          "sha256": "d1e2a7a9d630c381cf34a45026fd269e95ffba4d10704f666271a999adb5fd22"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/compose-desktop.png",
-          "sha256": "ce8fd292af966d3f2dc8f119df1fc21b1f262606dbb694eee2c90a426c3bb21d"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/compose-mobile.png",
-          "sha256": "59f9967c777708720025f16b8dc8309ce77d7a11d43d15b21d479a5143976d74"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/confirmation-desktop.png",
-          "sha256": "ec22c0c8ba6f5a7372f227c01a0dfc9aaf9fff1f93dd4866fae92e42fc107098"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/confirmation-mobile.png",
-          "sha256": "8a600aef0fcd7ceec62f450824ecb5858c40253cf9146cc0d7030307cfe0bd6c"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/history-desktop.png",
-          "sha256": "96bea1a958a6d0e86d79b86af659cf876484af7d4e484cbf4320edc00ee60828"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/history-detail.png",
-          "sha256": "6f0e071734e56b5df6cb30a26f8ed086a0c6062fb3555258595ba7d6be502999"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/history-mobile.png",
-          "sha256": "3b454f2dfdaf35dc40b663a1414e0c277a643d37f877de3dc017fce335fdf5e4"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/login-desktop.png",
-          "sha256": "981669fd629dfd14674e96a332b75c864e43db5dfec7e59de4c1bfb8a9e8c4e1"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/login-mobile.png",
-          "sha256": "d911a988de9180294f0c68f9c108f66466665d8b4323d3568db82e097cde90b9"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/mail-desktop.png",
-          "sha256": "5eb40483ee8815245542d04cbbb95fce846e74d7eb324693ddfbbce20974de13"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/mail-mobile.png",
-          "sha256": "c1e3bcab91820d4d7a2493b48f45cf846fb7ac4781df0e62d0021f24864ddc84"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/overview-desktop.png",
-          "sha256": "08c0920c9efe75e6bfb4dbe89423ea5f02f3cd6f276903ab9585c68900c45bee"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/qa.json",
-          "sha256": "1473465f574b305a6a087dc5333e6266c539af64cd58b806a51a48468732a474"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/recipients-desktop.png",
-          "sha256": "1138c6124ffd5e52d33385a05c40c4b921d8580d8bee447c078f7524b7974669"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/review-flow.png",
-          "sha256": "090cbf2c6c37597a8d157a755d6b7a21803a132cc10086fbd667132522ad0ee0"
-        },
-        {
-          "path": "docs/ai-team/design/evidence/mail-v1.3/send-failure.png",
-          "sha256": "69af4a1db606af191510dbe6f64e3e7b7e06b91c4fa84fa86b07c75234cfa814"
-        }
-      ],
-      "depends_on": [],
-      "protected_reason": "User-confirmed V1.3 original design and render evidence; archived sources retained after necessary readability and real pet-rule corrections"
-    },
-    {
       "id": "mail-admin-acceptance-1",
       "category": "test",
       "purpose": "mail-admin-production-and-login-social-hide",
@@ -472,9 +330,7 @@
           "sha256": "8da0bf23bdb8506de10e9128dc09a3d35e315701d0dcceb3052821f6685237d4"
         }
       ],
-      "depends_on": [
-        "mail-admin-design-1"
-      ],
+      "depends_on": [],
       "protected_reason": "Historical V1.3 mail/admin production acceptance, with exact recorded source hashes preserved separately. Does not certify v12.2 or current working-tree changes.",
       "historical_source_hashes": [
         {
@@ -762,7 +618,14 @@
           }
         }
       ],
-      "source_lineage_note": "Historical evidence remains unchanged. Mutable source/doc paths are provenance, not retireable evidence files and not validation of current working-tree code."
+      "source_lineage_note": "Historical evidence remains unchanged. Mutable source/doc paths are provenance, not retireable evidence files and not validation of current working-tree code.",
+      "historical_dependencies": [
+        {
+          "id": "mail-admin-design-1",
+          "recovery_commit": "cc60241d9771638017083b7cd8ebf70ab4d7db97",
+          "source_url": "https://github.com/aycs56/rosurviors/blob/cc60241d9771638017083b7cd8ebf70ab4d7db97/docs/ai-team/design/versions/mail-v1.3/mail-admin.html"
+        }
+      ]
     },
     {
       "id": "performance-review-1",
@@ -844,10 +707,15 @@
           "sha256": "3d316144c83661927c92eacf7bcf7a42520c9dde25e96ce8f907cee0fd8940df"
         }
       ],
-      "depends_on": [
-        "mail-admin-design-1"
-      ],
-      "protected_reason": "V1.3 delivered baseline before v12; preserves user-approved prior scope"
+      "depends_on": [],
+      "protected_reason": "V1.3 delivered baseline before v12; preserves user-approved prior scope",
+      "historical_dependencies": [
+        {
+          "id": "mail-admin-design-1",
+          "recovery_commit": "cc60241d9771638017083b7cd8ebf70ab4d7db97",
+          "source_url": "https://github.com/aycs56/rosurviors/blob/cc60241d9771638017083b7cd8ebf70ab4d7db97/docs/ai-team/design/versions/mail-v1.3/mail-admin.html"
+        }
+      ]
     },
     {
       "id": "mail-admin-design-4",
@@ -3070,8 +2938,16 @@
       "sequence": 5,
       "files": [
         {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/affix-search-desktop.png",
+          "sha256": "3c805065faabd1df7bb835dcf147681733aed89a03282173e276704d0cee6650"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/affix-search-mobile.png",
+          "sha256": "ca8dee77dabe58e5a27ab6eabaead4b6292536088ab4bd26392a2686613fc782"
+        },
+        {
           "path": "docs/ai-team/design/evidence/mail-v1.6/checks.json",
-          "sha256": "a7e5eb5df67c3d68c07344ae9e0311d6ff8f176c2510a3eba3901f8315923ad7"
+          "sha256": "e74849c226df01fe507383c139fec7e8fd1fb1a8799d756cc79eadbc796755aa"
         },
         {
           "path": "docs/ai-team/design/evidence/mail-v1.6/copy-content.png",
@@ -3096,12 +2972,195 @@
         {
           "path": "docs/ai-team/design/evidence/mail-v1.6/history-mobile.png",
           "sha256": "4660625b41f05186e82bf87d87f54f1c19c96f1e6b4b62bd8ff4fc2bf95b598f"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/search-checks.json",
+          "sha256": "8a3d1becb58f51cb97a99eb8183361a432683db2128a5222abd2175d10531b32"
         }
       ],
       "depends_on": [
         "mail-admin-design-4"
       ],
-      "protected_reason": "User-approved V1.6 mail-copy interaction; implementation in progress."
+      "protected_reason": "Approved V1.6 copy and V1.6.1 searchable affix control; canonical source is separate from retained evidence."
+    },
+    {
+      "id": "mail-copy-1",
+      "category": "test",
+      "purpose": "admin-mail-copy-and-affix-search",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/mail-copy/checks.json",
+          "sha256": "29a7a57e0bceaacf45056b936f169ab5be0ee8f4fe5fd908a812dbad047d6457"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-copy/copy-preview.png",
+          "sha256": "9520162138d2a25affd0200b85ad7188b8c0083285bbd6f7f54b032e06e0e9a8"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-copy/failure.png",
+          "sha256": "3558bbade8d6a3028db59d0065ddd0a308c6b0fd617320ec6433571e37fcff90"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-copy/history-mobile.png",
+          "sha256": "2e52f32c88c9c59c29df8d09bb47430dd6b27d0ceb28657a2900015d4357ab2a"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-copy/search-desktop.png",
+          "sha256": "600e49c6117c52cdfe90d6adc4ed5e3df9366ed50df95c6a0bd65e9b57c9a8e4"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-copy/search-mobile.png",
+          "sha256": "ad142bc3f6a40735b9b7a5fd9b56a1fb76b714931a65c6ce89ca46565a9849f6"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-copy/summary.json",
+          "sha256": "2bd1dd36f97164e5712ac0c534b0b9c274e49b540375e57ee04450deeea5e441"
+        }
+      ],
+      "depends_on": [
+        "mail-admin-design-5"
+      ],
+      "protected_reason": "New copy/reassignment workflow and searchable choice acceptance, including recovered failure evidence."
+    }
+  ],
+  "retired_artifacts": [
+    {
+      "id": "mail-admin-design-1",
+      "category": "design",
+      "purpose": "mail-rewards-and-multiple-administrators",
+      "sequence": 1,
+      "recovery_commit": "cc60241d9771638017083b7cd8ebf70ab4d7db97",
+      "files": [
+        {
+          "path": "docs/ai-team/design/versions/mail-v1.3/mail-admin.html",
+          "sha256": "cb78cbffc6f528df4952f8ac72bae0b3957504c16595ef7ef5780915f3b7e7cd"
+        },
+        {
+          "path": "docs/ai-team/design/versions/mail-v1.3/mail-admin.css",
+          "sha256": "a9093847099754d5fef4172ae8b9ac9a26cbe092bd46e3c429203296747c068e"
+        },
+        {
+          "path": "docs/ai-team/design/versions/mail-v1.3/mail-admin.js",
+          "sha256": "e07a945900e093a560968f3d57190496c09186df5e54b53da104868912e0f2b3"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/access-desktop.png",
+          "sha256": "5f33e9be6db508d384cf0b87f2ce4a4a4cf31cec0c188cc5802e99cd76810fcb"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/access-mobile.png",
+          "sha256": "d99d80b6cc51121ad2b65ba30bf2de6b68a2f56b71e50c63a8fb53b9a5761913"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-create-mobile.png",
+          "sha256": "893b4959d914c2c18533cc242bb8f2d231140f552d374e2724f83e1e27c7633b"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-create.png",
+          "sha256": "7a7d8e357f716a4a004e563edd0fd771b1acd11c5bc2284687dfee747b5217a8"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-delete.png",
+          "sha256": "ea5537381e869124ef79e695d1d8330994095bce805b8a873b76a6e917587811"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admin-disable.png",
+          "sha256": "eb8168d974b8b4bb2db66e7336944423173140985a8e4c0a303694ea9723c7c6"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admins-desktop.png",
+          "sha256": "ccb2dcebca7dfef854a3c63d5ec925a88835fc161bcb0ed3583129cdacc82561"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/admins-mobile.png",
+          "sha256": "8c32eec0800030f527f0bc654e8a95716c02a4a64fc4404b0571a9049ed5bea1"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/all-recipients-desktop.png",
+          "sha256": "50a5c83cf7a99ddbe1d972c83a677e9e6cd74bb65c62d4cef9ce63279a170046"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/all-recipients-mobile.png",
+          "sha256": "7322ffa0ee954078924d3b9b4adc419f5395e780d551e5eef1227245cb9b4afb"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/attachments-desktop.png",
+          "sha256": "6f16c944073ba0eb0d1198c6baf2315392ec2ee68a53687919795d5e37ffb855"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/attachments-mobile.png",
+          "sha256": "d1e2a7a9d630c381cf34a45026fd269e95ffba4d10704f666271a999adb5fd22"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/compose-desktop.png",
+          "sha256": "ce8fd292af966d3f2dc8f119df1fc21b1f262606dbb694eee2c90a426c3bb21d"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/compose-mobile.png",
+          "sha256": "59f9967c777708720025f16b8dc8309ce77d7a11d43d15b21d479a5143976d74"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/confirmation-desktop.png",
+          "sha256": "ec22c0c8ba6f5a7372f227c01a0dfc9aaf9fff1f93dd4866fae92e42fc107098"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/confirmation-mobile.png",
+          "sha256": "8a600aef0fcd7ceec62f450824ecb5858c40253cf9146cc0d7030307cfe0bd6c"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/history-desktop.png",
+          "sha256": "96bea1a958a6d0e86d79b86af659cf876484af7d4e484cbf4320edc00ee60828"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/history-detail.png",
+          "sha256": "6f0e071734e56b5df6cb30a26f8ed086a0c6062fb3555258595ba7d6be502999"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/history-mobile.png",
+          "sha256": "3b454f2dfdaf35dc40b663a1414e0c277a643d37f877de3dc017fce335fdf5e4"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/login-desktop.png",
+          "sha256": "981669fd629dfd14674e96a332b75c864e43db5dfec7e59de4c1bfb8a9e8c4e1"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/login-mobile.png",
+          "sha256": "d911a988de9180294f0c68f9c108f66466665d8b4323d3568db82e097cde90b9"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/mail-desktop.png",
+          "sha256": "5eb40483ee8815245542d04cbbb95fce846e74d7eb324693ddfbbce20974de13"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/mail-mobile.png",
+          "sha256": "c1e3bcab91820d4d7a2493b48f45cf846fb7ac4781df0e62d0021f24864ddc84"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/overview-desktop.png",
+          "sha256": "08c0920c9efe75e6bfb4dbe89423ea5f02f3cd6f276903ab9585c68900c45bee"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/qa.json",
+          "sha256": "1473465f574b305a6a087dc5333e6266c539af64cd58b806a51a48468732a474"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/recipients-desktop.png",
+          "sha256": "1138c6124ffd5e52d33385a05c40c4b921d8580d8bee447c078f7524b7974669"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/review-flow.png",
+          "sha256": "090cbf2c6c37597a8d157a755d6b7a21803a132cc10086fbd667132522ad0ee0"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.3/send-failure.png",
+          "sha256": "69af4a1db606af191510dbe6f64e3e7b7e06b91c4fa84fa86b07c75234cfa814"
+        }
+      ],
+      "canonical_files_retained": [
+        "docs/ai-team/design/access.css",
+        "docs/ai-team/design/Preview-Mail-Admin.bat"
+      ]
     }
   ]
 }

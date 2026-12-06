@@ -4,6 +4,7 @@ const launchKey=location.hash.slice(1);window.history.replaceState(null,'','/');
 const assets='/assets/';
 const qualities=['普通','優良','稀有','史詩','傳說','聖物'];
 let items=[],players=[],admins=[],entranceAccounts=[],mailHistory=[],currentActor='',signedIn=false;
+let copySource=null,composerReady=false;
 let step=1,attachments=new Map(),recipients=new Set(),mode='selected',busy=false,adminAction=null,entranceAction,entranceFilter='all',preview=null,uncertain=false,draftOpen=false;
 const date=v=>v?new Date(v).toLocaleString('zh-TW'):'尚未登入';
 const esc = text => String(text).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -11,14 +12,14 @@ const icon = name => `<svg class="icon" aria-hidden="true"><use href="#i-${name}
 const notice=(id,text,error=false)=>{const e=$(id);e.textContent=text;e.hidden=!text;e.className='alert '+(error?'error':'success');};
 function labelTables(){for(const id of ['admin-rows','history-rows']){const body=$(id),labels=[...body.closest('table').querySelectorAll('th')].map(e=>e.textContent);for(const row of body.rows)for(let i=0;i<row.cells.length;i++)if(row.cells[i].colSpan===1)row.cells[i].dataset.label=labels[i];}}
 function counts(){$('title-count').textContent=`${$('mail-title').value.length} / 80 字`;$('body-count').textContent=`${$('mail-body').value.length.toLocaleString()} / 4,000 字 · 保留換行，使用純文字`;}
-function renderStep(){window.mailItemTooltip?.hide();for(let n=1;n<=4;n++){$(`step-${n}`).hidden=n!==step;const li=document.querySelectorAll('.steps li')[n-1];li.className=n===step?'active':n<step?'done':'';if(n===step)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current');}$('wizard-back').hidden=step===1;$('wizard-next').innerHTML=step===4?`確認發送給 ${chosenPlayers().length} 位玩家`:`下一步${icon('arrow')}`;$('wizard-next').disabled=step===4&&!$('send-consent').checked;if(step===4)renderReview();$('wizard').scrollTop=0;}
+function renderStep(){renderCopyNotice();window.mailItemTooltip?.hide();for(let n=1;n<=4;n++){$(`step-${n}`).hidden=n!==step;const li=document.querySelectorAll('.steps li')[n-1];li.className=n===step?'active':n<step?'done':'';if(n===step)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current');}$('wizard-back').hidden=step===1;$('wizard-next').innerHTML=step===4?`確認發送給 ${chosenPlayers().length} 位玩家`:`下一步${icon('arrow')}`;$('wizard-next').disabled=!composerReady||step===4&&!$('send-consent').checked;if(step===4)renderReview();$('wizard').scrollTop=0;}
 function selectedItem(key){return items.find(i=>i.key===key);}
 function renderCatalog(){window.mailItemTooltip?.hide();const query=$('item-search').value.trim().toLowerCase(),filter=$('item-filter').value;const found=items.filter(i=>(filter==='all'||filter===i.category)&&`${i.name} ${i.id}`.toLowerCase().includes(query));$('catalog').innerHTML=found.map((i,index)=>`<div class="item-pick"><input type="checkbox" id="mail-pick-${index}" aria-label="選擇${esc(i.name)}" data-item="${i.key}" ${attachments.has(i.key)?'checked':''}>${itemImage(i)}<label class="item-pick-label" for="mail-pick-${index}"><b>${esc(i.name)}</b><small>${i.category} · #${i.id}<br>${esc(i.info)}</small></label></div>`).join('')||'<p class="empty-cell">沒有符合的附件，請換個名稱或類別搜尋。</p>';$('catalog').querySelectorAll('[data-item]').forEach(e=>e.onchange=()=>{if(e.checked){if(attachments.size>=20){e.checked=false;return notice('wizard-error','最多選擇 20 項附件。',true);}attachments.set(e.dataset.item,{count:1,quality:0,refine:0});}else attachments.delete(e.dataset.item);renderSelected();});}
-function renderSelected(){window.mailItemTooltip?.hide();
+function renderSelected(){renderCopyNotice();window.mailItemTooltip?.hide();
  $('attachment-count').textContent=`已選 ${attachments.size} 項`;
  const rows=[...attachments].map(([key,value])=>{const i=selectedItem(key),gear=i.category==='裝備';return `<tr class="picked-row"><td><div class="picked-identity">${itemImage(i,true)}<span class="picked-label">${esc(i.name)}${gear&&!i.refinable?'<small>無法精煉</small>':''}</span></div></td><td><input type="number" min="1" max="${i.max}" step="1" value="${value.count}" data-count="${key}" aria-label="${esc(i.name)}數量"></td><td>${gear?`<select data-quality="${key}" aria-label="${esc(i.name)}品質">${qualities.map((q,n)=>`<option value="${n}" ${value.quality===n?'selected':''}>${q}</option>`).join('')}</select>`:'<span class="picked-na" aria-label="品質不適用">—</span>'}</td><td>${gear?`<select data-refine="${key}" aria-label="${esc(i.name)}精煉" ${i.refinable?'':'disabled'}>${Array.from({length:11},(_,n)=>`<option value="${n}" ${value.refine===n?'selected':''}>+${n}</option>`).join('')}</select>`:'<span class="picked-na" aria-label="精煉不適用">—</span>'}</td><td><button class="quiet" data-remove="${key}" aria-label="移除${esc(i.name)}">移除</button></td></tr>${gear?affixEditor(key,i,value):''}`;}).join('');
  $('picked-summary').innerHTML=rows?`<p class="picked-scroll-hint">可左右捲動查看品質與精煉欄位。</p><div class="picked-table-scroll" role="region" aria-label="已選附件，可捲動" tabindex="0"><table class="picked-table"><caption class="sr-only">已選附件</caption><colgroup><col class="picked-name-col"><col class="picked-count-col"><col class="picked-quality-col"><col class="picked-refine-col"><col class="picked-action-col"></colgroup><thead><tr><th scope="col">物品</th><th scope="col">數量</th><th scope="col">品質</th><th scope="col">精煉</th><th scope="col"><span class="sr-only">操作</span></th></tr></thead><tbody>${rows}</tbody></table></div>${[...attachments.keys()].some(key=>selectedItem(key).category==='裝備')?'<p class="picked-help">每列裝備共用品質、精煉與詞條種類；未指定的詞條依原規則隨機產生，卡槽依品質決定，基礎階級維持 Tier 1。無法精煉的裝備固定為 +0。</p>':''}${[...attachments.keys()].some(key=>selectedItem(key).category==='扭蛋外觀')?'<p class="picked-help">外觀每個帳號解鎖一次；已擁有時轉為該獎池 1 枚碎片。</p>':''}`:'<p class="muted">尚未選擇附件，將以通知信寄出。</p>';
- for(const field of ['count','quality','refine'])$('picked-summary').querySelectorAll(`[data-${field}]`).forEach(e=>e.oninput=()=>{const value=attachments.get(e.dataset[field]);value[field]=e.value===''?NaN:Number(e.value);if(field==='quality'){delete value.affixes;renderSelected();const select=[...$('picked-summary').querySelectorAll('[data-quality]')].find(el=>el.dataset.quality===e.dataset.quality);select.focus();}});
+ for(const field of ['count','quality','refine'])$('picked-summary').querySelectorAll(`[data-${field}]`).forEach(e=>e.oninput=()=>{const value=attachments.get(e.dataset[field]);value[field]=e.value===''?NaN:Number(e.value);renderCopyNotice();if(field==='quality'){delete value.affixes;renderSelected();const select=[...$('picked-summary').querySelectorAll('[data-quality]')].find(el=>el.dataset.quality===e.dataset.quality);select.focus();}});
  bindAffixFields();
  $('picked-summary').querySelectorAll('[data-remove]').forEach(e=>e.onclick=()=>{attachments.delete(e.dataset.remove);renderCatalog();renderSelected();});
 }
@@ -26,15 +27,37 @@ const attachmentList=()=>[...attachments].map(([key,value])=>selectedItem(key).c
 const affixSlots=(item,value)=>item.affixChoices?.[value.quality]||[];
 function affixEditor(key,item,value){
  const slots=affixSlots(item,value),labels={attribute:'基本屬性',offense:'攻擊詞條',defense:'防禦詞條',skill:'技能詞條'};
- return `<tr class="affix-row"><td colspan="5"><details class="affix-editor" data-affix-editor="${key}"><summary>詞條 · ${slots.length?`${slots.length} 項可設定`:'普通品質無詞條'}</summary><p>可指定詞條種類，或保留隨機。數值依遊戲原規則產生；相同裝備的每件獎勵各自固定結果。</p><div class="affix-fields">${slots.map((slot,n)=>`<label>${labels[slot.kind]||'詞條'} ${n+1}<select data-affix="${key}" data-slot="${n}" aria-label="${esc(item.name)}第 ${n+1} 項詞條"><option value="">隨機（原規則）</option>${slot.options.map(option=>`<option value="${esc(option.id)}" ${value.affixes?.[n]===option.id?'selected':''}>${esc(option.label)}</option>`).join('')}</select></label>`).join('')}</div></details></td></tr>`;
+ return `<tr class="affix-row"><td colspan="5"><details class="affix-editor" data-affix-editor="${key}"><summary>詞條 · ${slots.length?`${slots.length} 項可設定`:'普通品質無詞條'}</summary><p>輸入關鍵字搜尋，再選擇詞條。清空搜尋可看全部選項；選擇「隨機」則沿用原規則。</p><div class="affix-fields">${slots.map((slot,n)=>`<div class="affix-choice"><label for="affix-input-${key}-${n}">${labels[slot.kind]||'詞條'} ${n+1}</label><input id="affix-input-${key}-${n}" type="text" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="affix-options-${key}-${n}" data-affix="${key}" data-slot="${n}" aria-label="${esc(item.name)}第 ${n+1} 項詞條" placeholder="輸入關鍵字搜尋" value="${esc(slot.options.find(option=>option.id===value.affixes?.[n])?.label||'隨機（原規則）')}"><div id="affix-options-${key}-${n}" class="affix-options" role="listbox" aria-label="${esc(item.name)}第 ${n+1} 項詞條選項" hidden></div></div>`).join('')}</div></details></td></tr>`;
 }
 function bindAffixFields(){
- for(const select of $('picked-summary').querySelectorAll('[data-affix]'))select.onchange=()=>{
-  const value=attachments.get(select.dataset.affix),slots=affixSlots(selectedItem(select.dataset.affix),value),n=Number(select.dataset.slot),chosen=select.value||null;
-  const next=value.affixes?[...value.affixes]:slots.map(()=>null);
-  if(chosen&&slots[n].kind==='attribute'&&slots.some((slot,index)=>index!==n&&slot.kind==='attribute'&&next[index]===chosen)){select.value=next[n]||'';return notice('wizard-error','同一件裝備的基本屬性詞條不能重複，請選擇其他種類。',true);}
-  next[n]=chosen;if(next.some(Boolean))value.affixes=next;else delete value.affixes;notice('wizard-error','');
- };
+ for(const input of $('picked-summary').querySelectorAll('[data-affix]')){
+  const value=attachments.get(input.dataset.affix),slots=affixSlots(selectedItem(input.dataset.affix),value),n=Number(input.dataset.slot),list=$(input.getAttribute('aria-controls'));
+  const options=[{id:null,label:'隨機（原規則）'},...slots[n].options];let found=[],active=-1;
+  const restore=()=>{input.value=options.find(option=>option.id===(value.affixes?.[n]??null))?.label||options[0].label;};
+  const close=()=>{list.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');restore();};
+  const choose=choice=>{
+   const next=value.affixes?[...value.affixes]:slots.map(()=>null),chosen=choice.id;
+   if(chosen&&slots[n].kind==='attribute'&&slots.some((slot,index)=>index!==n&&slot.kind==='attribute'&&next[index]===chosen)){
+    notice('wizard-error','同一件裝備的基本屬性詞條不能重複，請選擇其他種類。',true);close();return;
+   }
+   next[n]=chosen;if(next.some(Boolean))value.affixes=next;else delete value.affixes;
+   close();renderCopyNotice();notice('wizard-error','');
+  };
+  const mark=()=>{for(const [i,row] of [...list.querySelectorAll('[role=option]')].entries())row.classList.toggle('active',i===active);const row=list.children[active];if(row){input.setAttribute('aria-activedescendant',row.id);row.scrollIntoView({block:'nearest'});}else input.removeAttribute('aria-activedescendant');};
+  const open=query=>{
+   found=options.filter(option=>option.label.toLocaleLowerCase().includes(query.trim().toLocaleLowerCase()));active=-1;
+   list.innerHTML=found.length?found.map((option,index)=>`<div id="${list.id}-${index}" role="option" aria-selected="${option.id===(value.affixes?.[n]??null)}" data-option="${index}">${esc(option.label)}</div>`).join(''):'<p class="affix-empty" role="status">沒有符合的詞條，請換個關鍵字。</p>';
+   list.hidden=false;input.setAttribute('aria-expanded','true');input.removeAttribute('aria-activedescendant');
+   for(const row of list.querySelectorAll('[data-option]')){row.onpointerdown=e=>e.preventDefault();row.onclick=()=>choose(found[Number(row.dataset.option)]);}
+  };
+  input.onfocus=()=>{input.select();open('');};input.onclick=()=>{if(list.hidden){input.select();open('');}};input.oninput=()=>open(input.value);input.onblur=close;
+  input.onkeydown=event=>{
+   if(event.isComposing)return;
+   if(event.key==='ArrowDown'||event.key==='ArrowUp'){event.preventDefault();if(list.hidden)open('');if(found.length){active=active<0?(event.key==='ArrowDown'?0:found.length-1):(active+(event.key==='ArrowDown'?1:-1)+found.length)%found.length;mark();}}
+   else if(event.key==='Enter'&&!list.hidden){event.preventDefault();if(active>=0)choose(found[active]);}
+   else if(event.key==='Escape'&&!list.hidden){event.preventDefault();event.stopPropagation();close();}
+  };
+ }
 }
 function attachmentError(){
  for(const [key,value] of attachments){const item=selectedItem(key);if(!item||!Number.isInteger(value.count)||value.count<1||value.count>item.max)return '請修正附件數量：裝備 1–10、寵物蛋／扭蛋外觀 1、卡普拉點數 1–999,999,999，其他附件 1–9,999，且必須是整數。';if(item.category==='裝備'&&(!Number.isInteger(value.quality)||value.quality<0||value.quality>5||!Number.isInteger(value.refine)||value.refine<0||value.refine>10||(!item.refinable&&value.refine!==0)))return '請選擇有效品質與精煉等級；無法精煉的裝備固定為 +0。';}
@@ -52,6 +75,7 @@ function renderEntrance(){const q=$('search').value.trim().toLowerCase(),found=e
 const remembered=createRememberedLogin({scope:'admin',username:$('login-name'),password:$('login-password'),checkbox:$('login-remember')});
 function loginView(text='') {
   signedIn=false;
+  composerReady=false;
   for(const dialog of document.querySelectorAll('dialog[open]'))dialog.close();
   $('login-screen').hidden=false;$('console').hidden=true;$('logout').hidden=true;$('actor-label').hidden=true;
   $('login-password').value='';notice('login-error',text,!!text);
@@ -83,21 +107,31 @@ $('login-form').onsubmit=async e=>{
     if(currentActor&&currentActor!==status.actor.name){resetRates();resetExperience();draftOpen=false;preview=null;uncertain=false;attachments.clear();recipients.clear();$('mail-body').value='';$('mail-title').value='';}
     currentActor=status.actor.name;signedIn=true;$('actor-label').textContent=currentActor;$('login-password').value='';notice('login-error','');
     showView();
-    if(draftOpen){$('wizard').showModal();renderStep();$('wizard-back').disabled=uncertain;}
+    if(draftOpen){$('wizard').showModal();renderStep();busy=true;try{await loadComposer();}catch(error){notice('wizard-error',error.message,true);}finally{busy=false;renderStep();$('wizard-back').disabled=uncertain;}}
   });
 };
 $('logout').onclick=()=>task($('logout'),'admin-status',async()=>{await api('logout');resetRates();resetExperience();draftOpen=false;preview=null;uncertain=false;items=[];players=[];admins=[];entranceAccounts=[];mailHistory=[];loginView('已登出管理後台。');});
-async function openComposer(){
-  if(busy)return;busy=true;
-  step=1;attachments=new Map();recipients=new Set();mode='selected';preview=null;uncertain=false;draftOpen=true;
-  $('mail-title').value='';$('mail-body').value='';$('item-search').value='';$('item-filter').value='all';$('player-search').value='';$('send-consent').checked=false;
+async function loadComposer(){
+  const actor=currentActor;composerReady=false;
+  const catalog=await api('catalog');
+  if(!signedIn||currentActor!==actor)return;
+  const roster=await api('players');
+  if(!signedIn||currentActor!==actor)return;
+  items=catalog.items;players=roster.players;
+  if([...attachments.keys()].some(key=>!selectedItem(key)))throw Error('原信件有目前無法使用的附件，請確認物品設定後再試。');
+  renderCatalog();renderSelected();renderPlayers();setMode();composerReady=true;
+}
+async function openComposer(source=null){
+  if(busy)return;busy=true;composerReady=false;copySource=source?JSON.parse(JSON.stringify(source)):null;
+  step=1;attachments=new Map((source?.entries||[]).map(({key,...value})=>[key,{quality:0,refine:0,...JSON.parse(JSON.stringify(value))}]));recipients=new Set();mode='selected';preview=null;uncertain=false;draftOpen=true;
+  $('mail-title').value=source?.title||'';$('mail-body').value=source?.body||'';$('item-search').value='';$('item-filter').value='all';$('player-search').value='';$('send-consent').checked=false;
   document.querySelector('[name="audience"][value="selected"]').checked=true;
   notice('wizard-error','');counts();renderStep();$('wizard').showModal();$('mail-title').focus();$('wizard-next').disabled=true;
-  try{const values=await Promise.all([api('catalog'),api('players')]);items=values[0].items;players=values[1].players;renderCatalog();renderSelected();renderPlayers();setMode();}
+  try{await loadComposer();}
   catch(e){notice('wizard-error',e.message,true);}
-  finally{busy=false;$('wizard-next').disabled=false;}
+  finally{busy=false;$('wizard-next').disabled=!composerReady;}
 }
-$('compose').onclick=$('compose-secondary').onclick=openComposer;
+$('compose').onclick=$('compose-secondary').onclick=()=>openComposer();
 function closeComposer(){if(busy||uncertain)return;draftOpen=false;$('wizard').close();}
 $('close-wizard').onclick=$('cancel-wizard').onclick=closeComposer;
 $('wizard').addEventListener('cancel',e=>{if(busy||uncertain)e.preventDefault();else draftOpen=false;});
@@ -111,7 +145,7 @@ document.querySelectorAll('[name="audience"]').forEach(e=>e.onchange=setMode);
 $('send-consent').onchange=()=>{$('wizard-next').disabled=!$('send-consent').checked;};
 $('wizard-back').onclick=()=>{if(busy||uncertain)return;step--;preview=null;notice('wizard-error','');renderStep();};
 $('wizard-next').onclick=async()=>{
-  if(busy)return;notice('wizard-error','');
+  if(busy||!composerReady)return;notice('wizard-error','');
   if(step===1&&(!$('mail-title').value.trim()||!$('mail-body').value.trim()))return notice('wizard-error','請填寫信件標題與內容。',true);
   if(step===2&&attachmentError())return notice('wizard-error',attachmentError(),true);
   if(step<3){step++;renderStep();return;}
@@ -119,7 +153,7 @@ $('wizard-next').onclick=async()=>{
   busy=true;$('wizard-next').disabled=true;$('wizard-back').disabled=true;
   try{
     if(step===3){
-      preview=await api('mail/preview',{title:$('mail-title').value,body:$('mail-body').value,mode,recipients:[...recipients],entries:attachmentList()});
+      preview=await api('mail/preview',{title:$('mail-title').value,body:$('mail-body').value,mode,recipients:[...recipients],entries:attachmentList(),...(copySource?{copyFrom:copySource.id}:{})});
       step=4;$('send-consent').checked=false;renderStep();
     }else{
       $('wizard-next').textContent='發送中…';
@@ -147,8 +181,9 @@ function attachmentAffixes(item){
 function renderHistory(){
   const query=$('history-search').value.trim().toLowerCase(),filter=$('history-filter').value;
   const found=mailHistory.filter(m=>(filter==='all'||m.mode===filter)&&`${m.title} ${m.sender}`.toLowerCase().includes(query));
-  $('history-rows').innerHTML=found.map(m=>`<tr><td><b>${esc(m.title)}</b><small>${esc(date(m.at))}</small></td><td>${m.mode==='everyone'?'全體玩家':'指定玩家'}<small>已送達 ${m.recipients.length} 位</small></td><td>${m.attachments.length?`${m.claimed} / ${m.recipients.length}`:'無附件'}</td><td>${esc(m.sender)}</td><td><button class="quiet" data-detail="${m.id}">查看</button></td></tr>`).join('')||'<tr><td colspan="5" class="empty-cell">沒有符合的發送紀錄。</td></tr>';
+  $('history-rows').innerHTML=found.map(m=>`<tr><td><b>${esc(m.title)}</b><small>${esc(date(m.at))}</small></td><td>${m.mode==='everyone'?'全體玩家':'指定玩家'}<small>已送達 ${m.recipients.length} 位</small></td><td>${m.attachments.length?`${m.claimed} / ${m.recipients.length}`:'無附件'}</td><td>${esc(m.sender)}</td><td><div class="row-actions"><button class="quiet" data-detail="${m.id}">查看</button><button class="quiet" data-copy="${m.id}">建立副本</button></div></td></tr>`).join('')||'<tr><td colspan="5" class="empty-cell">沒有符合的發送紀錄。</td></tr>';
   $('history-count').textContent=`顯示 ${found.length} / ${mailHistory.length} 筆`;labelTables();
+  $('history-rows').querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>copyMessage(b));
   $('history-rows').querySelectorAll('[data-detail]').forEach(b=>b.onclick=()=>task(b,'history-notice',async()=>{
     const {mail:m}=await api('mail/detail',{id:Number(b.dataset.detail)});
     $('detail-content').innerHTML=`<p class="detail-meta">發送人：${esc(m.sender)} · ${esc(date(m.at))}<br>對象：${m.mode==='everyone'?'全體玩家':'指定玩家'} · ${m.recipients.length} 位</p><article class="letter-preview"><h2>${esc(m.title)}</h2><p>${esc(m.body)}</p><div class="letter-attachments">${attachmentDetails(m.attachments)}</div></article><div class="detail-stats">已送達 ${m.recipients.length} 位 · ${m.attachments.length?`已領取 ${m.claimed} 位`:'沒有附件'}<br><span class="muted">${esc(m.recipients.map(p=>p.name).join('、'))}</span></div>`;$('history-detail').showModal();
@@ -197,3 +232,21 @@ function itemInfoRequest(trigger){
  return {entry,name:item.name};
 }
 window.mailItemTooltip=createItemTooltip({root:$('wizard'),requestFor:itemInfoRequest,load:async entry=>(await api('mail/item-info',{entry})).detail});
+
+function mailConfiguration(entries){
+ return entries.map(e=>({key:e.key,count:e.count,...e.key.startsWith('gear:')?{quality:e.quality??0,refine:e.refine??0,affixes:e.affixes?.some(Boolean)?e.affixes:null}:{}})).sort((a,b)=>a.key.localeCompare(b.key));
+}
+function renderCopyNotice(){
+ const hint=$('copy-notice');hint.hidden=!copySource;if(!copySource)return;
+ const same=JSON.stringify(mailConfiguration([...attachments].map(([key,value])=>({key,...value}))))===JSON.stringify(mailConfiguration(copySource.entries));
+ hint.textContent=`已從「${copySource.title}」建立副本，請重新選擇收件人。${preview?.copyLegacyRewards?'這封舊信未保存固定獎勵，已依原設定重新產生，請確認預覽。':same?'附件未修改，保留原信件獎勵。':'附件已修改，將依目前設定重新產生獎勵預覽。'}`;
+}
+async function copyMessage(button){
+ if(busy)return;busy=true;const actor=currentActor;button.disabled=true;button.textContent='建立中…';notice('history-notice','');
+ try{
+  const {mail}=await api('mail/detail',{id:Number(button.dataset.copy)});
+  if(!signedIn||currentActor!==actor)return;
+  busy=false;await openComposer(mail);
+ }catch(error){notice('history-notice',error.message,true);}
+ finally{busy=false;button.disabled=false;button.textContent='建立副本';}
+}
