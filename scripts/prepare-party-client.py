@@ -11,7 +11,20 @@ def patch_main(source):
         source=source.replace(old,new)
     change('const u=Wt(se.id);if(probabilityGroup)', 'if(!await localSaveBeforeRun())return{ok:!1,sl:!1};const u=Wt(se.id);if(probabilityGroup)')
     change('bv:Rb.date,...probabilityGroup?', 'bv:Rb.date,rewardProtocol:1,...probabilityGroup?')
-    change('sl:saved.sl,cap:saved.cap,rateSnapshot:saved.probabilities','sl:saved.sl,gk:saved.gk,rewardCheckpoint:saved.checkpoint,cap:saved.cap,rateSnapshot:saved.probabilities')
+    change('if(probabilityGroup){try{const saved=await et("POST","op",{op:"runstate",probabilityGroup,char:n,stage:a});if(saved.s==="done")return{ok:!1,sl:!1};if(saved.run){Object.assign(u,{run:saved.run,runKey:saved.key,runStage:saved.stage,sl:saved.sl,cap:saved.cap,rateSnapshot:saved.probabilities});Ua(se.id,u);e=!0}}catch{return{ok:!1,sl:!1}}}', '''if(probabilityGroup){
+      const session=se;
+      try{
+        const saved=await et("POST","op",{op:"runstate",probabilityGroup,char:n,stage:a});
+        if(se!==session||saved.s==="done")return{ok:!1,sl:!1};
+        if(saved.run){
+          const seed=u.run===saved.run?u.seed:null;
+          Ua(session.id,{...Wt(session.id),run:saved.run,runKey:saved.key,runStage:saved.stage,
+            sl:saved.sl,gk:saved.gk,rewardCheckpoint:saved.checkpoint,cap:saved.cap,rateSnapshot:saved.probabilities,seed});
+          return{ok:!0,sl:!!saved.sl&&!!saved.key,cap:saved.cap??null,seed:seed??null};
+        }
+        e=false;
+      }catch{return{ok:!1,sl:!1}}
+    }''')
     change('await et("POST","op",{op:"runstate",run:u.run,key:u.runKey,probabilitySnapshot:true})', 'const restored=await et("POST","op",{op:"runstate",run:u.run,key:u.runKey,probabilitySnapshot:true});if(restored.s==="done")return{ok:!1,sl:!1};Ua(se.id,{...Wt(se.id),gk:restored.gk??u.gk,rewardCheckpoint:restored.checkpoint??u.rewardCheckpoint})')
     change('if(ka!==g||se!==m)return{ok:!1,sl:!1};ka=null,','if(ka!==g||se!==m)return{ok:!1,sl:!1};p.doc&&Qo(m.id,p.rev,p.doc);ka=null,')
     change('run:p.run,runStage:a,cap:', 'run:p.run,runStage:a,gk:p.gk??void 0,rewardCheckpoint:void 0,cap:')

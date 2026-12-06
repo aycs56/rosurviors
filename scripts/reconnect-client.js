@@ -2,6 +2,20 @@ function localEntranceRequired(error) {
   return error instanceof Ot && error.status === 401 && error.body.entranceRequired === true;
 }
 
+async function localRetryGameRequest(request) {
+  const session = se;
+  try {
+    const response = await request();
+    if (![500, 502, 503, 504].includes(response.status)) return response;
+  } catch (error) {
+    if (error.name === 'AbortError') throw error;
+  }
+  // A save can already be committed. Replay its original body and write ID.
+  await new Promise(resolve => setTimeout(resolve, 150));
+  if (se !== session) throw new Error('Game session changed');
+  return request();
+}
+
 async function localRefreshGameCaches() {
   const workers = navigator.serviceWorker;
   const scope = new URL('/', location.origin).href;

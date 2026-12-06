@@ -36,6 +36,10 @@ patch_once('function io(a){const e=', 'function io(a){if((a.stagesCleared??[]).i
 patch_once('async function aT(a,e){', 'async function aT(a,e,resume=false){')
 patch_once('et("POST","name",{char:a,name:e})', 'et("POST","name",{char:a,name:e,...(resume?{resume:true}:{})})')
 patch_once('try{await aT(q.id,q.name)}', 'try{await aT(q.id,q.name,true)}')
+patch_once('const o=await GR()(VC()+e,{method:a,headers:n,body:t===void 0?void 0:JSON.stringify(t),keepalive:s}),', '''const requestOptions={method:a,headers:n,body:t===void 0?void 0:JSON.stringify(t),keepalive:s};
+const request=()=>GR()(VC()+e,requestOptions);
+const canRetry=a==="PUT"&&e==="save"||a==="POST"&&e==="op"&&t?.op==="runstate";
+const o=await (canRetry?localRetryGameRequest(request):request()),''')
 patch_once('ft("loading"),!fe&&await TR(a)', '''ft("loading"),
     !e.dev&&!await localSaveBeforeTown(e)){
       ve("loading");
