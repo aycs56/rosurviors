@@ -1,0 +1,62 @@
+{
+  "deployed": true,
+  "codeCommit": "6ad111c",
+  "approvalCommit": "50f405a",
+  "normalServiceRestart": true,
+  "serviceHealthy": true,
+  "monitorStatus": "recovered",
+  "monitorAttempts": 1,
+  "checkedAt": "2026-12-06T08:20:05.120326+00:00",
+  "before": {
+    "saveStatus": 403,
+    "error": "authority"
+  },
+  "after": {
+    "saveStatus": 200,
+    "error": null,
+    "sameWriteRevision": true,
+    "kafraSaveReadClear": true,
+    "soloRunStatus": 200
+  },
+  "cache": {
+    "ok": true,
+    "results": [
+      {
+        "label": "before",
+        "status": 200,
+        "hash": "24a381228bf43c37d3a358a1b256d7478f90b8606b96f7fa96bc9421616ff3b6",
+        "cache": "no-store"
+      },
+      {
+        "label": "warm-normal-navigation",
+        "status": 200,
+        "hash": "cef0eec2c1a284d161854fd162539ac8057cb986fa8a65062348609f4ce99cef",
+        "cache": "no-store"
+      },
+      {
+        "label": "fresh",
+        "status": 200,
+        "hash": "cef0eec2c1a284d161854fd162539ac8057cb986fa8a65062348609f4ce99cef",
+        "cache": "no-store"
+      }
+    ],
+    "anonymous": 401
+  },
+  "runtimeHashes": {
+    "access_web.py": "b6ce77eddcccd5e43e6a4c75fbeb53e470e74a9ec579d547ca52e9ad0619f121",
+    "standalone.py": "ac193c1b0733a05ef32e92a2f4f6724bcc67d1e657b9449a81e100d83fac6c47",
+    "native-engine.mjs": "24c1477ab5f53604b3adde9bbe921a7a1e0fb6474ca8c5739c2186b995114a35",
+    "client/build/main-BhDiOjbR.js": "cef0eec2c1a284d161854fd162539ac8057cb986fa8a65062348609f4ce99cef"
+  },
+  "ownedProductionAccountsCleaned": true,
+  "realPlayerDocumentsModified": false,
+  "cleanup": {
+    "qaOwnedUsersRemoved": true,
+    "qaServerStopped": true,
+    "qaPostgres55432Stopped": true,
+    "taskWorktreeRemoved": true,
+    "releaseScratchRemoved": true,
+    "localMasterIntegrated": true,
+    "remotePush": false
+  }
+}

@@ -2959,12 +2959,16 @@
           "sha256": "efee7f7cc9f8b31963f64b99f75da1c6274991844ea90a37ae3fc8bed6a872f6"
         },
         {
+          "path": "docs/ai-team/evidence/character-delete-sync/production.json",
+          "sha256": "94cbb696a5a5d5891d030d2c8f4e4bf499787936b75ab8cd9b3aae3f31ae65c1"
+        },
+        {
           "path": "docs/ai-team/evidence/character-delete-sync/summary.json",
-          "sha256": "d39f458b3b014456b91a9846ca8f4ff55c2fb23948e019aae797ff0577e8c999"
+          "sha256": "ab75a2970bac5602c3010594580290b19ca8e505e1814dcf9cf92df31f5fd703"
         },
         {
           "path": "docs/ai-team/evidence/character-delete-sync/sync-browser.json",
-          "sha256": "4f333463e20d33a87ff3dabaa721fa9b65a46fce62c352707e864e943da37ce8"
+          "sha256": "3390494fd1a76d55cda455acebd5258feaa7e1974e3e574c4781f732c109096c"
         },
         {
           "path": "docs/ai-team/evidence/character-delete-sync/sync-playing-0.png",
@@ -2976,11 +2980,11 @@
         },
         {
           "path": "docs/ai-team/evidence/character-delete-sync/ui-save.json",
-          "sha256": "32329fab6bc72cfa7ff3da8b5f17b5911064f453ce43481bf1472c8a17eb4457"
+          "sha256": "ae20a28b30a92c1a0957aa9fc4712ec4f45cfadf4329b9c668431b8ab4499bb4"
         }
       ],
       "depends_on": [],
-      "protected_reason": "R59 reopened deletion payload, Kafra and true two-simulation sync acceptance; production restart pending."
+      "protected_reason": "R59 deployed deletion/Kafra/cooperative sync repair with rollback and acceptance evidence."
     }
   ]
 }

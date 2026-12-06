@@ -119,3 +119,12 @@ R59-SYNC 的 welcome 立即清理方案撤回。新增測試實證該候選使�
 入口新增七項真WS測試通過，80ms查驗／20Hz傳送的舊版尾包落後0.988秒，新版低於0.4秒且不逐包積壓。入口HTTP十一方法通過；社交十六方法中原連線故障case需等250ms快取到期，已改等300ms後實際注入並驗證一次失敗重試／持續失敗關閉1008，其餘十五方法通過。獨立複審無阻擋。
 
 證據：[匿名化驗收摘要](evidence/character-delete-sync/summary.json)、[雙端結果](evidence/character-delete-sync/sync-browser.json)、[卡普拉與刪角](evidence/character-delete-sync/ui-save.json)。正式備份七檔和可讀dump已完成；當前尚未部署，等待本次短暫重啟窗口。
+
+
+#### R59.5 正式發布
+
+使用者確認短暫重啟後，依正常stop/start整合`6ad111c`及核准紀錄`50f405a`，原子同步standalone/access_web/native/main並逐檔核對候選SHA256。服務健康，supervisor記錄recovered／1次恢復、600秒監測。正式自建帳號同一刪角操作由403轉200，同wid不重複提交、卡普拉保存／讀回／清除、單人開局200；測試帳號與入口已精確清除。
+
+正式HTTPS原工作階段正常導覽及全新工作階段main均為`cef0eec2c1a284d161854fd162539ac8057cb986fa8a65062348609f4ce99cef`，回應no-store，匿名資源401；native為`24c1477ab5f53604b3adde9bbe921a7a1e0fb6474ca8c5739c2186b995114a35`。無QA hooks進入正式產物。已開啟的兩端頁面需正常重載以採用同步修正，不清除玩家保存資料。正式資料未手改或回灌；真玩家更新後的回報與這次自有帳號／隔離驗收分開記錄。完整正式查核見[production.json](evidence/character-delete-sync/production.json)。
+
+本輪隔離伺服器與QA55432已停止，自建QA／正式入口及帳號清除。匿名化證據已保留，兩個本輪暫存目錄與已整合工作樹／分支已清理；既有受拒清理目錄未操作。驗收inventory在三版上限內，無待刪項目，本地master收尾、不推送。

@@ -1,5 +1,5 @@
 {
-  "status": "isolated-acceptance-passed-awaiting-production-restart",
+  "status": "isolated-accepted-and-production-deployed",
   "sourceBaseline": "48f078f",
   "exactPrivatePayload": {
     "oldSave": 403,
@@ -64,5 +64,6 @@
     "access_web.py": "b6ce77eddcccd5e43e6a4c75fbeb53e470e74a9ec579d547ca52e9ad0619f121",
     "client/build/main-BhDiOjbR.js": "cef0eec2c1a284d161854fd162539ac8057cb986fa8a65062348609f4ce99cef",
     "native-engine.mjs": "24c1477ab5f53604b3adde9bbe921a7a1e0fb6474ca8c5739c2186b995114a35"
-  }
+  },
+  "productionEvidence": "production.json"
 }
