@@ -1,0 +1,10 @@
+{
+  "candidateMatchesTestedSource": true,
+  "onlyDifferenceBeforeQaHook": "CRLF versus LF",
+  "noQaHooks": true,
+  "mainSha256": "aff50666091868f965cda5e378e6ae8d0ae1c0017f7c48a2df8e57d7d41d10dd",
+  "unitTests": 16,
+  "buildTests": 3,
+  "finalCandidateRealBrowserPassed": true,
+  "qaHookLocation": "browser response route only"
+}

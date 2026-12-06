@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "checks": [
+    "Game master volume 5%",
+    "Logout immediately right of Install",
+    "Red logout with white text",
+    "Mobile logout remains within viewport",
+    "Failed logout keeps game account",
+    "Town logout returns to GAME account login",
+    "Logged-out game token revoked",
+    "Game re-login preserves private entrance",
+    "Solo run logout reaches game login",
+    "Solo snapshot saved before logout",
+    "No browser runtime errors"
+  ],
+  "errors": [],
+  "scope": "Real QA55432 game and own disposable player; fixture hook only starts real solo gameplay",
+  "volume": 0.05,
+  "cleanup": true
+}

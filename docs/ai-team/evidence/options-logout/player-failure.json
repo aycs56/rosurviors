@@ -1,0 +1,52 @@
+{
+  "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#sp-play') to be visible\u001b[22m\n\u001b[2m    44 × locator resolved to hidden <button id=\"sp-play\" class=\"ro-btn primary sp-submit ready\">…</button>\u001b[22m\n",
+  "errors": [],
+  "failed": [],
+  "requests": [
+    {
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/logout",
+      "status": 503
+    },
+    {
+      "path": "/api/logout",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    }
+  ],
+  "visibleText": "RO\nSURVIVORS\n仙境傳說風格的生存遊戲\n角色選擇\nQA經驗驗收\n劍士\nBase Lv 90 · Job Lv 30\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n空欄位\n名稱: QA經驗驗收\nJob: 劍士\n遊玩次數: 1 (0 勝)\n最佳本局等級: 1\n怪物: 0\n遊玩時間: 0 分\n刪除\n改名\n移動\n排序\n⚙ 選項\n建立\n開始遊戲\n✎\nqa7b8876bff6a 角色 1/15\n成就\n2/109\n0 卡普拉點數\n離開\nWiki\n天賦\n最新消息\nZH-TW"
+}

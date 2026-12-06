@@ -28,7 +28,8 @@
     "tower-guardian-2",
     "tower-guardian-3",
     "mail-admin-design-5",
-    "mail-copy-1"
+    "mail-copy-1",
+    "game-options-logout-1"
   ],
   "artifacts": [
     {
@@ -3046,6 +3047,68 @@
         "mail-admin-design-5"
       ],
       "protected_reason": "New copy/reassignment workflow and searchable choice acceptance, including recovered failure evidence."
+    },
+    {
+      "id": "game-options-logout-1",
+      "category": "test",
+      "purpose": "game-options-logout",
+      "sequence": 1,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/options-logout/build-checks.json",
+          "sha256": "fc5b3db58e77af9256dc93af8ebb2760c4bc0024f9c8e8dc4fb7ed92ac21f922"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/checks.json",
+          "sha256": "714a302517df65b84b555f979d2b78be589762aae0502ce07a863f2f9027a7c0"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/design-checks.json",
+          "sha256": "1de95e93876f626fdbd970cefa1f09e860de580e1b9075a0e3552d47c76ffc9b"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/design-desktop.png",
+          "sha256": "7080eda164742d3da213154bd3f3f462259ff0f989c3dc2f26cc5c25ebbac426"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/design-focus.png",
+          "sha256": "823adc25ae5546acb7de829f53af6d2015305829caa2963637177a77c726b19c"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/design-mobile.png",
+          "sha256": "4ad3e00676c8b3b4e2711c35130bcba75040acb924f76289d560f849810aa252"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/game-login.png",
+          "sha256": "fda45a66a988e8b1905dc0f594cccbff91a4aca9769a1005e138b740b94b05bb"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/options-desktop.png",
+          "sha256": "571b5f82724aaa3a918fcc2efe0e2fb8a6ea7161b95c603315a1189c9bec4dee"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/options-mobile.png",
+          "sha256": "204fe989529f3e916d6b0f764b058f8372dbee43e6095397c80db3be6bf9e06b"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/player-boot-failure.png",
+          "sha256": "8f1c5c924c20d173faaf0de3b2edebf2a99bb2afac84258b7ec86cae2e1af4a9"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/player-failure.json",
+          "sha256": "cb42d3104699b9946a363140796f6c12034abbb931c289c7471115680dd62179"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/player-lobby.png",
+          "sha256": "c3a1b3533b70983b41c747d6aae5e66efd1c327f36b224d29b31d6fd093744d2"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/player-ready.png",
+          "sha256": "0c385f4ee81e79b9fafd7abe11141b4750ab4e71e9fadc98dc72cdea8c58f0e0"
+        }
+      ],
+      "depends_on": [],
+      "protected_reason": ""
     }
   ],
   "retired_artifacts": [

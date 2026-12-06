@@ -24,7 +24,7 @@ class ClientDeploymentTests(unittest.TestCase):
         shutil.copy2(ROOT/'probability-defaults.json',self.root/'probability-defaults.json')
         shutil.copy2(ROOT/'extended-gear-drops.json',self.root/'extended-gear-drops.json')
         shutil.copy2(ROOT/'client/rules.json',self.root/'client/rules.json')
-        for name in ('prepare-party-client.py','party-loot-client.js','prepare-extended-jobs.py','prepare-second-affixes.py','prepare-tower-client.py','reconnect-client.js','pet-accessory-client.js'):
+        for name in ('prepare-party-client.py','party-loot-client.js','prepare-extended-jobs.py','prepare-second-affixes.py','prepare-tower-client.py','reconnect-client.js','pet-accessory-client.js','prepare-options-logout.py','options-logout-client.js'):
             shutil.copy2(ROOT/'scripts'/name,self.root/'scripts'/name)
 
     def tearDown(self): self.temp.cleanup()
@@ -33,6 +33,7 @@ class ClientDeploymentTests(unittest.TestCase):
         result = subprocess.run([sys.executable,str(self.root/'scripts/prepare-client.py')],env={**self.build_env,'COFFEE_PUBLIC_ORIGIN':'https://games.example.test'},capture_output=True,text=True)
         self.assertEqual(result.returncode,0,result.stderr)
         source=(self.root/'client/build/main-BhDiOjbR.js').read_text('utf8')
+        self.assertLess(source.index('let localOptionsLogoutSession'), source.rindex('$V().catch('))
         predicate=re.search(r'function Yc\(\)\{[^}]+\}',source).group()
         code='const o_=[],i_=x=>x;let ly=null,location={hostname:process.argv[1]};'+predicate+';console.log(Yc())'
         for host,expected in [('games.example.test','true'),('127.0.0.1','true'),('localhost','true'),('evil.test','false')]:

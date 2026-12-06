@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "scope": "logout footer; settings body simplified in canonical preview",
+  "checks": [
+    "desktop right-adjacent red logout within viewport",
+    "mobile right-adjacent red logout within viewport",
+    "visible keyboard focus"
+  ]
+}
