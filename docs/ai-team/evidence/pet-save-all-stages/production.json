@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "candidateCommit": "1871940fe54fb6447206d935b785065dd1bdcf17",
+  "verifiedAt": "2026-12-06T14:57:06.804835+00:00",
+  "onlineBeforeRestart": 0,
+  "normalServiceRestart": true,
+  "healthyAfterRestart": true,
+  "before": {
+    "status": 403,
+    "error": "authority"
+  },
+  "after": {
+    "saveStatus": 200,
+    "sameWriteReceipt": true,
+    "kafra": 600,
+    "twoAccessories": true,
+    "soloRunStatus": 200
+  },
+  "browser": {
+    "ok": true,
+    "normalReload": {
+      "status": 200,
+      "sha256": "c121e3e283ffadb5c89b44c84a2ab3dfac325fe9b0249181265029609b34aa6b",
+      "cacheControl": "no-store",
+      "testMasterVolume": 0.05
+    },
+    "freshContext": {
+      "status": 200,
+      "sha256": "c121e3e283ffadb5c89b44c84a2ab3dfac325fe9b0249181265029609b34aa6b",
+      "cacheControl": "no-store",
+      "testMasterVolume": 0.05
+    },
+    "anonymous": 401,
+    "noQaHooks": true
+  },
+  "runtimeHashes": {
+    "standalone.py": "6dafbf2d7ff2e80a6c479a74de8d1ad5697f40776c6c8a74cb6bf11265e31ded",
+    "client/build/main-BhDiOjbR.js": "c121e3e283ffadb5c89b44c84a2ab3dfac325fe9b0249181265029609b34aa6b",
+    "native-engine.mjs": "d7ff9b106858b11c6e50dc8994262603dd432b9cc1535cbf3f1bd523b4a40979",
+    "scripts/native-api.js": "13542ffd41e7d693fd6fd3190bdc9d0aeeb8277631c4100994a9f0dff2d8964c",
+    "scripts/prepare-client.py": "82bed1d2a1805283fef7bd750fd191881281fa4e60e53e77e7159b51f10daa4e",
+    "scripts/prepare-party-client.py": "4ea4f6ec99729eff356e1010b0c40aaaac1692ff6519b1a69056191f3b8390fc",
+    "scripts/pet-accessory-client.js": "2d786a2bb274ee2156e1edab13a94621df39b4c236de76d3648d28d2e9c892a3"
+  },
+  "ownedProductionAccountsCleaned": true,
+  "qaAccountsCleaned": true,
+  "qaPostgres55432Stopped": true,
+  "ownedBrowserClosed": true,
+  "realPlayerDocumentsWritten": false,
+  "taskWorktreeAndMergedBranchRemoved": true,
+  "privateProductionFixtureFilesRemoved": true,
+  "artifactRetentionWithinThree": true,
+  "rollbackBackup": "var/backups/before-pet-save-20261206",
+  "rollbackDatabaseRestore": false
+}

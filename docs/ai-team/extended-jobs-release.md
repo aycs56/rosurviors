@@ -179,7 +179,7 @@ R59-CLOSE-TAB 第二個實測缺口：真正關頁後隊伍仍存在，但 NV �
 
 HTTP hook 路徑已證明：真正關頁後加密 trip與snapshot仍在；素材載入後 age56042ms，隨後廣場3D載入超過剩餘4秒才到續玩判斷，因此按原60秒清除。保留自然逾時未提示的證據。PM 將受控驗收預留廣場20秒：若素材啟動超過40秒，僅扣除本次素材啟動耗時，完整記錄 adjustedBootMs；產品TTL仍60秒。沿既有隔離時間控制，不稱此輪為自然冷載入逾時續玩。
 
-#### R59.8 驗收完成，待正式發布
+#### R59.8 驗收與正式發布
 
 完整適用矩陣為10個一般／節慶關卡的單人與雙人、2個劇情關單人，以及無盡塔保存／續玩／結束；共13入口。保留受控god／bank、結算checkpoint與隔離時鐘的界線，不稱自然完整長局或60層塔通關。原來額外跑的兩筆劇情雙人只是協定探針，已在證據標為不適用。連續兩次單人後，真UI購買兩個寵物配件，卡普拉2000→1600，保存成功；成就強化與職業點數讀回一致。
 
@@ -189,4 +189,6 @@ HTTP hook 路徑已證明：真正關頁後加密 trip與snapshot仍在；素材
 
 QA工具的邀請按鈕文字、過期邀請、非同步退隊、5分鐘暫離與延遲出現的戰利品選擇均按原UI處理，未為通過測試修改產品規則。隔離HTTP掛鉤已逐位元組還原乾淨候選，正式bundle不得含QA掛鉤。所有後續遊戲測試主音量固定5%。獨立唯讀審查對配件權威交易、待存屏障、加密寫入順序及隊伍metadata快照均無阻擋項目。
 
-完整證據：[全關卡](evidence/pet-save-all-stages/all-stages.json)、[立即關頁補存](evidence/pet-save-all-stages/close-tab-pending.json)、[隊伍關頁回局與時間界線](evidence/pet-save-all-stages/close-tab-party.json)、[測試與候選雜湊](evidence/pet-save-all-stages/summary.json)。正式備份與自有正式帳號403重現已備妥；發布、HTTPS驗證、正式測試帳號清除及GitHub推送尚待本階段後執行。
+完整證據：[全關卡](evidence/pet-save-all-stages/all-stages.json)、[立即關頁補存](evidence/pet-save-all-stages/close-tab-pending.json)、[隊伍關頁回局與時間界線](evidence/pet-save-all-stages/close-tab-party.json)、[測試與候選雜湊](evidence/pet-save-all-stages/summary.json)。正式備份與自有正式帳號403重現已完成。候選 `1871940` 整合本地 master，22:55 確認0人在線後正常停止／啟動服務；健康通過。同筆正式配件保存403→200、同wid回覆一致、卡普拉1000→600與兩配件讀回正確，單人開局200。HTTPS原頁正常重載及新context都取得候選main雜湊，no-store、匿名401、無QA掛鉤；未清玩家資料。正式與隔離自有帳號清除、QA55432停止及自有瀏覽器關閉。備份保留，回復只還原程式。[正式驗證](evidence/pet-save-all-stages/production.json)。
+
+交付收尾：確認 `1871940` 已包含於 master，將正式證據保留在第三版 character-recovery-3；保存規劃器無超限、無待刪除項目。隔離工作樹的117份舊證據僅換行格式不同，逐一證明Git內容無差異後還原，沒有新增舊功能修改。經絕對路徑與reparse預檢，已清理本輪工作樹、已合併分支及 `var/pet-save-release` 私有測試資料。原始使用者檔案、正式回復備份及以前受拒清理的目錄均保留。

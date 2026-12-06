@@ -22,6 +22,7 @@
     "scripts/prepare-party-client.py": "4ea4f6ec99729eff356e1010b0c40aaaac1692ff6519b1a69056191f3b8390fc",
     "scripts/pet-accessory-client.js": "2d786a2bb274ee2156e1edab13a94621df39b4c236de76d3648d28d2e9c892a3"
   },
-  "deployment": "pending",
-  "testMasterVolume": 0.05
+  "deployment": "production verified",
+  "testMasterVolume": 0.05,
+  "candidateCommit": "1871940fe54fb6447206d935b785065dd1bdcf17"
 }

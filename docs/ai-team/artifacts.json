@@ -3033,12 +3033,16 @@
           "sha256": "1d0ba8802bfe8d4001644221802329848d209eca2f8d5c9b31d734deedd934bb"
         },
         {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/production.json",
+          "sha256": "9b3ce8cf2a6dc616b618cc598ef7e93862af5945031d1245f0ab25618b42909b"
+        },
+        {
           "path": "docs/ai-team/evidence/pet-save-all-stages/regressions.json",
           "sha256": "ace02ee0133743bb50cf5202c8a2121e2932acdabbb6f674fd52830fe8d1adc9"
         },
         {
           "path": "docs/ai-team/evidence/pet-save-all-stages/summary.json",
-          "sha256": "7ef0e234232f9669770dc1902ad49cc2d24b2ce35971131c11181bbae090c15d"
+          "sha256": "61f87a3f955227fd8366bf8d67753c004a740bb9854d6461a1fbcfa3151af536"
         },
         {
           "path": "docs/ai-team/evidence/pet-save-all-stages/sync-samples.json",
