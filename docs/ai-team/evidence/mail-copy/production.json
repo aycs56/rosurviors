@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "at": "2026-12-06T15:46:25.898Z",
+  "target": "http://127.0.0.1:8790/",
+  "before": {
+    "/": {
+      "status": 200,
+      "sha256": "9514a7880cf86d491d705f8f5ced4fac6f88c2a6c020ed4bfcc5d1847f800156",
+      "cacheControl": "no-store"
+    },
+    "/mail.css": {
+      "status": 200,
+      "sha256": "ad27fe2ec581421627998d859bd5275b47b47fc472a735a7261691ce46b1551c",
+      "cacheControl": "no-store"
+    },
+    "/mail.js": {
+      "status": 200,
+      "sha256": "4773f49d87621a888bcb0bdd40665482e06142831f8ed33a818ecf823e2fd9f2",
+      "cacheControl": "no-store"
+    }
+  },
+  "warm": {
+    "/": {
+      "status": 200,
+      "sha256": "7a442090ea3257cc759b69ed2fe21688564293d439e7fdd138bbeaf12220a044",
+      "cacheControl": "no-store"
+    },
+    "/mail.css": {
+      "status": 200,
+      "sha256": "262da5b749816df3c055c26e6845c4e8f5d4d9f9d5328be36794dadaa3ef0884",
+      "cacheControl": "no-store"
+    },
+    "/mail.js": {
+      "status": 200,
+      "sha256": "efc3949d6563c04264f7aa2597cdbe0100d209055c629ae77937ffd95370e48c",
+      "cacheControl": "no-store"
+    }
+  },
+  "fresh": {
+    "/": {
+      "status": 200,
+      "sha256": "7a442090ea3257cc759b69ed2fe21688564293d439e7fdd138bbeaf12220a044",
+      "cacheControl": "no-store"
+    },
+    "/mail.css": {
+      "status": 200,
+      "sha256": "262da5b749816df3c055c26e6845c4e8f5d4d9f9d5328be36794dadaa3ef0884",
+      "cacheControl": "no-store"
+    },
+    "/mail.js": {
+      "status": 200,
+      "sha256": "efc3949d6563c04264f7aa2597cdbe0100d209055c629ae77937ffd95370e48c",
+      "cacheControl": "no-store"
+    }
+  },
+  "expected": {
+    "/": "7a442090ea3257cc759b69ed2fe21688564293d439e7fdd138bbeaf12220a044",
+    "/mail.js": "efc3949d6563c04264f7aa2597cdbe0100d209055c629ae77937ffd95370e48c",
+    "/mail.css": "262da5b749816df3c055c26e6845c4e8f5d4d9f9d5328be36794dadaa3ef0884"
+  },
+  "anonymousStatus": 403,
+  "errors": [],
+  "cacheDisabled": false,
+  "browserCount": 1,
+  "noRealPlayerMail": true,
+  "noServiceRestart": true,
+  "gameHealthy": true
+}

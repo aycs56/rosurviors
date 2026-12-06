@@ -12,5 +12,19 @@
     "tools/access-admin/mail.js": "efc3949d6563c04264f7aa2597cdbe0100d209055c629ae77937ffd95370e48c",
     "tools/access-admin/mail.css": "262da5b749816df3c055c26e6845c4e8f5d4d9f9d5328be36794dadaa3ef0884"
   },
-  "deployment": "pending"
+  "deployment": "verified local production admin 8790; warm reload and fresh context match accepted hashes",
+  "sourceCommit": "f13bee8",
+  "gameHealthy": true,
+  "qaPostgresStopped": true,
+  "noGithubPush": true,
+  "designSources": {
+    "docs/ai-team/design/mail-admin.html": "78ba4ae66adb00ba2e2d2ec5474e16dc17dedc812bae5a21fca5169b527025e3",
+    "docs/ai-team/design/mail-admin.js": "f2f9d46e3f83d637dd2a02f05dd0724dca20e4d49a02177d0de19b9d8926f95f",
+    "docs/ai-team/design/mail-admin.css": "19dd84bc875b18fd67b4bdc8d8c166a727f1ffaeb5fd694b1bc7cea8ffd3b041"
+  },
+  "taskCleanup": {
+    "worktreeRemoved": true,
+    "designScratchRemoved": true,
+    "backupRetained": true
+  }
 }

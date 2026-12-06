@@ -3006,6 +3006,10 @@
           "sha256": "2e52f32c88c9c59c29df8d09bb47430dd6b27d0ceb28657a2900015d4357ab2a"
         },
         {
+          "path": "docs/ai-team/evidence/mail-copy/production.json",
+          "sha256": "676982da8ceb1ee2684a103e9f1deee3c558c84bc684f7b67e4237f2b4142d8d"
+        },
+        {
           "path": "docs/ai-team/evidence/mail-copy/search-desktop.png",
           "sha256": "600e49c6117c52cdfe90d6adc4ed5e3df9366ed50df95c6a0bd65e9b57c9a8e4"
         },
@@ -3015,7 +3019,7 @@
         },
         {
           "path": "docs/ai-team/evidence/mail-copy/summary.json",
-          "sha256": "2bd1dd36f97164e5712ac0c534b0b9c274e49b540375e57ee04450deeea5e441"
+          "sha256": "9e5f20b74d2ec34c7a6e180dea6febe498db9694bb8752ab7a319ed99c1289bc"
         }
       ],
       "depends_on": [

@@ -59,6 +59,8 @@ QA診斷與PM修訂：初次工具省略PG啟動埠，已正常停止自有QA並
 
 ## 整合與保留
 
-實作／隔離驗收完成；本機後台整合與一般重載／新 context 雜湊驗證尚待收尾，見 [summary.json](evidence/mail-copy/summary.json)。此功能沒有遊戲前端、原生引擎或資料庫 schema 變更，不需遊戲重啟。
+實作／隔離驗收提交 `f13bee8` 已快轉整合本地 master，四個執行檔與候選 SHA256 一致。本機正式後台8790的一般重載／新 context 均取得新版 HTML、JS、CSS（200／no-store），匿名管理請求仍按原權限拒絕；見 [正式驗證](evidence/mail-copy/production.json) 與 [摘要](evidence/mail-copy/summary.json)。此功能沒有遊戲前端、原生引擎或資料庫 schema 變更，遊戲與後台程序保持運行；沒有正式寄信。QA55432正常停止、測試瀏覽器關閉。四檔回復備份位於 `var/backups/before-mail-copy-20261206`。此新增功能本輪僅本地提交，沒有 GitHub 推送。
 
 設計同一用途保留最新三版 design-2／4／5。design-1 的 31 個舊快照已逐檔確認與 Git `cc60241` 相同後退役；歷史引用改為固定提交，原共用 `design/access.css` 與啟動器保留為 canonical。`artifacts.json` 保留來源／雜湊與歷史依賴；不複製舊快照到 archive 規避上限。
+
+收尾：主線已包含 `f13bee8`；確認 worktree 無修改、無未追蹤或忽略的唯一成果後，正常移除 `var/mail-copy` 與已合併分支 `feat/mail-copy`。本輪 `var/mail-copy-design`、隔離 native 副本／helper／Python cache 已在路徑及 reparse 預檢後清理；正式來源／圖檔／測試證據與回復備份保留。現役產物清單驗證無超額或待刪項，不處理先前任務遭拒的目錄。
