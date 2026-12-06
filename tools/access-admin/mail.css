@@ -16,3 +16,13 @@ button:disabled,button:disabled:hover{opacity:1;background:#e3ebf7;color:#405879
 .affix-options [role=option]:hover,.affix-options [role=option].active{background:#e5edff;color:#173e8f}.affix-options [aria-selected=true]{font-weight:700;background:#edf3ff}
 .affix-empty{padding:10px 12px;margin:0;font-size:13px;line-height:1.5;color:#52627a}
 @media(max-width:700px){.affix-editor .affix-fields{grid-template-columns:minmax(0,1fr);width:calc(100vw - 96px);max-width:100%}.affix-editor>p{max-width:calc(100vw - 96px)}}
+.row-actions button{background:#195ed2;border-color:#195ed2;color:#fff}
+.row-actions button:hover:not(:disabled){background:#144caf;border-color:#144caf}
+.row-actions button:active:not(:disabled){background:#103f94;border-color:#103f94}
+.row-actions .delete{background:#a62337;border-color:#a62337;color:#fff}
+.row-actions .delete:hover:not(:disabled){background:#8b1b2d;border-color:#8b1b2d}
+.row-actions .delete:active:not(:disabled){background:#761727;border-color:#761727}
+.row-actions button[data-copy]{background:#157347;border-color:#157347;color:#fff}
+.row-actions button[data-copy]:hover:not(:disabled){background:#115c39;border-color:#115c39}
+.row-actions button[data-copy]:active:not(:disabled){background:#0d462b;border-color:#0d462b}
+.row-actions button:disabled{background:#e3e9f1;border-color:#c2cede;color:#53627a;opacity:1}

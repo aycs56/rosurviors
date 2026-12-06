@@ -2976,6 +2976,14 @@
         {
           "path": "docs/ai-team/design/evidence/mail-v1.6/search-checks.json",
           "sha256": "8a3d1becb58f51cb97a99eb8183361a432683db2128a5222abd2175d10531b32"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/solid-actions-desktop.png",
+          "sha256": "c2cba122c74763a4301ce9b1877ceb91268e32b2de8bf8b303de20d90f275747"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/solid-actions-mobile.png",
+          "sha256": "549aa8cb5b0e153a19857ba1acedb173bb4ae888428b7d99ad19f90953b6bada"
         }
       ],
       "depends_on": [
@@ -3018,8 +3026,20 @@
           "sha256": "ad142bc3f6a40735b9b7a5fd9b56a1fb76b714931a65c6ce89ca46565a9849f6"
         },
         {
+          "path": "docs/ai-team/evidence/mail-copy/solid-actions-desktop.png",
+          "sha256": "2679900940eede851f3c919c8f82d4f40d40a86c3820b5a30b64fd529f5f3834"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-copy/solid-actions-mobile.png",
+          "sha256": "4bed3a12e81431c351f0cf56b76a296b385345619bf7ed8611b0cbbddd282472"
+        },
+        {
+          "path": "docs/ai-team/evidence/mail-copy/solid-actions.json",
+          "sha256": "5fe6cbf928f3b5d778c73f2e61e07005fb9820b7cd6936490c329d813d15c350"
+        },
+        {
           "path": "docs/ai-team/evidence/mail-copy/summary.json",
-          "sha256": "9e5f20b74d2ec34c7a6e180dea6febe498db9694bb8752ab7a319ed99c1289bc"
+          "sha256": "2f9a189cfe024aea203962afe1826f0e14c53a5f8c59ff9635f1f73d9c1fd057"
         }
       ],
       "depends_on": [

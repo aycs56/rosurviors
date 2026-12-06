@@ -59,6 +59,10 @@ QA診斷與PM修訂：初次工具省略PG啟動埠，已正常停止自有QA並
 
 ## 整合與保留
 
+使用者追加實心操作按鈕，並指定副本綠色：同一列一般操作 `#195ed2`、副本 `#157347`、刪除 `#a62337` 配白字，停用 `#e3e9f1` 配深字。沿原尺寸、焦點框與行為，兩次明確配色指示記為本位置修訂1／2；未新增方案。canonical 與產品 CSS 使用同一組規則，主會話已比對桌面／390px手機實圖，PM需求與可讀性檢核通過。20項檢查含三類列表、hover／active／disabled／鍵盤焦點、查看開啟與正式既有／新 context 的CSS雜湊；[證據](evidence/mail-copy/solid-actions.json)。這次 API 使用只讀示意資料，沒有重新執行14項PG／29項寄信旅程，也未向正式玩家寄信。正式CSS已更新，回復備份另存 `var/backups/before-solid-list-actions.css`。
+
+工具診斷：首輪本機後台已關閉導致無法讀頁，沿原入口暫時開啟後正常；樣式 harness 的詳情等待、重複關閉按鈕 selector 及 PowerShell 中文字串編碼已修正，再完整驗證20項通過。這些不是產品行為修補；最後只改10條CSS。驗證用後台與瀏覽器已正常結束，恢復原未開啟後台狀態。
+
 實作／隔離驗收提交 `f13bee8` 已快轉整合本地 master，四個執行檔與候選 SHA256 一致。本機正式後台8790的一般重載／新 context 均取得新版 HTML、JS、CSS（200／no-store），匿名管理請求仍按原權限拒絕；見 [正式驗證](evidence/mail-copy/production.json) 與 [摘要](evidence/mail-copy/summary.json)。此功能沒有遊戲前端、原生引擎或資料庫 schema 變更，遊戲與後台程序保持運行；沒有正式寄信。QA55432正常停止、測試瀏覽器關閉。四檔回復備份位於 `var/backups/before-mail-copy-20261206`。此新增功能本輪僅本地提交，沒有 GitHub 推送。
 
 設計同一用途保留最新三版 design-2／4／5。design-1 的 31 個舊快照已逐檔確認與 Git `cc60241` 相同後退役；歷史引用改為固定提交，原共用 `design/access.css` 與啟動器保留為 canonical。`artifacts.json` 保留來源／雜湊與歷史依賴；不複製舊快照到 archive 規避上限。

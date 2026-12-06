@@ -226,6 +226,8 @@ R45設計／產品驗收：21項真browser通過，桌面卡片與已選裝備�
 
 ## V1.6.1／R60：信件副本與詞條搜尋
 
+使用者直接指定的列表配色修訂：H／入口／管理員列一般操作藍底白字，H 建立副本綠底白字，刪除紅底白字。hover／active 加深同色，disabled 實心灰底；尺寸與焦點框沿原設定。canonical `mail-admin.css` 與產品 `mail.css` 同步；`solid-actions-{desktop,mobile}.png` 在原設計及產品證據目錄各保存一組。主會話 PM／UI 已實際核對，20項渲染檢查通過。這兩次配色指定屬同位置修訂1／2，不改字句、流程或按鈕位置。
+
 使用者分別核准 V1.6 副本及 V1.6.1 搜尋；PM 需求覆蓋已通過。H 操作列沿用現有 quiet 按鈕與 row-actions；W1–W4 增加既有 alert 提示，保留四步驟和發送確認。W2 搜尋依 [Atlas Combobox](https://huangchiyu.com/Vibe-UI-Atlas/components/combobox/) 的輸入／選項責任及共享 picker-range、search-filter-list 模式，以原生 DOM 實作，沒有導入套件或複製來源碼。
 
 欄位使用有標籤的 combobox 與內嵌 listbox，清單高上限 176px；焦點和選中態可見，查無結果有文字提示。滑鼠、↑／↓、Enter 選取；Esc 只關清單不關信件，失焦恢復已選名稱。手機 700px 以下詞條單欄，390px 實圖中的輸入與結果完整可見；原附件表其他欄仍維持既有區內橫捲。沒有新增動畫、圖示或風格方向。

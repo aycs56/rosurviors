@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "scope": "CSS-only; rendered actual UI with read-only fixture API, no database or live mail",
+  "checks": [
+    "Design history solid colors",
+    "Design admins solid colors",
+    "Design access solid colors",
+    "Design mobile history solid colors",
+    "Product history solid colors",
+    "Hover filled blue",
+    "Keyboard focus visible",
+    "Disabled opaque grey",
+    "Copy hover green",
+    "Copy pressed green",
+    "Disabled copy grey",
+    "View still opens detail",
+    "Product admins solid colors",
+    "Delete hover red",
+    "Product access solid colors",
+    "Product mobile history solid colors",
+    "Mobile no horizontal page overflow",
+    "No page errors",
+    "Production warm and fresh CSS exact",
+    "Production no-store"
+  ],
+  "errors": [],
+  "before": {
+    "hash": "44a45336be1cbd54b213a38c6415a9e6f0e074036800ca5e83ca546407a0f5bc",
+    "status": 200,
+    "cacheControl": "no-store"
+  },
+  "warm": {
+    "hash": "44a45336be1cbd54b213a38c6415a9e6f0e074036800ca5e83ca546407a0f5bc",
+    "status": 200,
+    "cacheControl": "no-store"
+  },
+  "fresh": {
+    "hash": "44a45336be1cbd54b213a38c6415a9e6f0e074036800ca5e83ca546407a0f5bc",
+    "status": 200,
+    "cacheControl": "no-store"
+  },
+  "expected": "44a45336be1cbd54b213a38c6415a9e6f0e074036800ca5e83ca546407a0f5bc",
+  "browserCount": 1
+}

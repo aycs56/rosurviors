@@ -10,7 +10,7 @@
     "mail_rewards.py": "715d25acb01dade6a57b518c3b061b2a173380af22115975e6e797ed035cf889",
     "tools/access-admin/index.html": "7a442090ea3257cc759b69ed2fe21688564293d439e7fdd138bbeaf12220a044",
     "tools/access-admin/mail.js": "efc3949d6563c04264f7aa2597cdbe0100d209055c629ae77937ffd95370e48c",
-    "tools/access-admin/mail.css": "262da5b749816df3c055c26e6845c4e8f5d4d9f9d5328be36794dadaa3ef0884"
+    "tools/access-admin/mail.css": "44a45336be1cbd54b213a38c6415a9e6f0e074036800ca5e83ca546407a0f5bc"
   },
   "deployment": "verified local production admin 8790; warm reload and fresh context match accepted hashes",
   "sourceCommit": "f13bee8",
@@ -20,11 +20,17 @@
   "designSources": {
     "docs/ai-team/design/mail-admin.html": "78ba4ae66adb00ba2e2d2ec5474e16dc17dedc812bae5a21fca5169b527025e3",
     "docs/ai-team/design/mail-admin.js": "f2f9d46e3f83d637dd2a02f05dd0724dca20e4d49a02177d0de19b9d8926f95f",
-    "docs/ai-team/design/mail-admin.css": "19dd84bc875b18fd67b4bdc8d8c166a727f1ffaeb5fd694b1bc7cea8ffd3b041"
+    "docs/ai-team/design/mail-admin.css": "63c1aae9ee6ae4a7694d3205fcfb283fc560545158c7215b1d72a94ab24efec6"
   },
   "taskCleanup": {
     "worktreeRemoved": true,
     "designScratchRemoved": true,
     "backupRetained": true
+  },
+  "styleFollowup": {
+    "checks": 20,
+    "copyColor": "#157347",
+    "evidence": "solid-actions.json",
+    "scope": "CSS-only, read-only fixture API; original PG/mail tests not rerun"
   }
 }
