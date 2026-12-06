@@ -1,0 +1,33 @@
+{
+  "version": "V1.6",
+  "scope": "Canonical design only; simulated data, no network writes or real delivery",
+  "checks": [
+    "Original title and newlines copied",
+    "Four reward types copied",
+    "Gear quality/refine copied",
+    "Source rewards unchanged",
+    "Everyone source resets to selected with no recipients",
+    "Empty recipients blocks next step",
+    "New confirmation required",
+    "Confirmed copy produces independent record in design simulation",
+    "Only newly selected player is in copy",
+    "Cancel does not add history",
+    "Read failure stays in history",
+    "Normal composer stays blank",
+    "Mobile page does not overflow",
+    "Mobile copy opens modal",
+    "No JavaScript errors"
+  ],
+  "errors": [],
+  "viewports": [
+    [
+      1440,
+      1000
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "userConfirmation": "pending"
+}

@@ -27,7 +27,8 @@
     "second-affixes-1",
     "tower-guardian-1",
     "tower-guardian-2",
-    "tower-guardian-3"
+    "tower-guardian-3",
+    "mail-admin-design-5"
   ],
   "artifacts": [
     {
@@ -3061,6 +3062,46 @@
         "character-recovery-2"
       ],
       "protected_reason": "Recurring pet purchase authority error, all applicable stages, eggs/points and actual tab-close recovery acceptance with explicit timing controls."
+    },
+    {
+      "id": "mail-admin-design-5",
+      "category": "design",
+      "purpose": "mail-rewards-and-multiple-administrators",
+      "sequence": 5,
+      "files": [
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/checks.json",
+          "sha256": "a7e5eb5df67c3d68c07344ae9e0311d6ff8f176c2510a3eba3901f8315923ad7"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/copy-content.png",
+          "sha256": "b0f804568eff045ba59299279a146f5fee5dff5550a0c107f5a9c3b51217e23d"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/copy-mobile.png",
+          "sha256": "2b16c7c2bf43c752566ea9d876b8fa69f4add0da1964f05e787459588d6410a9"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/copy-recipients.png",
+          "sha256": "e4bd94f752a0a33bf332236dd6eae4d6e043f9a8d6b56d1530d31f800a4625de"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/copy-rewards.png",
+          "sha256": "f9cb352b13b7f697ec9cd24169ae222b2f68c8f0a2f69ab7f8928422ea751bf4"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/history-desktop.png",
+          "sha256": "9d9f47bd6a5e0d7ccb64bcf16c71d2d825d27bb379aae3b343b3aceb7dcb9c37"
+        },
+        {
+          "path": "docs/ai-team/design/evidence/mail-v1.6/history-mobile.png",
+          "sha256": "4660625b41f05186e82bf87d87f54f1c19c96f1e6b4b62bd8ff4fc2bf95b598f"
+        }
+      ],
+      "depends_on": [
+        "mail-admin-design-4"
+      ],
+      "protected_reason": "User-approved V1.6 mail-copy interaction; implementation in progress."
     }
   ]
 }
