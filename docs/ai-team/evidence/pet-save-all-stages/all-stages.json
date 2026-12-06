@@ -1,0 +1,1241 @@
+{
+  "ok": true,
+  "matrix": [
+    {
+      "stage": "byalan",
+      "solo": true,
+      "party": true,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "endless",
+      "solo": true,
+      "party": null,
+      "towerSuspendResume": true
+    },
+    {
+      "stage": "geffen",
+      "solo": true,
+      "party": true,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "goblin_camp",
+      "solo": true,
+      "party": true,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "goblin_throne",
+      "solo": true,
+      "party": true,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "louyang",
+      "solo": true,
+      "party": true,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "payon",
+      "solo": true,
+      "party": true,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "payon_cave",
+      "solo": true,
+      "party": true,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "prontera",
+      "solo": true,
+      "party": true,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "prt_castle",
+      "solo": true,
+      "party": null,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "sewer",
+      "solo": true,
+      "party": true,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "sunken",
+      "solo": true,
+      "party": true,
+      "towerSuspendResume": false
+    },
+    {
+      "stage": "sunken_story",
+      "solo": true,
+      "party": null,
+      "towerSuspendResume": false
+    }
+  ],
+  "rows": [
+    {
+      "stage": "prontera",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "prontera",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "prontera",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "sewer",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "sunken",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "sunken_story",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ],
+      "applicable": false,
+      "note": "Supplementary protocol probe; the game UI permits these story stages only solo."
+    },
+    {
+      "stage": "byalan",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "payon",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "louyang",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "geffen",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "goblin_camp",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "goblin_throne",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    },
+    {
+      "stage": "prt_castle",
+      "mode": "party-two-simulations",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ],
+      "applicable": false,
+      "note": "Supplementary protocol probe; the game UI permits these story stages only solo."
+    },
+    {
+      "stage": "sewer",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "sunken",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "sunken_story",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "byalan",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "payon",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "payon_cave",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "louyang",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "geffen",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "goblin_camp",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "goblin_throne",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "prt_castle",
+      "mode": "solo",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 3,
+          "free": 71,
+          "jobLevel": 35,
+          "jobPoints": 7
+        }
+      ]
+    },
+    {
+      "stage": "endless",
+      "mode": "solo-authoritative",
+      "suspend": true,
+      "resume": true,
+      "save": true,
+      "acceptance": "actual pause/save-exit, GET suspended, actual resumed game, end-run and return"
+    },
+    {
+      "stage": "prontera",
+      "mode": "party-close-rejoin",
+      "save": true,
+      "settledOnce": true,
+      "points": [
+        {
+          "earned": 74,
+          "spent": 14,
+          "free": 60,
+          "jobLevel": 35,
+          "jobPoints": 4
+        },
+        {
+          "earned": 74,
+          "spent": 0,
+          "free": 74,
+          "jobLevel": 35,
+          "jobPoints": 8
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "two solo settlements then two visible pet accessory purchases saved at exact 400 cost",
+    "visible achievement perk purchase costs exactly 3; marking seen twice does not award points",
+    "tower normal autoPause resumed through visible menu and ended with normal UI"
+  ],
+  "api": [
+    {
+      "side": 0,
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "runstate",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "runstate",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "tick",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "gloot",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "tick",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "tick",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "gloot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "gview",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "gclaim",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "gclaim",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "runstate",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "runstate",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "tick",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "gloot",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "tick",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "tick",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "gloot",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "gclaim",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "gview",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "gclaim",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "runstate",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "runstate",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "gloot",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "tick",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "tick",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "gloot",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "gclaim",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "gview",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "gclaim",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "op": "runstate",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "runstate",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "tick",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "op": "loot",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "testMasterVolume": 0.05,
+  "scope": "One headed Chromium, two real game simulations for applicable party stages, real HTTP/WS. QA god/bank, controlled ending checkpoints and clock aging. Not full-duration natural combat or all60 tower floors."
+}

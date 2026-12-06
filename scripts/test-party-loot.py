@@ -279,6 +279,60 @@ class PartyLoot(fixture.ProbabilitySocial):
         self.assertEqual((await self.api('op',{'op':'gpick','gk':trip['gk'],'picks':{'0':'need'}},1))[0],200)
         status,awarded=await self.api('op',{'op':'gclaim','gk':trip['gk']},1)
         self.assertEqual(status,200,awarded);self.assertEqual(awarded['granted']['eggs'],[egg])
+        _,saved=await self.api('save',user=1)
+        self.assertIn('poring',json.loads(saved['doc']['pets.v1'])['pets'])
+        status,retry=await self.api('op',{'op':'gclaim','gk':trip['gk']},1)
+        self.assertEqual(status,200);self.assertEqual(retry['granted'],awarded['granted'])
+        self.assertEqual(retry['doc']['pets.v1'],saved['doc']['pets.v1'])
+
+    async def egg_persistence(self,winner,pending=False,owned_later=False):
+        for user in self.users:
+            with self.backend.connect() as con:
+                row=con.execute('SELECT doc FROM localro.accounts WHERE id=%s',(user['id'],)).fetchone()
+                doc=row['doc'];doc['pets.v1']=json.dumps({'pets':{}})
+                con.execute('UPDATE localro.accounts SET doc=%s WHERE id=%s',(Jsonb(doc),user['id']))
+        trip,runs=await self.start_loot_party()
+        native=self.backend.native;egg=self.backend.RULES['petDrops']['poring']['egg']
+        await self.submit(runs,0)
+        def forced_egg(doc,body,run=None):
+            result=native(doc,body,run)
+            if body['op']=='groupPool':result['pool']=[{'kind':'egg','ref':egg,'quality':0,'eligible':[0,1],'need':[0,1]}]
+            return result
+        with patch.object(self.backend,'native',side_effect=forced_egg):await self.submit(runs,1)
+        for user in (0,1):
+            status,reply=await self.api('op',{'op':'gpick','gk':trip['gk'],'picks':{'0':'need' if user==winner else 'pass'}},user)
+            self.assertEqual(status,200,reply)
+        if owned_later:
+            with self.backend.connect() as con:
+                doc=con.execute('SELECT doc FROM localro.accounts WHERE id=%s',(self.users[winner]['id'],)).fetchone()['doc']
+                doc['pets.v1']=json.dumps({'pets':{'poring':{'intimacy':1000,'at':1,'acc':True}}})
+                con.execute('UPDATE localro.accounts SET doc=%s,rev=rev+1 WHERE id=%s',(Jsonb(doc),self.users[winner]['id']))
+        if pending:
+            status,first=await self.api('save',user=winner)
+            self.assertEqual(status,200);self.assertTrue(first['pending'])
+        else:
+            status,first=await self.api('op',{'op':'gclaim','gk':trip['gk']},winner)
+            self.assertEqual(status,200)
+        first_pets=first['doc']['pets.v1'];first_rev=first['rev']
+        # Discarding the first response models the committed side of a lost reply.
+        for _ in range(2):
+            status,retry=await self.api('op',{'op':'gclaim','gk':trip['gk']},winner)
+            self.assertEqual(status,200);self.assertEqual(retry['doc']['pets.v1'],first_pets);self.assertEqual(retry['rev'],first_rev)
+        _,reload=await self.api('save',user=winner)
+        _,other=await self.api('save',user=1-winner)
+        self.assertIn('poring',json.loads(reload['doc']['pets.v1'])['pets'])
+        self.assertNotIn('poring',json.loads(other['doc']['pets.v1'])['pets'])
+        self.assertFalse(reload['pending'])
+        if owned_later:self.assertEqual(json.loads(reload['doc']['pets.v1'])['pets']['poring'],{'intimacy':1000,'at':1,'acc':True})
+
+    async def test_leader_egg_persists_once_after_lost_claim_reply(self):
+        await self.egg_persistence(0)
+
+    async def test_member_egg_pending_delivery_survives_reload(self):
+        await self.egg_persistence(1,pending=True)
+
+    async def test_egg_obtained_after_departure_keeps_accessory_and_intimacy(self):
+        await self.egg_persistence(1,owned_later=True)
 
 
 # Inherited cases run in their own suite, not twice under this class.

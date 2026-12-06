@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "actualClosed": true,
+  "sameStorage": true,
+  "runUnchanged": true,
+  "mobsReplicated": true,
+  "level": 8,
+  "exp": 36,
+  "settled": true,
+  "bootAgeMs": 60711,
+  "adjustedBootMs": 52912,
+  "originalTtlMs": 60000,
+  "scope": "Actual tab close/reopen with QA cold-asset boot time excluded from original60s rejoin TTL; not a natural late-resume pass.",
+  "api": [
+    {
+      "path": "/api/visit",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "method": "PUT",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "toolWarnings": []
+}

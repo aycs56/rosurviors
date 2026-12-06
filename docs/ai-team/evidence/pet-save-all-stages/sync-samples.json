@@ -1,0 +1,209 @@
+[
+  {
+    "stage": "sunken",
+    "sides": [
+      {
+        "state": "paused",
+        "stage": "sunken",
+        "level": 8,
+        "exp": 36,
+        "host": 1347,
+        "me": 1346,
+        "online": true
+      },
+      {
+        "state": "paused",
+        "stage": "sunken",
+        "level": 8,
+        "exp": 36,
+        "host": 1347,
+        "me": 1347,
+        "online": true
+      }
+    ]
+  },
+  {
+    "stage": "byalan",
+    "sides": [
+      {
+        "state": "playing",
+        "stage": "byalan",
+        "level": 8,
+        "exp": 36,
+        "host": 1347,
+        "me": 1346,
+        "online": true
+      },
+      {
+        "state": "playing",
+        "stage": "byalan",
+        "level": 8,
+        "exp": 36,
+        "host": 1347,
+        "me": 1347,
+        "online": true
+      }
+    ]
+  },
+  {
+    "stage": "payon",
+    "sides": [
+      {
+        "state": "paused",
+        "stage": "payon",
+        "level": 8,
+        "exp": 36,
+        "host": 1347,
+        "me": 1346,
+        "online": true
+      },
+      {
+        "state": "paused",
+        "stage": "payon",
+        "level": 8,
+        "exp": 36,
+        "host": 1347,
+        "me": 1347,
+        "online": true
+      }
+    ]
+  },
+  {
+    "stage": "payon_cave",
+    "sides": [
+      {
+        "state": "playing",
+        "stage": "payon_cave",
+        "level": 8,
+        "exp": 36,
+        "host": 1347,
+        "me": 1346,
+        "online": true
+      },
+      {
+        "state": "playing",
+        "stage": "payon_cave",
+        "level": 8,
+        "exp": 36,
+        "host": 1347,
+        "me": 1347,
+        "online": true
+      }
+    ]
+  },
+  {
+    "stage": "louyang",
+    "sides": [
+      {
+        "state": "paused",
+        "stage": "louyang",
+        "level": 8,
+        "exp": 36,
+        "host": 1346,
+        "me": 1346,
+        "online": true
+      },
+      {
+        "state": "paused",
+        "stage": "louyang",
+        "level": 8,
+        "exp": 36,
+        "host": 1346,
+        "me": 1347,
+        "online": true
+      }
+    ]
+  },
+  {
+    "stage": "geffen",
+    "sides": [
+      {
+        "state": "over",
+        "stage": "geffen",
+        "level": 8,
+        "exp": 36,
+        "host": 1346,
+        "me": 1346,
+        "online": true
+      },
+      {
+        "state": "over",
+        "stage": "geffen",
+        "level": 8,
+        "exp": 36,
+        "host": 1346,
+        "me": 1347,
+        "online": true
+      }
+    ]
+  },
+  {
+    "stage": "goblin_camp",
+    "sides": [
+      {
+        "state": "over",
+        "stage": "goblin_camp",
+        "level": 8,
+        "exp": 36,
+        "host": 1346,
+        "me": 1346,
+        "online": true
+      },
+      {
+        "state": "over",
+        "stage": "goblin_camp",
+        "level": 8,
+        "exp": 36,
+        "host": 1346,
+        "me": 1347,
+        "online": true
+      }
+    ]
+  },
+  {
+    "stage": "goblin_throne",
+    "sides": [
+      {
+        "state": "over",
+        "stage": "goblin_throne",
+        "level": 8,
+        "exp": 36,
+        "host": 1346,
+        "me": 1346,
+        "online": true
+      },
+      {
+        "state": "over",
+        "stage": "goblin_throne",
+        "level": 8,
+        "exp": 36,
+        "host": 1346,
+        "me": 1347,
+        "online": true
+      }
+    ]
+  },
+  {
+    "stage": "prt_castle",
+    "sides": [
+      {
+        "state": "levelup",
+        "stage": "prt_castle",
+        "level": 11,
+        "exp": 0,
+        "host": 1346,
+        "me": 1346,
+        "online": true
+      },
+      {
+        "state": "levelup",
+        "stage": "prt_castle",
+        "level": 11,
+        "exp": 0,
+        "host": 1346,
+        "me": 1347,
+        "online": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "status": 200,
+  "beforePoints": 8,
+  "afterPoints": 7,
+  "beforeRank": 3,
+  "afterRank": 4,
+  "inheritedUnchanged": true,
+  "serverRead": true
+}

@@ -10,6 +10,21 @@ def patch_main(source):
         assert source.count(old)==count,old[:100]
         source=source.replace(old,new)
     change('const u=Wt(se.id);if(probabilityGroup)', 'if(!await localSaveBeforeRun())return{ok:!1,sl:!1};const u=Wt(se.id);if(probabilityGroup)')
+    # Start encrypted persistence at this task's end, batching an atomic edit.
+    change('let wu=0;function JC(){wu||!se||Tt()||(wu=window.setTimeout(()=>{wu=0,Kw()},250))}',
+           'let wu=0;let localVaultQueued=false,localVaultSerial=0;function JC(){if(localVaultQueued||!se||Tt())return;localVaultQueued=true;queueMicrotask(()=>{localVaultQueued=false;void Kw()})}')
+    change('async function Kw(){const a=se;if(!(!a||!crypto.subtle))try{',
+           'async function Kw(){const a=se,serial=++localVaultSerial;if(!(!a||!crypto.subtle))try{')
+    change('se===a&&Fc(Bb(a.id),`${Fx(e)}.${Fx(s)}`)',
+           'se===a&&serial===localVaultSerial&&Fc(Bb(a.id),`${Fx(e)}.${Fx(s)}`)')
+    change('window.addEventListener("pagehide",()=>void Ys(!0)),document.addEventListener("visibilitychange",()=>{document.hidden&&Ys(!0)})',
+           'window.addEventListener("pagehide",()=>{void Kw();void Ys(!0)}),document.addEventListener("visibilitychange",()=>{if(document.hidden){void Kw();void Ys(!0)}})')
+    # A new tab has no sessionStorage; use the existing encrypted account vault
+    # for party checkpoints, retaining legacy tabs and explicit clear markers.
+    change('function O1(){try{const a=sessionStorage.getItem(_v);return a?JSON.parse(a):null}catch{return null}}',
+           'function O1(){try{if(se&&!Tt()&&Wt().partyResume!==undefined)return Wt().partyResume===null?null:JSON.parse(JSON.stringify(Wt().partyResume));const a=sessionStorage.getItem(_v);return a?JSON.parse(a):null}catch{return null}}')
+    change('function Rh(a){try{a?sessionStorage.setItem(_v,JSON.stringify(a)):sessionStorage.removeItem(_v)}catch{}}',
+           'function Rh(a){try{const encoded=a?JSON.stringify(a):null;if(se&&!Tt())Ua(se.id,{...Wt(),partyResume:encoded?JSON.parse(encoded):null});encoded?sessionStorage.setItem(_v,encoded):sessionStorage.removeItem(_v)}catch{}}')
     change('bv:Rb.date,...probabilityGroup?', 'bv:Rb.date,rewardProtocol:1,...probabilityGroup?')
     change('if(probabilityGroup){try{const saved=await et("POST","op",{op:"runstate",probabilityGroup,char:n,stage:a});if(saved.s==="done")return{ok:!1,sl:!1};if(saved.run){Object.assign(u,{run:saved.run,runKey:saved.key,runStage:saved.stage,sl:saved.sl,cap:saved.cap,rateSnapshot:saved.probabilities});Ua(se.id,u);e=!0}}catch{return{ok:!1,sl:!1}}}', '''if(probabilityGroup){
       const session=se;
@@ -41,7 +56,20 @@ def patch_main(source):
     change('key:r.runKey,stage:a,kills:e,secs:', 'key:r.runKey,stage:a,kills:e,et:localGroupTrials(),secs:')
     change('cap:void 0,late:c}),l}', 'cap:void 0,late:c}),r.gk&&localQueueGroupCheckpoint(l),l}')
     change('op:"gloot",key:a.key,kills:a.kills,', 'op:"gloot",key:a.key,kills:a.kills,et:a.et??{},')
-    change('async function ml(){if(!se)return;', 'async function ml(){if(!se)return;await localFlushGroupCheckpoints().catch(()=>{});')
+    change('async function ml(){if(!se)return;const a=se,e=await et("GET","save");', '''async function ml(){
+      if(!se)return;const a=se;
+      await localFlushGroupCheckpoints().catch(()=>{});
+      if(se!==a)return;
+      if(Wc()["account.v1"]&&!K4()){
+        await Ys(true);
+        if(se!==a)return;
+        if(Xw||!K4())throw Error(d("No se pudo conectar con el servidor."));
+      }
+      const e=await et("GET","save");''')
+    change('const e=se;try{await Ys();const t=await et("POST","op",{op:"gclaim",gk:a});',
+           'const e=se;try{await Ys(true);if(se!==e||Xw||!K4())return null;const t=await et("POST","op",{op:"gclaim",gk:a});')
+    change('const t=se;await Ys();try{const s=await et("POST","op",a);',
+           'const t=se;await Ys(true);if(se!==t||Xw||!K4())throw Error(d("No se pudo conectar con el servidor."));try{const s=await et("POST","op",a);')
     change('w(this,"knownPk",new Set);', 'w(this,"knownPk",new Set);w(this,"localWorldSync",true);')
     change('this.known.clear(),this.knownPk.clear()', 'this.known.clear(),this.knownPk.clear(),this.localWorldSync=true', 2)
     change('takeOver(){', 'takeOver(){this.localWorldSync=true;')

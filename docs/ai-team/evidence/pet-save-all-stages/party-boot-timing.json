@@ -1,0 +1,12 @@
+{
+  "beforeCloseTiming": {
+    "seen": 1796568361815,
+    "ageMs": 7779,
+    "snapshotPresent": false
+  },
+  "tripPresent": true,
+  "snapshotPresent": false,
+  "bootAgeMs": 60711,
+  "startupMs": 52912,
+  "originalTtlMs": 60000
+}

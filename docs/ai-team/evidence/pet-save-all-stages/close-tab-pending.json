@@ -1,0 +1,130 @@
+{
+  "ok": true,
+  "actualClosed": true,
+  "sameStorage": true,
+  "elapsedBeforeClose": 72,
+  "aborted": 2,
+  "api": [
+    {
+      "path": "/api/visit",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "method": "PUT",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "toolWarnings": [],
+  "expected": {
+    "kafra": 1600,
+    "pets": {
+      "rocker": {
+        "intimacy": 1000,
+        "at": 1,
+        "acc": true
+      },
+      "bon_gun": {
+        "intimacy": 1000,
+        "at": 1,
+        "acc": true
+      }
+    },
+    "earned": 74,
+    "spent": 14,
+    "free": 60,
+    "perks": {
+      "reroll": 3,
+      "reroll_card": 1
+    },
+    "talents": {
+      "mage.1.coldbolt_dmg": 5,
+      "mage.1.frost_dmg": 5,
+      "mage.1.frost_armor": 3,
+      "mage.1.water_infusion": 1,
+      "mage.1.water_conduit": 1,
+      "mage.1.energy_coat": 5,
+      "mage.1.ice_rain": 5,
+      "mage.1.slow": 1,
+      "mage.0.firebolt_bolts": 2,
+      "mage.1.freeze": 5,
+      "mage.1.eternal_winter": 1,
+      "mage.1.coldbolt_bolts": 2,
+      "mage.2.lightning_dmg": 5,
+      "mage.0.inner_heat": 2,
+      "mage.2.wind_infusion": 1,
+      "mage.0.firebolt_dmg": 5,
+      "mage.0.fire_infusion": 1,
+      "wizard.2.p0": 5,
+      "wizard.2.s1": 1,
+      "wizard.2.p1": 5,
+      "wizard.2.s1a1": 2,
+      "wizard.2.p2": 5,
+      "wizard.2.s1a2": 3,
+      "wizard.2.s2": 1,
+      "wizard.2.s2a1": 3,
+      "wizard.2.p3": 4,
+      "wizard.2.p4": 2
+    },
+    "jobPoints": 4
+  },
+  "actual": {
+    "kafra": 1600,
+    "pets": {
+      "rocker": {
+        "intimacy": 1000,
+        "at": 1,
+        "acc": true
+      },
+      "bon_gun": {
+        "intimacy": 1000,
+        "at": 1,
+        "acc": true
+      }
+    },
+    "earned": 74,
+    "spent": 14,
+    "free": 60,
+    "perks": {
+      "reroll": 3,
+      "reroll_card": 1
+    },
+    "talents": {
+      "mage.1.coldbolt_dmg": 5,
+      "mage.1.frost_dmg": 5,
+      "mage.1.frost_armor": 3,
+      "mage.1.water_infusion": 1,
+      "mage.1.water_conduit": 1,
+      "mage.1.energy_coat": 5,
+      "mage.1.ice_rain": 5,
+      "mage.1.slow": 1,
+      "mage.0.firebolt_bolts": 2,
+      "mage.1.freeze": 5,
+      "mage.1.eternal_winter": 1,
+      "mage.1.coldbolt_bolts": 2,
+      "mage.2.lightning_dmg": 5,
+      "mage.0.inner_heat": 2,
+      "mage.2.wind_infusion": 1,
+      "mage.0.firebolt_dmg": 5,
+      "mage.0.fire_infusion": 1,
+      "wizard.2.p0": 5,
+      "wizard.2.s1": 1,
+      "wizard.2.p1": 5,
+      "wizard.2.s1a1": 2,
+      "wizard.2.p2": 5,
+      "wizard.2.s1a2": 3,
+      "wizard.2.s2": 1,
+      "wizard.2.s2a1": 3,
+      "wizard.2.p3": 4,
+      "wizard.2.p4": 2
+    },
+    "jobPoints": 4
+  }
+}

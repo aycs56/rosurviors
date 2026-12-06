@@ -87,6 +87,9 @@ patch_once('{label:d("Volver a la plaza"),run:()=>I(!1)},{label:d("Reintentar"),
 patch_once('const e=(async()=>{for(const t of await navigator.serviceWorker.getRegistrations())await t.unregister().catch(()=>!1);if("caches"in window)for(const t of await caches.keys())t.startsWith("ro-")&&await caches.delete(t).catch(()=>!1)})().catch(()=>{});',
            'const e=localRefreshGameCaches().catch(()=>{});')
 source+='\n'+(ROOT/'scripts/reconnect-client.js').read_text('utf8')
+patch_once('g.onclick=()=>{const y=g.dataset.acc;if(Ho()<Wn||!N_(y))return;Lw(-Wn),H.ui("ef_coin",.5);const p=Fo.find(b=>b.id===y);t=d("¡{pet} ya lleva su {acc}!",{pet:`<b>${kr(Ca(y))}</b>`,acc:kr(wt(p.acc))}),r()}',
+           'g.onclick=async()=>{g.disabled=true;const y=g.dataset.acc;try{if(!await localBuyPetAccessory(y))return;H.ui("ef_coin",.5);const p=Fo.find(b=>b.id===y);t=d("¡{pet} ya lleva su {acc}!",{pet:`<b>${kr(Ca(y))}</b>`,acc:kr(wt(p.acc))})}catch{t=d("No se pudo conectar con el servidor.")}finally{r()}}')
+source+='\n'+(ROOT/'scripts/pet-accessory-client.js').read_text('utf8')
 patch_once('c=!s.jobLvMin||a.jobLevel>=s.jobLvMin', 'c=!s.jobLvMin||a.jobLevel>=s.jobLvMin||(s.id==="prt_castle"&&Ie(a.job).rank===2)')
 patch_once('h=!!s.storyOnly&&(!!a.promotion||', 'h=!!s.storyOnly&&(!!localSecondJobId(a)||')
 patch_once('a.flatMap(s=>s.promotion?[s.promotion]:[])', 'a.flatMap(s=>localSecondJobId(s)?[localSecondJobId(s)]:[])')
@@ -191,7 +194,7 @@ source=tower_patches['patch_main'](source)
 extended_patches['write_rules'](client)
 main.parent.mkdir(exist_ok=True)
 (client/'build/soul_linker-B1Cg7XXW.js').write_text(shared,'utf8',newline='\n')
-main.write_text(source,'utf8')
+main.write_text(source,'utf8',newline='\n')
 start=source.rindex('$V().catch(')
 end=source.index(';export{',start)
 native=(source[:start]+'Promise.resolve()'+source[end:]).replace('from"./','from"./client/build/')

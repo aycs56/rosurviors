@@ -87,9 +87,14 @@ def client_reply(value):
 def save_reply(account):
     return client_reply({k:account[k] for k in ('id','name','rev','doc','recovery')})|{'pending':[]}
 
-def validate_projection(old_doc,new_doc):
+def validate_projection(old_doc,new_doc,pet_accessory_cost=0):
     old=json.loads(old_doc.get('account.v1','{}'));new=json.loads(new_doc.get('account.v1','{}'))
-    for field,default in [('kafra',0),('materials',{}),('jewels',{}),('dust',0),('unlocks',[])]:
+    balance=old.get('kafra',0);remaining=new.get('kafra',0)
+    if (type(pet_accessory_cost) is not int or pet_accessory_cost<0 or
+            type(balance) is not int or type(remaining) is not int or
+            balance<pet_accessory_cost or remaining!=balance-pet_accessory_cost):
+        raise Reject('authority',403)
+    for field,default in [('materials',{}),('jewels',{}),('dust',0),('unlocks',[])]:
         if old.get(field,default)!=new.get(field,default):raise Reject('authority',403)
     before={x['uid']:x for x in old.get('inventory',[])}
     after={x['uid']:x for x in new.get('inventory',[])}
@@ -208,8 +213,8 @@ def dispatch(method,action,b,token):
                 claimed=con.execute("SELECT 1 FROM localro.runs WHERE account=%s AND character_id=%s AND stage=%s AND result ? 'storyReward' LIMIT 1",(aid,proof['character_id'],proof['stage'])).fetchone()
                 story=native(a['doc'],{'op':'storyRewardSave','next':doc},proof|{'story_reward_claimed':bool(claimed)})
                 projection_base=story['baseline'];doc=valid_doc(story['doc']);story_changed=story['changed']
-            validate_projection(projection_base,doc)
-            native(a['doc'],{'op':'secondJobsValidate','next':doc,'castle':bool(proof and proof['stage']=='prt_castle'),'growth':bool(proof)})
+            validation=native(a['doc'],{'op':'secondJobsValidate','next':doc,'purchases':True,'castle':bool(proof and proof['stage']=='prt_castle'),'growth':bool(proof)})
+            validate_projection(projection_base,doc,validation['petAccessoryCost'])
             before_chars={c['id']:c for c in json.loads(a['doc'].get('characters.v1','[]'))}
             for character in json.loads(doc.get('characters.v1','[]')):
                 before=before_chars.get(character['id'])

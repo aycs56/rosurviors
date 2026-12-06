@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "base": "43256a6342d3b97f256c4a575242d1bf781ce734",
+  "privatePayloadSHA256": "dde1fea2991bf3bc2e4a5f57461890768abde5ae2f20877804db4be32d4332e7",
+  "privatePayloadReplay": {
+    "status": 200,
+    "sameReceipt": true
+  },
+  "javascriptTests": 35,
+  "nativeSuites": [
+    "solo pet persistence and existing accessories",
+    "all10 nonstory party pools and exact egg probability"
+  ],
+  "deploymentGeneratorTests": 3,
+  "readOnlyReview": "No blocking issue; including vault ordering and durable party checkpoint changes.",
+  "candidateHashes": {
+    "standalone.py": "6dafbf2d7ff2e80a6c479a74de8d1ad5697f40776c6c8a74cb6bf11265e31ded",
+    "client/build/main-BhDiOjbR.js": "c121e3e283ffadb5c89b44c84a2ab3dfac325fe9b0249181265029609b34aa6b",
+    "native-engine.mjs": "d7ff9b106858b11c6e50dc8994262603dd432b9cc1535cbf3f1bd523b4a40979",
+    "scripts/native-api.js": "13542ffd41e7d693fd6fd3190bdc9d0aeeb8277631c4100994a9f0dff2d8964c",
+    "scripts/prepare-client.py": "82bed1d2a1805283fef7bd750fd191881281fa4e60e53e77e7159b51f10daa4e",
+    "scripts/prepare-party-client.py": "4ea4f6ec99729eff356e1010b0c40aaaac1692ff6519b1a69056191f3b8390fc",
+    "scripts/pet-accessory-client.js": "2d786a2bb274ee2156e1edab13a94621df39b4c236de76d3648d28d2e9c892a3"
+  },
+  "deployment": "pending",
+  "testMasterVolume": 0.05
+}

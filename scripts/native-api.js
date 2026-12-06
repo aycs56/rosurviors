@@ -110,7 +110,7 @@ export function nativeTransaction(doc, b, run=null) {
         if(PL(c.job,c.jobLevel,c.talents)||!dependencies)fail();
       }
     }
-    return {ok:true};
+    return {ok:true,...b.purchases?{petAccessoryCost:nativePetAccessoryCost(doc,b.next)}:{}};
   }
   ng(1);Fu(doc);
   const a=Pt(), chars=js();
@@ -309,6 +309,27 @@ export function nativeTransaction(doc, b, run=null) {
   }
   Yo(a);
   return {doc:Wc(),...result};
+}
+
+// The existing save transaction owns the debit and accessory grant together.
+// Read eligibility from the persisted document, never the submitted intimacy.
+function nativePetAccessoryCost(before,after) {
+  const object=value=>value!==null&&typeof value==='object'&&!Array.isArray(value);
+  const read=doc=>{
+    const value=JSON.parse(doc['pets.v1']??'{}');
+    if(!object(value)||!object(value.pets??{}))return null;
+    const pets=value.pets??{};
+    if(Object.values(pets).some(p=>!object(p)||(p.acc!==undefined&&typeof p.acc!=='boolean')))return null;
+    return pets;
+  };
+  const old=read(before),next=read(after);if(!old||!next)return -1;
+  if(Object.entries(old).some(([id,p])=>p.acc===true&&next[id]?.acc!==true))return -1;
+  let cost=0;
+  for(const [id,p] of Object.entries(next))if(p.acc===true&&old[id]?.acc!==true){
+    if(!$n[id]?.acc||!old[id]||!Number.isFinite(old[id].intimacy)||old[id].intimacy<pb)return -1;
+    cost+=Wn;
+  }
+  return cost;
 }
 
 function nativeGroupPool(doc,run){

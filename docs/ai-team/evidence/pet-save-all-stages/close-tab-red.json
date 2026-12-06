@@ -1,0 +1,27 @@
+{
+  "saveDelayMs": 250,
+  "expectedPerks": {
+    "reroll": 2
+  },
+  "actualPerks": {
+    "reroll": 1
+  },
+  "api": [
+    {
+      "path": "/api/visit",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "method": "PUT",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "partyCloseBeforeRepair": "Party membership returned, but no return-to-stage prompt: only sessionStorage held the trip. Same-tab reload did not cover this defect."
+}

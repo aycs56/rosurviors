@@ -1,0 +1,20 @@
+[
+  {
+    "suite": "test-pet-accessory-save.py",
+    "exit": 0,
+    "seconds": 52.1,
+    "tests": 4
+  },
+  {
+    "suite": "test-party-loot.py",
+    "exit": 0,
+    "seconds": 160.3,
+    "tests": 19
+  },
+  {
+    "suite": "test-social-presets.py",
+    "exit": 0,
+    "seconds": 59.8,
+    "tests": 16
+  }
+]

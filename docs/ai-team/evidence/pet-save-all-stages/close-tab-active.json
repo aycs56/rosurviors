@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "actualClosed": true,
+  "sameStorage": true,
+  "runUnchanged": true,
+  "stage": "prontera",
+  "resumeTime": 30.199999999999566,
+  "assetsAndPointsUnchanged": true,
+  "api": [
+    {
+      "path": "/api/visit",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/op",
+      "method": "POST",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

@@ -2985,6 +2985,78 @@
       ],
       "depends_on": [],
       "protected_reason": "R59 deployed deletion/Kafra/cooperative sync repair with rollback and acceptance evidence."
+    },
+    {
+      "id": "character-recovery-3",
+      "category": "test",
+      "purpose": "character-save-and-party-recovery",
+      "sequence": 3,
+      "files": [
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/achievement-points.png",
+          "sha256": "c5374a119cc75782a719e2eb552c2280b9222c67002a9c7e46e0387ddc4b26b7"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/all-stages.json",
+          "sha256": "69ed2b2c5aa320bb6afaae25dff46debb7a49f092a790aefc7c0862ed1c60d31"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/close-tab-active.json",
+          "sha256": "f45b687c89441085c0990d5556ad944ad98024bc640b4426d40e29a4043df661"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/close-tab-active.png",
+          "sha256": "a4fabed25f87ca9e0e5d776a0d4dfcdcf19405e63b7ab4527c44812bf89c55c2"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/close-tab-party.json",
+          "sha256": "b8367607c9699356f034b4337b3ae0f30698f688941521db90a60170c47a0458"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/close-tab-party.png",
+          "sha256": "4d16aa4b2a1f3d61520ebfa62282986fefaf9906c4120352831d58d4d21f5cff"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/close-tab-pending.json",
+          "sha256": "e3ab1b0fd43c258a3ad0ba19cb2e454fb8298019bbb0898325c679a2b85f7aa5"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/close-tab-red.json",
+          "sha256": "944cd5810174f9e5735a4381fb9fb58a11e0df31f944574fa0cdeddb3a35c221"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/party-boot-timing.json",
+          "sha256": "95e4a1781ece27e67f07dcc8a704ca85d4b5eb0cbc957201de2ecd4be995c1d2"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/pet-purchased.png",
+          "sha256": "1d0ba8802bfe8d4001644221802329848d209eca2f8d5c9b31d734deedd934bb"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/regressions.json",
+          "sha256": "ace02ee0133743bb50cf5202c8a2121e2932acdabbb6f674fd52830fe8d1adc9"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/summary.json",
+          "sha256": "7ef0e234232f9669770dc1902ad49cc2d24b2ce35971131c11181bbae090c15d"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/sync-samples.json",
+          "sha256": "f522705d8e5f117c9a1256416833846911776facd3043ccea75c37f569b14053"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/talent-points.png",
+          "sha256": "ab38c8ec620957a924993e646c8c60cfff14a85aacba8843bffc42ce7f8a7046"
+        },
+        {
+          "path": "docs/ai-team/evidence/pet-save-all-stages/talent-ui.json",
+          "sha256": "fb14d2e9cd2beabbfbf5ddf988d9e066ba4fc7ae90c5e2a28b6c24d70fcce41c"
+        }
+      ],
+      "depends_on": [
+        "character-recovery-2"
+      ],
+      "protected_reason": "Recurring pet purchase authority error, all applicable stages, eggs/points and actual tab-close recovery acceptance with explicit timing controls."
     }
   ]
 }
