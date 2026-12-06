@@ -33,6 +33,8 @@ canonical [options-logout.html](design/options-logout.html) 的選單片段與�
 
 來源提交`384f57d`已於2026-12-07發布。先將正式index/main與雜湊備份到`var/backups/before-options-logout-20261207`，再原子同步兩檔；沒有重啟遊戲、修改後端或玩家資料。第一次發布探針被原有首次進入說明攔住，尚未部署；改用原「我已有帳號」按鈕後，完整執行既有頁正常重載及新context，兩檔SHA256皆等於候選且no-store，匿名API仍401，遊戲登入可見且無帳號時隱藏登出，沒有JS例外。正式main為`aff50666091868f965cda5e378e6ae8d0ae1c0017f7c48a2df8e57d7d41d10dd`，服務健康。[發布檢查](evidence/options-logout/release.json)
 
-正式探針僅自建私人入口，未建立遊戲帳號；入口均按明確ID/name清除。QA自有帳號已由fixture清除，55432已正常停止。原備份保留供回復；回復只原子還原本次index/main，不回灌DB。此次功能未推送GitHub，既有頁正常重新整理即可載入。
+正式探針僅自建私人入口，未建立遊戲帳號；入口均按明確ID/name清除。QA自有帳號已由fixture清除，55432已正常停止。原備份保留供回復；回復只原子還原本次index/main，不回灌DB。既有頁正常重新整理即可載入。
+
+2026-12-07使用者追加正式更新與GitHub推送要求。再次核對服務健康、正式index/main與上述候選雜湊一致；未重複部署或重啟。功能發布提交`5338256`已快轉推送唯一遠端`https://github.com/aycs56/rosurviors.git`的main，連同R60先前已部署功能，共6筆提交；私人runtime、資料庫與備份未上傳。
 
 收尾：`var/esc-logout`的30個本輪檔案已在獨立路徑／reparse預檢後逐檔刪除，空資料夾已移除；沒有清理其他任務。`artifacts.json`登記本輪證據，canonical設計維持單一來源，沒有新增競爭主檔或超過三版。
