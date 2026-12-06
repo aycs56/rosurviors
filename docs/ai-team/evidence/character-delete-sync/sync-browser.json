@@ -1,0 +1,104 @@
+{
+  "ok": true,
+  "checks": [
+    "two actual simulations enter same party",
+    "actual host enemy appears in replica",
+    "same-host reconnect removes enemy that disappeared while offline",
+    "failed pickup packet retries through real socket and both simulations gain equal EXP/levels"
+  ],
+  "controlledSetup": "Invulnerability, bank level choices, one high-HP poring, one 250-value XP pickup; actual game update, WS, netTake and netEcon.",
+  "result": {
+    "level": 8,
+    "exp": 36,
+    "replicaLevel": 8,
+    "replicaExp": 36
+  },
+  "api": [
+    {
+      "side": 0,
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/op",
+      "status": 200
+    },
+    {
+      "side": 1,
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "side": 0,
+      "path": "/api/run",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

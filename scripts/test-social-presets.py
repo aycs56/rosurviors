@@ -192,12 +192,15 @@ class SocialPresets(unittest.IsolatedAsyncioTestCase):
                 raise psycopg.OperationalError('temporary failure opening the database connection')
             return connect(*args, **kwargs)
 
+        # Exercise a real query after the bounded WebSocket check cache expires.
+        await asyncio.sleep(.3)
         with patch.object(psycopg, 'connect', connect_after_one_failure):
             await ws.send_json({'t': 'channels'})
             reply = await self.message(ws, 'channels')
             self.assertEqual(reply['me'], 1)
 
         # A sustained database failure must still prevent delivery.
+        await asyncio.sleep(.3)
         with patch.object(psycopg, 'connect', side_effect=psycopg.OperationalError('database unavailable')) as connection:
             await ws.send_json({'t': 'channels'})
             closed = await asyncio.wait_for(ws.receive(), 3)

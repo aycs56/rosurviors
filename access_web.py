@@ -150,27 +150,39 @@ def same_origin(request):
 
 
 class AccessWebSocket(web.WebSocketResponse):
-    """Recheck each incoming message and close idle sockets within two seconds."""
+    """Bound message-check age; force a fresh entrance check every two seconds."""
     async def prepare(self, request):
         if self.prepared: return await super().prepare(request)
         self.entry_request = request
         self.guard = None
+        self.auth_lock = asyncio.Lock()
+        self.auth_until = 0
+        self.auth_invalid = False
         result = await super().prepare(request)
         gate = request.app[GATE_KEY]
         gate.sockets.add(self)
         self.guard = asyncio.create_task(self.watch())
         return result
 
-    async def authorized(self):
-        try:
-            return await asyncio.to_thread(self.entry_request.app[GATE_KEY].store.valid_session,
-                                           self.entry_request[TOKEN_KEY])
-        except Exception: return False
+    async def authorized(self, force=False):
+        async with self.auth_lock:
+            if self.auth_invalid: return False
+            started = asyncio.get_running_loop().time()
+            if not force and started < self.auth_until: return True
+            try:
+                valid = await asyncio.to_thread(self.entry_request.app[GATE_KEY].store.valid_session,
+                                                self.entry_request[TOKEN_KEY])
+            except Exception:
+                valid = False
+            self.auth_invalid = not valid
+            # Count from check start so slow queries cannot extend validity.
+            self.auth_until = started + 0.25 if valid else 0
+            return valid
 
     async def watch(self):
         while not self.closed:
             await asyncio.sleep(2)
-            if not await self.authorized():
+            if not await self.authorized(force=True):
                 await self.close(code=1008, message=b'Entrance session expired')
                 break
 

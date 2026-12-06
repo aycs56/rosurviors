@@ -11,8 +11,10 @@ function client(){
   H6:class{update(){}},xU:class{},GG:class{constructor(url,hello,on){this.on=on;this.sent=[];this.online=true;}
    send(p){this.sent.push({p,ok:this.online});return this.online;}},DG:()=>'',se:null,d:x=>x,tq:10,
   localGroupCaps:()=>({}),localMergeGroupCaps:noop});
- const helper=source.indexOf('function localResetReplicaWorld(');
- if(helper>=0)vm.runInContext(source.slice(helper,source.indexOf('\n}',helper)+2),context);
+ for(const name of ['localReconcileReplicaWorld','localResetReplicaWorld']){
+  const helper=source.indexOf('function '+name+'(');
+  if(helper>=0)vm.runInContext(source.slice(helper,source.indexOf('\n}',helper)+2),context);
+ }
  vm.runInContext(source.slice(source.indexOf('const SU=5e3,'),source.indexOf('function FU(',source.indexOf('class OU{')))+';globalThis.Coop=OU;',context);
  context.Coop.prototype.add=function(m){this.mates.set(m.mid,{avatar:{destroy:noop}});};
  const start=source.indexOf('replicaPickups(e,t){'),end=source.indexOf('sweepPickups(){',start);
@@ -31,11 +33,29 @@ test('same-host reconnect discards stale replicated entities and keeps personal 
  replica.game.pickups.push({nid:200,kind:'gem_blue',dead:false},{nid:201,kind:'drop',dead:false},{kind:'ball',dead:false});
  host.known.set(100,[]);host.knownPk.add(200);
  replica.link.on.welcome(2,1,[{mid:1}]);host.link.on.join({mid:2,name:'replica'});
+ assert.equal(replica.game.enemies[0].removed,undefined,'welcome alone must preserve entities for in-flight death packets');
  host.sendMobs();replica.applyMobs(host.link.sent.at(-1).p);
  assert.equal(replica.game.enemies[0].removed,true);
- assert.equal(replica.byNid().has(100),false,'an immediate snapshot can re-create the same live ID');
  assert.equal(replica.game.pickups.some(p=>p.nid===200),false);
  assert.deepEqual(replica.game.pickups.map(p=>p.kind),['drop','ball']);
+});
+
+test('in-flight death before the authoritative resync is applied once',()=>{
+ const {Coop}=client(),replica=new Coop(game(),'replica',{},[]);
+ replica.me=2;replica.host=1;replica.game.enemies=[{nid:100,dead:false}];let kills=0;
+ replica.game.netKill=enemy=>{if(!enemy.dead){enemy.dead=true;kills++;}};
+ replica.link.on.welcome(2,1,[{mid:1}]);
+ replica.applyMobs({n:[],u:[],d:[100],g:[]});
+ replica.applyMobs({n:[],u:[],d:[],g:[],sync:{m:[],p:[]}});
+ assert.equal(kills,1);assert.equal(replica.game.enemies[0].dead,true);
+});
+
+test('resync resets unacknowledged pickup magnet without replacing live monsters',()=>{
+ const {Coop}=client(),replica=new Coop(game(),'replica',{},[]);
+ const enemy={nid:100,dead:false},pickup={nid:200,kind:'gem_blue',dead:false,magnet:true,view:{visible:false}};
+ replica.game.enemies=[enemy];replica.game.pickups=[pickup];
+ replica.applyMobs({n:[],u:[],d:[],g:[],sync:{m:[100],p:[200]}});
+ assert.equal(enemy.removed,undefined);assert.equal(pickup.magnet,false);assert.equal(pickup.view.visible,true);
 });
 
 test('failed pickup sends retry instead of leaving invisible uncollected XP',()=>{

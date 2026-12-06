@@ -1,0 +1,68 @@
+{
+  "status": "isolated-acceptance-passed-awaiting-production-restart",
+  "sourceBaseline": "48f078f",
+  "exactPrivatePayload": {
+    "oldSave": 403,
+    "oldError": "authority",
+    "newSave": 200,
+    "idempotentReplay": true,
+    "savedCharacters": 6,
+    "soloRun": 200,
+    "privatePayloadNotPublished": true
+  },
+  "tests": {
+    "characterDeletionPython": 6,
+    "characterDeletionClient": 1,
+    "partyWorldRecovery": 5,
+    "characterPartyRecovery": 3,
+    "partyLootChecks": 5,
+    "socialPresets": 16,
+    "probabilitySocial": 10,
+    "clientDeployment": 3,
+    "socketAuthorization": 7,
+    "entranceHTTP": 11
+  },
+  "fixtureFailures": [
+    "Wrong native path caused 400; corrected to worktree root native-engine.mjs.",
+    "Delayed optional channel prompt intercepted Kafra click; wait and dismissal fixed.",
+    "Initial UI fixture save had 409 conflict; existing reload reconciled before acceptance actions.",
+    "Two-page invite sent before both lobby welcomes; wait for peer visibility added.",
+    "QA assigned read-only banking property; changed to existing bank difficulty option.",
+    "Headless Chromium triggers preserved A6 detector; multiple bosses and host changes invalidate stable-host assumptions. Headed validation required.",
+    "Original sustained-DB-failure case sent inside successful 250ms cache; waited 300ms before fault injection, then actual two connection attempts and close1008 passed."
+  ],
+  "review": {
+    "blockingFindings": [],
+    "withdrawnCandidate": "Clearing replica world in welcome lost in-flight deaths; replaced by host alive-ID manifest after delta processing.",
+    "limits": [
+      "Both peers need current client for full resync fix.",
+      "No historical kill-event compensation.",
+      "Unbounded world/pickup size stress and browser families beyond Chromium not accepted."
+    ]
+  },
+  "uiScope": "Kafra/deletion UI and solo launch, not headless natural combat.",
+  "socketLatency": {
+    "databaseMeanMs": 30.4,
+    "databaseMaxMs": 133.6,
+    "controlledCheckMs": 80,
+    "baselineTailDelaySeconds": 0.988,
+    "newTailDelayUnderSeconds": 0.4,
+    "checkCacheMaxSeconds": 0.25,
+    "forcedWatchWaitSeconds": 2
+  },
+  "twoSimulations": {
+    "realSockets": true,
+    "sameHostReconnect": true,
+    "failedPickupRetry": true,
+    "bothLevel": 8,
+    "bothExp": 36,
+    "pageErrors": 0,
+    "apiErrors": 0
+  },
+  "sourceHashes": {
+    "standalone.py": "ac193c1b0733a05ef32e92a2f4f6724bcc67d1e657b9449a81e100d83fac6c47",
+    "access_web.py": "b6ce77eddcccd5e43e6a4c75fbeb53e470e74a9ec579d547ca52e9ad0619f121",
+    "client/build/main-BhDiOjbR.js": "cef0eec2c1a284d161854fd162539ac8057cb986fa8a65062348609f4ce99cef",
+    "native-engine.mjs": "24c1477ab5f53604b3adde9bbe921a7a1e0fb6474ca8c5739c2186b995114a35"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "ok": true,
+  "checks": [
+    "Kafra save/rename/reopen/load/clear",
+    "delete equipped character through visible confirmation",
+    "protected inventory retained",
+    "remaining character preset unchanged",
+    "save and real solo simulation after deletion"
+  ],
+  "api": [
+    {
+      "path": "/api/visit",
+      "status": 200
+    },
+    {
+      "path": "/api/login",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 409,
+      "code": "conflict"
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/enter",
+      "status": 200
+    },
+    {
+      "path": "/api/lobbies",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/presets",
+      "status": 200
+    },
+    {
+      "path": "/api/presets/save",
+      "status": 200
+    },
+    {
+      "path": "/api/presets/rename",
+      "status": 200
+    },
+    {
+      "path": "/api/presets",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/presets/forget",
+      "status": 200
+    },
+    {
+      "path": "/api/save",
+      "status": 200
+    },
+    {
+      "path": "/api/mail",
+      "status": 200
+    },
+    {
+      "path": "/api/presets",
+      "status": 200
+    },
+    {
+      "path": "/api/presets/save",
+      "status": 200
+    },
+    {
+      "path": "/api/run",
+      "status": 200
+    },
+    {
+      "path": "/api/env",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

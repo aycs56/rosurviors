@@ -1,4 +1,17 @@
 // Account-scoped outbox: a lost final checkpoint must survive reload and retry.
+function localReconcileReplicaWorld(game,sync){
+  if(!Array.isArray(sync?.m)||!Array.isArray(sync?.p))return;
+  // Reconcile after this host snapshot's death events, never on welcome.
+  const mobs=new Set(sync.m),pickups=new Set(sync.p);
+  for(const enemy of game.enemies)
+    if(enemy.nid&&!enemy.dead&&!enemy.removed&&!mobs.has(enemy.nid))game.vanishEnemy(enemy);
+  for(const pickup of game.pickups){
+    if(!pickup.nid||pickup.dead||pickup.kind==="drop"||pickup.kind==="ball")continue;
+    if(!pickups.has(pickup.nid))pickup.dead=true;
+    else{pickup.magnet=false;pickup.view.visible=true;}
+  }
+  game.sweepPickups();
+}
 let localGroupFlush=null;
 function localGroupTrials(){return X?.localEggTrials?structuredClone(X.localEggTrials):{};}
 function localQueueGroupCheckpoint(payload){

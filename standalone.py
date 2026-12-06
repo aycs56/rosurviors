@@ -93,9 +93,14 @@ def validate_projection(old_doc,new_doc):
         if old.get(field,default)!=new.get(field,default):raise Reject('authority',403)
     before={x['uid']:x for x in old.get('inventory',[])}
     after={x['uid']:x for x in new.get('inventory',[])}
-    if len(after)!=len(new.get('inventory',[])) or not set(before)<=set(after):raise Reject('authority',403)
+    if len(after)!=len(new.get('inventory',[])):raise Reject('authority',403)
     existing={c['id'] for c in json.loads(old_doc.get('characters.v1','[]'))}
     chars={c['id']:c for c in json.loads(new_doc.get('characters.v1','[]'))}
+    deleted=existing-chars.keys()
+    for uid in before.keys()-after.keys():
+        item=before[uid]
+        if item.get('owner') not in deleted or not RULES['items'].get(str(item.get('itemId')),{}).get('starter'):
+            raise Reject('authority',403)
     for previous in json.loads(old_doc.get('characters.v1','[]')):
         character=chars.get(previous['id'])
         if not character:continue
@@ -109,7 +114,7 @@ def validate_projection(old_doc,new_doc):
         if not completed<=set(character.get('stagesCleared',[])):raise Reject('authority',403)
     for uid,item in after.items():
         if uid in before:
-            for field in ('itemId','quality','affixes','ilvl','tier','refine'):
+            for field in ('itemId','quality','affixes','ilvl','tier','refine','owner'):
                 if item.get(field)!=before[uid].get(field):raise Reject('authority',403)
         else:
             definition=RULES['items'].get(str(item.get('itemId')),{})

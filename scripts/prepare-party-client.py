@@ -42,6 +42,15 @@ def patch_main(source):
     change('cap:void 0,late:c}),l}', 'cap:void 0,late:c}),r.gk&&localQueueGroupCheckpoint(l),l}')
     change('op:"gloot",key:a.key,kills:a.kills,', 'op:"gloot",key:a.key,kills:a.kills,et:a.et??{},')
     change('async function ml(){if(!se)return;', 'async function ml(){if(!se)return;await localFlushGroupCheckpoints().catch(()=>{});')
+    change('w(this,"knownPk",new Set);', 'w(this,"knownPk",new Set);w(this,"localWorldSync",true);')
+    change('this.known.clear(),this.knownPk.clear()', 'this.known.clear(),this.knownPk.clear(),this.localWorldSync=true', 2)
+    change('takeOver(){', 'takeOver(){this.localWorldSync=true;')
+    change('for(const r of e.pg??[])t.netPickupGone(r);e.e&&',
+           'for(const r of e.pg??[])t.netPickupGone(r);localReconcileReplicaWorld(t,e.sync);e.e&&')
+    change('this.link.send({k:"mobs",n:t,u:s,d:n,g:o,pn:m,pg:f,e:y,lc:localGroupCaps(e),...p!==void 0?{t:p}:{tu:b}})',
+           'this.link.send({k:"mobs",n:t,u:s,d:n,g:o,pn:m,pg:f,e:y,lc:localGroupCaps(e),...this.localWorldSync?{sync:{m:e.enemies.filter(v=>!v.dead&&!v.removed).map(v=>v.nid),p:[...g]}}:{},...p!==void 0?{t:p}:{tu:b}})&&(this.localWorldSync=false)')
+    change('this.link.send({k:"take",nid:s,...n.length?{more:n}:{}}),this.takes=[]',
+           'this.link.send({k:"take",nid:s,...n.length?{more:n}:{}})&&(this.takes=[])')
     # The live version refreshes saves periodically, which also delivers pending receipts.
     source+='\n'+(ROOT/'scripts/party-loot-client.js').read_text('utf8')
     return source

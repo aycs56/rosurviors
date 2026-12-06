@@ -36,6 +36,16 @@ patch_once('function io(a){const e=', 'function io(a){if((a.stagesCleared??[]).i
 patch_once('async function aT(a,e){', 'async function aT(a,e,resume=false){')
 patch_once('et("POST","name",{char:a,name:e})', 'et("POST","name",{char:a,name:e,...(resume?{resume:true}:{})})')
 patch_once('try{await aT(q.id,q.name)}', 'try{await aT(q.id,q.name,true)}')
+patch_once('function XI(a){const e=Pt();e.inventory=e.inventory.filter(t=>t.owner!==a),Yo(e),ed(Tn().filter(t=>t.id!==a)),DL(a),BB(a)}', '''function XI(a){
+  const e=Pt(),characters=Tn(),character=characters.find(c=>c.id===a);
+  if(character)character.equipped={};
+  e.inventory=e.inventory.filter(item=>{
+    if(item.owner!==a||!Ae[item.itemId]?.starter)return true;
+    for(const card of item.cards??[])if(card)e.cards[card]=(e.cards[card]??0)+1;
+    return false;
+  });
+  Yo(e);ed(characters.filter(c=>c.id!==a));DL(a);BB(a);
+}''')
 patch_once('const o=await GR()(VC()+e,{method:a,headers:n,body:t===void 0?void 0:JSON.stringify(t),keepalive:s}),', '''const requestOptions={method:a,headers:n,body:t===void 0?void 0:JSON.stringify(t),keepalive:s};
 const request=()=>GR()(VC()+e,requestOptions);
 const canRetry=a==="PUT"&&e==="save"||a==="POST"&&e==="op"&&t?.op==="runstate";
