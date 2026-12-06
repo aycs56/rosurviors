@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "date": "2026-12-07",
+  "checks": [
+    "normal reload: index.html hash/no-store",
+    "normal reload: build/main-BhDiOjbR.js hash/no-store",
+    "normal reload: game login ready, logout hidden without account",
+    "fresh session: index.html hash/no-store",
+    "fresh session: build/main-BhDiOjbR.js hash/no-store",
+    "fresh session: game login ready, logout hidden without account",
+    "anonymous denied"
+  ],
+  "errors": [],
+  "healthy": true,
+  "restart": false,
+  "gameAccountsCreated": 0,
+  "playerDataWritten": false,
+  "hashes": {
+    "index.html": {
+      "before": "5e49a7c3bf34e28d39105418376d2261401a1b586e437d43e20522814bb7185f",
+      "candidate": "58525418af05aa51e81cba54f72dfcb50cbcefbba5336bb1a1c78b5d210367a5"
+    },
+    "build/main-BhDiOjbR.js": {
+      "before": "c121e3e283ffadb5c89b44c84a2ab3dfac325fe9b0249181265029609b34aa6b",
+      "candidate": "aff50666091868f965cda5e378e6ae8d0ae1c0017f7c48a2df8e57d7d41d10dd"
+    }
+  },
+  "cleanup": {
+    "temporaryEntrancesDeleted": true,
+    "qaAccountsDeleted": true,
+    "qa55432Stopped": true,
+    "taskScratchRemoved": true,
+    "backupRetained": true
+  }
+}

@@ -3105,6 +3105,14 @@
         {
           "path": "docs/ai-team/evidence/options-logout/player-ready.png",
           "sha256": "0c385f4ee81e79b9fafd7abe11141b4750ab4e71e9fadc98dc72cdea8c58f0e0"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/production-game-login.png",
+          "sha256": "ebf5d44f33535e8bc558468ad61be11c36f53ca52d059ce089ca2976cc4b859b"
+        },
+        {
+          "path": "docs/ai-team/evidence/options-logout/release.json",
+          "sha256": "b94a5994061181cbc48059d702eb5abbc3aa71e81e3b64a40b13a2304a22f62e"
         }
       ],
       "depends_on": [],
